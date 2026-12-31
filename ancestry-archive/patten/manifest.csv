@@ -162,7 +162,6 @@ person_id,status,records_count,images_count,media_count
 27574790887,done,0,0,1
 27574790679,done,9,3,2
 27574785163,done,0,0,3
-162221340566,done,1,1,0
 162223104240,done,7,5,6
 162785004250,done,0,0,1
 162645439580,done,0,0,0
@@ -231,7 +230,6 @@ person_id,status,records_count,images_count,media_count
 162644981028,done,0,0,0
 162644981025,done,0,0,0
 162644981029,done,0,0,0
-162221340565,done,1,1,0
 162785003952,done,0,0,0
 162785003971,done,0,0,0
 27574787373,done,0,0,0

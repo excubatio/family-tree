@@ -2738,13 +2738,13 @@
 3 _WDTH 2448
 3 _HGHT 2448
 3 _TYPE primary
-1 OBJE @O205@
 1 SOUR @S_GEN_FH@
 2 PAGE Family knowledge, firsthand, per [Private], 30 Dec 2026. Firsthand baseline through [Private]'s great-grandparents; does not extend to earlier generations.
 1 FAMC @F_PAT_BRAY@
 1 NOTE Death place note (2026-12-31): NJ Death Index 1985 (p. 86, File 0061323, image verified) records Hazel R. Bishoff (DOB 31 Oct 1904, age 81) died 10 Nov 1985 in Red Bank, Monmouth, NJ (residence Middletown); SSDI (3693-4908144, index only) lists last residence Port Monmouth, Monmouth, NJ.
 2 SOUR @S_ARCH_PAT_07@
 3 PAGE NJ Death Index 1985, p. 86, File 0061323 (image verified)
+1 OBJE @O_BRAY_38@
 0 @I27574792124@ INDI
 1 NAME Michael William /Duggan/
 2 GIVN Michael William
@@ -2965,6 +2965,7 @@
 3 PAGE SSA Claims 60901-11935836 (index only)
 2 SOUR @S_ARCH_PAT_19@
 3 PAGE WWI Draft Card, 12 Sep 1918 (image verified)
+1 OBJE @O_IRSH_12@
 0 @I27574792139@ INDI
 1 NAME Marion /Barry/
 2 GIVN Marion
@@ -3319,6 +3320,7 @@
 3 PAGE SSA Claims 60901-9640793 (index only)
 2 SOUR @S_ARCH_PAT_19@
 3 PAGE WWI Draft Card, 12 Sep 1918 (image verified)
+1 OBJE @O_IRSH_12@
 0 @I162220593396@ INDI
 1 NAME Martin W /Duggan/
 2 GIVN Martin W
@@ -3397,6 +3399,7 @@
 3 PAGE M. Duggan to John, Royal Irish Constabulary, Mullingar, County Westmeath, 7 Nov 1875: transferred from Dublin since 1 Nov 1875; one of four mounted men.
 2 SOUR @S_GEN_RIC@
 3 PAGE Royal Irish Constabulary Register Extract, The National Archives, Kew, service number 33653, Martin Duggan; as cited by WikiTree Duggan-652, https://www.wikitree.com/wiki/Duggan-652, source 3.
+1 FAMS @F_IRSH_4@
 0 @I162220699598@ INDI
 1 NAME John J /Duggan/
 2 GIVN John J
@@ -5080,6 +5083,9 @@
 1 WIFE @I27574927291@
 1 CHIL @I162220551163@
 1 CHIL @I27574792124@
+1 CHIL @I_IRSH_1@
+1 CHIL @I_IRSH_2@
+1 CHIL @I_IRSH_3@
 0 @F15@ FAM
 1 HUSB @I1836613434@
 1 WIFE @I1836655956@
@@ -5538,21 +5544,6 @@
 2 _DATE 2017-07-28 12:44:34.000
 1 _ORIG u
 1 _ATL N
-0 @O205@ OBJE
-1 FILE
-2 FORM jpg
-3 TYPE image
-3 _STYPE jpeg
-3 _SIZE 28696
-3 _WDTH 543
-3 _HGHT 481
-2 TITL sharonAndHazel
-1 _OID 6be19c7c-3edb-4c92-80a5-a95e7d8fb118
-1 _CREA 2020-08-29 04:51:13.000
-1 _USER UUyNsuSwFKGpwVDVfTCDZoWrAqBT8TnCCq91rpHSEhelraSguBXuGW/+ItbN3zHmrHXN3PAGbzIW7q7JTnZsUA==
-2 _ENCR 1
-1 _ORIG u
-1 _ATL Y
 0 @O208@ OBJE
 1 FILE
 2 FORM jpg
@@ -5997,6 +5988,14 @@
 2 DATE 2007
 2 PLAC Provo, UT, USA
 1 _APID 1,8908::0
+1 REPO @R_2141893380@
+0 @S_964072434@ SOUR
+1 TITL 1870 United States Federal Census
+1 AUTH Ancestry.com
+1 PUBL Ancestry.com Operations, Inc.
+2 DATE 2009
+2 PLAC Provo, UT, USA
+1 _APID 1,7163::0
 1 REPO @R_2141893380@
 0 @S_963981410@ SOUR
 1 TITL Global, Find A Grave Index for Burials at Sea and other Select Burial Locations, 1300s-Current
@@ -6714,6 +6713,11 @@
 1 CHIL @I1836613434@
 1 SOUR @S_GEN_NCDEATH@
 2 PAGE James Quillian Patten, d. 5 May 1989, Raleigh, Wake Co., NC; father James David Patten, mother Evie Lelia Carithers; transcribed on Find a Grave 230692366
+1 CHIL @I_PATN_7@
+1 CHIL @I_PATN_8@
+1 CHIL @I_PATN_9@
+1 SOUR @S_GEN_USCENS@
+2 PAGE 1920 US census, Danielsville District, Madison Co., GA, dwelling 43: J D head; Evie wife; Tulin Son 9; Carice Son 7; Allen Son 3; Lee Roy Son 2; archive Patten_James-David-Sr_1878_1836664142/record-6061-71062966.jpg
 0 @F202@ FAM
 1 HUSB @I1836722160@
 1 WIFE @I1836722169@
@@ -6725,10 +6729,16 @@
 2 PLAC Madison County, Georgia, USA
 2 SOUR @S_GEN_GAMARR@
 3 PAGE Georgia, Madison County, marriage record; David N Patton and Emily F Loftiss joined in matrimony 11 Feb 1878, by John M Adams, M.G.; image David_Newton_Patten_Georgia_Marriage_Records_From_Select_Counties_1828_1978_40660_307866-00299.jpg
+1 CHIL @I_PATN_3@
+1 CHIL @I_PATN_4@
+1 CHIL @I_PATN_6@
+1 SOUR @S_GEN_USCENS@
+2 PAGE 1900 US census, Danielsville District, Madison Co., GA, ED 64, sheet 14, dwelling 271: David N head; Emma F wife; Otho S Son; Jessie B Son; daughter born Mar 1886; Henry G Son; archive Patten_David-Newton_1851_1836722160/record-7602-54655337.jpg
 0 @F203@ FAM
 1 HUSB @I27574783124@
 1 WIFE @I27574783125@
 1 CHIL @I1836722160@
+1 CHIL @I_PATN_1@
 0 @S_GEN_ABH@ SOUR
 1 TITL Athens Banner-Herald (Athens, Georgia), Georgia Historic Newspapers
 1 PUBL Digital Library of Georgia, https://gahistoricnewspapers.galileo.usg.edu/
@@ -6760,8 +6770,17 @@
 2 DATE 7 MAR 1924
 2 SOUR @S_ARCH_PAT_23@
 3 PAGE Shared Carithers headstone photo (image verified)
+1 FAMC @F_PATN_1@
 0 @I_PAT_NARC@ INDI
+1 NAME Narcissus /Benton/
+2 GIVN Narcissus
+2 SURN Benton
+2 SOUR @S_ARCH_PAT_22@
+3 PAGE Madison County, GA, marriage record, p. 76: Mr Walton M Carithers and Miss Narcissa D Benton, November 5th 1875; archive Carithers_Walton-Walt-Monroe_1849_1836718292/record-4766-894603.jpg (image read)
+2 SOUR @S_GEN_GADEATH@
+3 PAGE Georgia death certificate 15570, Narcissus Carithers: father [Private], mother [Private]; archive Carithers_Walton-Walt-Monroe_1849_1836718292/record-2562-45056255.jpg (image read)
 1 NAME Narcissus /Carothers/
+2 TYPE married
 2 GIVN Narcissus
 2 SURN Carothers
 2 SOUR @S_GEN_USCENS@
@@ -6777,6 +6796,7 @@
 2 DATE 23 JUN 1922
 2 SOUR @S_ARCH_PAT_23@
 3 PAGE Shared Carithers headstone photo (image verified)
+1 FAMC @F_PATN_2@
 0 @F207@ FAM
 1 HUSB @I_PAT_WMC@
 1 WIFE @I_PAT_NARC@
@@ -6784,6 +6804,19 @@
 1 SOUR @S_GEN_USCENS@
 2 PAGE 1900 US Census, Madison Co., GA, Danielsville District, ED 46, sheet 7; dwelling 114; Carothers Walton M, head; Narcissus, wife; Amand, daughter, born Oct 1886; image Amanda_Evie_Lelia_Carithers_1900_United_States_Federal_Census_4120073_00617.jpg
 1 NOTE Confidence: high. The 1900 census states the relationship Daughter. It does not give the day of Evie's birth or Narcissus's maiden name.
+1 CHIL @I_PATN_14@
+1 CHIL @I_PATN_15@
+1 CHIL @I_PATN_16@
+1 CHIL @I_PATN_17@
+1 SOUR @S_GEN_USCENS@
+2 PAGE 1880 US census, Danielsville, Madison Co., GA, dwelling 7: Walton Carrithers 30; Narcissa D wife; Mary T Daughter 3; Mattie C Daughter 7/12; archive Carithers_Walton-Walt-Monroe_1849_1836718292/record-6742-12853057.jpg
+1 SOUR @S_GEN_USCENS@
+2 PAGE 1900 US census, Danielsville District, Madison Co., GA, sheet 7, dwelling 114: Walton M head; Narcissus wife; Amand Daughter; Dallis Son Feb 1890; Clara M Daughter Sept 1898; archive Carithers_Walton-Walt-Monroe_1849_1836718292/record-7602-54654567.jpg
+1 MARR
+2 DATE 5 NOV 1875
+2 PLAC Madison County, Georgia, USA
+2 SOUR @S_ARCH_PAT_22@
+3 PAGE Madison County, GA, marriage record, p. 76: Walton M Carithers and Narcissa D Benton joined in matrimony November 5th 1875; recorded Sept 20 1878; archive Carithers_Walton-Walt-Monroe_1849_1836718292/record-4766-894603.jpg (image read)
 0 @I_PAT_WFL@ INDI
 1 NAME William F /Loftis/
 2 GIVN William F
@@ -6801,17 +6834,18 @@
 2 DATE 17 JAN 1912
 2 SOUR @S_ARCH_PAT_23@
 3 PAGE Headstone photo (image verified)
+1 FAMC @F_PATN_3@
 0 @I_PAT_EH@ INDI
 1 NAME Elizabeth S. /Hall/
 2 GIVN Elizabeth S.
 2 SURN Hall
 2 SOUR @S_GEN_GADEATH@
 3 PAGE Georgia death certificate 13577, Emily Frances Patten, died 10 May 1928; mother Elizabeth Hall, born Elbert Co.; image Emily_Frances_Loftis_Georgia_Deaths_Index_1914_1927_004335141_00194.jpg
-2 SOUR @S_GEN_GAMARR@
-3 PAGE Elbert County, Georgia, marriage; license 13 Dec 1850, William F. Loftis and Miss Elizabeth S. Hall; married 19 Dec 1850; image William_F_Loftis_Georgia_Marriage_Records_From_Select_Counties_1828_1978_40660_303177-00190.jpg
+2 SOUR @S_ARCH_PAT_22@
+3 PAGE Elbert County, GA Marriage Book, p. 278, license 13 Dec 1851, solemnized 19 Dec 1851, William F. Loftis and Miss Elizabeth S. Hall (image verified)
 1 SEX F
 1 FAMS @F208@
-1 NOTE Added 2026-12-31 as mother of Emily Frances Loftis. Confidence: high. Her 1928 Georgia death certificate names her mother as Elizabeth Hall. The 1850 Elbert County marriage of William F. Loftis names the bride Elizabeth S. Hall.
+1 NOTE Added 2026-12-31 as mother of Emily Frances Loftis. Confidence: high. Her 1928 Georgia death certificate names her mother as Elizabeth Hall. The 1851 Elbert County marriage of William F. Loftis names the bride Elizabeth S. Hall.
 1 BIRT
 2 DATE 28 FEB 1834
 2 SOUR @S_ARCH_PAT_23@
@@ -6827,11 +6861,6 @@
 1 HUSB @I_PAT_WFL@
 1 WIFE @I_PAT_EH@
 1 CHIL @I1836722169@
-1 MARR
-2 DATE 19 DEC 1850
-2 PLAC Elbert County, Georgia, USA
-2 SOUR @S_GEN_GAMARR@
-3 PAGE Elbert County, Georgia, marriage; license dated 13 Dec 1850 for William F. Loftis and Miss Elizabeth S. Hall; joined in matrimony 19 Dec 1850; recorded 13 Mar 1851; image William_F_Loftis_Georgia_Marriage_Records_From_Select_Counties_1828_1978_40660_303177-00190.jpg
 1 SOUR @S_GEN_GADEATH@
 2 PAGE Georgia death certificate 13577, Emily Frances Patten, died 10 May 1928, Madison Co., GA; father William F Loftis, mother Elizabeth Hall; image Emily_Frances_Loftis_Georgia_Deaths_Index_1914_1927_004335141_00194.jpg
 1 NOTE Confidence: high. Emily's death certificate names both parents. The marriage record identifies the wife as Elizabeth S. Hall, not Satterwhite.
@@ -6840,6 +6869,16 @@
 2 PLAC Elbert County, Georgia, USA
 2 SOUR @S_ARCH_PAT_22@
 3 PAGE Elbert County, GA Marriage Book, p. 278, license 13 Dec 1851, solemnized 19 Dec 1851 (image verified)
+1 CHIL @I_PATN_19@
+1 CHIL @I_PATN_20@
+1 CHIL @I_PATN_21@
+1 CHIL @I_PATN_22@
+1 CHIL @I_PATN_23@
+1 CHIL @I_PATN_24@
+1 CHIL @I_PATN_25@
+1 CHIL @I_PATN_26@
+1 SOUR @S_GEN_USCENS@
+2 PAGE 1880 US census, Brookline, Madison Co., GA, ED 71, page 26, dwelling 193: William F head; Elizabeth wife; Catherine Mother; Laura L, George W, Mary E, James W, Thomas E, John A, children; archive Loftis_William-F._1828_162132926465/record-6742-8800288.jpg
 0 @S_GEN_GAMARR@ SOUR
 1 TITL Georgia Marriage Records from Select Counties, 1828-1978
 1 NOTE County marriage records, Ancestry images saved under /home/box/genealogy/records/ancestry/patten/.
@@ -6872,8 +6911,17 @@
 1 NOTE Added 2026-12-31 (FLAGGED new direct-line parent): proved father of Thomas F. Donlin (@I1836730555@) by 1910 US Census (O'Neill, Holt, NE) and 1930 US Census (Gregory Co., SD, Thomas Sr. age 60 Wd with son Thomas Jr. age 26 and daughter-in-law Hildegarde age 25).
 2 SOUR @S_ARCH_PAT_24@
 3 PAGE 1910 Holt Co. NE and 1930 Gregory Co. SD census images
+1 FAMC @F_IRSH_1@
+1 OBJE @O_IRSH_13@
+1 OBJE @O_IRSH_14@
+1 OBJE @O_IRSH_16@
+1 OBJE @O_IRSH_17@
 0 @I_PAT_NVB@ INDI
-1 NAME Nicholas V. /Bishoff/
+1 NAME Nicholas P. /Bishoff/
+2 GIVN Nicholas P.
+2 SURN Bishoff
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1900 US census, Tampa, Hillsborough, Florida, sheet 1: Nicholas P Bishoff, head, born Mar 1861, Maryland; ancestry-archive/patten/people/Bishoff_Nicholas-Peter_1858_27574789478/record-7602-8023128.jpg
 1 SEX M
 1 BIRT
 2 DATE MAR 1861
@@ -6902,6 +6950,9 @@
 1 NOTE Added 2026-12-31 (FLAGGED new direct-line parent): proved father of Francis James Bishoff Sr. (@I27574789428@) by 1900 Tampa FL, 1910 Pueblo CO, and 1920 Pueblo CO census images.
 2 SOUR @S_ARCH_PAT_24@
 3 PAGE 1900, 1910, 1920 US Census images
+1 NOTE Middle initial corrected from V. to P. on 2026-12-31 on the evidence of the 1900 census.
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1900 US census, Tampa, Hillsborough, Florida: Nicholas P Bishoff; ancestry-archive/patten/people/Bishoff_Nicholas-Peter_1858_27574789478/record-7602-8023128.jpg
 0 @I_PAT_HPB@ INDI
 1 NAME Harriet P. /Unknown/
 1 NICK Hattie
@@ -6930,14 +6981,25 @@
 1 NOTE Added 2026-12-31 (FLAGGED new direct-line parent): proved mother of Francis James Bishoff Sr. (@I27574789428@) by 1900 Tampa FL, 1910 & 1920 Pueblo CO census images, and named as nearest relative 'Mrs. Hattie P. Bishoff, Mother' on Francis's 12 Sep 1918 WWI Draft card. Maiden name not yet proved.
 2 SOUR @S_ARCH_PAT_19@
 3 PAGE WWI Draft Registration Card, Francis James Bishoff, Pueblo, CO, 12 Sep 1918 (image verified)
+1 NOTE Unverified maiden name: Cantwell. The Social Security index lists Harriet Cantwell, spouse Nicholas P Bishoff, child Bonnie L Bishoff. Her recorded name is unchanged pending a marriage record.
+2 SOUR @S_ARCH_PAT_08@
+3 PAGE SS Applications and Claims Index 60901-759396286: Harriet Cantwell; spouse Nicholas P Bishoff; child Bonnie L Bishoff. Archive: people/Cantwell_Harriet-Mary_1866_27574789486/record-60901-759396286.txt
 0 @I_PAT_WHB@ INDI
 1 NAME William H. /Bray/
 1 SEX M
 1 BIRT
-2 DATE ABT 1880
+2 DATE 14 JAN 1879
 2 PLAC Iowa, USA
 2 SOUR @S_ARCH_PAT_24@
 3 PAGE 1920 US Census, Fowler, Otero, CO (age 40, b. IA); note Hazel's 1930 NJ census lists father's birthplace as Ohio (conflict)
+2 SOUR @S_ARCH_PAT_19@
+3 PAGE WWI draft registration card, William Henry Bray, Fowler, Otero, Colorado, born 14 Jan 1879, Iowa; ancestry-archive/patten/people/Bray_Dr-William-Henry_1879_27574790224/record-6482-19298698.jpg (image read)
+2 SOUR @S_ARCH_PAT_13@
+3 PAGE WWII draft registration card, William Henry Bray, Fowler, Colorado, born 14 Jan 1879, Centerville, Iowa; ancestry-archive/patten/people/Bray_Dr-William-Henry_1879_27574790224/record-1002-17489893.jpg (image read)
+2 SOUR @S_ARCH_PAT_03@
+3 PAGE Social Security Death Index, William Bray, born 14 Jan 1879, died Nov 1965; ancestry-archive/patten/people/Bray_Dr-William-Henry_1879_27574790224/record-3693-6606851.txt (index only)
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1880 US census, Washington Twp, Appanoose Co., Iowa, ED 22, p. 616D, dwelling 237, family 247: Nathan J. Bray 41 head, Rebecca S. 37 wife, William H. 1 son; ancestry-archive/patten/people/Bray_Dr-William-Henry_1879_27574790224/record-6742-47561541.jpg (image read)
 1 OCCU Veterinary
 2 DATE 1920
 2 SOUR @S_ARCH_PAT_24@
@@ -6951,14 +7013,47 @@
 1 NOTE Added 2026-12-31 (FLAGGED new direct-line parent): proved father of Hazel Ruth Bray (@I27574789451@) by 1920 US Census, Fowler, Otero, CO (image verified). Birthplace conflict: 1920 census says Iowa; Hazel's 1930 NJ census says Ohio.
 2 SOUR @S_ARCH_PAT_24@
 3 PAGE 1920 Fowler CO and 1930 Woodbridge NJ census images
+1 FAMC @F_BRAY_1@
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1880 US census, Washington Twp, Appanoose Co., Iowa, ED 22, p. 616D, dwelling 237, family 247: Nathan J. Bray 41 head, Rebecca S. 37 wife, William H. 1 son; ancestry-archive/patten/people/Bray_Dr-William-Henry_1879_27574790224/record-6742-47561541.jpg (image read)
+1 DEAT
+2 DATE NOV 1965
+2 SOUR @S_ARCH_PAT_03@
+3 PAGE Social Security Death Index, William Bray, born 14 Jan 1879, died Nov 1965, last residence Colorado; ancestry-archive/patten/people/Bray_Dr-William-Henry_1879_27574790224/record-3693-6606851.txt (index only)
+1 NOTE Conflict: the Newspapers.com obituary index for William Henry Bray (The Daily Register, Red Bank, NJ, 17 Nov 1965) lists his parents as William Bray and Susan Rebecca Bray. That AI-extracted index entry has no image saved. The 1880 census image, which records William H. Bray as son in the household of Nathan J. Bray and Rebecca S. Bray, is preferred.
+2 SOUR @S_BRAY_7@
+3 PAGE U.S., Newspapers.com Obituary Index, William Henry Bray, The Daily Register, Red Bank, NJ, 17 Nov 1965; ancestry-archive/patten/people/Bray_Dr-William-Henry_1879_27574790224/record-61843-531601212.txt (index only)
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1880 US census, Washington Twp, Appanoose Co., Iowa, ED 22, p. 616D, dwelling 237, family 247: Nathan J. Bray 41 head, Rebecca S. 37 wife, William H. 1 son; ancestry-archive/patten/people/Bray_Dr-William-Henry_1879_27574790224/record-6742-47561541.jpg (image read)
+1 NOTE In the 1885 Iowa state census, Grinnell, Poweshiek Co., William H. Bray, 6, is in the household of Henry M. Bray and Hellen J. Bray. That census has no relationship column.
+2 SOUR @S_BRAY_8@
+3 PAGE 1885 Iowa state census, Grinnell, Poweshiek Co., Iowa; ancestry-archive/patten/people/Bray_Dr-William-Henry_1879_27574790224/record-1084-6613156.jpg
+1 OBJE @O_BRAY_35@
+1 OBJE @O_BRAY_36@
+1 OBJE @O_BRAY_37@
+1 OBJE @O_BRAY_39@
 0 @I_PAT_OB@ INDI
-1 NAME Ollie /Unknown/
+1 NAME Artie M. /King/
+2 GIVN Artie M.
+2 SURN King
+2 SOUR @S_ARCH_PAT_18@
+3 PAGE Colorado marriage record report, Baca County, no. 1: Bray, William H. and King, Artie M., Springfield, Colo., 4-10-99, JP Elmer E. Alexander (image read; the Ancestry index misreads the year as 1999); ancestry-archive/patten/people/Bray_Dr-William-Henry_1879_27574790224/record-61366-43582.jpg
+2 SOUR @S_ARCH_PAT_08@
+3 PAGE SS Applications and Claims Index, Irma Bray Metsger: father William H Bray, mother Artie M King; ancestry-archive/patten/people/Bray_Irma-Fay_1907_160058093268/record-60901-25056786.txt
+1 NAME Artie /Bray/
+2 TYPE married
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1900 US census, Precincts 1-6, Baca Co., Colorado, dwelling 142: William Bray 21 head, Artie Bray 20 wife, married 1899, son Eldon; ancestry-archive/patten/people/Bray_Dr-William-Henry_1879_27574790224/record-7602-6692747.jpg
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1910 US census, Kinsley, Edwards Co., Kansas, ED 35, sheet 10B, dwelling 256: Artie Bray, head; Hazel Bray, 6, daughter; ancestry-archive/patten/people/Bray_Hazel-Ruth_1904_27574789451/record-7884-132812906.jpg
 1 SEX F
 1 BIRT
-2 DATE ABT 1881
+2 DATE MAR 1880
 2 PLAC Kansas, USA
 2 SOUR @S_ARCH_PAT_24@
 3 PAGE 1910 US Census, Kinsley, Edwards, KS (age 29, b. KS); note Hazel's 1930 NJ census lists mother's birthplace as Oklahoma (conflict)
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1900 US census, Precincts 1-6, Baca Co., Colorado, dwelling 142: Artie Bray, wife, born Mar 1880 Kansas; ancestry-archive/patten/people/King_Artie-Meatrice_1880_27574790340/record-7602-6692748.jpg
 1 OCCU Rooming House Keeper
 2 DATE 1910
 2 SOUR @S_ARCH_PAT_24@
@@ -6969,18 +7064,32 @@
 2 SOUR @S_ARCH_PAT_24@
 3 PAGE 1910 US Census, Kinsley, Edwards, KS (image verified; head of household with children Elden, Hazel, Erma)
 1 FAMS @F_PAT_BRAY@
-1 NOTE Added 2026-12-31 (FLAGGED new direct-line parent): proved mother of Hazel Ruth Bray (@I27574789451@) by 1910 US Census, Kinsley, Edwards, KS (image verified). Maiden name not yet proved. Birthplace conflict: 1910 KS census says Kansas; Hazel's 1930 NJ census says Oklahoma.
+1 NOTE Added 2026-12-31 (FLAGGED new direct-line parent): proved mother of Hazel Ruth Bray (@I27574789451@) by 1910 US Census, Kinsley, Edwards, KS (image verified). Name corrected 2026-12-31 from Ollie Unknown to Artie M. King, from the 1910 census image and the 1899 Colorado marriage record. Birthplace conflict: 1910 KS census says Kansas; Hazel's 1930 NJ census says Oklahoma. In 1910 Artie was recorded as widowed; William H. Bray married Minnie Baker in Pueblo on 7 Dec 1909.
 2 SOUR @S_ARCH_PAT_24@
 3 PAGE 1910 Kinsley KS and 1930 Woodbridge NJ census images
+2 SOUR @S_ARCH_PAT_18@
+3 PAGE Colorado marriage record report, Baca County, no. 1: Bray, William H. and King, Artie M., Springfield, Colo., 4-10-99, JP Elmer E. Alexander (image read; the Ancestry index misreads the year as 1999); ancestry-archive/patten/people/Bray_Dr-William-Henry_1879_27574790224/record-61366-43582.jpg
+2 SOUR @S_ARCH_PAT_18@
+3 PAGE Colorado marriage record, William H. Bray and Minnie Baker, Pueblo, 7 Dec 1909; ancestry-archive/patten/people/Bray_Dr-William-Henry_1879_27574790224/record-61366-43581.jpg
+1 OBJE @O_BRAY_34@
+1 OBJE @O_BRAY_37@
+1 OBJE @O_BRAY_38@
+1 OBJE @O_BRAY_39@
 0 @I_PAT_FW@ INDI
 1 NAME Ferdinand /Wiebelhaus/
 1 NICK Fred
 1 SEX M
 1 BIRT
-2 DATE ABT 1880
+2 DATE 25 JUL 1879
 2 PLAC Nebraska, USA
 2 SOUR @S_ARCH_PAT_24@
 3 PAGE 1910 US Census, Precinct 8, Cedar, NE (age 30, b. NE, parents Germany) and 1920 US Census, Fairfax, Gregory, SD (age 40, b. NE)
+2 SOUR @S_ARCH_PAT_19@
+3 PAGE World War I draft registration card: Ferdinand H Wiebelhaus, born 25 Jul 1879, relative Anna Wiebelhaus; ancestry-archive/patten/people/Wiebelhaus_Ferdinand-H._1879_162221326849/record-6482-14767568.jpg
+2 SOUR @S_ARCH_PAT_13@
+3 PAGE World War II draft registration card, 1942: Ferdinand H Wiebelhaus, born 25 Jul 1879, Hartington, Cedar, Nebraska; ancestry-archive/patten/people/Wiebelhaus_Ferdinand-H._1879_162221326849/record-1002-16452426.jpg
+2 SOUR @S_ARCH_PAT_03@
+3 PAGE U.S., Social Security Death Index (index only): Ferdinand Wiebelhaus, born 25 Jul 1879, died Jun 1966; ancestry-archive/patten/people/Wiebelhaus_Ferdinand-H._1879_162221326849/record-3693-67140363.txt
 1 OCCU Farmer (1910); Grain Buyer (1920)
 2 SOUR @S_ARCH_PAT_24@
 3 PAGE 1910 Cedar Co. NE and 1920 Fairfax SD census images
@@ -6998,8 +7107,26 @@
 1 NOTE Added 2026-12-31 (FLAGGED new direct-line parent): proved father of Hildegarde Wiebelhaus (@I162221326692@) by 1910 Cedar Co. NE and 1920 Fairfax, Gregory, SD census images.
 2 SOUR @S_ARCH_PAT_24@
 3 PAGE 1910 Cedar Co. NE and 1920 Gregory Co. SD census images
+1 FAMC @F_GERM_1@
+1 DEAT
+2 DATE JUN 1966
+2 NOTE Month and year from the Social Security Death Index only; no death certificate image in the archive.
+2 SOUR @S_ARCH_PAT_03@
+3 PAGE U.S., Social Security Death Index (index only): Ferdinand Wiebelhaus, born 25 Jul 1879, died Jun 1966; ancestry-archive/patten/people/Wiebelhaus_Ferdinand-H._1879_162221326849/record-3693-67140363.txt
+1 OBJE @O_GERM_29@
+1 OBJE @O_GERM_30@
+1 OBJE @O_GERM_31@
+1 OBJE @O_GERM_32@
+1 OBJE @O_GERM_33@
+1 OBJE @O_GERM_34@
+1 OBJE @O_GERM_35@
+1 OBJE @O_GERM_36@
 0 @I_PAT_AW@ INDI
-1 NAME Anna /Unknown/
+1 NAME Anna /Mueller/
+2 GIVN Anna
+2 SURN Mueller
+2 SOUR @S_IRSH_NEMARR@
+3 PAGE Cedar County, Nebraska, Marriage Record p. 262, 20 May 1903: Ferdinand Wiebelhaus and Anna Mueller; bride Anna Mueller; ancestry-archive/patten/people/Mueller_Anna-Maria_1881_162221326851/record-61335-900025813.jpg (image read)
 1 SEX F
 1 BIRT
 2 DATE ABT 1882
@@ -7017,12 +7144,29 @@
 2 SOUR @S_ARCH_PAT_24@
 3 PAGE 1920 US Census, Fairfax, Gregory, SD (image verified)
 1 FAMS @F_PAT_WIEBELHAUS@
-1 NOTE Added 2026-12-31 (FLAGGED new direct-line parent): proved mother of Hildegarde Wiebelhaus (@I162221326692@) by 1910 Cedar Co. NE and 1920 Fairfax, Gregory, SD census images. Maiden name not yet proved.
+1 NOTE Added 2026-12-31 (FLAGGED new direct-line parent): proved mother of Hildegarde Wiebelhaus (@I162221326692@) by 1910 Cedar Co. NE and 1920 Fairfax, Gregory, SD census images. Maiden name Mueller is proved by her 1903 Cedar County, Nebraska, marriage record.
+2 SOUR @S_IRSH_NEMARR@
+3 PAGE Cedar County, Nebraska, Marriage Record p. 262, 20 May 1903: Ferdinand Wiebelhaus and Anna Mueller; bride Anna Mueller; ancestry-archive/patten/people/Mueller_Anna-Maria_1881_162221326851/record-61335-900025813.jpg (image read)
 2 SOUR @S_ARCH_PAT_24@
 3 PAGE 1910 Cedar Co. NE and 1920 Gregory Co. SD census images
+1 FAMC @F_GERM_2@
+1 OBJE @O_GERM_37@
 0 @F_PAT_DONLIN@ FAM
 1 HUSB @I_PAT_TDON@
 1 CHIL @I1836730555@
+1 WIFE @I_IRSH_6@
+1 CHIL @I_IRSH_10@
+1 MARR
+2 DATE 30 NOV 1893
+2 PLAC St. Patrick's Church, Sidney, Cheyenne County, Nebraska, USA
+2 SOUR @S_IRSH_NEMARR@
+3 PAGE Cheyenne County, NE, marriage certificate: Mr Thomas Donlin and Miss Kate Cassidy joined in marriage 30 Nov 1893, St. Patrick's Church, Sidney. Archive: people/Donlin_Thomas_1869_1836737292/record-61335-9486.jpg
+1 SOUR @S_2081936676@
+2 PAGE 1900 US Census, Township 95, Gregory, SD, ED 41, sheet 22, dwelling 457: Thomas Donlin, head; Katy, wife, married 6 years, 4 children born and living.
+1 SOUR @S_ARCH_PAT_08@
+2 PAGE SS Applications and Claims Index, Margaret Kirk (Margaret Donlin), born 13 Oct 1905: father Thomas Donlin, mother Catherine Cassidy. Archive: people/Donlin_Margaret_1905_162221408450/record-60901-35018223.txt
+1 NOTE Catherine Cassidy is recorded as the mother of Thomas F. Donlin (born 1902) from a combination of records: Thomas Donlin married Kate Cassidy in 1893; Katy was his wife in 1900; Catherine Cassidy was the mother of his daughter Margaret, born 1905; and Thomas F. was his son in the household of the widowed Thomas in 1910.
+1 OBJE @O_IRSH_16@
 0 @F_PAT_BISHOFF@ FAM
 1 HUSB @I_PAT_NVB@
 1 WIFE @I_PAT_HPB@
@@ -7031,10 +7175,23 @@
 1 HUSB @I_PAT_WHB@
 1 WIFE @I_PAT_OB@
 1 CHIL @I27574789451@
+1 MARR
+2 DATE 10 APR 1899
+2 PLAC Springfield, Baca, Colorado, USA
+2 SOUR @S_ARCH_PAT_18@
+3 PAGE Colorado marriage record report, Baca County, no. 1: Bray, William H. and King, Artie M., Springfield, Colo., 4-10-99, JP Elmer E. Alexander (image read; the Ancestry index misreads the year as 1999); ancestry-archive/patten/people/Bray_Dr-William-Henry_1879_27574790224/record-61366-43582.jpg
+1 OBJE @O_BRAY_37@
 0 @F_PAT_WIEBELHAUS@ FAM
 1 HUSB @I_PAT_FW@
 1 WIFE @I_PAT_AW@
 1 CHIL @I162221326692@
+1 MARR
+2 DATE 20 MAY 1903
+2 PLAC Constance, Cedar, Nebraska, USA
+2 SOUR @S_IRSH_NEMARR@
+3 PAGE Cedar County, Nebraska, Marriage Record p. 262: Ferdinand Wiebelhaus and Miss Anna Mueller married 20 May 1903 at Constance; witnesses Fred Wiebelhaus and Theresa Mueller; ancestry-archive/patten/people/Mueller_Anna-Maria_1881_162221326851/record-61335-900025813.jpg (image read)
+2 NOTE A gallery caption says the couple married in 1902. The county marriage record gives 20 May 1903.
+1 OBJE @O_GERM_25@
 0 @S_ARCH_PAT_01@ SOUR
 1 TITL U.S., Department of Veterans Affairs BIRLS Death File, 1850-2020 (Index only, Ancestry archive)
 1 PUBL Ancestry.com Operations, Inc. (official index; no image in archive)
@@ -7101,20 +7258,2110 @@
 0 @S_ARCH_PAT_25@ SOUR
 1 TITL Newspaper obituary clipping in [Private] Ancestry archive gallery (Image verified)
 1 PUBL South Amboy/Perth Amboy newspaper clipping (Aug 25, 1924) in Ancestry archive
-0 @I_PRIV_002@ INDI
+0 @I_PRIV_008@ INDI
 1 NAME Living /Private/
 1 SEX M
 1 FAMS @F_PAT_BARRY@
-0 @I_PRIV_001@ INDI
+0 @I_PRIV_007@ INDI
 1 NAME Living /Private/
 1 SEX F
 1 FAMS @F_PAT_BARRY@
 0 @F_PAT_BARRY@ FAM
-1 HUSB @I_PRIV_002@
-1 WIFE @I_PRIV_001@
+1 HUSB @I_PRIV_008@
+1 WIFE @I_PRIV_007@
 1 CHIL @I27574792139@
 0 @S_GEN_NLI@ SOUR
 1 TITL National Library of Ireland, Catholic Parish Registers
 1 AUTH National Library of Ireland
 1 PUBL https://registers.nli.ie/
+0 @I_IRSH_1@ INDI
+1 NAME Timothy /Duggan/
+2 GIVN Timothy
+2 SURN Duggan
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, South Amboy, Middlesex, NJ, ED 144, p. 34 (p. 498B stamped), dwelling 284, family 347, line 18: Timothy Dugan, 12, son. Image: 
+4 CONC /home/box/genealogy/records/ancestry/patten/john-j-duggan/John_J_Duggan_1880_United_States_Federal_Census_4242288-00028.jpg
+1 SEX M
+1 BIRT
+2 DATE ABT 1868
+2 PLAC New Jersey, USA
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, South Amboy, Middlesex, NJ, ED 144, p. 34, line 18: Timothy Dugan, 12, born New Jersey. Image: /home/box/genealogy/records/ancestry/patten/john-j-duggan/John_J_Duggan_1880_United_States_Federal_Census_4242288-00028.jpg
+1 RESI
+2 DATE 1870
+2 PLAC South Amboy, Middlesex, New Jersey, USA
+2 SOUR @S_964072434@
+3 PAGE 1870 US Census, South Amboy, Middlesex, NJ, p. 97 (470A), dwelling 574: Timothy Dorgan, 2, born NJ, in household of John Dorgan 34 and Julia 23. Archive: people/Duggan_Timothy_1868_162220551098/record-7163-25462334.jpg
+1 RESI
+2 DATE JUN 1880
+2 PLAC South Amboy, Middlesex, New Jersey, USA
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, South Amboy, Middlesex, NJ, ED 144, p. 34, dwelling 284, family 347, lines 17-22: John Dugan 45, head; Timothy 12, son; Cathrine 10, daughter; James 9, son; Joseph 7, son; William 5, son.
+1 RESI
+2 DATE 1905
+2 PLAC South Amboy Borough, Middlesex, New Jersey, USA
+2 SOUR @S340086998@
+3 PAGE NJ State Census 1905, South Amboy Borough, 3rd Polling, dwelling 238, family 261: Timothy Dugan, 36, married, born Mar 1869 NJ, clerk; with Annie 32, Frank 11, Joseph 7, Helen 3, Elizabeth 1. Archive: 
+4 CONC people/Duggan_Timothy_1868_162220551098/record-61557-1421268.jpg
+1 RESI
+2 DATE 1915
+2 PLAC John St, Third Ward, South Amboy, New Jersey, USA
+2 SOUR @S340086968@
+3 PAGE NJ State Census 1915, South Amboy, Third Ward, dwelling 306, family 323: [Private], 47, married, born Nov 1868 NJ, clerk; wife Anna; children Francis, Joseph, Helen, Elizabeth, Anna. Archive: people/D
+4 CONC uggan_Timothy_1868_162220551098/record-61558-1625108.jpg
+1 FAMC @F13@
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, South Amboy, Middlesex, NJ, ED 144, p. 34, dwelling 284, family 347: Timothy Dugan, 12, son of head John Dugan; same household as Joseph (John Joseph) and William (Michael William).
+1 NOTE Added 2026-12-31: sibling of Michael William Duggan. Proved by the 1880 census, which lists Timothy, son, 12, in the household of John Dugan with sons Joseph, 7, and William, 5.
+1 OBJE @O_IRSH_12@
+0 @I_IRSH_2@ INDI
+1 NAME Catharine A /Duggan/
+2 GIVN Catharine A
+2 SURN Duggan
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, South Amboy, Middlesex, NJ, ED 144, p. 34, dwelling 284, family 347, line 19: Cathrine Dugan, 10, daughter.
+1 NAME Katie A. /Doogan/
+2 SOUR @S_IRSH_NJMARR@
+3 PAGE NJ Marriage Records, Katie A. Doogan, 26, married Pierre J. Malloy, 17 Jun 1896, South Amboy (index only). Archive: people/Duggan_Catharine-A_1870_162220551120/record-61376-900456451.txt
+1 NAME Catherine /Malloy/
+2 SOUR @S_2082833031@
+3 PAGE 1920 US Census, South Amboy Ward 1, Middlesex, NJ, ED 66, p. 11B: Catherine Malloy, 48, wife of Pirre Malloy. Archive: people/Duggan_Catharine-A_1870_162220551120/record-6061-30509080.jpg
+1 SEX F
+1 BIRT
+2 DATE OCT 1870
+2 PLAC New Jersey, USA
+2 SOUR @S_964072434@
+3 PAGE 1870 US Census, South Amboy, Middlesex, NJ, p. 97 (470A), dwelling 574: Catharine Dorgan, 2/12, born Oct, NJ. Archive: people/Duggan_Catharine-A_1870_162220551120/record-7163-29256124.jpg
+2 SOUR @S340086968@
+3 PAGE NJ State Census 1915, South Amboy, First Ward, dwelling 193: Catherine A Malloy, 45, born Oct 1870 NJ. Archive: people/Duggan_Catharine-A_1870_162220551120/record-61558-1620848.jpg
+1 RESI
+2 DATE 1870
+2 PLAC South Amboy, Middlesex, New Jersey, USA
+2 SOUR @S_964072434@
+3 PAGE 1870 US Census, South Amboy, Middlesex, NJ, p. 97 (470A), dwelling 574: John Dorgan 34, Julia 23, Timothy 2, Catharine 2/12.
+1 RESI
+2 DATE JUN 1880
+2 PLAC South Amboy, Middlesex, New Jersey, USA
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, South Amboy, Middlesex, NJ, ED 144, p. 34, dwelling 284, family 347, line 19: Cathrine Dugan, 10, daughter.
+1 RESI
+2 DATE 1900
+2 PLAC Walnut St, South Amboy, Middlesex, New Jersey, USA
+2 SOUR @S_2081936676@
+3 PAGE 1900 US Census, South Amboy, Middlesex, NJ, ED 63, sheet 14, dwelling 310: Perry Malloy 31, head; Katie Malloy 30, wife, born Oct 1869 NJ; Joseph Duggan 27 and James E Duggan 28, brothers-in-law. Archive: 
+4 CONC people/Duggan_Catharine-A_1870_162220551120/record-7602-44995011.jpg
+1 RESI
+2 DATE 1920
+2 PLAC Cedar St, South Amboy Ward 1, Middlesex, New Jersey, USA
+2 SOUR @S_2082833031@
+3 PAGE 1920 US Census, South Amboy Ward 1, Middlesex, NJ, ED 66, p. 11B: Pirre Malloy, head; Catherine Malloy, wife; James Duggan, 14, nephew. Archive: people/Duggan_Catharine-A_1870_162220551120/record-6061-30509080.jpg
+1 FAMC @F13@
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, South Amboy, Middlesex, NJ, ED 144, p. 34, dwelling 284, family 347: Cathrine Dugan, 10, daughter of head John Dugan; same household as Joseph and William.
+1 NOTE Added 2026-12-31: sibling of Michael William Duggan. Proved by the 1880 census (Cathrine, daughter, 10, in John Dugan's household). Married Pierre J. Malloy; her 1900 household includes brothers-in-law Joseph Duggan and James E Duggan. Spouse not added.
+1 OBJE @O_IRSH_12@
+0 @I_IRSH_3@ INDI
+1 NAME James E /Dugan/
+2 GIVN James E
+2 SURN Dugan
+2 SOUR @S_2081936676@
+3 PAGE 1900 US Census, South Amboy, Middlesex, NJ, ED 63, sheet 14, dwelling 310: James E Duggan, 28, brother-in-law of Perry Malloy. Archive: people/Dugan_John-Joseph_1873_162220551163/record-7602-44995014.txt
+1 NAME James /Dugan/
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, South Amboy, Middlesex, NJ, ED 144, p. 34, dwelling 284, family 347, line 20: James Dugan, 9, son.
+1 SEX M
+1 BIRT
+2 DATE ABT 1871
+2 PLAC New Jersey, USA
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, South Amboy, Middlesex, NJ, ED 144, p. 34, line 20: James Dugan, 9, born New Jersey.
+2 SOUR @S340086968@
+3 PAGE NJ State Census 1915, Bordentown Township, NJ, p. 3, dwelling 46, family 46: James E Dugan, 40, single, born Jul 1875 New Jersey. Archive: people/Dugan_James-E_1875_162220551136/record-61558-2529057.txt. Conflicting birth date.
+1 RESI
+2 DATE JUN 1880
+2 PLAC South Amboy, Middlesex, New Jersey, USA
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, South Amboy, Middlesex, NJ, ED 144, p. 34, dwelling 284, family 347, line 20: James Dugan, 9, son.
+1 RESI
+2 DATE 1900
+2 PLAC Walnut St, South Amboy, Middlesex, New Jersey, USA
+2 SOUR @S_2081936676@
+3 PAGE 1900 US Census, South Amboy, Middlesex, NJ, ED 63, sheet 14, dwelling 310: James E Duggan, 28, brother-in-law, in household of Perry and Katie Malloy with Joseph Duggan, 27, brother-in-law.
+1 FAMC @F13@
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, South Amboy, Middlesex, NJ, ED 144, p. 34, dwelling 284, family 347: James Dugan, 9, son of head John Dugan; same household as Joseph and William.
+1 NOTE Added 2026-12-31: sibling of Michael William Duggan. Proved by the 1880 census (James, son, 9, in John Dugan's household).
+1 NOTE Birth year conflict: the 1880 US Census gives James Dugan as age 9 (born about 1871), while the 1915 NJ state census gives Jul 1875 for a James E Dugan. The approximate 1880 date is retained; the conflict is unresolved.
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, South Amboy, Middlesex, NJ, ED 144, p. 34 (p. 498B stamped), dwelling 284, family 347, line 20: James Dugan, 9, son.
+2 SOUR @S340086968@
+3 PAGE NJ State Census 1915, Bordentown Township, NJ, p. 3, dwelling 46, family 46: James E Dugan, 40, single, born Jul 1875 New Jersey. Archive: people/Dugan_James-E_1875_162220551136/record-61558-2529057.txt
+1 OBJE @O_IRSH_12@
+0 @I_IRSH_4@ INDI
+1 NAME John /Donlin/
+2 GIVN John
+2 SURN Donlin
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, Paddock and Steel Creek, Holt, NE, ED 147, p. 477D, dwelling 45: John Danlin, 45, head, born Ireland. Archive: people/Donlin_John_1828_1836863021/record-6742-33489593.jpg
+1 SEX M
+1 BIRT
+2 DATE ABT 1830
+2 PLAC Ireland
+2 SOUR @S_2081936676@
+3 PAGE 1900 US Census, Saratoga, Holt, NE, ED 120, sheet 1: John Donlin, 72, born Jun 1828 Ireland, immigrated 1852. Archive: people/Donlin_John_1828_1836863021/record-7602-65200382.jpg
+2 SOUR @S_2082833031@
+3 PAGE 1920 US Census, Grattan, Holt, NE, ED 152, p. 20B: John Donlin, 89, born Ireland. Archive: people/Donlin_John_1828_1836863021/record-6061-18250235.jpg
+1 RESI
+2 DATE 1870
+2 PLAC Rush, Schuylkill, Pennsylvania, USA
+2 SOUR @S_964072434@
+3 PAGE 1870 US Census, Rush, Schuylkill, PA, p. 415A, dwelling 106: John Donlin, 42, miner, born Ireland; Margaret 36; Michael 12; Stephen 10; Bridget 7; John 3; Mary 2; Thomas. Archive: people/Donlin_John_1828_1836863021/record-7163-9521499.jpg
+1 RESI
+2 DATE JUN 1880
+2 PLAC Paddock and Steel Creek, Holt, Nebraska, USA
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, Paddock and Steel Creek, Holt, NE, ED 147, p. 477D, dwelling 45: John Danlin 45, head; Maget 50, wife; Steven 21, son; Mary 13, daughter; Thomas 12, son; John 7, son.
+1 RESI
+2 DATE 1900
+2 PLAC Saratoga, Holt, Nebraska, USA
+2 SOUR @S_2081936676@
+3 PAGE 1900 US Census, Saratoga, Holt, NE, ED 120, sheet 1, dwelling 4: John Donlin 72, head; Margret 70, wife; John 24, son.
+1 RESI
+2 DATE 1910
+2 PLAC Saratoga, Holt, Nebraska, USA
+2 SOUR @S_2081925528@
+3 PAGE 1910 US Census, Saratoga, Holt, NE, ED 140, sheet 7B: John Donlin 80, head, widowed; John Donlin Jr 35, son. Archive: people/Donlin_John_1828_1836863021/record-7884-15570851.jpg
+1 RESI
+2 DATE 1920
+2 PLAC Fourth St, Grattan, Holt, Nebraska, USA
+2 SOUR @S_2082833031@
+3 PAGE 1920 US Census, Grattan, Holt, NE, ED 152, p. 20B: John Donlin, 89, widowed, father, in household of head Thomas Donlin, 49.
+1 FAMS @F_IRSH_1@
+1 NOTE Added 2026-12-31: father of Thomas Donlin (@I_PAT_TDON@). Proved by the 1880 census (Thomas, son, 12) and the 1920 census (John, 89, father, in Thomas's household). Death 5 Dec 1924 is from Find a Grave only, so not entered.
+1 OBJE @O_IRSH_1@
+1 OBJE @O_IRSH_2@
+1 OBJE @O_IRSH_3@
+1 OBJE @O_IRSH_13@
+1 OBJE @O_IRSH_14@
+1 OBJE @O_IRSH_15@
+1 OBJE @O_IRSH_18@
+0 @I_IRSH_5@ INDI
+1 NAME Margaret /Reynolds/
+2 GIVN Margaret
+2 SURN Reynolds
+2 SOUR @S_IRSH_PADEATH@
+3 PAGE Pennsylvania death certificate 113525, Mary McCaffrey, died 14 Dec 1948, Pittsburgh: father John Donlin, mother Margaret Reynolds, both born Ireland. Archive: people/Donlin_Mary_1868_162221408709/record-5164-7262282.jpg
+1 NAME Maget /Danlin/
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, Paddock and Steel Creek, Holt, NE, ED 147, p. 477D, dwelling 45: Maget Danlin, 50, wife.
+1 SEX F
+1 BIRT
+2 DATE ABT 1830
+2 PLAC Ireland
+2 SOUR @S_2081936676@
+3 PAGE 1900 US Census, Saratoga, Holt, NE, ED 120, sheet 1: Margret Donlin, 70, born Jun 1830 Ireland, wife, immigrated 1852. Archive: people/Reynolds_Margaret-Mary_1830_1836875890/record-7602-65200383.jpg
+1 RESI
+2 DATE JUN 1880
+2 PLAC Paddock and Steel Creek, Holt, Nebraska, USA
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, Paddock and Steel Creek, Holt, NE, ED 147, p. 477D, dwelling 45: Maget Danlin, 50, wife of John.
+1 RESI
+2 DATE 1900
+2 PLAC Saratoga, Holt, Nebraska, USA
+2 SOUR @S_2081936676@
+3 PAGE 1900 US Census, Saratoga, Holt, NE, ED 120, sheet 1, dwelling 4: Margret Donlin, 70, wife; mother of 9 children, 4 living.
+1 FAMS @F_IRSH_1@
+1 NOTE Added 2026-12-31: mother of Thomas Donlin (@I_PAT_TDON@). Proved by the 1880 census (Maget, wife of John; Thomas, son). Maiden name Reynolds from daughter Mary's 1948 Pennsylvania death certificate. Death 14 Mar 
+2 CONC 1904 is from Find a Grave only, so not entered.
+1 OBJE @O_IRSH_5@
+1 OBJE @O_IRSH_13@
+1 OBJE @O_IRSH_15@
+0 @I_IRSH_6@ INDI
+1 NAME Catherine /Cassidy/
+2 GIVN Catherine
+2 SURN Cassidy
+2 SOUR @S_ARCH_PAT_08@
+3 PAGE SS Applications and Claims Index, Margaret Kirk (Margaret Donlin), born 13 Oct 1905, Ft Randall, SD: father Thomas Donlin, mother Catherine Cassidy. Archive: people/Donlin_Margaret_1905_162221408450/record-60901-35018223.txt
+1 NAME Kate /Cassidy/
+2 SOUR @S_IRSH_NEMARR@
+3 PAGE Cheyenne County, NE, marriage certificate: Mr Thomas Donlin and Miss Kate Cassidy joined in marriage 30 Nov 1893, St. Patrick's Church, Sidney. Archive: people/Donlin_Thomas_1869_1836737292/record-61335-9486.jpg
+1 SEX F
+1 BIRT
+2 DATE ABT 1872
+2 PLAC England
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, Yankton, Yankton, Dakota Territory, ED 106, p. 478C, dwelling 326: Catharine Cassidy, 8, daughter, born England. Archive: people/Cassidy_Catherine_1871_1836737530/record-6742-48918176.jpg
+2 SOUR @S_2081936676@
+3 PAGE 1900 US Census, Township 95, Gregory, SD, ED 41, sheet 22: Katy Donlin, wife, born July 1871 England. Archive: people/Cassidy_Catherine_1871_1836737530/record-7602-59756405.jpg
+1 RESI
+2 DATE JUN 1880
+2 PLAC Yankton, Yankton, Dakota Territory, USA
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, Yankton, Yankton, Dakota Territory, ED 106, p. 478C, dwelling 326: James Cassidy 40, head; Ann 38, wife; Teresa 10, daughter; Catharine 8, daughter; John 4, son.
+1 RESI
+2 DATE 1900
+2 PLAC Township 95, Gregory, South Dakota, USA
+2 SOUR @S_2081936676@
+3 PAGE 1900 US Census, Township 95, Gregory, SD, ED 41, sheet 22, dwelling 457: Thomas Donlin, head; Katy, wife, married 6 years, 4 children born, 4 living; children James, Mary, Katie, Irene; Andrew Cassidy, 24, servant.
+1 FAMC @F_IRSH_3@
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, Yankton, Yankton, Dakota Territory, ED 106, p. 478C, dwelling 326: Catharine Cassidy, 8, daughter of head James Cassidy and wife Ann.
+1 FAMS @F_PAT_DONLIN@
+1 NOTE Added 2026-12-31: wife of Thomas Donlin and mother of Thomas F. Donlin. Death 6 Mar 1909 is from Find a Grave only, so not entered.
+1 OBJE @O_IRSH_6@
+1 OBJE @O_IRSH_16@
+1 OBJE @O_IRSH_17@
+1 OBJE @O_IRSH_19@
+0 @I_IRSH_7@ INDI
+1 NAME Stephen /Donlin/
+2 GIVN Stephen
+2 SURN Donlin
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, Paddock and Steel Creek, Holt, NE, ED 147, p. 477D, dwelling 45: Steven Danlin, 21, son.
+1 SEX M
+1 BIRT
+2 DATE ABT 1859
+2 PLAC Pennsylvania, USA
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, Paddock and Steel Creek, Holt, NE, ED 147, p. 477D, dwelling 45: Steven Danlin, 21, born Pennsylvania. Archive: people/Donlin_Stephen_1860_162221408706/record-6742-24590376.jpg
+1 RESI
+2 DATE JUN 1880
+2 PLAC Paddock and Steel Creek, Holt, Nebraska, USA
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, Paddock and Steel Creek, Holt, NE, ED 147, p. 477D, dwelling 45: Steven Danlin, 21, son.
+1 FAMC @F_IRSH_1@
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, Paddock and Steel Creek, Holt, NE, ED 147, p. 477D, dwelling 45: Steven Danlin, 21, son of John and Maget.
+2 SOUR @S_IRSH_NEMARR@
+3 PAGE Holt County, NE, marriage license, Stephen Donlin, 25, born Penn, father's name John Donlin, married Catherine Mullen 24 Nov 1892, O'Neill. Archive: people/Donlin_Stephen_1860_162221408706/record-61335-179112.jpg
+1 NOTE Added 2026-12-31: brother of Thomas Donlin (@I_PAT_TDON@). Spouse not added.
+1 OBJE @O_IRSH_5@
+1 OBJE @O_IRSH_13@
+1 OBJE @O_IRSH_18@
+0 @I_IRSH_8@ INDI
+1 NAME Mary /Donlin/
+2 GIVN Mary
+2 SURN Donlin
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, Paddock and Steel Creek, Holt, NE, ED 147, p. 477D, dwelling 45: Mary Danlin, 13, daughter.
+1 NAME Mary /McCaffrey/
+2 SOUR @S_IRSH_PADEATH@
+3 PAGE Pennsylvania death certificate 113525, Mary McCaffrey, widow of John McCaffrey, died 14 Dec 1948, Pittsburgh.
+1 SEX F
+1 BIRT
+2 DATE ABT 1867
+2 PLAC Pennsylvania, USA
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, Paddock and Steel Creek, Holt, NE, ED 147, p. 477D, dwelling 45: Mary Danlin, 13, born Pennsylvania. Archive: people/Donlin_Mary_1868_162221408709/record-6742-33489333.jpg
+2 SOUR @S_IRSH_PADEATH@
+3 PAGE Pennsylvania death certificate 113525: born October 13 1871, Penna. Conflict with the census ages (1870 age 2, 1880 age 13).
+1 DEAT
+2 DATE 14 DEC 1948
+2 PLAC Pittsburgh, Allegheny, Pennsylvania, USA
+2 SOUR @S_IRSH_PADEATH@
+3 PAGE Pennsylvania death certificate 113525, Mary McCaffrey, died Dec. 14 1948, 2856 Smallman Street, Pittsburgh.
+1 BURI
+2 PLAC Allegheny County, Pennsylvania, USA
+2 SOUR @S_IRSH_PADEATH@
+3 PAGE Pennsylvania death certificate 113525: burial 18 Dec 1948, St. Mary's Cem., Allegheny County, Pa.
+1 FAMC @F_IRSH_1@
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, Paddock and Steel Creek, Holt, NE, ED 147, p. 477D, dwelling 45: Mary Danlin, 13, daughter of John and Maget.
+2 SOUR @S_IRSH_PADEATH@
+3 PAGE Pennsylvania death certificate 113525: father John Donlin, mother Margaret Reynolds.
+1 NOTE Added 2026-12-31: sister of Thomas Donlin (@I_PAT_TDON@). Spouse not added.
+1 OBJE @O_IRSH_4@
+1 OBJE @O_IRSH_13@
+1 OBJE @O_IRSH_15@
+0 @I_IRSH_9@ INDI
+1 NAME John /Donlin/
+2 GIVN John
+2 SURN Donlin
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, Paddock and Steel Creek, Holt, NE, ED 147, p. 477D, dwelling 45: John Danlin, 7, son.
+1 SEX M
+1 BIRT
+2 DATE ABT 1867
+2 PLAC Pennsylvania, USA
+2 SOUR @S_964072434@
+3 PAGE 1870 US Census, Rush, Schuylkill, PA, p. 415A, dwelling 106: John Donlin, 3, born Pennsylvania. Archive: people/Donlin_John_1867_162221408708/record-7163-3636617.jpg
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, Paddock and Steel Creek, Holt, NE, ED 147, p. 477D, dwelling 45: John Danlin, 7 (abt 1873). Archive: people/Donlin_John_1867_162221408708/record-6742-48200956.jpg
+1 RESI
+2 DATE 1910
+2 PLAC Saratoga, Holt, Nebraska, USA
+2 SOUR @S_2081925528@
+3 PAGE 1910 US Census, Saratoga, Holt, NE, ED 140, sheet 7B: John Donlin Jr, 35, son, single, in household of John Donlin, 80. Archive: people/Donlin_John_1867_162221408708/record-7884-161063716.jpg
+1 FAMC @F_IRSH_1@
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, Paddock and Steel Creek, Holt, NE, ED 147, p. 477D, dwelling 45: John Danlin, 7, son of John and Maget.
+2 SOUR @S_2081925528@
+3 PAGE 1910 US Census, Saratoga, Holt, NE, ED 140, sheet 7B: John Donlin Jr, son.
+1 NOTE Added 2026-12-31: brother of Thomas Donlin (@I_PAT_TDON@).
+1 NOTE Birth year conflict: the 1870 census gives John age 3 (about 1867), and the 1880 census gives John age 7 (about 1873). Both citations are on his birth.
+1 OBJE @O_IRSH_1@
+1 OBJE @O_IRSH_13@
+0 @I_IRSH_10@ INDI
+1 NAME Margaret /Donlin/
+2 GIVN Margaret
+2 SURN Donlin
+2 SOUR @S_ARCH_PAT_08@
+3 PAGE SS Applications and Claims Index, Margaret Kirk (Margaret Donlin), born 13 Oct 1905, Ft Randall G, South Dakota, died 14 Apr 1992: father Thomas Donlin, mother Catherine Cassidy. Archive: 
+4 CONC people/Donlin_Margaret_1905_162221408450/record-60901-35018223.txt
+1 NAME Margaret /Kirk/
+2 SOUR @S_ARCH_PAT_08@
+3 PAGE SS Applications and Claims Index, Margaret Kirk (Margaret Donlin); note 14 Sep 1972: name listed as Margaret Kirk.
+1 SEX F
+1 BIRT
+2 DATE 13 OCT 1905
+2 PLAC Ft Randall, Gregory, South Dakota, USA
+2 SOUR @S_ARCH_PAT_08@
+3 PAGE SS Applications and Claims Index, Margaret Kirk (Margaret Donlin), born 13 Oct 1905, Ft Randall G, South Dakota (index only).
+1 DEAT
+2 DATE 14 APR 1992
+2 SOUR @S_ARCH_PAT_08@
+3 PAGE SS Applications and Claims Index, Margaret Kirk (Margaret Donlin), died 14 Apr 1992 (index only).
+1 FAMC @F_PAT_DONLIN@
+2 SOUR @S_ARCH_PAT_08@
+3 PAGE SS Applications and Claims Index, Margaret Kirk (Margaret Donlin): father Thomas Donlin, mother Catherine Cassidy.
+1 NOTE Added 2026-12-31: sister of Thomas F. Donlin. Probably the Marguerite, daughter, 12, in Thomas Donlin's 1920 household (Grattan, Holt, NE).
+0 @I_IRSH_11@ INDI
+1 NAME James /Cassidy/
+2 GIVN James
+2 SURN Cassidy
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, Yankton, Yankton, Dakota Territory, ED 106, p. 478C, dwelling 326: James Cassidy, 40, head, laborer, born Ireland. Archive: people/Cassidy_James_1840_1836885708/record-6742-34908799.jpg
+1 SEX M
+1 BIRT
+2 DATE ABT 1840
+2 PLAC Ireland
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, Yankton, Yankton, Dakota Territory, ED 106, p. 478C: James Cassidy, 40, born Ireland.
+1 RESI
+2 DATE JUN 1880
+2 PLAC Yankton, Yankton, Dakota Territory, USA
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, Yankton, Yankton, Dakota Territory, ED 106, p. 478C, dwelling 326: James Cassidy 40, head; Ann 38, wife; Teresa 10, daughter; Catharine 8, daughter; John 4, son.
+1 RESI
+2 DATE 1920
+2 PLAC Morton, Boyd, Nebraska, USA
+2 SOUR @S_2082833031@
+3 PAGE 1920 US Census, Morton, Boyd, NE, ED 24, p. 6A: James Cassidy, 79, head, widowed, born Ireland; Theresa Cassidy, 49, daughter. Archive: people/Cassidy_James_1840_1836885708/record-6061-85143306.jpg
+1 FAMS @F_IRSH_3@
+1 NOTE Added 2026-12-31: father of Catherine Cassidy. Death 6 Nov 1921 is from Find a Grave only, so not entered.
+1 OBJE @O_IRSH_7@
+1 OBJE @O_IRSH_8@
+1 OBJE @O_IRSH_9@
+1 OBJE @O_IRSH_10@
+1 OBJE @O_IRSH_19@
+1 OBJE @O_IRSH_20@
+0 @I_IRSH_12@ INDI
+1 NAME Ann /Foley/
+2 GIVN Ann
+2 SURN Foley
+2 SOUR @S_IRSH_NEMARR@
+3 PAGE Boyd County, NE, marriage license no. 495, Andrew Cassidy, 23, born Pennsylvania, father's name Jas. Cassidy, mother's maiden name Annie Foley, married 2 Mar 1901, Spencer. Archive: 
+4 CONC people/Cassidy_Andrew-T_1877_162221407823/record-61335-57276.jpg
+1 NAME Ann /Cassidy/
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, Yankton, Yankton, Dakota Territory, ED 106, p. 478C, dwelling 326: Ann Cassidy, 38, wife, born Ireland.
+1 SEX F
+1 BIRT
+2 DATE ABT 1842
+2 PLAC Ireland
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, Yankton, Yankton, Dakota Territory, ED 106, p. 478C: Ann Cassidy, 38, born Ireland. Archive: people/Foley_Ann_1842_1836885823/record-6742-48917899.jpg
+1 RESI
+2 DATE JUN 1880
+2 PLAC Yankton, Yankton, Dakota Territory, USA
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, Yankton, Yankton, Dakota Territory, ED 106, p. 478C, dwelling 326: Ann Cassidy, 38, wife.
+1 FAMS @F_IRSH_3@
+1 NOTE Added 2026-12-31: mother of Catherine Cassidy. Maiden name Foley from son Andrew's 1901 marriage license and Andrew's SS claim. Death 22 May 1905 is from Find a Grave only, so not entered.
+1 OBJE @O_IRSH_7@
+1 OBJE @O_IRSH_9@
+1 OBJE @O_IRSH_19@
+1 OBJE @O_IRSH_20@
+0 @I_IRSH_13@ INDI
+1 NAME Andrew T /Cassidy/
+2 GIVN Andrew T
+2 SURN Cassidy
+2 SOUR @S_ARCH_PAT_08@
+3 PAGE SS Applications and Claims Index, Andrew T Cassidy, born 4 Mar 1877, Scranton, Pennsylvania: father James Cassidy, mother Anna Foley. Archive: people/Cassidy_Andrew-T_1877_162221407823/record-60901-11557800.txt
+1 SEX M
+1 BIRT
+2 DATE 4 MAR 1877
+2 PLAC Scranton, Pennsylvania, USA
+2 SOUR @S_ARCH_PAT_08@
+3 PAGE SS Applications and Claims Index, Andrew T Cassidy, born 4 Mar 1877, Scranton, Pennsylvania (index only).
+1 RESI
+2 DATE 1900
+2 PLAC Township 95, Gregory, South Dakota, USA
+2 SOUR @S_2081936676@
+3 PAGE 1900 US Census, Township 95, Gregory, SD, ED 41, sheet 22, dwelling 457: Andrew Cassidy, 24, servant, born Mar 1876, in household of Thomas and Katy Donlin.
+1 FAMC @F_IRSH_3@
+2 SOUR @S_ARCH_PAT_08@
+3 PAGE SS Applications and Claims Index, Andrew T Cassidy: father James Cassidy, mother Anna Foley.
+2 SOUR @S_IRSH_NEMARR@
+3 PAGE Boyd County, NE, marriage license no. 495 (1901): father's name Jas. Cassidy, mother's maiden name Annie Foley.
+1 NOTE Added 2026-12-31: brother of Catherine Cassidy. Spouse not added.
+1 OBJE @O_IRSH_17@
+1 OBJE @O_IRSH_20@
+0 @I_IRSH_14@ INDI
+1 NAME Lucie /Duggan/
+2 GIVN Lucie
+2 SURN Duggan
+2 SOUR @S349862217@
+3 PAGE 1901 Ireland Census, 11 Bridge Street, Waterford Urban No. 5: Martin Duggan 57, head; Lucie Duggan 40, wife, born France. Archive: people/Delmer_Lucie-Ferdinande-Joseph_1859_162220706989/record-70667-10418999.txt
+1 SEX F
+1 BIRT
+2 DATE ABT 1861
+2 PLAC France
+2 SOUR @S349862217@
+3 PAGE 1901 Ireland Census, Waterford: Lucie Duggan, 40, born France.
+2 SOUR @S349862248@
+3 PAGE 1911 Ireland Census, 17 Lady Lane, Waterford No. 2 Urban: Lucie Duggan, 50, born France. Archive: people/Delmer_Lucie-Ferdinande-Joseph_1859_162220706989/record-70564-14373325.txt
+1 RESI
+2 DATE 31 MAR 1901
+2 PLAC 11 Bridge Street, Waterford, Ireland
+2 SOUR @S349862217@
+3 PAGE 1901 Ireland Census, Waterford Urban No. 5: Lucie Duggan, wife of head Martin Duggan.
+1 RESI
+2 DATE 2 APR 1911
+2 PLAC 17 Lady Lane, Waterford, Ireland
+2 SOUR @S349862248@
+3 PAGE 1911 Ireland Census, Waterford No. 2 Urban: Lucie Duggan, wife, married, 11 children born, 10 living.
+1 FAMS @F_IRSH_4@
+1 NOTE Added 2026-12-31: wife of Martin W Duggan, brother of [Private]. Proved by the 1901 and 1911 Ireland census indexes (Lucie, wife). Birth 24 Jan 1859, Bours, France, and death 1 Aug 1935 are from the A
+2 CONC ncestry tree only, so not entered.
+1 NOTE Unverified maiden name: the Ancestry tree gives Lucie Ferdinande Joseph Delmer. This comes only from the Ancestry tree; the 1901 and 1911 Ireland censuses record her as Lucie Duggan, wife of Martin Duggan, and do not give a maiden name.
+1 OBJE @O_IRSH_11@
+0 @F_IRSH_1@ FAM
+1 HUSB @I_IRSH_4@
+1 WIFE @I_IRSH_5@
+1 CHIL @I_PAT_TDON@
+1 CHIL @I_IRSH_7@
+1 CHIL @I_IRSH_8@
+1 CHIL @I_IRSH_9@
+1 SOUR @S_2081925444@
+2 PAGE 1880 US Census, Paddock and Steel Creek, Holt, NE, ED 147, p. 477D, dwelling 45: John Danlin, head; Maget, wife; Steven, son; Mary, daughter; Thomas, son; John, son. Image verified.
+1 SOUR @S_IRSH_PADEATH@
+2 PAGE Pennsylvania death certificate 113525 (1948) of daughter Mary McCaffrey: father John Donlin, mother Margaret Reynolds.
+0 @F_IRSH_3@ FAM
+1 HUSB @I_IRSH_11@
+1 WIFE @I_IRSH_12@
+1 CHIL @I_IRSH_6@
+1 CHIL @I_IRSH_13@
+1 CHIL @I_IRSH_15@
+1 CHIL @I_IRSH_16@
+1 SOUR @S_2081925444@
+2 PAGE 1880 US Census, Yankton, Yankton, Dakota Territory, ED 106, p. 478C, dwelling 326: James Cassidy, head; Ann, wife; Catharine, daughter. Image verified.
+1 SOUR @S_ARCH_PAT_08@
+2 PAGE SS Applications and Claims Index, Andrew T Cassidy: father James Cassidy, mother Anna Foley.
+0 @F_IRSH_4@ FAM
+1 HUSB @I162220593396@
+1 WIFE @I_IRSH_14@
+1 SOUR @S349862217@
+2 PAGE 1901 Ireland Census, Waterford: Martin Duggan, head; Lucie Duggan, wife.
+1 SOUR @S349862248@
+2 PAGE 1911 Ireland Census, Waterford: Martin Duggan, head; Lucie Duggan, wife.
+0 @S_IRSH_PADEATH@ SOUR
+1 TITL Pennsylvania, U.S., Death Certificates, 1906-1974 (Ancestry archive image)
+1 PUBL Pennsylvania Historical and Museum Commission via Ancestry.com
+0 @S_IRSH_NEMARR@ SOUR
+1 TITL Nebraska, U.S., Select County Marriage Records, 1855-1908 (Ancestry archive images)
+1 PUBL Nebraska State Historical Society via Ancestry.com
+0 @S_IRSH_NJMARR@ SOUR
+1 TITL New Jersey, U.S., Marriage Records, 1670-1965 (index only, Ancestry archive)
+1 PUBL New Jersey State Archives via Ancestry.com
+0 @O_IRSH_1@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Donlin_John_1828_1836863021/media-8e722ef3-6f91-4092-8264-fc98382270fc.jpg
+2 FORM jpg
+2 TITL Photo on 8-14-16 at 10.08 AM
+1 NOTE Caption: John Donlin [in rear]; left to right: John J. Donlin [grandson], Edward Dulard [grandson-in-law], John Donlin [son]. Homestead, Eagle Creek, Holt Co., Nebraska.
+0 @O_IRSH_2@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Donlin_John_1828_1836863021/media-aaa2fb84-a7ca-489a-9209-9be644ab4223.jpg
+2 FORM jpg
+2 TITL Mike Donlin Ball player
+1 NOTE Newspaper clipping. Caption questions whether Michael was a child of John and Margaret Reynolds.
+1 NOTE Newspaper clipping, not proof of a parent-child relationship.
+0 @O_IRSH_3@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Donlin_John_1828_1836863021/media-2e8a5e33-7c7d-4aad-9427-81f4003fe4e5.pdf
+2 FORM pdf
+2 TITL Researcher's Note re siblings of Daniel Donlen
+1 NOTE Aspen Genealogy research note, 9 Jan 2021, suggesting John Donlin of Holt County, NE, may be a brother of Daniel Donlen. Speculative.
+1 NOTE Attached as a lead only.
+0 @O_IRSH_4@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Donlin_Mary_1868_162221408709/media-307a327b-8b17-40ac-93f4-ebb15a3b84c2.jpg
+2 FORM jpg
+2 TITL Mary Donlin (1)
+0 @O_IRSH_5@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Reynolds_Margaret-Mary_1830_1836875890/media-d5d020d0-863e-4f0a-a63c-49262c999fd5.jpg
+2 FORM jpg
+2 TITL MY GREAT GRANDMOTHER MARGRE REYNOLDS DONLIN & T TGUBJ SIB STEVE
+0 @O_IRSH_6@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Cassidy_Catherine_1871_1836737530/media-65ddd866-2b3c-4a49-8c7f-d5e8d122d4dd.jpg
+2 FORM jpg
+2 TITL Catherine 'Katie' Cassidy Donlin born Stockton on Tees 1873
+0 @O_IRSH_7@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Cassidy_Catherine_1871_1836737530/media-bbbd8cf9-aa13-4e59-b714-54710112909e.htm
+2 FORM htm
+2 TITL John James Cassidy
+1 NOTE Family history sketch of John James Cassidy, son of James and Ann (Foley) Cassidy. Secondary.
+0 @O_IRSH_8@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Cassidy_James_1840_1836885708/media-8ea8f0f9-2da2-41ce-a58a-cf22f583c5aa.jpg
+2 FORM jpg
+2 TITL Cassidy James stone
+0 @O_IRSH_9@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Cassidy_James_1840_1836885708/media-c71d30fb-10dd-4af9-8b2d-c5591e01df30.jpg
+2 FORM jpg
+2 TITL The 1871 Census
+1 NOTE Caption: 1871 census shows Ann, James and baby Teresa Cassidy, Florence Street, Stockton on Tees.
+0 @O_IRSH_10@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Cassidy_James_1840_1836885708/media-e12ad896-7113-409c-8a99-9d85099a2a5c.jpg
+2 FORM jpg
+2 TITL James Cassidy
+1 NOTE Portrait, Gross, Nebraska.
+0 @O_IRSH_11@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Delmer_Lucie-Ferdinande-Joseph_1859_162220706989/media-1fe562d1-e89a-493c-9310-41d1c18134b0.jpg
+2 FORM jpg
+2 TITL Lucy Delmer
+1 NOTE 1923, County Waterford, Ireland.
+0 @O_IRSH_12@ OBJE
+1 FILE /home/box/genealogy/records/ancestry/patten/john-j-duggan/John_J_Duggan_1880_United_States_Federal_Census_4242288-00028.jpg
+2 FORM jpg
+2 TITL 1880 US Census, South Amboy, NJ, ED 144, p. 34, John Dugan household
+1 NOTE Record image.
+0 @O_IRSH_13@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Donlin_John_1828_1836863021/record-6742-33489593.jpg
+2 FORM jpg
+2 TITL 1880 US Census, Paddock and Steel Creek, Holt, NE, John Danlin household
+1 NOTE Record image.
+0 @O_IRSH_14@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Donlin_Thomas_1869_1836737292/record-6061-18250227.jpg
+2 FORM jpg
+2 TITL 1920 US Census, Grattan, Holt, NE, Thomas Donlin household with father John
+1 NOTE Record image.
+0 @O_IRSH_15@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Donlin_Mary_1868_162221408709/record-5164-7262282.jpg
+2 FORM jpg
+2 TITL Pennsylvania death certificate 113525, Mary McCaffrey, 1948
+1 NOTE Record image.
+0 @O_IRSH_16@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Donlin_Thomas_1869_1836737292/record-61335-9486.jpg
+2 FORM jpg
+2 TITL Cheyenne County, NE, marriage certificate, Thomas Donlin and Kate Cassidy, 30 Nov 1893
+1 NOTE Record image.
+0 @O_IRSH_17@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Donlin_Thomas_1869_1836737292/record-7602-59756404.jpg
+2 FORM jpg
+2 TITL 1900 US Census, Township 95, Gregory, SD, Thomas and Katy Donlin household
+1 NOTE Record image.
+0 @O_IRSH_18@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Donlin_Stephen_1860_162221408706/record-61335-179112.jpg
+2 FORM jpg
+2 TITL Holt County, NE, marriage license, Stephen Donlin and Catherine Mullen, 1892
+1 NOTE Record image.
+0 @O_IRSH_19@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Cassidy_Catherine_1871_1836737530/record-6742-48918176.jpg
+2 FORM jpg
+2 TITL 1880 US Census, Yankton, Dakota Territory, James Cassidy household
+1 NOTE Record image.
+0 @O_IRSH_20@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Cassidy_Andrew-T_1877_162221407823/record-61335-57276.jpg
+2 FORM jpg
+2 TITL Boyd County, NE, marriage license no. 495, Andrew Cassidy and Nannie Anderson, 1901
+1 NOTE Record image.
+0 @I_IRSH_15@ INDI
+1 NAME Teresa /Cassidy/
+2 GIVN Teresa
+2 SURN Cassidy
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, Yankton, Yankton, Dakota Territory, ED 106, p. 478C, dwelling 326: Teresa Cassidy, 10, daughter of James Cassidy and wife Ann, born England. Archive: people/Cassidy_Catherine_1871_1836737530/record-6742-48918176.jpg
+1 SEX F
+1 BIRT
+2 DATE ABT 1870
+2 PLAC England
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, Yankton, Yankton, Dakota Territory, ED 106, p. 478C, dwelling 326: Teresa Cassidy, 10, daughter of James Cassidy and wife Ann, born England. Archive: people/Cassidy_Catherine_1871_1836737530/record-6742-48918176.jpg
+1 RESI
+2 DATE JUN 1880
+2 PLAC Yankton, Yankton, Dakota Territory, USA
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, Yankton, Yankton, Dakota Territory, ED 106, p. 478C, dwelling 326: Teresa Cassidy, 10, daughter of James Cassidy and wife Ann, born England. Archive: people/Cassidy_Catherine_1871_1836737530/record-6742-48918176.jpg
+1 FAMC @F_IRSH_3@
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, Yankton, Yankton, Dakota Territory, ED 106, p. 478C, dwelling 326: Teresa Cassidy, 10, daughter of James Cassidy and wife Ann, born England. Archive: people/Cassidy_Catherine_1871_1836737530/record-6742-48918176.jpg
+1 NOTE Added 2026-12-31: sibling of Catherine Cassidy. Proved by the 1880 census.
+1 OBJE @O_IRSH_9@
+1 OBJE @O_IRSH_19@
+0 @I_IRSH_16@ INDI
+1 NAME John /Cassidy/
+2 GIVN John
+2 SURN Cassidy
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, Yankton, Yankton, Dakota Territory, ED 106, p. 478C, dwelling 326: John Cassidy, 4, son of James Cassidy and wife Ann, born England. Archive: people/Cassidy_Catherine_1871_1836737530/record-6742-48918176.jpg
+1 SEX M
+1 BIRT
+2 DATE ABT 1876
+2 PLAC England
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, Yankton, Yankton, Dakota Territory, ED 106, p. 478C, dwelling 326: John Cassidy, 4, son of James Cassidy and wife Ann, born England. Archive: people/Cassidy_Catherine_1871_1836737530/record-6742-48918176.jpg
+1 RESI
+2 DATE JUN 1880
+2 PLAC Yankton, Yankton, Dakota Territory, USA
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, Yankton, Yankton, Dakota Territory, ED 106, p. 478C, dwelling 326: John Cassidy, 4, son of James Cassidy and wife Ann, born England. Archive: people/Cassidy_Catherine_1871_1836737530/record-6742-48918176.jpg
+1 FAMC @F_IRSH_3@
+2 SOUR @S_2081925444@
+3 PAGE 1880 US Census, Yankton, Yankton, Dakota Territory, ED 106, p. 478C, dwelling 326: John Cassidy, 4, son of James Cassidy and wife Ann, born England. Archive: people/Cassidy_Catherine_1871_1836737530/record-6742-48918176.jpg
+1 NOTE Added 2026-12-31: sibling of Catherine Cassidy. Proved by the 1880 census.
+1 OBJE @O_IRSH_19@
+0 @I_BRAY_1@ INDI
+1 NAME Nathan Junius /Bray/
+2 GIVN Nathan Junius
+2 SURN Bray
+2 SOUR @S_ARCH_PAT_23@
+3 PAGE Gravestone photo, "NATHAN J. JUNE 9, 1839 - JAN. 11, 1901"; ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/media-7f1f5f0b-70cf-47ec-8236-f303d84d55e2.jpg (image read)
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1880 US census, Washington Twp, Appanoose Co., Iowa, ED 22, p. 616D, dwelling 237, family 247: Nathan J. Bray 41 head, Rebecca S. 37 wife, Elizabeth E. 14 daughter, Rachel L. 13 daughter, Susan E. 11 daughter, Martha A. 9 daughter, John N. 7 son, Oliver M. 6 son, William H. 1 son; ancestry-archive/patten/people/Bray_Dr-William-Henry_1879_27574790224/record-6742-47561541.jpg (image read)
+1 SEX M
+1 FAMS @F_BRAY_1@
+1 BIRT
+2 DATE 9 JUN 1839
+2 PLAC North Carolina, USA
+2 SOUR @S_ARCH_PAT_23@
+3 PAGE Military headstone photo, "NATHAN J. BRAY, CO. C, 36 IOWA INF., BORN JUNE 9, 1839"; ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/media-57660942-599f-4b56-9344-4619fc08585a.jpg (image read)
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1880 US census, Washington Twp, Appanoose Co., Iowa, dwelling 237, Nathan J. Bray, 41, born North Carolina; ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/record-6742-47561412.jpg
+1 DEAT
+2 DATE 11 JAN 1901
+2 PLAC Springfield, Baca, Colorado, USA
+2 SOUR @S_ARCH_PAT_23@
+3 PAGE Gravestone photo, "JAN. 11, 1901"; ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/media-7f1f5f0b-70cf-47ec-8236-f303d84d55e2.jpg (image read)
+2 SOUR @S_BRAY_3@
+3 PAGE Newspaper death notice "MUSTERED OUT", 18 Jan 1901, Springfield, Colorado: "N J Bray answered his last roll call on earth Jan 11th, 1901 at his home"; ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/media-63c2d40a-e98b-46ce-aa21-788065c7460a.jpg
+1 BURI
+2 PLAC Springfield Cemetery, Springfield, Baca, Colorado, USA
+2 SOUR @S_ARCH_PAT_23@
+3 PAGE Gravestone photo captioned "Nathan and Rebecca Redburn Bray Gravestone, Springfield, Baca County, Colorado, USA - Springfield Cemetery"; ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/media-7f1f5f0b-70cf-47ec-8236-f303d84d55e2.jpg
+2 SOUR @S_BRAY_4@
+3 PAGE U.S., Headstones Provided for Deceased Union Civil War Veterans, Nathan J Bray, died 11 Jan 1901, burial place Springfield, Colorado, Pvt, Co. C, 36 Iowa Infy; ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/record-1195-13124.jpg
+1 OCCU Farmer
+2 DATE 1880
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1880 US census, Washington Twp, Appanoose Co., Iowa, dwelling 237, Nathan J. Bray, farmer; ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/record-6742-47561412.jpg
+1 RESI
+2 DATE 1880
+2 PLAC Washington, Appanoose, Iowa, USA
+2 NOTE Head, 41, farmer; wife Rebecca S.; children Elizabeth E., Rachel L., Susan E., Martha A., John N., Oliver M., William H.
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1880 US census, Washington Twp, Appanoose Co., Iowa, ED 22, p. 616D, dwelling 237, family 247: Nathan J. Bray 41 head, Rebecca S. 37 wife, Elizabeth E. 14 daughter, Rachel L. 13 daughter, Susan E. 11 daughter, Martha A. 9 daughter, John N. 7 son, Oliver M. 6 son, William H. 1 son; ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/record-6742-47561412.jpg (image read)
+1 RESI
+2 DATE 1900
+2 PLAC Precincts 1-6, Baca, Colorado, USA
+2 NOTE Head, 60, born Jun 1839, North Carolina; wife Rebecca S.; daughter Mary I. 18; son Charley 16.
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1900 US census, Precincts 1-6, Baca Co., Colorado, ED 2, sheet 8, dwelling 117, Nathan Bray, head; ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/record-7602-6692646.jpg
+1 EVEN Private, Company C, 36th Iowa Infantry (Union), enlisted 19 Aug 1862
+2 TYPE Military Service
+2 SOUR @S_BRAY_4@
+3 PAGE Headstone card, Nathan J Bray, Pvt, Co. C, 36 Iowa Infy; ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/record-1195-13124.jpg
+2 SOUR @S_ARCH_PAT_23@
+3 PAGE Military headstone photo, "CO. C, 36 IOWA INF."; ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/media-57660942-599f-4b56-9344-4619fc08585a.jpg (image read)
+2 SOUR @S_BRAY_6@
+3 PAGE Roster & Record of Iowa Soldiers in the War of Rebellion, indexed as Nathan I Bray, born North Carolina, enlisted 19 Aug 1862, Private, mustered into Company C, 36th Iowa Infantry; ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/record-1555-2321576.txt
+1 OBJE @O_BRAY_1@
+1 OBJE @O_BRAY_2@
+1 OBJE @O_BRAY_3@
+1 OBJE @O_BRAY_4@
+1 OBJE @O_BRAY_5@
+1 OBJE @O_BRAY_6@
+1 OBJE @O_BRAY_7@
+1 OBJE @O_BRAY_8@
+1 OBJE @O_BRAY_9@
+1 OBJE @O_BRAY_10@
+1 OBJE @O_BRAY_11@
+1 OBJE @O_BRAY_12@
+1 OBJE @O_BRAY_13@
+1 OBJE @O_BRAY_14@
+1 OBJE @O_BRAY_15@
+1 OBJE @O_BRAY_16@
+1 OBJE @O_BRAY_17@
+1 NOTE Added 2026-12-31 from the Ancestry Patten archive. Father of William H. Bray (@I_PAT_WHB@) by the 1880 census relationship column (William H., 1, Son). His own parents are not proven (lead only: John W. Bray and Aseneth). The archive has two folders for him: Bray_USA-Pvt.-Nathan-Junius_1839_27574790599 (records) and Bray_Nathan-Junius_1839_27574790537 (duplicate, no records).
+0 @I_BRAY_2@ INDI
+1 NAME Rebecca S. /Redburn/
+2 GIVN Rebecca S.
+2 SURN Redburn
+2 SOUR @S_BRAY_1@
+3 PAGE Iowa, U.S., Compiled Marriages, 1851-1900, Nathan J Bray and Rebecca S Redburn, 11 Sep 1862, Appanoose County (index only); ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/record-4460-54232.txt
+2 SOUR @S_ARCH_PAT_08@
+3 PAGE U.S., Social Security Applications and Claims Index, Rebecca S Redburn, spouse Nathan J Bray, child Charles Sylvester Bray (index only); ancestry-archive/patten/people/Redburn_Rebecca-Susan_1842_27574790600/record-60901-760477436.txt
+1 NAME Rebecca S. /Bray/
+2 TYPE married
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1880 US census, Washington Twp, Appanoose Co., Iowa, dwelling 237, Rebecca S. Bray, wife; ancestry-archive/patten/people/Redburn_Rebecca-Susan_1842_27574790600/record-6742-47561402.jpg
+1 SEX F
+1 FAMS @F_BRAY_1@
+1 BIRT
+2 DATE 11 JUN 1842
+2 PLAC Illinois, USA
+2 SOUR @S_ARCH_PAT_23@
+3 PAGE Gravestone photo, "REBECCA S. JUNE 11, 1842 - SEPT. 12, 1933"; ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/media-7f1f5f0b-70cf-47ec-8236-f303d84d55e2.jpg (image read)
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1880 US census, Washington Twp, Appanoose Co., Iowa, dwelling 237, Rebecca S. Bray, 37, born Illinois; ancestry-archive/patten/people/Redburn_Rebecca-Susan_1842_27574790600/record-6742-47561402.jpg
+1 DEAT
+2 DATE 12 SEP 1933
+2 SOUR @S_ARCH_PAT_23@
+3 PAGE Gravestone photo, "SEPT. 12, 1933"; ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/media-7f1f5f0b-70cf-47ec-8236-f303d84d55e2.jpg (image read)
+1 BURI
+2 PLAC Springfield Cemetery, Springfield, Baca, Colorado, USA
+2 SOUR @S_ARCH_PAT_23@
+3 PAGE Shared gravestone with Nathan J.; ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/media-f8778945-9f61-43d5-812e-e34ffc6ad89e.jpg
+1 RESI
+2 DATE 1880
+2 PLAC Washington, Appanoose, Iowa, USA
+2 NOTE Wife, 37, of Nathan J. Bray.
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1880 US census, Washington Twp, Appanoose Co., Iowa, ED 22, p. 616D, dwelling 237, family 247: Nathan J. Bray 41 head, Rebecca S. 37 wife, Elizabeth E. 14 daughter, Rachel L. 13 daughter, Susan E. 11 daughter, Martha A. 9 daughter, John N. 7 son, Oliver M. 6 son, William H. 1 son; ancestry-archive/patten/people/Redburn_Rebecca-Susan_1842_27574790600/record-6742-47561402.jpg
+1 RESI
+2 DATE 1920
+2 PLAC Springfield, Baca, Colorado, USA
+2 NOTE Head, 77, widowed, born Illinois.
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1920 US census, Springfield, Baca Co., Colorado, Rebeca S Bray, head, widowed; ancestry-archive/patten/people/Redburn_Rebecca-Susan_1842_27574790600/record-6061-62285044.jpg
+1 RESI
+2 DATE 1930
+2 PLAC Springfield, Baca, Colorado, USA
+2 NOTE Head, 87, widowed, born Illinois.
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1930 US census, Springfield, Baca Co., Colorado, dwelling 93, Rebecca S Bray, head, widowed; ancestry-archive/patten/people/Redburn_Rebecca-Susan_1842_27574790600/record-6224-101327502.jpg
+1 OBJE @O_BRAY_18@
+1 OBJE @O_BRAY_19@
+1 OBJE @O_BRAY_20@
+1 OBJE @O_BRAY_21@
+1 OBJE @O_BRAY_22@
+1 OBJE @O_BRAY_23@
+1 OBJE @O_BRAY_24@
+1 OBJE @O_BRAY_25@
+1 OBJE @O_BRAY_26@
+1 OBJE @O_BRAY_27@
+1 OBJE @O_BRAY_28@
+1 OBJE @O_BRAY_29@
+1 OBJE @O_BRAY_30@
+1 OBJE @O_BRAY_31@
+1 OBJE @O_BRAY_32@
+1 OBJE @O_BRAY_33@
+1 NOTE Added 2026-12-31 from the Ancestry Patten archive. Mother of William H. Bray (@I_PAT_WHB@) by the 1880 census relationship column. Maiden name Redburn rests on compiled marriage indexes, the SSA claims index, and photo captions, not on a marriage image. Some photo captions spell it Redfern. Her parents are not proven (lead only: Rev. John Redburn and Rachel Jane Sullivan).
+1 NOTE Rebecca S. Redburn is the maiden name given in the Iowa compiled marriage index (11 Sep 1862, Appanoose County) and the Social Security Applications and Claims Index. No marriage image was seen.
+0 @F_BRAY_1@ FAM
+1 HUSB @I_BRAY_1@
+1 WIFE @I_BRAY_2@
+1 CHIL @I_PAT_WHB@
+1 MARR
+2 DATE 11 SEP 1862
+2 PLAC Appanoose County, Iowa, USA
+2 SOUR @S_BRAY_1@
+3 PAGE Iowa, U.S., Compiled Marriages, 1851-1900, Nathan J Bray and Rebecca S Redburn, 11 Sep 1862, Appanoose (index only); ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/record-4460-54232.txt
+2 SOUR @S_BRAY_5@
+3 PAGE Iowa, U.S., Select Marriages Index, 1758-1996, Nathan J. Bray and Rebecca S. Redburn, 11 Sep 1862, Appanoose, Iowa (index only); ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/record-60284-2801967.txt
+2 NOTE The 1900 census gives marriage year 1863 and 37 years married, a one-year difference from the compiled index.
+1 NOTE Parent-child link: 1880 US census, Washington Twp, Appanoose Co., Iowa, dwelling 237, William H. Bray, 1, Son, in the household of Nathan J. Bray, head, and Rebecca S. Bray, wife (image read). Supporting: 1900 census, Baca Co., Colorado, Nathan and Rebecca in the same precinct as their son William's household; shared gravestone.
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1880 US census, Washington Twp, Appanoose Co., Iowa, ED 22, p. 616D, dwelling 237, family 247: Nathan J. Bray 41 head, Rebecca S. 37 wife, Elizabeth E. 14 daughter, Rachel L. 13 daughter, Susan E. 11 daughter, Martha A. 9 daughter, John N. 7 son, Oliver M. 6 son, William H. 1 son; ancestry-archive/patten/people/Bray_Dr-William-Henry_1879_27574790224/record-6742-47561541.jpg (image read)
+0 @S_BRAY_1@ SOUR
+1 TITL Iowa, U.S., Compiled Marriages, 1851-1900 (Index only, Ancestry archive)
+1 PUBL Ancestry.com
+0 @S_BRAY_3@ SOUR
+1 TITL Newspaper death notice clipping in [Private] Ancestry archive gallery (Image verified)
+1 PUBL Gallery image in /home/box/genealogy/ancestry-archive/patten/
+0 @S_BRAY_4@ SOUR
+1 TITL U.S., Headstones Provided for Deceased Union Civil War Veterans, 1861-1904 (Ancestry archive)
+1 PUBL National Archives via Ancestry.com
+0 @S_BRAY_5@ SOUR
+1 TITL Iowa, U.S., Select Marriages Index, 1758-1996 (Index only, Ancestry archive)
+1 PUBL Ancestry.com
+0 @O_BRAY_1@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/media-7f1f5f0b-70cf-47ec-8236-f303d84d55e2.jpg
+2 FORM jpg
+2 TITL Nathan and Rebecca Redburn Bray Gravestone, Springfield Cemetery
+0 @O_BRAY_2@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/media-f8778945-9f61-43d5-812e-e34ffc6ad89e.jpg
+2 FORM jpg
+2 TITL Nathan Junius Bray and Rebecca Susan Redburn headstone
+0 @O_BRAY_3@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/media-57660942-599f-4b56-9344-4619fc08585a.jpg
+2 FORM jpg
+2 TITL Nathan Bray Civil War Gravestone
+0 @O_BRAY_4@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/media-63c2d40a-e98b-46ce-aa21-788065c7460a.jpg
+2 FORM jpg
+2 TITL MUSTERED OUT, newspaper death notice, 18 Jan 1901, Springfield, Colorado
+0 @O_BRAY_5@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/media-ee4cef91-6da3-477f-80f8-20dbf9c874a1.jpg
+2 FORM jpg
+2 TITL nathan junius bray
+0 @O_BRAY_6@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/media-ffca3ba8-d2ff-4648-861b-4b09646e76ca.jpg
+2 FORM jpg
+2 TITL Nathan J Bray
+0 @O_BRAY_7@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/record-6742-47561412.jpg
+2 FORM jpg
+2 TITL 1880 US census, Washington, Appanoose, Iowa, Nathan J. Bray household
+0 @O_BRAY_8@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/record-7602-6692646.jpg
+2 FORM jpg
+2 TITL 1900 US census, Precincts 1-6, Baca, Colorado, Nathan Bray household
+0 @O_BRAY_9@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/record-7163-35796783.jpg
+2 FORM jpg
+2 TITL 1870 US census, Washington, Appanoose, Iowa, Nathan J Bray
+0 @O_BRAY_10@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/record-8054-12766022.jpg
+2 FORM jpg
+2 TITL 1850 US census, Southern Division, Guilford, North Carolina, Junino Bray
+0 @O_BRAY_11@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/record-8057-3310591.jpg
+2 FORM jpg
+2 TITL 1840 US census, Guilford, North Carolina, Jno Bray
+0 @O_BRAY_12@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/record-1195-13124.jpg
+2 FORM jpg
+2 TITL Headstone application card, Nathan J Bray, Pvt, Co. C, 36 Iowa Infy
+0 @O_BRAY_13@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/record-1276-1466815.jpg
+2 FORM jpg
+2 TITL 1880 agriculture schedule, Washington, Appanoose, Iowa, Nathan J Bray
+0 @O_BRAY_14@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/record-4654-1489659.jpg
+2 FORM jpg
+2 TITL Civil War pension index card, Nathan J Bray, spouse Rebecca S Bray
+0 @O_BRAY_15@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/record-61441-452442201.jpg
+2 FORM jpg
+2 TITL Iowa birth record naming Nathan J Bray and Rebecca S Bray as parents
+0 @O_BRAY_16@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/record-62043-40189.jpg
+2 FORM jpg
+2 TITL Iowa GAR membership record, Nathan J Bray
+0 @O_BRAY_17@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/record-62045-237431.jpg
+2 FORM jpg
+2 TITL Iowa records of persons subject to military duty, Nathan J Bray
+0 @O_BRAY_18@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Redburn_Rebecca-Susan_1842_27574790600/media-37908705-0494-4e0b-a3bc-846c99f0bf5e.jpg
+2 FORM jpg
+2 TITL Rebecca Susan Redfern Bray 1925_1
+0 @O_BRAY_19@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Redburn_Rebecca-Susan_1842_27574790600/media-43b2f83b-c10a-4ae4-ac90-627503606026.jpg
+2 FORM jpg
+2 TITL Rebecca Susan Redfern Bray 1925
+0 @O_BRAY_20@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Redburn_Rebecca-Susan_1842_27574790600/media-7fa66aae-65fe-44e8-8adf-7c0e53790f34.jpg
+2 FORM jpg
+2 TITL Rebecca Redburn Bray
+0 @O_BRAY_21@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Redburn_Rebecca-Susan_1842_27574790600/media-c102fa77-cea3-44dd-b2ce-e1838f7f0753.jpg
+2 FORM jpg
+2 TITL Rebecca Susan Redburn Bray
+0 @O_BRAY_22@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Redburn_Rebecca-Susan_1842_27574790600/media-d1ae4460-0a30-46a1-865f-d7b6177e7956.jpg
+2 FORM jpg
+2 TITL Rebecca Susan Redburn
+0 @O_BRAY_23@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Redburn_Rebecca-Susan_1842_27574790600/record-6742-47561402.jpg
+2 FORM jpg
+2 TITL 1880 US census, Washington, Appanoose, Iowa, Rebecca S. Bray, wife
+0 @O_BRAY_24@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Redburn_Rebecca-Susan_1842_27574790600/record-7602-6692647.jpg
+2 FORM jpg
+2 TITL 1900 US census, Baca, Colorado, Rebecca S Bray
+0 @O_BRAY_25@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Redburn_Rebecca-Susan_1842_27574790600/record-7602-6692630.jpg
+2 FORM jpg
+2 TITL 1900 US census, Baca, Colorado
+0 @O_BRAY_26@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Redburn_Rebecca-Susan_1842_27574790600/record-7884-1946669.jpg
+2 FORM jpg
+2 TITL 1910 US census, Springfield, Baca, Colorado, Rebecca T Bray, head
+0 @O_BRAY_27@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Redburn_Rebecca-Susan_1842_27574790600/record-6061-62285044.jpg
+2 FORM jpg
+2 TITL 1920 US census, Springfield, Baca, Colorado, Rebeca S Bray, head, widowed
+0 @O_BRAY_28@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Redburn_Rebecca-Susan_1842_27574790600/record-6224-101327502.jpg
+2 FORM jpg
+2 TITL 1930 US census, Springfield, Baca, Colorado, Rebecca S Bray, head, widowed
+0 @O_BRAY_29@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Redburn_Rebecca-Susan_1842_27574790600/record-7163-35796784.jpg
+2 FORM jpg
+2 TITL 1870 US census, Washington, Appanoose, Iowa, Rebecca S Bray
+0 @O_BRAY_30@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Redburn_Rebecca-Susan_1842_27574790600/record-7667-40419154.jpg
+2 FORM jpg
+2 TITL 1856 Iowa state census, Rebecca Redburn
+0 @O_BRAY_31@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Redburn_Rebecca-Susan_1842_27574790600/record-8054-19165491.jpg
+2 FORM jpg
+2 TITL 1850 US census, Rebecca Redburn
+0 @O_BRAY_32@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Redburn_Rebecca-Susan_1842_27574790600/record-61441-602442201.jpg
+2 FORM jpg
+2 TITL Iowa birth record, Appanoose County, naming Rebecca S Bray
+0 @O_BRAY_33@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Redburn_Rebecca-Susan_1842_27574790600/record-4654-11489659.jpg
+2 FORM jpg
+2 TITL Civil War pension index card, Rebecca S Bray, widow of Nathan J Bray
+0 @S_BRAY_6@ SOUR
+1 TITL U.S., Civil War Soldier Records and Profiles, 1861-1865 (Index only, Ancestry archive)
+1 PUBL Ancestry.com
+0 @S_BRAY_7@ SOUR
+1 TITL U.S., Newspapers.com Obituary Index, 1800s-current (Index only, Ancestry archive)
+1 PUBL Ancestry.com
+0 @S_BRAY_8@ SOUR
+1 TITL Iowa State Census, 1885 (Ancestry archive)
+1 PUBL Ancestry.com
+0 @O_BRAY_34@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/King_Artie-Meatrice_1880_27574790340/media-1d072d89-e9f0-45bb-a435-22b9003547c3.jpg
+2 FORM jpg
+2 TITL Artie King Bray
+0 @O_BRAY_35@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Bray_Dr-William-Henry_1879_27574790224/media-56fad9f1-e5da-4abd-98e4-42c33575247c.jpg
+2 FORM jpg
+2 TITL William Henry Bray (2)
+0 @O_BRAY_36@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Bray_Dr-William-Henry_1879_27574790224/media-5d7c9cfd-cfbc-4435-b731-220569b73bb9.jpg
+2 FORM jpg
+2 TITL William Henry Bray
+0 @O_BRAY_37@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Bray_Dr-William-Henry_1879_27574790224/record-61366-43582.jpg
+2 FORM jpg
+2 TITL 1899 Colorado marriage record, William H. Bray and Artie M. King
+0 @O_BRAY_38@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Bray_Hazel-Ruth_1904_27574789451/record-7884-132812906.jpg
+2 FORM jpg
+2 TITL 1910 US census, Kinsley, Edwards, Kansas, Artie Bray household
+0 @O_BRAY_39@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Bray_Dr-William-Henry_1879_27574790224/record-7602-6692747.jpg
+2 FORM jpg
+2 TITL 1900 US census, Baca, Colorado, William and Artie Bray household
+0 @I_GERM_1@ INDI
+1 NAME Herman /Wiebelhaus/
+2 GIVN Herman
+2 SURN Wiebelhaus
+2 SOUR @S_IRSH_NEMARR@
+3 PAGE Cedar County, Nebraska, marriage record, 20 May 1903, Ferdinand Wiebelhaus and Anna Mueller, Marriage Record p. 262: groom father's name Herman Wiebelhaus; 
+4 CONC ancestry-archive/patten/people/Mueller_Anna-Maria_1881_162221326851/record-61335-900025813.jpg (image read)
+1 SEX M
+1 FAMS @F_GERM_1@
+1 BIRT
+2 DATE 11 JUN 1826
+2 PLAC Germany
+2 SOUR @S_ARCH_PAT_23@
+3 PAGE Gravestone photo, German inscription "HERMAN WIEBELHAUS GEB. d. 11 Juni 1826 GEST. 13 Aug. 1893"; ancestry-archive/patten/people/Wiebelhaus_Herman_1826_27574787931/media-6b173219-b4e1-4154-9b94-1067a7920e47.jpg (image read)
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1880 US census, Precinct 5, Cedar Co., Nebraska, dwelling 9, family 9, line 47: Herman Wiebelhaus 54, born Prussia; ancestry-archive/patten/people/Wiebelhaus_Herman_1826_27574787931/record-6742-24497057.jpg
+1 DEAT
+2 DATE 13 AUG 1893
+2 SOUR @S_ARCH_PAT_23@
+3 PAGE Gravestone photo, "GEST. 13 Aug. 1893"; ancestry-archive/patten/people/Wiebelhaus_Herman_1826_27574787931/media-6b173219-b4e1-4154-9b94-1067a7920e47.jpg (image read)
+1 OCCU Farmer
+2 DATE 1880
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1880 US census, Precinct 5, Cedar Co., Nebraska, line 47, Herman Wiebelhaus, farmer; ancestry-archive/patten/people/Wiebelhaus_Herman_1826_27574787931/record-6742-24497057.jpg
+1 RESI
+2 DATE 1880
+2 PLAC Precinct 5, Cedar, Nebraska, USA
+2 NOTE Head, 54, farmer, born Prussia; wife Mary 35; sons Herman 20 and John 15 on this page; household continues on the next page with sons Conrad 7, Joseph 4, Ferdinand (infant), daughter Therese 2.
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1880 US census, Precinct 5, Cedar Co., Nebraska, dwelling 9, family 9, lines 47-50; ancestry-archive/patten/people/Wiebelhaus_Herman_1826_27574787931/record-6742-24497057.jpg (image read); 
+4 CONC continuation ancestry-archive/patten/people/Wiebelhaus_Ferdinand-H._1879_162221326849/record-6742-24497162.jpg (image read)
+1 OBJE @O_GERM_1@
+1 OBJE @O_GERM_2@
+1 OBJE @O_GERM_3@
+1 OBJE @O_GERM_4@
+1 OBJE @O_GERM_5@
+1 OBJE @O_GERM_6@
+1 OBJE @O_GERM_7@
+1 OBJE @O_GERM_8@
+1 OBJE @O_GERM_9@
+1 OBJE @O_GERM_25@
+1 OBJE @O_GERM_26@
+1 OBJE @O_GERM_27@
+1 OBJE @O_GERM_28@
+0 @I_GERM_2@ INDI
+1 NAME Marie Anna /Peitz/
+2 GIVN Marie Anna
+2 SURN Peitz
+2 SOUR @S_GERM_2@
+3 PAGE Nebraska certificate of death, state file 11841, Marie Anna Wiebelhaus, died 13 Apr 1922, Bow Valley, Cedar Co.; father F. Peitz; 
+4 CONC ancestry-archive/patten/people/Pietz_Ann-Marie_1843_162221338385/media-8c69c911-cc97-4395-9efd-5c1c2f938b1f.jpg (image read)
+2 SOUR @S_IRSH_NEMARR@
+3 PAGE Cedar County, Nebraska, marriage record, 20 May 1903, Ferdinand Wiebelhaus and Anna Mueller, p. 262: groom mother's maiden name Mary A. Peitz; 
+4 CONC ancestry-archive/patten/people/Mueller_Anna-Maria_1881_162221326851/record-61335-900025813.jpg (image read)
+1 NAME Mary A. /Peitz/
+2 TYPE aka
+2 SOUR @S_IRSH_NEMARR@
+3 PAGE Cedar County, Nebraska, marriage record, 20 May 1903, p. 262: mother's maiden name Mary A. Peitz; ancestry-archive/patten/people/Mueller_Anna-Maria_1881_162221326851/record-61335-900025813.jpg (image read)
+1 NAME Marie Anna /Wiebelhaus/
+2 TYPE married
+2 SOUR @S_GERM_2@
+3 PAGE Nebraska certificate of death, state file 11841, "Marie Anna Wiebelhaus"; ancestry-archive/patten/people/Pietz_Ann-Marie_1843_162221338385/media-8c69c911-cc97-4395-9efd-5c1c2f938b1f.jpg (image read)
+1 NAME Anna /Peitz/
+2 TYPE aka
+2 SOUR @S_GERM_2@
+3 PAGE Daughter Theresa (Wiebelhaus) Brandt death certificate, 1925, mother's maiden name Anna Peitz; ancestry-archive/patten/people/Wiebelhaus_Theresa_1876_162221327413/media-f7cff21a-05a0-4118-8041-0f62b1b53c16.jpg (image read)
+1 SEX F
+1 FAMS @F_GERM_1@
+1 BIRT
+2 DATE 26 JUL 1843
+2 PLAC Westfalia, Germany
+2 SOUR @S_ARCH_PAT_23@
+3 PAGE Gravestone photo, "MARIE ANNA WIEBELHAUS Geb. am 26 JULI 1843 Gest. am 13 APR 1922"; ancestry-archive/patten/people/Pietz_Ann-Marie_1843_162221338385/media-0ff3e97d-358e-4488-a484-df2cde72012c.jpg (image read)
+2 SOUR @S_GERM_2@
+3 PAGE Nebraska certificate of death, state file 11841: date of birth July 26 1844 (year differs from stone), birthplace Westfalia, Germany; 
+4 CONC ancestry-archive/patten/people/Pietz_Ann-Marie_1843_162221338385/media-8c69c911-cc97-4395-9efd-5c1c2f938b1f.jpg (image read)
+2 NOTE Conflict: birth 26 Jul 1843 follows her gravestone. Her 1922 Nebraska death certificate, state file 11841, gives her birth as 26 Jul 1844. The conflict remains unresolved.
+1 DEAT
+2 DATE 13 APR 1922
+2 PLAC Bow Valley, Cedar, Nebraska, USA
+2 SOUR @S_GERM_2@
+3 PAGE Nebraska certificate of death, state file 11841, died Apr 13th 1922, Cedar County, village of Bow Valley; ancestry-archive/patten/people/Pietz_Ann-Marie_1843_162221338385/media-8c69c911-cc97-4395-9efd-5c1c2f938b1f.jpg (image read)
+2 SOUR @S_ARCH_PAT_23@
+3 PAGE Gravestone photo, "Gest. am 13 APR 1922"; ancestry-archive/patten/people/Pietz_Ann-Marie_1843_162221338385/media-0ff3e97d-358e-4488-a484-df2cde72012c.jpg (image read)
+1 BURI
+2 DATE 17 APR 1922
+2 PLAC Bow Valley, Cedar, Nebraska, USA
+2 SOUR @S_GERM_2@
+3 PAGE Nebraska certificate of death, state file 11841: place of burial Bow Valley, date of burial 4-17 1922; ancestry-archive/patten/people/Pietz_Ann-Marie_1843_162221338385/media-8c69c911-cc97-4395-9efd-5c1c2f938b1f.jpg (image read)
+1 RESI
+2 DATE 1880
+2 PLAC Precinct 5, Cedar, Nebraska, USA
+2 NOTE Wife, 35, of Herman Wiebelhaus, born Prussia.
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1880 US census, Precinct 5, Cedar Co., Nebraska, dwelling 9, family 9, line 48: Mary Wiebelhaus, wife, 35; ancestry-archive/patten/people/Wiebelhaus_Herman_1826_27574787931/record-6742-24497057.jpg (image read)
+1 RESI
+2 DATE 1900
+2 PLAC Precinct 5, Cedar, Nebraska, USA
+2 NOTE Widowed head of household; sons in the household include Ferdinand (son).
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1900 US census, Precinct 5, Cedar Co., Nebraska, sheet 11, Annie Wiebelhaus (indexed Neubellaus), head, widowed; ancestry-archive/patten/people/Pietz_Ann-Marie_1843_162221338385/record-7602-76610040.jpg (image read)
+1 RESI
+2 DATE 1910
+2 PLAC Wynot, Cedar, Nebraska, USA
+2 NOTE Head, 65, widowed, born Germany, immigrated 1874.
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1910 US census, Wynot, Cedar Co., Nebraska, sheet 11a, Mari Anna Wiebelhause, head, widowed; ancestry-archive/patten/people/Pietz_Ann-Marie_1843_162221338385/record-7884-15404999.jpg
+1 RESI
+2 DATE 1920
+2 PLAC Precinct 4, Cedar, Nebraska, USA
+2 NOTE Head, 76, widowed.
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1920 US census, Precinct 4, Cedar Co., Nebraska, Anna Wiebelhaus, head, widowed, 76; ancestry-archive/patten/people/Pietz_Ann-Marie_1843_162221338385/record-6061-78537764.jpg
+1 OBJE @O_GERM_10@
+1 OBJE @O_GERM_11@
+1 OBJE @O_GERM_12@
+1 OBJE @O_GERM_13@
+1 OBJE @O_GERM_14@
+1 OBJE @O_GERM_15@
+1 OBJE @O_GERM_16@
+1 OBJE @O_GERM_17@
+1 OBJE @O_GERM_20@
+1 OBJE @O_GERM_21@
+1 OBJE @O_GERM_22@
+1 OBJE @O_GERM_23@
+1 OBJE @O_GERM_24@
+1 OBJE @O_GERM_25@
+1 OBJE @O_GERM_26@
+0 @I_PRIV_001@ INDI
+1 NAME Living /Private/
+1 SEX M
+1 FAMS @F_GERM_2@
+0 @I_PRIV_002@ INDI
+1 NAME Living /Private/
+1 SEX F
+1 FAMS @F_GERM_2@
+0 @F_GERM_1@ FAM
+1 HUSB @I_GERM_1@
+1 WIFE @I_GERM_2@
+1 CHIL @I_PAT_FW@
+1 CHIL @I_GERM_5@
+1 CHIL @I_GERM_6@
+1 NOTE Parent-child link: Cedar County, Nebraska, marriage record, 20 May 1903, p. 262, names groom Ferdinand Wiebelhaus's father as Herman Wiebelhaus and mother's maiden name as Mary A. Peitz. Supported by 
+2 CONC the 1880 census household of Herman and wife Mary with Ferdinand as son (continuation page). The couple's own marriage date is not proposed (no marriage record image in the archive).
+1 SOUR @S_IRSH_NEMARR@
+2 PAGE Cedar County, Nebraska, Marriage Record p. 262, 20 May 1903: Ferdinand Wiebelhaus and Anna Mueller; groom father Herman Wiebelhaus, mother Mary A. Peitz; ancestry-archive/patten/people/Mueller_Anna-Maria_1881_162221326851/record-61335-900025813.jpg (image read)
+1 SOUR @S_IRSH_NEMARR@
+2 PAGE Cedar County, Nebraska, Marriage Record 5, p. 23, 16 Apr 1907: Fred Wiebelhaus, groom, aged 25, born Cedar Co., Neb., residence Hartington, father Hermann Wiebelhaus, mother Anna Pietz; married Miss Theresa Uhing at Bow Valley; ancestry-archive/patten/people/Wiebelhaus_Fred_1881_162221342573/record-61335-26256.jpg (image read)
+1 SOUR @S_GERM_2@
+2 PAGE Nebraska certificate of death, state file 10008, Mrs. Theresa Brandt, Hartington, Cedar County, Nebraska; father Herman Wiebelhaus; mother Anna Peitz; ancestry-archive/patten/people/Wiebelhaus_Theresa_1876_162221327413/media-f7cff21a-05a0-4118-8041-0f62b1b53c16.jpg (image read)
+0 @F_GERM_2@ FAM
+1 HUSB @I_PRIV_001@
+1 WIFE @I_PRIV_002@
+1 CHIL @I_PAT_AW@
+0 @S_GERM_2@ SOUR
+1 TITL Nebraska death certificates (certified copies issued by Nebraska Health and Human Services, images in Ancestry archive gallery)
+1 PUBL Nebraska State Department of Health, Bureau of Vital Statistics
+0 @O_GERM_1@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Wiebelhaus_Herman_1826_27574787931/media-6b173219-b4e1-4154-9b94-1067a7920e47.jpg
+2 FORM jpg
+2 TITL Herman Wiebelhaus gravestone (geb. 11 Juni 1826, gest. 13 Aug. 1893)
+0 @O_GERM_2@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Wiebelhaus_Herman_1826_27574787931/media-b4eab5e1-f060-4d21-96e1-6a4aa7faacb6.jpg
+2 FORM jpg
+2 TITL Wiebelhaus, Herman 1826-1893 headstone (small copy)
+0 @O_GERM_3@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Wiebelhaus_Herman_1826_27574787931/media-18bd33fb-4bf9-488c-9e3d-1b066a2d5be8.jpg
+2 FORM jpg
+2 TITL Portrait, captioned Herman Wiebelhaus, husband of Anna Marie Peitz Kathol
+0 @O_GERM_4@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Wiebelhaus_Herman_1826_27574787931/media-30807621-d35b-42eb-a0d6-816787b18cfa.jpg
+2 FORM jpg
+2 TITL Portrait with caption, Herman Wiebelhaus (caption is family history, not proof)
+1 NOTE Caption says born June 1, 1826; the stone reads 11 Juni 1826.
+0 @O_GERM_5@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Wiebelhaus_Herman_1826_27574787931/media-07032a30-1261-438c-9c29-a2e29376e9e2.jpg
+2 FORM jpg
+2 TITL Herman Wiebelhaus Maria Petz (thumbnail)
+0 @O_GERM_6@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Wiebelhaus_Herman_1826_27574787931/media-2600a700-5484-48dd-b07e-696adb6c6070.jpg
+2 FORM jpg
+2 TITL Wiebelhaus Herman (thumbnail)
+0 @O_GERM_7@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Wiebelhaus_Herman_1826_27574787931/media-ad8c6e01-13b2-4fc7-a52e-c880f3b5b07a.jpg
+2 FORM jpg
+2 TITL Herman Wiebelhaus (thumbnail)
+0 @O_GERM_8@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Wiebelhaus_Herman_1826_27574787931/record-6742-24497057.jpg
+2 FORM jpg
+2 TITL 1880 US census, Precinct 5, Cedar Co., Nebraska, Herman Wiebelhaus household
+0 @O_GERM_9@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Wiebelhaus_Herman_1826_27574787931/record-7163-6657709.jpg
+2 FORM jpg
+2 TITL 1870 US census, Saint Helena, Cedar Co., Nebraska, H Weiebethaus
+0 @O_GERM_10@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Pietz_Ann-Marie_1843_162221338385/media-8c69c911-cc97-4395-9efd-5c1c2f938b1f.jpg
+2 FORM jpg
+2 TITL Nebraska certificate of death, Marie Anna Wiebelhaus, 1922
+0 @O_GERM_11@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Pietz_Ann-Marie_1843_162221338385/media-0ff3e97d-358e-4488-a484-df2cde72012c.jpg
+2 FORM jpg
+2 TITL Marie Anna Wiebelhaus gravestone (26 Juli 1843 - 13 Apr 1922)
+0 @O_GERM_12@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Pietz_Ann-Marie_1843_162221338385/media-af1838e9-fe1d-4828-a67b-e21375ac6e58.jpg
+2 FORM jpg
+2 TITL Peitz Mary stone (same stone as media-0ff3e97d)
+0 @O_GERM_13@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Pietz_Ann-Marie_1843_162221338385/media-4af0875e-7d20-4448-a03c-d6685cfd1285.jpg
+2 FORM jpg
+2 TITL Portrait, captioned Anna Marie Pietz Kothal
+0 @O_GERM_14@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Pietz_Ann-Marie_1843_162221338385/media-28c37578-6556-4287-bc55-89a44ff62d34.jpg
+2 FORM jpg
+2 TITL Maria Anna Pietz Wiebelhaus (thumbnail)
+0 @O_GERM_15@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Pietz_Ann-Marie_1843_162221338385/media-dfe78403-fbf0-47b3-8429-253864b23fe1.jpg
+2 FORM jpg
+2 TITL Peitz Mary (thumbnail)
+0 @O_GERM_16@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Pietz_Ann-Marie_1843_162221338385/media-45ee387c-b7cc-4023-9847-3dbd67c3576c.jpg
+2 FORM jpg
+2 TITL Maria Anna Peitz History, page (family history, not proof)
+0 @O_GERM_17@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Pietz_Ann-Marie_1843_162221338385/media-8f35391c-8aff-4a13-8529-6295eb009332.jpg
+2 FORM jpg
+2 TITL Maria Anna Peitz History, page (family history, not proof)
+0 @O_GERM_20@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Pietz_Ann-Marie_1843_162221338385/media-1c4f8aae-1e0a-4921-9353-65e03079d922.jpg
+2 FORM jpg
+2 TITL Indicates Direct Ancestor (pedigree chart image)
+0 @O_GERM_21@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Pietz_Ann-Marie_1843_162221338385/record-7602-76610040.jpg
+2 FORM jpg
+2 TITL 1900 US census, Precinct 5, Cedar Co., Nebraska, Annie Wiebelhaus household
+0 @O_GERM_22@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Pietz_Ann-Marie_1843_162221338385/record-7884-15404999.jpg
+2 FORM jpg
+2 TITL 1910 US census, Wynot, Cedar Co., Nebraska, Mari Anna Wiebelhause
+0 @O_GERM_23@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Pietz_Ann-Marie_1843_162221338385/record-6061-78537764.jpg
+2 FORM jpg
+2 TITL 1920 US census, Precinct 4, Cedar Co., Nebraska, Anna Wiebelhaus
+0 @O_GERM_24@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Pietz_Ann-Marie_1843_162221338385/record-6742-33413349.jpg
+2 FORM jpg
+2 TITL 1880 US census, Precinct 5, Cedar Co., Nebraska, Mary Wiebelhaus
+0 @O_GERM_25@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Mueller_Anna-Maria_1881_162221326851/record-61335-900025813.jpg
+2 FORM jpg
+2 TITL Cedar County, Nebraska, marriage record p. 262, Ferdinand Wiebelhaus and Anna Mueller, 20 May 1903
+0 @O_GERM_26@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Wiebelhaus_Ferdinand-H._1879_162221326849/record-6742-24497162.jpg
+2 FORM jpg
+2 TITL 1880 US census, Precinct 5, Cedar Co., Nebraska, continuation of Herman Wiebelhaus household (Ferdinand son)
+0 @O_GERM_27@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Wiebelhaus_Herman_1826_27574787931/record-61335-1050026256.jpg
+2 FORM jpg
+2 TITL Cedar County, Nebraska, marriage record, Fred Wiebelhaus and Theresa Uhing, 16 Apr 1907 (groom parents Hermann Wiebelhaus and Anna Pietz)
+0 @O_GERM_28@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Wiebelhaus_Theresa_1876_162221327413/media-f7cff21a-05a0-4118-8041-0f62b1b53c16.jpg
+2 FORM jpg
+2 TITL Nebraska death certificate, Theresa (Wiebelhaus) Brandt, 1925 (father Herman Wiebelhaus, mother Anna Peitz)
+0 @I_GERM_5@ INDI
+1 NAME Fred /Wiebelhaus/
+2 GIVN Fred
+2 SURN Wiebelhaus
+2 SOUR @S_IRSH_NEMARR@
+3 PAGE Cedar County, Nebraska, Marriage Record 5, p. 23, 16 Apr 1907: Fred Wiebelhaus, groom, aged 25, born Cedar Co., Neb., residence Hartington, father Hermann Wiebelhaus, mother Anna Pietz; married Miss Theresa Uhing at Bow Valley; ancestry-archive/patten/people/Wiebelhaus_Fred_1881_162221342573/record-61335-26256.jpg (image read)
+1 SEX M
+1 FAMC @F_GERM_1@
+1 BIRT
+2 DATE ABT 1882
+2 PLAC Cedar, Nebraska, USA
+2 NOTE Approximate year derived from his age, 25, in April 1907.
+2 SOUR @S_IRSH_NEMARR@
+3 PAGE Cedar County, Nebraska, Marriage Record 5, p. 23, 16 Apr 1907: Fred Wiebelhaus, groom, aged 25, born Cedar Co., Neb., residence Hartington, father Hermann Wiebelhaus, mother Anna Pietz; married Miss Theresa Uhing at Bow Valley; ancestry-archive/patten/people/Wiebelhaus_Fred_1881_162221342573/record-61335-26256.jpg (image read)
+1 RESI
+2 DATE 1907
+2 PLAC Hartington, Cedar, Nebraska, USA
+2 SOUR @S_IRSH_NEMARR@
+3 PAGE Cedar County, Nebraska, Marriage Record 5, p. 23, 16 Apr 1907: Fred Wiebelhaus, groom, aged 25, born Cedar Co., Neb., residence Hartington, father Hermann Wiebelhaus, mother Anna Pietz; married Miss Theresa Uhing at Bow Valley; ancestry-archive/patten/people/Wiebelhaus_Fred_1881_162221342573/record-61335-26256.jpg (image read)
+1 NOTE Married Miss Theresa Uhing on 16 Apr 1907 at Bow Valley, Cedar County, Nebraska. This Fred Wiebelhaus is a separate person from his brother Ferdinand Wiebelhaus (@I_PAT_FW@), who also used the nickname Fred.
+2 SOUR @S_IRSH_NEMARR@
+3 PAGE Cedar County, Nebraska, Marriage Record 5, p. 23, 16 Apr 1907: Fred Wiebelhaus, groom, aged 25, born Cedar Co., Neb., residence Hartington, father Hermann Wiebelhaus, mother Anna Pietz; married Miss Theresa Uhing at Bow Valley; ancestry-archive/patten/people/Wiebelhaus_Fred_1881_162221342573/record-61335-26256.jpg (image read)
+1 OBJE @O_GERM_27@
+0 @I_GERM_6@ INDI
+1 NAME Theresa /Wiebelhaus/
+2 GIVN Theresa
+2 SURN Wiebelhaus
+2 SOUR @S_GERM_2@
+3 PAGE Nebraska certificate of death, state file 10008, Mrs. Theresa Brandt, Hartington, Cedar County, Nebraska; born Sept. 18, 1876, Nebraska; father Herman Wiebelhaus (Germany); mother's maiden name Anna Peitz (Germany); ancestry-archive/patten/people/Wiebelhaus_Theresa_1876_162221327413/media-f7cff21a-05a0-4118-8041-0f62b1b53c16.jpg (image read)
+1 NAME Theresa /Brandt/
+2 TYPE married
+2 SOUR @S_GERM_2@
+3 PAGE Nebraska certificate of death, state file 10008, Mrs. Theresa Brandt, Hartington, Cedar County, Nebraska; Mrs. Theresa Brandt, married, wife of Fritz Brandt; ancestry-archive/patten/people/Wiebelhaus_Theresa_1876_162221327413/media-f7cff21a-05a0-4118-8041-0f62b1b53c16.jpg (image read)
+1 SEX F
+1 FAMC @F_GERM_1@
+1 BIRT
+2 DATE 18 SEP 1876
+2 PLAC Nebraska, USA
+2 SOUR @S_GERM_2@
+3 PAGE Nebraska certificate of death, state file 10008, Mrs. Theresa Brandt, Hartington, Cedar County, Nebraska; born Sept. 18, 1876; birthplace Nebraska; ancestry-archive/patten/people/Wiebelhaus_Theresa_1876_162221327413/media-f7cff21a-05a0-4118-8041-0f62b1b53c16.jpg (image read)
+1 DEAT
+2 DATE 2 NOV 1925
+2 PLAC Hartington, Cedar, Nebraska, USA
+2 SOUR @S_GERM_2@
+3 PAGE Nebraska certificate of death, state file 10008, Mrs. Theresa Brandt, Hartington, Cedar County, Nebraska; died Nov. 2, 1925; ancestry-archive/patten/people/Wiebelhaus_Theresa_1876_162221327413/media-f7cff21a-05a0-4118-8041-0f62b1b53c16.jpg (image read)
+1 BURI
+2 DATE 5 NOV 1925
+2 PLAC Bow Valley, Cedar, Nebraska, USA
+2 SOUR @S_GERM_2@
+3 PAGE Nebraska certificate of death, state file 10008, Mrs. Theresa Brandt, Hartington, Cedar County, Nebraska; buried Bow Valley, Nov. 5, 1925; ancestry-archive/patten/people/Wiebelhaus_Theresa_1876_162221327413/media-f7cff21a-05a0-4118-8041-0f62b1b53c16.jpg (image read)
+1 OCCU Housewife
+2 DATE 1925
+2 SOUR @S_GERM_2@
+3 PAGE Nebraska certificate of death, state file 10008, Mrs. Theresa Brandt, Hartington, Cedar County, Nebraska; occupation house wife; ancestry-archive/patten/people/Wiebelhaus_Theresa_1876_162221327413/media-f7cff21a-05a0-4118-8041-0f62b1b53c16.jpg (image read)
+1 NOTE Wife of Fritz Brandt at the time of her death in 1925.
+2 SOUR @S_GERM_2@
+3 PAGE Nebraska certificate of death, state file 10008, Mrs. Theresa Brandt, Hartington, Cedar County, Nebraska; married, wife of Fritz Brandt; ancestry-archive/patten/people/Wiebelhaus_Theresa_1876_162221327413/media-f7cff21a-05a0-4118-8041-0f62b1b53c16.jpg (image read)
+1 OBJE @O_GERM_28@
+0 @O_GERM_29@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Wiebelhaus_Ferdinand-H._1879_162221326849/media-0b58db6f-0d2b-4bac-b74b-dd936b921dee.jpg
+2 FORM jpg
+2 TITL Ferd's wife, Anna, with their two sons, Cyril (R) and Virgil (L)(1)
+0 @O_GERM_30@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Wiebelhaus_Ferdinand-H._1879_162221326849/media-270503d2-c069-4393-b018-eb04a83bbecf.jpg
+2 FORM jpg
+2 TITL 1940 United States Federal Census - Ferdinand H WIEBELHAUS
+0 @O_GERM_31@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Wiebelhaus_Ferdinand-H._1879_162221326849/media-4e655020-9b9e-419b-b851-d5ff89105ecb.jpg
+2 FORM jpg
+2 TITL Fred Anna Wiebelhaus grave(1)
+0 @O_GERM_32@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Wiebelhaus_Ferdinand-H._1879_162221326849/media-5ce0e2bc-7034-4967-904e-02c79fa70869.jpg
+2 FORM jpg
+2 TITL Ferd's draft registration card done on September 12, 1918(1)
+0 @O_GERM_33@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Wiebelhaus_Ferdinand-H._1879_162221326849/media-6e5a6b8f-9974-4e73-8d74-36f1e86b1ecc.jpg
+2 FORM jpg
+2 TITL Ferdinand Wiebelhaus married Anna Mueller in 1902(2)
+1 NOTE The gallery caption gives 1902; the Cedar County marriage record gives 20 May 1903.
+0 @O_GERM_34@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Wiebelhaus_Ferdinand-H._1879_162221326849/media-a43fdd70-ecad-469c-b89b-e60c4c3e0c8a.jpg
+2 FORM jpg
+2 TITL (Back, left to right) Anna Wiebelhaus, Ferd Wiebelhaus, Dortha Wiebelhaus, Florence Opbroek, Bill Opbroek(1)
+0 @O_GERM_35@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Wiebelhaus_Ferdinand-H._1879_162221326849/media-ab34fd73-cf69-4c73-b0a0-64e4202b2606.jpg
+2 FORM jpg
+2 TITL Anna and Ferd Wiebelhaus about 1944-45 in their yard. They were very sweet people.(1)
+0 @O_GERM_36@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Wiebelhaus_Ferdinand-H._1879_162221326849/media-d6a582fe-71e7-426e-a361-7cc4bd7d3764.jpg
+2 FORM jpg
+2 TITL 1880 United States Federal Census
+0 @O_GERM_37@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Mueller_Anna-Maria_1881_162221326851/media-08237fc8-39ee-4be4-8d52-3e0c32c8a3a4.jpg
+2 FORM jpg
+2 TITL Mueller Mary
+0 @I_PATN_1@ INDI
+1 NAME James Pink /Patten/
+2 GIVN James Pink
+2 SURN Patten
+2 SOUR @S_GEN_GADEATH@
+3 PAGE Georgia death certificate 32769, J. P. Patten, died 19 Nov 1923, Danielsville, Madison Co.; born Oct 24 1860, Madison; father Samuel W Patten, mother [Private]; informant D. M. Patton;/home/box/geneal
+4 CONC ogy/records/patten/death-178000.jpg (image read)
+1 SEX M
+1 FAMC @F203@
+1 BIRT
+2 DATE 24 OCT 1860
+2 PLAC Madison County, Georgia, USA
+2 SOUR @S_GEN_GADEATH@
+3 PAGE Georgia death certificate 32769, J. P. Patten, died 19 Nov 1923, Danielsville, Madison Co.; born Oct 24 1860, Madison; father Samuel W Patten, mother [Private]; informant D. M. Patton;/home/box/geneal
+4 CONC ogy/records/patten/death-178000.jpg (image read)
+1 DEAT
+2 DATE 19 NOV 1923
+2 PLAC Danielsville, Madison County, Georgia, USA
+2 SOUR @S_GEN_GADEATH@
+3 PAGE Georgia death certificate 32769, J. P. Patten, died 19 Nov 1923, Danielsville, Madison Co.; born Oct 24 1860, Madison; father Samuel W Patten, mother [Private]; informant D. M. Patton;/home/box/geneal
+4 CONC ogy/records/patten/death-178000.jpg (image read)
+1 RESI
+2 DATE 1880
+2 PLAC Danielsville, Madison County, Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, Danielsville (204th Militia District), Madison Co., GA, ED 74, page 7, dwelling 40: Patten Susan E, 46, head, widowed; James P, 19, Son; Henry T, 17, Son; archive Evans_Susan_1832_27574783125/record-6742-12853170.jpg
+4 CONC (image read); James P, 19, Son
+1 OBJE @O_PATN_18@
+1 NOTE Added 2026-12-31. Son of Samuel Warren Patten and [Private]: his death certificate names both parents, and the 1880 census lists James P, 19, as Son in widow Susan E Patten's household. The certificat
+2 CONC e gives birth 24 Oct 1860;the Ancestry tree gives 1861.
+2 SOUR @S_GEN_GADEATH@
+3 PAGE Georgia death certificate 32769, J. P. Patten, died 19 Nov 1923, Danielsville, Madison Co.; born Oct 24 1860, Madison; father Samuel W Patten, mother [Private]; informant D. M. Patton;/home/box/geneal
+4 CONC ogy/records/patten/death-178000.jpg (image read)
+0 @I_PATN_3@ INDI
+1 NAME Otho Thomas /Patten/
+2 GIVN Otho Thomas
+2 SURN Patten
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1900 US census, Danielsville District, Madison Co., GA, ED 64, sheet 14, dwelling 271, family 272: Patten David N, head; Emma F, wife; James D, Son, Dec 1878; Otho S, Son, June 1880; Jessie B, Son, May 1883; [Sue/Lou] E, Daughter,
+4 CONC Mar 1886; Henry G, Son, Jan 1892; archive Patten_David-Newton_1851_1836722160/record-7602-54655337.jpg (image read)
+1 SEX M
+1 FAMC @F202@
+1 BIRT
+2 DATE 9 JUN 1880
+2 PLAC Madison County, Georgia, USA
+2 SOUR @S_ARCH_PAT_19@
+3 PAGE WWI draft registration card, Otho Thomas Patten, Madison Co., GA, born June 9 1880, nearest relative Mrs Gussie Belle Patten; archive Patten_Otha-Thomas-Bud_1880_1836676990/record-6482-12039509.jpg (image read)
+2 SOUR @S_ARCH_PAT_23@
+3 PAGE Headstone photo, O. T. PATTEN / JUNE 9, 1880 / AUG. 26, 1925; archive Patten_Otha-Thomas-Bud_1880_1836676990/media-1d73273d-7c67-46b1-86d5-4380e710ccae.jpg (image read)
+1 DEAT
+2 DATE 26 AUG 1925
+2 SOUR @S_ARCH_PAT_23@
+3 PAGE Headstone photo, O. T. PATTEN / JUNE 9, 1880 / AUG. 26, 1925; archive Patten_Otha-Thomas-Bud_1880_1836676990/media-1d73273d-7c67-46b1-86d5-4380e710ccae.jpg (image read)
+1 RESI
+2 DATE 1900
+2 PLAC Danielsville District, Madison County, Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1900 US census, Danielsville District, Madison Co., GA, ED 64, sheet 14, dwelling 271, family 272: Patten David N, head; Emma F, wife; James D, Son, Dec 1878; Otho S, Son, June 1880; Jessie B, Son, May 1883; [Sue/Lou] E, Daughter,
+4 CONC Mar 1886; Henry G, Son, Jan 1892; archive Patten_David-Newton_1851_1836722160/record-7602-54655337.jpg (image read); Otho S, Son
+1 OBJE @O_PATN_1@
+1 OBJE @O_PATN_2@
+1 OBJE @O_PATN_3@
+1 OBJE @O_PATN_4@
+1 OBJE @O_PATN_5@
+1 OBJE @O_PATN_6@
+1 OBJE @O_PATN_7@
+1 NOTE Added 2026-12-31. Son of David Newton Patten and Emily Frances Loftis: 1900 census, Otho S, Son, born June 1880, in David N's household. Also called Otto S and O. T. Wife Gussie Belle White (their children's death certificates).
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1900 US census, Danielsville District, Madison Co., GA, ED 64, sheet 14, dwelling 271, family 272: Patten David N, head; Emma F, wife; James D, Son, Dec 1878; Otho S, Son, June 1880; Jessie B, Son, May 1883; [Sue/Lou] E, Daughter,
+4 CONC Mar 1886; Henry G, Son, Jan 1892; archive Patten_David-Newton_1851_1836722160/record-7602-54655337.jpg (image read)
+0 @I_PATN_4@ INDI
+1 NAME Jessie B /Patten/
+2 GIVN Jessie B
+2 SURN Patten
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1900 US census, Danielsville District, Madison Co., GA, ED 64, sheet 14, dwelling 271, family 272: Patten David N, head; Emma F, wife; James D, Son, Dec 1878; Otho S, Son, June 1880; Jessie B, Son, May 1883; [Sue/Lou] E, Daughter,
+4 CONC Mar 1886; Henry G, Son, Jan 1892; archive Patten_David-Newton_1851_1836722160/record-7602-54655337.jpg (image read)
+1 SEX M
+1 FAMC @F202@
+1 BIRT
+2 DATE MAY 1883
+2 PLAC Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1900 US census, Danielsville District, Madison Co., GA, ED 64, sheet 14, dwelling 271, family 272: Patten David N, head; Emma F, wife; James D, Son, Dec 1878; Otho S, Son, June 1880; Jessie B, Son, May 1883; [Sue/Lou] E, Daughter,
+4 CONC Mar 1886; Henry G, Son, Jan 1892; archive Patten_David-Newton_1851_1836722160/record-7602-54655337.jpg (image read); Jessie B, Son, born May 1883
+1 RESI
+2 DATE 1900
+2 PLAC Danielsville District, Madison County, Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1900 US census, Danielsville District, Madison Co., GA, ED 64, sheet 14, dwelling 271, family 272: Patten David N, head; Emma F, wife; James D, Son, Dec 1878; Otho S, Son, June 1880; Jessie B, Son, May 1883; [Sue/Lou] E, Daughter,
+4 CONC Mar 1886; Henry G, Son, Jan 1892; archive Patten_David-Newton_1851_1836722160/record-7602-54655337.jpg (image read); Jessie B, Son
+1 OBJE @O_PATN_22@
+1 NOTE Added 2026-12-31. Son of David Newton Patten and Emily Frances Loftis: 1900 census, Jessie B, Son. Death 13 Jan 1959 (Ancestry tree) not checked against a record.
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1900 US census, Danielsville District, Madison Co., GA, ED 64, sheet 14, dwelling 271, family 272: Patten David N, head; Emma F, wife; James D, Son, Dec 1878; Otho S, Son, June 1880; Jessie B, Son, May 1883; [Sue/Lou] E, Daughter,
+4 CONC Mar 1886; Henry G, Son, Jan 1892; archive Patten_David-Newton_1851_1836722160/record-7602-54655337.jpg (image read)
+0 @I_PATN_6@ INDI
+1 NAME Henry Grady /Patten/
+2 GIVN Henry Grady
+2 SURN Patten
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1900 US census, Danielsville District, Madison Co., GA, ED 64, sheet 14, dwelling 271, family 272: Patten David N, head; Emma F, wife; James D, Son, Dec 1878; Otho S, Son, June 1880; Jessie B, Son, May 1883; [Sue/Lou] E, Daughter,
+4 CONC Mar 1886; Henry G, Son, Jan 1892; archive Patten_David-Newton_1851_1836722160/record-7602-54655337.jpg (image read)
+1 SEX M
+1 FAMC @F202@
+1 BIRT
+2 DATE JAN 1892
+2 PLAC Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1900 US census, Danielsville District, Madison Co., GA, ED 64, sheet 14, dwelling 271, family 272: Patten David N, head; Emma F, wife; James D, Son, Dec 1878; Otho S, Son, June 1880; Jessie B, Son, May 1883; [Sue/Lou] E, Daughter,
+4 CONC Mar 1886; Henry G, Son, Jan 1892; archive Patten_David-Newton_1851_1836722160/record-7602-54655337.jpg (image read); Henry G, Son, born Jan 1892
+1 RESI
+2 DATE 1900
+2 PLAC Danielsville District, Madison County, Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1900 US census, Danielsville District, Madison Co., GA, ED 64, sheet 14, dwelling 271, family 272: Patten David N, head; Emma F, wife; James D, Son, Dec 1878; Otho S, Son, June 1880; Jessie B, Son, May 1883; [Sue/Lou] E, Daughter,
+4 CONC Mar 1886; Henry G, Son, Jan 1892; archive Patten_David-Newton_1851_1836722160/record-7602-54655337.jpg (image read); Henry G, Son
+1 RESI
+2 DATE 1910
+2 PLAC Danielsville District, Madison County, Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1910 US census, Danielsville District, Madison Co., GA: David N Patten, head, 69; Emily F, wife, 57; Grady Patten, 18, Son; archive Patten_David-Newton_1851_1836722160/record-7884-3636037.jpg
+1 OBJE @O_PATN_22@
+1 OBJE @O_PATN_23@
+1 NOTE Added 2026-12-31. Son of David Newton Patten and Emily Frances Loftis: 1900 census, Henry G, Son; 1910 census, Grady, 18, Son.
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1900 US census, Danielsville District, Madison Co., GA, ED 64, sheet 14, dwelling 271, family 272: Patten David N, head; Emma F, wife; James D, Son, Dec 1878; Otho S, Son, June 1880; Jessie B, Son, May 1883; [Sue/Lou] E, Daughter,
+4 CONC Mar 1886; Henry G, Son, Jan 1892; archive Patten_David-Newton_1851_1836722160/record-7602-54655337.jpg (image read)
+0 @I_PATN_7@ INDI
+1 NAME Carice /Patten/
+2 GIVN Carice
+2 SURN Patten
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1920 US census, Danielsville District, Madison Co., GA, ED 81, dwelling 43: Patten J D, head, 41; Evie, wife, 33; Tulin, Son, 9; Carice, Son, 7; Allen, Son, 3; Lee Roy, Son, 2; archive
+4 CONC Patten_James-David-Sr_1878_1836664142/record-6061-71062966.jpg (image read)
+1 SEX M
+1 FAMC @F201@
+1 BIRT
+2 DATE ABT 1913
+2 PLAC Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1920 US census, Danielsville District, Madison Co., GA, ED 81, dwelling 43: Patten J D, head, 41; Evie, wife, 33; Tulin, Son, 9; Carice, Son, 7; Allen, Son, 3; Lee Roy, Son, 2; archive
+4 CONC Patten_James-David-Sr_1878_1836664142/record-6061-71062966.jpg (image read); Carice, Son, 7
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1930 US census, Danielsville District, Madison Co., GA, dwelling 381: Patten J D, head, 51; Evie, wife, 43; Corris, Son, 17; Allen, Son, 14; Leroy, Son, 12; archive Patten_James-David-Sr_1878_1836664142/record-6224-19399898.jpg
+4 CONC (image read); Corris, Son, 17
+1 RESI
+2 DATE 1920
+2 PLAC Danielsville District, Madison County, Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1920 US census, Danielsville District, Madison Co., GA, ED 81, dwelling 43: Patten J D, head, 41; Evie, wife, 33; Tulin, Son, 9; Carice, Son, 7; Allen, Son, 3; Lee Roy, Son, 2; archive
+4 CONC Patten_James-David-Sr_1878_1836664142/record-6061-71062966.jpg (image read); Carice, Son
+1 RESI
+2 DATE 1930
+2 PLAC Danielsville District, Madison County, Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1930 US census, Danielsville District, Madison Co., GA, dwelling 381: Patten J D, head, 51; Evie, wife, 43; Corris, Son, 17; Allen, Son, 14; Leroy, Son, 12; archive Patten_James-David-Sr_1878_1836664142/record-6224-19399898.jpg
+4 CONC (image read); Corris, Son
+1 OBJE @O_PATN_8@
+1 OBJE @O_PATN_24@
+1 OBJE @O_PATN_25@
+1 NOTE Added 2026-12-31. Son of James David Patten and Evie Carithers: 1920 census, Carice, Son, 7; 1930 census, Corris, Son, 17. Birth 24 Jul 1912 and death 14 May 1982 are from Find a Grave/Geneanet only, not entered.
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1920 US census, Danielsville District, Madison Co., GA, ED 81, dwelling 43: Patten J D, head, 41; Evie, wife, 33; Tulin, Son, 9; Carice, Son, 7; Allen, Son, 3; Lee Roy, Son, 2; archive
+4 CONC Patten_James-David-Sr_1878_1836664142/record-6061-71062966.jpg (image read)
+0 @I_PATN_8@ INDI
+1 NAME Alan D /Patten/
+2 GIVN Alan D
+2 SURN Patten
+2 SOUR @S_PATN_1@
+3 PAGE South Carolina death certificate, state file 14188, Alan D Patten, died June 18 1963, Greenville, SC; born 2-28-14 (as written); father James D Patten, mother Evie Curithers; informant Mrs Mary Patten; burial Greenville; archive
+4 CONC Patten_Alan-Daniel-Sr_1916_1836718736/record-8741-1689688.jpg (image read)
+1 SEX M
+1 FAMC @F201@
+1 DEAT
+2 DATE 18 JUN 1963
+2 PLAC Greenville, Greenville County, South Carolina, USA
+2 SOUR @S_PATN_1@
+3 PAGE South Carolina death certificate, state file 14188, Alan D Patten, died June 18 1963, Greenville, SC; born 2-28-14 (as written); father James D Patten, mother Evie Curithers; informant Mrs Mary Patten; burial Greenville; archive
+4 CONC Patten_Alan-Daniel-Sr_1916_1836718736/record-8741-1689688.jpg (image read)
+1 RESI
+2 DATE 1920
+2 PLAC Danielsville District, Madison County, Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1920 US census, Danielsville District, Madison Co., GA, ED 81, dwelling 43: Patten J D, head, 41; Evie, wife, 33; Tulin, Son, 9; Carice, Son, 7; Allen, Son, 3; Lee Roy, Son, 2; archive
+4 CONC Patten_James-David-Sr_1878_1836664142/record-6061-71062966.jpg (image read); Allen, Son, 3
+1 RESI
+2 DATE 1930
+2 PLAC Danielsville District, Madison County, Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1930 US census, Danielsville District, Madison Co., GA, dwelling 381: Patten J D, head, 51; Evie, wife, 43; Corris, Son, 17; Allen, Son, 14; Leroy, Son, 12; archive Patten_James-David-Sr_1878_1836664142/record-6224-19399898.jpg
+4 CONC (image read); Allen, Son, 14
+1 BURI
+2 PLAC Greenville, Greenville County, South Carolina, USA
+2 SOUR @S_PATN_1@
+3 PAGE South Carolina death certificate, state file 14188, Alan D Patten, died June 18 1963, Greenville, SC; born 2-28-14 (as written); father James D Patten, mother Evie Curithers; informant Mrs Mary Patten; burial Greenville; archive
+4 CONC Patten_Alan-Daniel-Sr_1916_1836718736/record-8741-1689688.jpg (image read)
+1 OBJE @O_PATN_9@
+1 OBJE @O_PATN_24@
+1 OBJE @O_PATN_25@
+1 NOTE Added 2026-12-31. Son of James David Patten and Evie Carithers: SC death certificate names father James D Patten and mother Evie Curithers; 1920 and 1930 censuses list Allen, Son. Birth date conflict: certificate says 2-28-14,
+2 CONC Ancestry tree says 15 Feb 1916; census ages (3 in 1920, 14 in 1930) fit 1916. Birth not entered.
+2 SOUR @S_PATN_1@
+3 PAGE South Carolina death certificate, state file 14188, Alan D Patten, died June 18 1963, Greenville, SC; born 2-28-14 (as written); father James D Patten, mother Evie Curithers; informant Mrs Mary Patten; burial Greenville; archive
+4 CONC Patten_Alan-Daniel-Sr_1916_1836718736/record-8741-1689688.jpg (image read)
+0 @I_PATN_9@ INDI
+1 NAME Leroy Dalton /Patten/
+2 GIVN Leroy Dalton
+2 SURN Patten
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1920 US census, Danielsville District, Madison Co., GA, ED 81, dwelling 43: Patten J D, head, 41; Evie, wife, 33; Tulin, Son, 9; Carice, Son, 7; Allen, Son, 3; Lee Roy, Son, 2; archive
+4 CONC Patten_James-David-Sr_1878_1836664142/record-6061-71062966.jpg (image read)
+1 SEX M
+1 FAMC @F201@
+1 BIRT
+2 DATE 28 FEB 1918
+2 PLAC Madison County, Georgia, USA
+2 SOUR @S_ARCH_PAT_08@
+3 PAGE U.S. Social Security Applications and Claims Index, Leroy Dalton Patten, born 28 Feb 1918, Madison Co, Georgia, died 23 Sep 1997, father James D Patten, mother Evie Carruthers; archive
+4 CONC Patten_Leroy-Dalton_1918_1836718888/record-60901-48305083.txt (index only)
+1 DEAT
+2 DATE 23 SEP 1997
+2 SOUR @S_ARCH_PAT_08@
+3 PAGE U.S. Social Security Applications and Claims Index, Leroy Dalton Patten, born 28 Feb 1918, Madison Co, Georgia, died 23 Sep 1997, father James D Patten, mother Evie Carruthers; archive
+4 CONC Patten_Leroy-Dalton_1918_1836718888/record-60901-48305083.txt (index only)
+1 RESI
+2 DATE 1920
+2 PLAC Danielsville District, Madison County, Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1920 US census, Danielsville District, Madison Co., GA, ED 81, dwelling 43: Patten J D, head, 41; Evie, wife, 33; Tulin, Son, 9; Carice, Son, 7; Allen, Son, 3; Lee Roy, Son, 2; archive
+4 CONC Patten_James-David-Sr_1878_1836664142/record-6061-71062966.jpg (image read); Lee Roy, Son, 2
+1 RESI
+2 DATE 1930
+2 PLAC Danielsville District, Madison County, Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1930 US census, Danielsville District, Madison Co., GA, dwelling 381: Patten J D, head, 51; Evie, wife, 43; Corris, Son, 17; Allen, Son, 14; Leroy, Son, 12; archive Patten_James-David-Sr_1878_1836664142/record-6224-19399898.jpg
+4 CONC (image read); Leroy, Son, 12
+1 OBJE @O_PATN_24@
+1 OBJE @O_PATN_25@
+1 NOTE Added 2026-12-31. Son of James David Patten and Evie Carithers: 1920 census, Lee Roy, Son, 2; 1930 census, Leroy, Son, 12; SSA claims index names father James D Patten and mother Evie Carruthers.
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1920 US census, Danielsville District, Madison Co., GA, ED 81, dwelling 43: Patten J D, head, 41; Evie, wife, 33; Tulin, Son, 9; Carice, Son, 7; Allen, Son, 3; Lee Roy, Son, 2; archive
+4 CONC Patten_James-David-Sr_1878_1836664142/record-6061-71062966.jpg (image read)
+0 @I_PRIV_003@ INDI
+1 NAME Living /Private/
+1 SEX M
+1 FAMS @F_PATN_1@
+0 @I_PRIV_004@ INDI
+1 NAME Living /Private/
+1 SEX F
+1 FAMS @F_PATN_1@
+0 @I_PRIV_005@ INDI
+1 NAME Living /Private/
+1 SEX M
+1 FAMS @F_PATN_2@
+0 @I_PRIV_006@ INDI
+1 NAME Living /Private/
+1 SEX F
+1 FAMS @F_PATN_2@
+0 @I_PATN_14@ INDI
+1 NAME Mary T /Carithers/
+2 GIVN Mary T
+2 SURN Carithers
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, Madison Co., GA, dwelling 7: Caruthers Walton, 30; Narcissa D, wife, 22; Mary T, Daughter, 3; Mattie C, Daughter, 7/12; archive Carithers_Walton-Walt-Monroe_1849_1836718292/record-6742-12853057.jpg (image read)
+1 SEX F
+1 FAMC @F207@
+1 BIRT
+2 DATE ABT 1877
+2 PLAC Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, Madison Co., GA, dwelling 7: Caruthers Walton, 30; Narcissa D, wife, 22; Mary T, Daughter, 3; Mattie C, Daughter, 7/12; archive Carithers_Walton-Walt-Monroe_1849_1836718292/record-6742-12853057.jpg (image read); Mary
+4 CONC T, 3
+1 RESI
+2 DATE 1880
+2 PLAC Madison County, Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, Madison Co., GA, dwelling 7: Caruthers Walton, 30; Narcissa D, wife, 22; Mary T, Daughter, 3; Mattie C, Daughter, 7/12; archive Carithers_Walton-Walt-Monroe_1849_1836718292/record-6742-12853057.jpg (image read)
+1 OBJE @O_PATN_29@
+1 NOTE Added 2026-12-31. Child of Walton M Carothers and Narcissus (Benton) Carithers, sibling of Amanda Evie Lelia Carithers: 1880 census, Mary T, Daughter, 3.
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, Madison Co., GA, dwelling 7: Caruthers Walton, 30; Narcissa D, wife, 22; Mary T, Daughter, 3; Mattie C, Daughter, 7/12; archive Carithers_Walton-Walt-Monroe_1849_1836718292/record-6742-12853057.jpg (image read)
+0 @I_PATN_15@ INDI
+1 NAME Mattie C /Carithers/
+2 GIVN Mattie C
+2 SURN Carithers
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, Madison Co., GA, dwelling 7: Caruthers Walton, 30; Narcissa D, wife, 22; Mary T, Daughter, 3; Mattie C, Daughter, 7/12; archive Carithers_Walton-Walt-Monroe_1849_1836718292/record-6742-12853057.jpg (image read)
+1 SEX F
+1 FAMC @F207@
+1 BIRT
+2 DATE ABT 1879
+2 PLAC Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, Madison Co., GA, dwelling 7: Caruthers Walton, 30; Narcissa D, wife, 22; Mary T, Daughter, 3; Mattie C, Daughter, 7/12; archive Carithers_Walton-Walt-Monroe_1849_1836718292/record-6742-12853057.jpg (image read);
+4 CONC Mattie C, 7/12
+1 RESI
+2 DATE 1880
+2 PLAC Madison County, Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, Madison Co., GA, dwelling 7: Caruthers Walton, 30; Narcissa D, wife, 22; Mary T, Daughter, 3; Mattie C, Daughter, 7/12; archive Carithers_Walton-Walt-Monroe_1849_1836718292/record-6742-12853057.jpg (image read)
+1 OBJE @O_PATN_29@
+1 NOTE Added 2026-12-31. Child of Walton M Carothers and Narcissus (Benton) Carithers, sibling of Amanda Evie Lelia Carithers: 1880 census, Mattie C, Daughter, 7/12.
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, Madison Co., GA, dwelling 7: Caruthers Walton, 30; Narcissa D, wife, 22; Mary T, Daughter, 3; Mattie C, Daughter, 7/12; archive Carithers_Walton-Walt-Monroe_1849_1836718292/record-6742-12853057.jpg (image read)
+0 @I_PATN_16@ INDI
+1 NAME Dallis /Carithers/
+2 GIVN Dallis
+2 SURN Carithers
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1900 US census, Danielsville District, Madison Co., GA, sheet 7, dwelling 114: Carothers Walton M, head, June 1849; Narcissus, wife, June 1857; Amand, Daughter, Oct 1886; Dallis, Son, Feb 1890; Clara M, Daughter, Sept 1898; Benton
+4 CONC Sarah, Mother (of the wife; 1910 calls her mother-in-law), Jan 1825; archive Carithers_Walton-Walt-Monroe_1849_1836718292/record-7602-54654567.jpg (image read)
+1 SEX M
+1 FAMC @F207@
+1 BIRT
+2 DATE FEB 1890
+2 PLAC Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1900 US census, Danielsville District, Madison Co., GA, sheet 7, dwelling 114: Carothers Walton M, head, June 1849; Narcissus, wife, June 1857; Amand, Daughter, Oct 1886; Dallis, Son, Feb 1890; Clara M, Daughter, Sept 1898; Benton
+4 CONC Sarah, Mother (of the wife; 1910 calls her mother-in-law), Jan 1825; archive Carithers_Walton-Walt-Monroe_1849_1836718292/record-7602-54654567.jpg (image read); Dallis, Son, born Feb 1890
+1 RESI
+2 DATE 1900
+2 PLAC Danielsville District, Madison County, Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1900 US census, Danielsville District, Madison Co., GA, sheet 7, dwelling 114: Carothers Walton M, head, June 1849; Narcissus, wife, June 1857; Amand, Daughter, Oct 1886; Dallis, Son, Feb 1890; Clara M, Daughter, Sept 1898; Benton
+4 CONC Sarah, Mother (of the wife; 1910 calls her mother-in-law), Jan 1825; archive Carithers_Walton-Walt-Monroe_1849_1836718292/record-7602-54654567.jpg (image read)
+1 OBJE @O_PATN_30@
+1 NOTE Added 2026-12-31. Child of Walton M Carothers and Narcissus (Benton) Carithers, sibling of Amanda Evie Lelia Carithers: 1900 census, Dallis, Son, born Feb 1890.
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1900 US census, Danielsville District, Madison Co., GA, sheet 7, dwelling 114: Carothers Walton M, head, June 1849; Narcissus, wife, June 1857; Amand, Daughter, Oct 1886; Dallis, Son, Feb 1890; Clara M, Daughter, Sept 1898; Benton
+4 CONC Sarah, Mother (of the wife; 1910 calls her mother-in-law), Jan 1825; archive Carithers_Walton-Walt-Monroe_1849_1836718292/record-7602-54654567.jpg (image read)
+0 @I_PATN_17@ INDI
+1 NAME Clara M /Carithers/
+2 GIVN Clara M
+2 SURN Carithers
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1900 US census, Danielsville District, Madison Co., GA, sheet 7, dwelling 114: Carothers Walton M, head, June 1849; Narcissus, wife, June 1857; Amand, Daughter, Oct 1886; Dallis, Son, Feb 1890; Clara M, Daughter, Sept 1898; Benton
+4 CONC Sarah, Mother (of the wife; 1910 calls her mother-in-law), Jan 1825; archive Carithers_Walton-Walt-Monroe_1849_1836718292/record-7602-54654567.jpg (image read)
+1 SEX F
+1 FAMC @F207@
+1 BIRT
+2 DATE SEP 1898
+2 PLAC Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1900 US census, Danielsville District, Madison Co., GA, sheet 7, dwelling 114: Carothers Walton M, head, June 1849; Narcissus, wife, June 1857; Amand, Daughter, Oct 1886; Dallis, Son, Feb 1890; Clara M, Daughter, Sept 1898; Benton
+4 CONC Sarah, Mother (of the wife; 1910 calls her mother-in-law), Jan 1825; archive Carithers_Walton-Walt-Monroe_1849_1836718292/record-7602-54654567.jpg (image read); Clara M, Daughter, born Sept 1898
+1 RESI
+2 DATE 1900
+2 PLAC Danielsville District, Madison County, Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1900 US census, Danielsville District, Madison Co., GA, sheet 7, dwelling 114: Carothers Walton M, head, June 1849; Narcissus, wife, June 1857; Amand, Daughter, Oct 1886; Dallis, Son, Feb 1890; Clara M, Daughter, Sept 1898; Benton
+4 CONC Sarah, Mother (of the wife; 1910 calls her mother-in-law), Jan 1825; archive Carithers_Walton-Walt-Monroe_1849_1836718292/record-7602-54654567.jpg (image read)
+1 RESI
+2 DATE 1910
+2 PLAC Danielsville District, Madison County, Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1910 US census, Danielsville District, Madison Co., GA: Couchers [Carithers] Walt M, head, 60; N Darcie, wife, 52; Clara, Daughter, 10; Benton Sarah, mother-in-law, 84; archive
+4 CONC Carithers_Walton-Walt-Monroe_1849_1836718292/record-7884-3636042.jpg (image read)
+1 OBJE @O_PATN_30@
+1 OBJE @O_PATN_31@
+1 NOTE Added 2026-12-31. Child of Walton M Carothers and Narcissus (Benton) Carithers, sibling of Amanda Evie Lelia Carithers: 1900 census, Clara M, Daughter, born Sept 1898; 1910 census, Clara, Daughter, 10.
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1900 US census, Danielsville District, Madison Co., GA, sheet 7, dwelling 114: Carothers Walton M, head, June 1849; Narcissus, wife, June 1857; Amand, Daughter, Oct 1886; Dallis, Son, Feb 1890; Clara M, Daughter, Sept 1898; Benton
+4 CONC Sarah, Mother (of the wife; 1910 calls her mother-in-law), Jan 1825; archive Carithers_Walton-Walt-Monroe_1849_1836718292/record-7602-54654567.jpg (image read)
+0 @I_PATN_18@ INDI
+1 NAME Catherine //
+2 GIVN Catherine
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, 215th District Brookline, Madison Co., GA, ED 71, page 26, dwelling 193: Loftis William F, 53, head; Elizabeth, wife, 45; Catherine, Mother, 80; Laura L, Daughter, 15; George W, Son, 13; Mary E, Daughter, 11; James W,
+4 CONC Son, 8; Thomas E, Son, 5; John A, Son, 2; archive Loftis_William-F._1828_162132926465/record-6742-8800288.jpg (image read)
+1 SEX F
+1 RESI
+2 DATE 1880
+2 PLAC Brookline, Madison County, Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, 215th District Brookline, Madison Co., GA, ED 71, page 26, dwelling 193: Loftis William F, 53, head; Elizabeth, wife, 45; Catherine, Mother, 80; Laura L, Daughter, 15; George W, Son, 13; Mary E, Daughter, 11; James W,
+4 CONC Son, 8; Thomas E, Son, 5; John A, Son, 2; archive Loftis_William-F._1828_162132926465/record-6742-8800288.jpg (image read); Catherine, Mother, 80
+1 BIRT
+2 DATE ABT 1800
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, 215th District Brookline, Madison Co., GA, ED 71, page 26, dwelling 193: Loftis William F, 53, head; Elizabeth, wife, 45; Catherine, Mother, 80; Laura L, Daughter, 15; George W, Son, 13; Mary E, Daughter, 11; James W,
+4 CONC Son, 8; Thomas E, Son, 5; John A, Son, 2; archive Loftis_William-F._1828_162132926465/record-6742-8800288.jpg (image read); Catherine, 80
+1 OBJE @O_PATN_32@
+1 NOTE Added 2026-12-31 as mother of William F Loftis: 1880 census lists Catherine, 80, as Mother in William F Loftis's household. Maiden name not stated there; the Ancestry tree gives King (compiled marriage index, William Loftis and
+2 CONC Catharine King, Elbert Co., 10 Feb 1824), not proven. Her husband is not added.
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, 215th District Brookline, Madison Co., GA, ED 71, page 26, dwelling 193: Loftis William F, 53, head; Elizabeth, wife, 45; Catherine, Mother, 80; Laura L, Daughter, 15; George W, Son, 13; Mary E, Daughter, 11; James W,
+4 CONC Son, 8; Thomas E, Son, 5; John A, Son, 2; archive Loftis_William-F._1828_162132926465/record-6742-8800288.jpg (image read)
+1 FAMS @F_PATN_3@
+0 @I_PATN_19@ INDI
+1 NAME Sarah Ann Amanda /Loftis/
+2 GIVN Sarah Ann Amanda
+2 SURN Loftis
+2 SOUR @S_GEN_GADEATH@
+3 PAGE Georgia death certificate 1908 (1928), Sarah Ann Amanda Grimes, died Jan 12 1928, Carlton, Madison Co.; born Aug 13 1856; widowed; father William F Loftis, mother Elizabeth Hall; informant J W Grimes; archive
+4 CONC Loftis_Sarah-Ann-Amanda_1858_162223104241/media-6df1eb1f-fe29-4b54-837e-4599101ba2fc.jpg (image read)
+1 SEX F
+1 FAMC @F208@
+1 BIRT
+2 DATE 13 AUG 1856
+2 PLAC Georgia, USA
+2 SOUR @S_GEN_GADEATH@
+3 PAGE Georgia death certificate 1908 (1928), Sarah Ann Amanda Grimes, died Jan 12 1928, Carlton, Madison Co.; born Aug 13 1856; widowed; father William F Loftis, mother Elizabeth Hall; informant J W Grimes; archive
+4 CONC Loftis_Sarah-Ann-Amanda_1858_162223104241/media-6df1eb1f-fe29-4b54-837e-4599101ba2fc.jpg (image read)
+1 DEAT
+2 DATE 12 JAN 1928
+2 PLAC Carlton, Madison County, Georgia, USA
+2 SOUR @S_GEN_GADEATH@
+3 PAGE Georgia death certificate 1908 (1928), Sarah Ann Amanda Grimes, died Jan 12 1928, Carlton, Madison Co.; born Aug 13 1856; widowed; father William F Loftis, mother Elizabeth Hall; informant J W Grimes; archive
+4 CONC Loftis_Sarah-Ann-Amanda_1858_162223104241/media-6df1eb1f-fe29-4b54-837e-4599101ba2fc.jpg (image read)
+1 OBJE @O_PATN_12@
+1 NOTE Added 2026-12-31. Daughter of William F Loftis and Elizabeth Hall: her death certificate names both parents. Also named as Mrs Amanda Grimes in her father's 1912 obituary. Married name Grimes. Certificate birth 13 Aug 1856; Find a
+2 CONC Grave gives 18 Aug 1858.
+2 SOUR @S_GEN_GADEATH@
+3 PAGE Georgia death certificate 1908 (1928), Sarah Ann Amanda Grimes, died Jan 12 1928, Carlton, Madison Co.; born Aug 13 1856; widowed; father William F Loftis, mother Elizabeth Hall; informant J W Grimes; archive
+4 CONC Loftis_Sarah-Ann-Amanda_1858_162223104241/media-6df1eb1f-fe29-4b54-837e-4599101ba2fc.jpg (image read)
+0 @I_PATN_20@ INDI
+1 NAME Laura L /Loftis/
+2 GIVN Laura L
+2 SURN Loftis
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, 215th District Brookline, Madison Co., GA, ED 71, page 26, dwelling 193: Loftis William F, 53, head; Elizabeth, wife, 45; Catherine, Mother, 80; Laura L, Daughter, 15; George W, Son, 13; Mary E, Daughter, 11; James W,
+4 CONC Son, 8; Thomas E, Son, 5; John A, Son, 2; archive Loftis_William-F._1828_162132926465/record-6742-8800288.jpg (image read)
+1 SEX F
+1 FAMC @F208@
+1 BIRT
+2 DATE ABT 1865
+2 PLAC Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, 215th District Brookline, Madison Co., GA, ED 71, page 26, dwelling 193: Loftis William F, 53, head; Elizabeth, wife, 45; Catherine, Mother, 80; Laura L, Daughter, 15; George W, Son, 13; Mary E, Daughter, 11; James W,
+4 CONC Son, 8; Thomas E, Son, 5; John A, Son, 2; archive Loftis_William-F._1828_162132926465/record-6742-8800288.jpg (image read)
+1 RESI
+2 DATE 1880
+2 PLAC Brookline, Madison County, Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, 215th District Brookline, Madison Co., GA, ED 71, page 26, dwelling 193: Loftis William F, 53, head; Elizabeth, wife, 45; Catherine, Mother, 80; Laura L, Daughter, 15; George W, Son, 13; Mary E, Daughter, 11; James W,
+4 CONC Son, 8; Thomas E, Son, 5; John A, Son, 2; archive Loftis_William-F._1828_162132926465/record-6742-8800288.jpg (image read)
+1 RESI
+2 DATE 1900
+2 PLAC Brookline District, Madison County, Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1900 US census, Brookline District, Madison Co., GA, ED 65, sheet 7, dwelling 130: Loftis William F, head, Feb 1828; Elizabeth S, wife, Feb 1834, 12 children born, 8 living; Mollie, Daughter, Nov 1873; Ed T, Son, Sep 1875; Johnie,
+4 CONC Son, Nov 1877; Laura Flemming, Daughter, Feb 1865; archive Loftis_William-F._1828_162132926465/record-7602-54656464.jpg (image read)
+1 OBJE @O_PATN_32@
+1 OBJE @O_PATN_33@
+1 NOTE Added 2026-12-31. Child of William F Loftis and Elizabeth (Hall) Loftis, sibling of Emily Frances Loftis: 1880 census, Laura L, Daughter, 15; 1900 census, Laura Flemming, Daughter, born Feb 1865. Father's 1912 obituary names
+2 CONC surviving children including Mrs Laura Fleming of Elbert.
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, 215th District Brookline, Madison Co., GA, ED 71, page 26, dwelling 193: Loftis William F, 53, head; Elizabeth, wife, 45; Catherine, Mother, 80; Laura L, Daughter, 15; George W, Son, 13; Mary E, Daughter, 11; James W,
+4 CONC Son, 8; Thomas E, Son, 5; John A, Son, 2; archive Loftis_William-F._1828_162132926465/record-6742-8800288.jpg (image read)
+0 @I_PATN_21@ INDI
+1 NAME George W /Loftis/
+2 GIVN George W
+2 SURN Loftis
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, 215th District Brookline, Madison Co., GA, ED 71, page 26, dwelling 193: Loftis William F, 53, head; Elizabeth, wife, 45; Catherine, Mother, 80; Laura L, Daughter, 15; George W, Son, 13; Mary E, Daughter, 11; James W,
+4 CONC Son, 8; Thomas E, Son, 5; John A, Son, 2; archive Loftis_William-F._1828_162132926465/record-6742-8800288.jpg (image read)
+1 SEX M
+1 FAMC @F208@
+1 BIRT
+2 DATE 25 DEC 1866
+2 PLAC Georgia, USA
+2 SOUR @S_ARCH_PAT_23@
+3 PAGE Grave marker photo, LOFTIS / FATHER GEORGE W / DEC. 25, 1866 / SEPT. 8, 1944 (with Dora E., mother); archive Loftis_George-W_1866_162223104242/media-fa491f68-0d97-4aed-9096-fe7ea04b37e8.jpg (image read)
+1 RESI
+2 DATE 1880
+2 PLAC Brookline, Madison County, Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, 215th District Brookline, Madison Co., GA, ED 71, page 26, dwelling 193: Loftis William F, 53, head; Elizabeth, wife, 45; Catherine, Mother, 80; Laura L, Daughter, 15; George W, Son, 13; Mary E, Daughter, 11; James W,
+4 CONC Son, 8; Thomas E, Son, 5; John A, Son, 2; archive Loftis_William-F._1828_162132926465/record-6742-8800288.jpg (image read)
+1 DEAT
+2 DATE 8 SEP 1944
+2 SOUR @S_ARCH_PAT_23@
+3 PAGE Grave marker photo, LOFTIS / FATHER GEORGE W / DEC. 25, 1866 / SEPT. 8, 1944 (with Dora E., mother); archive Loftis_George-W_1866_162223104242/media-fa491f68-0d97-4aed-9096-fe7ea04b37e8.jpg (image read)
+1 RESI
+2 DATE 1910
+2 PLAC Danielsville District, Madison County, Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1910 US census, Danielsville District, Madison Co., GA: Geo W Loftis, head, 43; ... W F Loftis, Father, 82; Lizze Loftis, Mother, 76; archive Loftis_George-W_1866_162223104242/record-7884-3635485.jpg
+1 OBJE @O_PATN_13@
+1 OBJE @O_PATN_14@
+1 OBJE @O_PATN_32@
+1 NOTE Added 2026-12-31. Child of William F Loftis and Elizabeth (Hall) Loftis, sibling of Emily Frances Loftis: 1880 census, George W, Son, 13; 1910 census, head of household with W F, Father. Father's 1912 obituary names surviving
+2 CONC children including Messrs George ... Loftis.
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, 215th District Brookline, Madison Co., GA, ED 71, page 26, dwelling 193: Loftis William F, 53, head; Elizabeth, wife, 45; Catherine, Mother, 80; Laura L, Daughter, 15; George W, Son, 13; Mary E, Daughter, 11; James W,
+4 CONC Son, 8; Thomas E, Son, 5; John A, Son, 2; archive Loftis_William-F._1828_162132926465/record-6742-8800288.jpg (image read)
+0 @I_PATN_22@ INDI
+1 NAME Mary E /Loftis/
+2 GIVN Mary E
+2 SURN Loftis
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, 215th District Brookline, Madison Co., GA, ED 71, page 26, dwelling 193: Loftis William F, 53, head; Elizabeth, wife, 45; Catherine, Mother, 80; Laura L, Daughter, 15; George W, Son, 13; Mary E, Daughter, 11; James W,
+4 CONC Son, 8; Thomas E, Son, 5; John A, Son, 2; archive Loftis_William-F._1828_162132926465/record-6742-8800288.jpg (image read)
+1 SEX F
+1 FAMC @F208@
+1 BIRT
+2 DATE ABT 1869
+2 PLAC Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, 215th District Brookline, Madison Co., GA, ED 71, page 26, dwelling 193: Loftis William F, 53, head; Elizabeth, wife, 45; Catherine, Mother, 80; Laura L, Daughter, 15; George W, Son, 13; Mary E, Daughter, 11; James W,
+4 CONC Son, 8; Thomas E, Son, 5; John A, Son, 2; archive Loftis_William-F._1828_162132926465/record-6742-8800288.jpg (image read)
+1 RESI
+2 DATE 1880
+2 PLAC Brookline, Madison County, Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, 215th District Brookline, Madison Co., GA, ED 71, page 26, dwelling 193: Loftis William F, 53, head; Elizabeth, wife, 45; Catherine, Mother, 80; Laura L, Daughter, 15; George W, Son, 13; Mary E, Daughter, 11; James W,
+4 CONC Son, 8; Thomas E, Son, 5; John A, Son, 2; archive Loftis_William-F._1828_162132926465/record-6742-8800288.jpg (image read)
+1 OBJE @O_PATN_15@
+1 OBJE @O_PATN_32@
+1 NOTE Added 2026-12-31. Child of William F Loftis and Elizabeth (Hall) Loftis, sibling of Emily Frances Loftis: 1880 census, Mary E, Daughter, 11. Father's 1912 obituary names surviving children including probably Mrs J T Alexander.
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, 215th District Brookline, Madison Co., GA, ED 71, page 26, dwelling 193: Loftis William F, 53, head; Elizabeth, wife, 45; Catherine, Mother, 80; Laura L, Daughter, 15; George W, Son, 13; Mary E, Daughter, 11; James W,
+4 CONC Son, 8; Thomas E, Son, 5; John A, Son, 2; archive Loftis_William-F._1828_162132926465/record-6742-8800288.jpg (image read)
+1 NOTE A grave marker in her archive folder reads ALEXANDER / JAMES F. 1862-1911 / MARY E. 1869-1958. The stone does not name Loftis, so the 1958 death is not recorded as a verified fact.
+2 SOUR @S_ARCH_PAT_23@
+3 PAGE Grave marker photo, ALEXANDER / JAMES F. 1862-1911 / MARY E. 1869-1958; archive Loftis_Mary-E._1869_162223104769/media-0d6a19d4-7e6d-4976-9ff3-0419327c8761.jpg
+0 @I_PATN_23@ INDI
+1 NAME James W /Loftis/
+2 GIVN James W
+2 SURN Loftis
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, 215th District Brookline, Madison Co., GA, ED 71, page 26, dwelling 193: Loftis William F, 53, head; Elizabeth, wife, 45; Catherine, Mother, 80; Laura L, Daughter, 15; George W, Son, 13; Mary E, Daughter, 11; James W,
+4 CONC Son, 8; Thomas E, Son, 5; John A, Son, 2; archive Loftis_William-F._1828_162132926465/record-6742-8800288.jpg (image read)
+1 SEX M
+1 FAMC @F208@
+1 BIRT
+2 DATE ABT 1872
+2 PLAC Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, 215th District Brookline, Madison Co., GA, ED 71, page 26, dwelling 193: Loftis William F, 53, head; Elizabeth, wife, 45; Catherine, Mother, 80; Laura L, Daughter, 15; George W, Son, 13; Mary E, Daughter, 11; James W,
+4 CONC Son, 8; Thomas E, Son, 5; John A, Son, 2; archive Loftis_William-F._1828_162132926465/record-6742-8800288.jpg (image read)
+1 RESI
+2 DATE 1880
+2 PLAC Brookline, Madison County, Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, 215th District Brookline, Madison Co., GA, ED 71, page 26, dwelling 193: Loftis William F, 53, head; Elizabeth, wife, 45; Catherine, Mother, 80; Laura L, Daughter, 15; George W, Son, 13; Mary E, Daughter, 11; James W,
+4 CONC Son, 8; Thomas E, Son, 5; John A, Son, 2; archive Loftis_William-F._1828_162132926465/record-6742-8800288.jpg (image read)
+1 OBJE @O_PATN_16@
+1 OBJE @O_PATN_32@
+1 NOTE Added 2026-12-31. Child of William F Loftis and Elizabeth (Hall) Loftis, sibling of Emily Frances Loftis: 1880 census, James W, Son, 8. Father's 1912 obituary names surviving children including possibly Mr Walter Loftis.
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, 215th District Brookline, Madison Co., GA, ED 71, page 26, dwelling 193: Loftis William F, 53, head; Elizabeth, wife, 45; Catherine, Mother, 80; Laura L, Daughter, 15; George W, Son, 13; Mary E, Daughter, 11; James W,
+4 CONC Son, 8; Thomas E, Son, 5; John A, Son, 2; archive Loftis_William-F._1828_162132926465/record-6742-8800288.jpg (image read)
+0 @I_PATN_24@ INDI
+1 NAME Mollie /Loftis/
+2 GIVN Mollie
+2 SURN Loftis
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1900 US census, Brookline District, Madison Co., GA, ED 65, sheet 7, dwelling 130: Loftis William F, head, Feb 1828; Elizabeth S, wife, Feb 1834, 12 children born, 8 living; Mollie, Daughter, Nov 1873; Ed T, Son, Sep 1875; Johnie,
+4 CONC Son, Nov 1877; Laura Flemming, Daughter, Feb 1865; archive Loftis_William-F._1828_162132926465/record-7602-54656464.jpg (image read)
+1 SEX F
+1 FAMC @F208@
+1 BIRT
+2 DATE NOV 1873
+2 PLAC Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1900 US census, Brookline District, Madison Co., GA, ED 65, sheet 7, dwelling 130: Loftis William F, head, Feb 1828; Elizabeth S, wife, Feb 1834, 12 children born, 8 living; Mollie, Daughter, Nov 1873; Ed T, Son, Sep 1875; Johnie,
+4 CONC Son, Nov 1877; Laura Flemming, Daughter, Feb 1865; archive Loftis_William-F._1828_162132926465/record-7602-54656464.jpg (image read)
+1 RESI
+2 DATE 1900
+2 PLAC Brookline District, Madison County, Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1900 US census, Brookline District, Madison Co., GA, ED 65, sheet 7, dwelling 130: Loftis William F, head, Feb 1828; Elizabeth S, wife, Feb 1834, 12 children born, 8 living; Mollie, Daughter, Nov 1873; Ed T, Son, Sep 1875; Johnie,
+4 CONC Son, Nov 1877; Laura Flemming, Daughter, Feb 1865; archive Loftis_William-F._1828_162132926465/record-7602-54656464.jpg (image read)
+1 OBJE @O_PATN_33@
+1 NOTE Added 2026-12-31. Child of William F Loftis and Elizabeth (Hall) Loftis, sibling of Emily Frances Loftis: 1900 census, Mollie, Daughter, born Nov 1873. Not named in the 1912 obituary's list of eight surviving children, so she may
+2 CONC have died before 1912 or married under another name.
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1900 US census, Brookline District, Madison Co., GA, ED 65, sheet 7, dwelling 130: Loftis William F, head, Feb 1828; Elizabeth S, wife, Feb 1834, 12 children born, 8 living; Mollie, Daughter, Nov 1873; Ed T, Son, Sep 1875; Johnie,
+4 CONC Son, Nov 1877; Laura Flemming, Daughter, Feb 1865; archive Loftis_William-F._1828_162132926465/record-7602-54656464.jpg (image read)
+0 @I_PATN_25@ INDI
+1 NAME Thomas E /Loftis/
+2 GIVN Thomas E
+2 SURN Loftis
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, 215th District Brookline, Madison Co., GA, ED 71, page 26, dwelling 193: Loftis William F, 53, head; Elizabeth, wife, 45; Catherine, Mother, 80; Laura L, Daughter, 15; George W, Son, 13; Mary E, Daughter, 11; James W,
+4 CONC Son, 8; Thomas E, Son, 5; John A, Son, 2; archive Loftis_William-F._1828_162132926465/record-6742-8800288.jpg (image read)
+1 SEX M
+1 FAMC @F208@
+1 BIRT
+2 DATE SEP 1875
+2 PLAC Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, 215th District Brookline, Madison Co., GA, ED 71, page 26, dwelling 193: Loftis William F, 53, head; Elizabeth, wife, 45; Catherine, Mother, 80; Laura L, Daughter, 15; George W, Son, 13; Mary E, Daughter, 11; James W,
+4 CONC Son, 8; Thomas E, Son, 5; John A, Son, 2; archive Loftis_William-F._1828_162132926465/record-6742-8800288.jpg (image read)
+1 RESI
+2 DATE 1880
+2 PLAC Brookline, Madison County, Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, 215th District Brookline, Madison Co., GA, ED 71, page 26, dwelling 193: Loftis William F, 53, head; Elizabeth, wife, 45; Catherine, Mother, 80; Laura L, Daughter, 15; George W, Son, 13; Mary E, Daughter, 11; James W,
+4 CONC Son, 8; Thomas E, Son, 5; John A, Son, 2; archive Loftis_William-F._1828_162132926465/record-6742-8800288.jpg (image read)
+1 RESI
+2 DATE 1900
+2 PLAC Brookline District, Madison County, Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1900 US census, Brookline District, Madison Co., GA, ED 65, sheet 7, dwelling 130: Loftis William F, head, Feb 1828; Elizabeth S, wife, Feb 1834, 12 children born, 8 living; Mollie, Daughter, Nov 1873; Ed T, Son, Sep 1875; Johnie,
+4 CONC Son, Nov 1877; Laura Flemming, Daughter, Feb 1865; archive Loftis_William-F._1828_162132926465/record-7602-54656464.jpg (image read)
+1 OBJE @O_PATN_17@
+1 OBJE @O_PATN_32@
+1 OBJE @O_PATN_33@
+1 NOTE Added 2026-12-31. Child of William F Loftis and Elizabeth (Hall) Loftis, sibling of Emily Frances Loftis: 1880 census, Thomas E, Son, 5; 1900 census, Ed T, Son, born Sep 1875. Father's 1912 obituary names surviving children
+2 CONC including Messrs ... Edd ... Loftis.
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, 215th District Brookline, Madison Co., GA, ED 71, page 26, dwelling 193: Loftis William F, 53, head; Elizabeth, wife, 45; Catherine, Mother, 80; Laura L, Daughter, 15; George W, Son, 13; Mary E, Daughter, 11; James W,
+4 CONC Son, 8; Thomas E, Son, 5; John A, Son, 2; archive Loftis_William-F._1828_162132926465/record-6742-8800288.jpg (image read)
+0 @I_PATN_26@ INDI
+1 NAME John A /Loftis/
+2 GIVN John A
+2 SURN Loftis
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, 215th District Brookline, Madison Co., GA, ED 71, page 26, dwelling 193: Loftis William F, 53, head; Elizabeth, wife, 45; Catherine, Mother, 80; Laura L, Daughter, 15; George W, Son, 13; Mary E, Daughter, 11; James W,
+4 CONC Son, 8; Thomas E, Son, 5; John A, Son, 2; archive Loftis_William-F._1828_162132926465/record-6742-8800288.jpg (image read)
+1 SEX M
+1 FAMC @F208@
+1 BIRT
+2 DATE NOV 1877
+2 PLAC Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, 215th District Brookline, Madison Co., GA, ED 71, page 26, dwelling 193: Loftis William F, 53, head; Elizabeth, wife, 45; Catherine, Mother, 80; Laura L, Daughter, 15; George W, Son, 13; Mary E, Daughter, 11; James W,
+4 CONC Son, 8; Thomas E, Son, 5; John A, Son, 2; archive Loftis_William-F._1828_162132926465/record-6742-8800288.jpg (image read)
+1 RESI
+2 DATE 1880
+2 PLAC Brookline, Madison County, Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, 215th District Brookline, Madison Co., GA, ED 71, page 26, dwelling 193: Loftis William F, 53, head; Elizabeth, wife, 45; Catherine, Mother, 80; Laura L, Daughter, 15; George W, Son, 13; Mary E, Daughter, 11; James W,
+4 CONC Son, 8; Thomas E, Son, 5; John A, Son, 2; archive Loftis_William-F._1828_162132926465/record-6742-8800288.jpg (image read)
+1 RESI
+2 DATE 1900
+2 PLAC Brookline District, Madison County, Georgia, USA
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1900 US census, Brookline District, Madison Co., GA, ED 65, sheet 7, dwelling 130: Loftis William F, head, Feb 1828; Elizabeth S, wife, Feb 1834, 12 children born, 8 living; Mollie, Daughter, Nov 1873; Ed T, Son, Sep 1875; Johnie,
+4 CONC Son, Nov 1877; Laura Flemming, Daughter, Feb 1865; archive Loftis_William-F._1828_162132926465/record-7602-54656464.jpg (image read)
+1 OBJE @O_PATN_32@
+1 OBJE @O_PATN_33@
+1 NOTE Added 2026-12-31. Child of William F Loftis and Elizabeth (Hall) Loftis, sibling of Emily Frances Loftis: 1880 census, John A, Son, 2; 1900 census, Johnie, Son, born Nov 1877. Father's 1912 obituary names surviving children
+2 CONC including Messrs ... John Loftis.
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, 215th District Brookline, Madison Co., GA, ED 71, page 26, dwelling 193: Loftis William F, 53, head; Elizabeth, wife, 45; Catherine, Mother, 80; Laura L, Daughter, 15; George W, Son, 13; Mary E, Daughter, 11; James W,
+4 CONC Son, 8; Thomas E, Son, 5; John A, Son, 2; archive Loftis_William-F._1828_162132926465/record-6742-8800288.jpg (image read)
+0 @F_PATN_1@ FAM
+1 HUSB @I_PRIV_003@
+1 WIFE @I_PRIV_004@
+1 CHIL @I_PAT_WMC@
+0 @F_PATN_2@ FAM
+1 HUSB @I_PRIV_005@
+1 WIFE @I_PRIV_006@
+1 CHIL @I_PAT_NARC@
+0 @F_PATN_3@ FAM
+1 WIFE @I_PATN_18@
+1 CHIL @I_PAT_WFL@
+1 SOUR @S_GEN_USCENS@
+2 PAGE 1880 US census, 215th District Brookline, Madison Co., GA, ED 71, page 26, dwelling 193: Loftis William F, 53, head; Elizabeth, wife, 45; Catherine, Mother, 80; Laura L, Daughter, 15; George W, Son, 13; Mary E, Daughter, 11; James W,
+3 CONC Son, 8; Thomas E, Son, 5; John A, Son, 2; archive Loftis_William-F._1828_162132926465/record-6742-8800288.jpg (image read)
+1 NOTE Added 2026-12-31: mother of William F Loftis, listed as Mother in his 1880 household. Father not identified by a record seen, so no husband is given.
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1880 US census, 215th District Brookline, Madison Co., GA, ED 71, page 26, dwelling 193: Loftis William F, 53, head; Elizabeth, wife, 45; Catherine, Mother, 80; Laura L, Daughter, 15; George W, Son, 13; Mary E, Daughter, 11; James W,
+4 CONC Son, 8; Thomas E, Son, 5; John A, Son, 2; archive Loftis_William-F._1828_162132926465/record-6742-8800288.jpg (image read)
+0 @S_PATN_1@ SOUR
+1 TITL South Carolina, U.S., Death Records, 1821-1974 (Image verified, Ancestry archive)
+1 PUBL South Carolina Department of Archives and History via Ancestry.com
+0 @O_PATN_1@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Patten_Otha-Thomas-Bud_1880_1836676990/media-1d73273d-7c67-46b1-86d5-4380e710ccae.jpg
+2 FORM jpg
+2 TITL O. T. Patten headstone
+0 @O_PATN_2@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Patten_Otha-Thomas-Bud_1880_1836676990/media-4ecf881c-49c1-4ae8-b3d1-8877675d5fc3.jpg
+2 FORM jpg
+2 TITL O. T. Patten headstone (second copy)
+0 @O_PATN_3@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Patten_Otha-Thomas-Bud_1880_1836676990/media-f5362b9f-ab57-423e-a4b6-e5f862ae8904.jpg
+2 FORM jpg
+2 TITL Cemetery view (Otha folder)
+0 @O_PATN_4@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Patten_Otha-Thomas-Bud_1880_1836676990/record-6482-12039509.jpg
+2 FORM jpg
+2 TITL WWI draft card, Otho Thomas Patten
+0 @O_PATN_5@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Patten_Otha-Thomas-Bud_1880_1836676990/record-7602-54655340.jpg
+2 FORM jpg
+2 TITL 1900 census, David N Patten household
+0 @O_PATN_6@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Patten_Otha-Thomas-Bud_1880_1836676990/record-1121-601575794.jpg
+2 FORM jpg
+2 TITL NC death certificate of Dillard M. Patton, names father O. T. Patton and mother Gussie White
+0 @O_PATN_7@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Patten_Otha-Thomas-Bud_1880_1836676990/record-2562-60120792.jpg
+2 FORM jpg
+2 TITL GA death certificate 26426 of Ralph Patten, names father O. S. Patten and mother Belle White
+0 @O_PATN_8@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Patten_Carice-Newton-Pat_1912_1836718543/media-f53fd7c6-0842-4d49-8de3-4d3dd56a9b13.jpg
+2 FORM jpg
+2 TITL Meadow Baptist Church, Comer (Carice folder)
+0 @O_PATN_9@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Patten_Alan-Daniel-Sr_1916_1836718736/record-8741-1689688.jpg
+2 FORM jpg
+2 TITL SC death certificate, Alan D Patten
+0 @O_PATN_12@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Loftis_Sarah-Ann-Amanda_1858_162223104241/media-6df1eb1f-fe29-4b54-837e-4599101ba2fc.jpg
+2 FORM jpg
+2 TITL Death certificate, Sarah Ann Amanda Grimes
+0 @O_PATN_13@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Loftis_George-W_1866_162223104242/media-fa491f68-0d97-4aed-9096-fe7ea04b37e8.jpg
+2 FORM jpg
+2 TITL Grave marker, George W. and Dora E. Moore Loftis
+0 @O_PATN_14@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Loftis_George-W_1866_162223104242/media-148cb061-489a-4ae2-8420-f20f7366d033.jpg
+2 FORM jpg
+2 TITL Grave marker, George W. and Dora E. Loftis (small copy)
+0 @O_PATN_15@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Loftis_Mary-E._1869_162223104769/media-0d6a19d4-7e6d-4976-9ff3-0419327c8761.jpg
+2 FORM jpg
+2 TITL Alexander grave marker, James F. and Mary E.
+0 @O_PATN_16@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Loftis_James-W._1872_162223104770/media-54a18aff-2ad6-461f-b2ff-522762dde421.jpg
+2 FORM jpg
+2 TITL Madison Co. marriage licenses, incl. James W Loftis and Emma Stone, 15 Dec 1894
+0 @O_PATN_17@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Loftis_Thomas-E._1875_162223104344/media-ee93f4e5-d97d-4fc5-9218-cb52db4c4eba.jpg
+2 FORM jpg
+2 TITL Portrait labeled T E Loftis
+0 @O_PATN_18@ OBJE
+1 FILE /home/box/genealogy/records/patten/death-178000.jpg
+2 FORM jpg
+2 TITL Georgia death certificate 32769, J. P. Patten
+0 @O_PATN_22@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Patten_David-Newton_1851_1836722160/record-7602-54655337.jpg
+2 FORM jpg
+2 TITL 1900 census, David N Patten household
+0 @O_PATN_23@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Patten_David-Newton_1851_1836722160/record-7884-3636037.jpg
+2 FORM jpg
+2 TITL 1910 census, David N Patten household
+0 @O_PATN_24@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Patten_James-David-Sr_1878_1836664142/record-6061-71062966.jpg
+2 FORM jpg
+2 TITL 1920 census, J D Patten household
+0 @O_PATN_25@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Patten_James-David-Sr_1878_1836664142/record-6224-19399898.jpg
+2 FORM jpg
+2 TITL 1930 census, J D Patten household
+0 @O_PATN_29@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Carithers_Walton-Walt-Monroe_1849_1836718292/record-6742-12853057.jpg
+2 FORM jpg
+2 TITL 1880 census, Walton Carrithers household
+0 @O_PATN_30@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Carithers_Walton-Walt-Monroe_1849_1836718292/record-7602-54654567.jpg
+2 FORM jpg
+2 TITL 1900 census, Walton M Carothers household
+0 @O_PATN_31@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Carithers_Walton-Walt-Monroe_1849_1836718292/record-7884-3636042.jpg
+2 FORM jpg
+2 TITL 1910 census, Walt M Carithers household
+0 @O_PATN_32@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Loftis_William-F._1828_162132926465/record-6742-8800288.jpg
+2 FORM jpg
+2 TITL 1880 census, William F Loftis household
+0 @O_PATN_33@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/patten/people/Loftis_William-F._1828_162132926465/record-7602-54656464.jpg
+2 FORM jpg
+2 TITL 1900 census, William F Loftis household
 0 TRLR

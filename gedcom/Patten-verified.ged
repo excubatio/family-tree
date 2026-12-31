@@ -3033,6 +3033,7 @@
 4 WWW https://www.newspapers.com/image/144181699/?article=cc9b2cb2-3fe2-47cc-a1c4-ae3b5a346c78&focus=0.26958913,0.041055296,0.3909828,0.2765081&xid=3398
 3 _APID 1,62116::84432811
 1 FAMS @F16@
+1 FAMC @F_PAT_BARRY@
 1 BIRT
 2 DATE 08/12/1874
 2 PLAC Cobh, Cork, Ireland
@@ -3060,6 +3061,9 @@
 2 SOUR @S308595254@
 3 PAGE Catholic Parish Registers, The National Library of Ireland; Dublin, Ireland; Microfilm Number: Microfilm 04987 / 03
 3 _APID 1,61039::5956803
+2 SOUR @S_GEN_NLI@
+3 PAGE Catholic Parish Registers, Cobh (Cloyne), microfilm 04987/03, image 67, page 121, Marian Barry baptized 13 Dec 1874, parents John & [Private], sponsors Pat[?] Bryan & Mary Leahy.https://registers.nli.
+4 CONC ie/registers/vtls000633023#page/67/mode/1up
 1 EVEN
 2 TYPE Arrival
 2 DATE 1890
@@ -3183,6 +3187,8 @@
 1 NOTE Archive verification & conflicts (2026-12-31): Verified in 1910, 1920, 1930, and 1940 South Amboy NJ census images (widowed by Apr 1940, living at 375 5th St with son William and daughter-in-law Helen). Immigration year conflict: 1910 census says 1895, 1930 census says 1890 (Na). Note: GEDCOM dates 08/12/1874 and 11/3/1951 are non-standard numeric format; Irish Catholic baptismal record in DEFERRED.csv cites National Library of Ireland Microfilm 04987/03 (Cobh, Co. Cork, b. 8 Dec 1874, bap. 13 Dec 1874) — free to verify on registers.nli.ie.
 2 SOUR @S_ARCH_PAT_24@
 3 PAGE 1910 (ED 45 Sh 20A), 1920 (ED 66 Sh 9A), 1930 (ED 12-111 Sh 13B), 1940 (ED 12-152 Sh 7A) South Amboy NJ census images
+1 NOTE 2026-12-31: Baptism confirmed on the NLI register image: Marian Barry, baptized 13 Dec 1874, Cobh, parents John and [Private]. Parents [Private] and [Private] added as her parents on that baptism. Bir
+2 CONC th date 08/12/1874 is read as 8 Dec 1874 (day/month), five days before the baptism.
 0 @I27574927285@ INDI
 1 NAME Living /Private/
 1 SEX M
@@ -7095,4 +7101,20 @@
 0 @S_ARCH_PAT_25@ SOUR
 1 TITL Newspaper obituary clipping in [Private] Ancestry archive gallery (Image verified)
 1 PUBL South Amboy/Perth Amboy newspaper clipping (Aug 25, 1924) in Ancestry archive
+0 @I_PRIV_002@ INDI
+1 NAME Living /Private/
+1 SEX M
+1 FAMS @F_PAT_BARRY@
+0 @I_PRIV_001@ INDI
+1 NAME Living /Private/
+1 SEX F
+1 FAMS @F_PAT_BARRY@
+0 @F_PAT_BARRY@ FAM
+1 HUSB @I_PRIV_002@
+1 WIFE @I_PRIV_001@
+1 CHIL @I27574792139@
+0 @S_GEN_NLI@ SOUR
+1 TITL National Library of Ireland, Catholic Parish Registers
+1 AUTH National Library of Ireland
+1 PUBL https://registers.nli.ie/
 0 TRLR

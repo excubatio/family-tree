@@ -1,0 +1,124 @@
+Name: Gwen U Evan
+Person ID: 27574787372
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574787372/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Gwen U Evan
+
+BIRTH 1620 • Ucheldre, Merionethshire, , Wales
+
+DEATH 1692 • Radnor, Philadelphia, Pennsylvania, United States
+
+10th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1620
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1620 • Ucheldre, Merionethshire, , Wales
+
+1640
+Age
+20
+
+Select fact
+Marriage
+
+23 Jul 1640 • Shropshire, England
+
+Evan ApWilliam
+
+1630–1684
+
+1664
+Age
+44
+
+Birth of son David Evans (1664–1710)
+
+1664 • Llanvachreth, Merionthshire, Wales
+
+1665
+Age
+45
+
+Select fact
+Marriage
+
+1665 • North Wales, Montgomery, Pennsylvania, United States
+
+Evan ApWilliam
+
+1630–1684
+
+1684
+Age
+64
+
+Death of husband Evan ApWilliam (1630–1684)
+
+1684 • Pennsylvania, Somerset, Pennsylvania, United States
+
+1692
+Age
+72
+
+Select fact
+Death
+
+1692 • Radnor, Philadelphia, Pennsylvania, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Evan ApWilliam
+
+1630–1684
+
+David Evans
+
+1664–1710
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Gwen /U Evan/
+  2 GIVN Gwen
+  2 SURN U Evan
+  1 SEX F
+  1 FAMS @F79@
+  1 BIRT
+  2 DATE 1620
+  2 PLAC Ucheldre, Merionethshire, , Wales
+  1 DEAT
+  2 DATE 1692
+  2 PLAC Radnor, Philadelphia, Pennsylvania, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 30002764776:1030:55932020

@@ -1,0 +1,144 @@
+Name: William TILLMAN
+Person ID: 160058062538
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/160058062538/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+William TILLMAN
+
+BIRTH 1736 • Bristol Parish, Prince George, Virginia
+
+DEATH 1786 • Burke County, Georgia, USA
+
+6th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1736
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1736 • Bristol Parish, Prince George, Virginia
+
+Description
+1 source
+
+1768
+Age
+32
+
+Select fact
+Marriage
+
+1768 • VA
+
+Mary Farrow
+1 source
+
+1768
+Age
+32
+
+Select fact
+Marriage
+
+1768 • Virginia
+
+Mary "Polly" FARROW
+
+1759–1805
+
+1782
+Age
+46
+
+Birth of daughter Penelope P Tillman (1782–1872)
+
+17 Dec 1782 • Madison County, Georgia USA
+
+1786
+Age
+50
+
+Select fact
+Death
+
+1786 • Burke County, Georgia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Abstract of Graves of Revolutionary Patriots
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+U.S. and International Marriage Records, 1560-1900
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse
+Mary Farrow
+Spouse and children
+Mary "Polly" FARROW
+
+1759–1805
+
+Penelope P Tillman
+
+1782–1872
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME William /TILLMAN/
+  2 GIVN William
+  2 SURN TILLMAN
+  2 SOUR @S306587519@
+  3 PAGE Abstract of Graves of Revolutionary Patriots; Volume: 4; Serial: 12978; Volume: 1
+  3 _APID 1,4110::50881
+  2 SOUR @S_964048191@
+  3 PAGE Source number: 14.000; Source type: Electronic Database; Number of Pages: 1; Submitter Code: CWW
+  3 _APID 1,7836::1221714
+  1 SEX M
+  1 FAMS @F93@
+  1 FAMS @F59@
+  1 BIRT
+  2 DATE 1736
+  2 PLAC Bristol Parish, Prince George, Virginia
+  2 SOUR @S_964048191@
+  3 PAGE Source number: 14.000; Source type: Electronic Database; Number of Pages: 1; Submitter Code: CWW
+  3 _APID 1,7836::1221714
+  1 DEAT
+  2 DATE 1786
+  2 PLAC Burke County, Georgia, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 38238791543:1030:69451174
+  1 SOUR @S306587519@
+  2 PAGE Abstract of Graves of Revolutionary Patriots; Volume: 4; Serial: 12978; Volume: 1
+  2 _APID 1,4110::50881
+  1 SOUR @S_964048191@
+  2 PAGE Source number: 14.000; Source type: Electronic Database; Number of Pages: 1; Submitter Code: CWW
+  2 _APID 1,7836::1221714

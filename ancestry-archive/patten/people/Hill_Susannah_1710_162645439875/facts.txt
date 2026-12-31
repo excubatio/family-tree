@@ -1,0 +1,235 @@
+Name: Susannah Hill
+Person ID: 162645439875
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162645439875/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Susannah Hill
+
+BIRTH NOVEMBER 1710 • Pittsylvania County, Virginia
+
+DEATH 1782 • Lunenburg County, Virginia, USA
+
+2nd great-grandmother of husband of 1st cousin 5x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1710
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+November 1710 • Pittsylvania County, Virginia
+
+1722
+Age
+12
+
+Select fact
+Marriage
+
+ABT 1722 • of,Virginia
+
+1725
+Age
+14
+
+Select fact
+Marriage
+
+28 July 1725 • King and Queen, Virginia, United States
+
+1725
+Age
+15
+
+Select fact
+Marriage
+
+1725 • King and Queen County, Virginia
+
+1730
+Age
+20
+
+Birth of daughter Mary "Polly" "Letty" Clements (m. Wade) ((Age 60)) (1730–1790)
+
+1730 • Manakintown, Henry County, Virginia Colony, Virginia, USA
+
+1731
+Age
+21
+
+Select fact
+Marriage
+
+ABT 1731 • VA
+
+1734
+Age
+23
+
+Death of father Colonel or Corporal ISAAC A or Isaack HILL 1680 (1680–1734)
+
+Feb 1734 • Polecat Creek, Caroline, Virginia, United States
+
+1738
+Age
+27
+
+Select fact
+Marriage
+
+23 Nov 1738 • Amelia, Virginia, United States
+
+1753
+Age
+43
+
+Select fact
+Marriage
+
+1753 • , , Maryland, USA
+
+1758
+Age
+47
+
+Select fact
+Marriage
+
+8 Apr 1758 • Amelia, Virginia, United States
+
+1780
+Age
+69
+
+Select fact
+Marriage
+
+MAR 1780 • Lunenburg, Virginia, USA
+
+1780
+Age
+69
+
+Select fact
+Marriage
+
+March 1780 • Lunenburgh co, Virginia, USA
+
+1780
+Age
+69
+
+Death of husband Benjamin J. Clement Captian (1700–1780)
+
+18 April 1780 • Clement Hill - Hurt, Pittsylvania, Virginia, United States
+
+1782
+Age
+72
+
+Select fact
+Death
+
+1782 • Lunenburg County, Virginia, USA
+
+Select fact
+Marriage
+
+Lunenburg, Virginia, USA
+
+Select fact
+Marriage
+
+Amelia, Virginia, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Colonel or Corporal ISAAC A or Isaack HILL 1680
+
+1680–1734
+
+Add mother
+Spouse and children
+Benjamin J. Clement Captian
+
+1700–1780
+
+Mary "Polly" "Letty" Clements (m. Wade) ((Age 60))
+
+1730–1790
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Susannah /Hill/
+  2 GIVN Susannah
+  2 SURN Hill
+  1 SEX F
+  1 FAMC @F173@
+  1 FAMS @F118@
+  1 BIRT
+  2 DATE November 1710
+  2 PLAC Pittsylvania County, Virginia
+  1 BIRT
+  2 DATE November 1710
+  2 PLAC King William County, Virginia, USA
+  1 BIRT
+  2 DATE November 1710
+  2 PLAC King and Queen County, Virginia, United States of America
+  1 MARR
+  2 DATE ABT 1722
+  2 PLAC of,Virginia
+  1 MARR
+  2 DATE 1725
+  2 PLAC King and Queen County, Virginia
+  1 MARR
+  2 DATE 28 July 1725
+  2 PLAC King and Queen, Virginia, United States
+  1 MARR
+  2 DATE ABT 1731
+  2 PLAC VA
+  1 MARR
+  2 DATE 23 Nov 1738
+  2 PLAC Amelia, Virginia, United States
+  1 MARR
+  2 DATE 1753
+  2 PLAC , , Maryland, USA
+  1 MARR
+  2 DATE 8 Apr 1758
+  2 PLAC Amelia, Virginia, United States
+  1 MARR
+  2 DATE MAR 1780
+  2 PLAC Lunenburg, Virginia, USA
+  1 MARR
+  2 DATE March 1780
+  2 PLAC Lunenburgh co, Virginia, USA
+  1 MARR
+  2 PLAC Amelia, Virginia, United States
+  1 MARR
+  2 PLAC Lunenburg, Virginia, USA
+  1 DEAT
+  2 DATE 1782
+  2 PLAC Lunenburg County, Virginia, USA
+  1 DEAT
+  2 DATE November 1788
+  2 PLAC Pittsylvania County, Virginia, United States of America
+  1 OBJE @O316@
+  2 _PRIM Y

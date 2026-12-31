@@ -1,0 +1,134 @@
+Name: Francis Patton
+Person ID: 162691328112
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162691328112/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Francis Patton
+
+BIRTH 1746 • Augusta, Virginia, United States
+
+DEATH 1795 • Morgantown, Alamance, North Carolina, United States
+
+6th great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1746
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1746 • Augusta, Virginia, United States
+
+1748
+Age
+2
+
+Birth of brother Robert Patton (1748–1813)
+
+3 Nov 1748 • Chester, Pennsylvania, United States
+
+1749
+Age
+3
+
+Birth of sister Margaret Patton (1749–1814)
+
+1749 • Rowan, North Carolina, United States
+
+1752
+Age
+6
+
+Birth of sibling William Patton (1752–1828)
+
+1752 • Lancaster County, Pennsylvania, United States of America
+
+1753
+Age
+7
+
+Birth of sister Mary Martha Patton (1753–1800)
+
+4 Apr 1753 • Rowan, Bladen, North Carolina, United States
+
+1761
+Age
+15
+
+Birth of brother Samuel Patton Sr (1761–1810)
+
+1761 • Rowan County, North Carolina, United States of America
+
+Possible marriage records
+Search
+Close
+
+1772
+Age
+26
+
+Death of father Capt. Robert Patton (1715–1772)
+
+6 May 1772 • Hiwassee Reservoir, Cherokee, North Carolina, United States
+
+1795
+Age
+49
+
+Select fact
+Death
+
+1795 • Morgantown, Alamance, North Carolina, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Capt. Robert Patton
+
+1715–1772
+
+Charity Isabella Leyestisky 'Lightsky' (Cherokee-"Appearing Day")
+
+1724–1803
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Francis /Patton/
+  2 GIVN Francis
+  2 SURN Patton
+  1 SEX M
+  1 FAMC @F99@
+  1 BIRT
+  2 DATE 1746
+  2 PLAC Augusta, Virginia, United States
+  1 DEAT
+  2 DATE 1795
+  2 PLAC Morgantown, Alamance, North Carolina, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 112141201267:1030:90494741

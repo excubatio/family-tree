@@ -1,0 +1,159 @@
+Name: CSA, Pvt. Nelson A. White
+Person ID: 162207024463
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162207024463/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Pvt. Nelson A. White, CSA
+
+BIRTH 22 APR 1835 • Elbert District, Georgia, United States
+
+DEATH 1863 • Elbert District, Georgia, United States
+
+4th great-granduncleAdd tags
+Hints2Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1835
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+22 Apr 1835 • Elbert District, Georgia, United States
+
+1840
+Age
+5
+
+Birth of brother Cpl. Archibald Lacy "Archie" White, CSA (1840–1922)
+
+28 August 1840 • Elbert County, Georgia, United States of America
+
+Possible marriage records
+Search
+Close
+
+1860
+Age
+25
+
+Death of mother Ann "Anna" Burden (1804–1860)
+
+Aft 1860 • Elbert District, Georgia, United States
+
+1862
+Age
+27
+
+Death of brother Pvt. Steven Joshua White, CSA (1825–1862)
+
+23 May 1862 • Savannah, Chatham County, Georgia
+
+1862
+Age
+27
+
+Death of brother Pvt./Cpl. William B. White, CSA (1823–1862)
+
+12 August 1862 • Battles of Garnette's & Golding's Farms, Henrico County, Virginia
+
+1863
+Age
+28
+
+Select fact
+Death
+
+1863 • Elbert District, Georgia, United States
+
+Select fact
+Military
+
+Georgia
+
+Description
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+U.S. Civil War Soldiers, 1861-1865
+
+Select source
+
+U.S., Confederate Soldiers Compiled Service Records, 1861-1865
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Martin V. White
+
+1802–1889
+
+Ann "Anna" Burden
+
+1804–1860
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Pvt. Nelson A. /White, CSA/
+  2 GIVN Pvt. Nelson A.
+  2 SURN White, CSA
+  2 SOUR @S_964091279@
+  3 _APID 1,1138::1777491
+  2 SOUR @S401606147@
+  3 PAGE National Archives and Records Administration (Nara); Washington, D.c.; Compiled Service Records of Confederate Soldiers Who Served in Organizations From the State of Georgia; Catalog Name: Carded Records Showing Military Service of Soldiers Who Fou
+  4 CONC ght in C
+  3 DATA
+  4 WWW https://www.fold3.com/image/43404654?xid=6794
+  3 _APID 1,2322::43404654
+  1 SEX M
+  1 FAMC @F119@
+  1 BIRT
+  2 DATE 22 Apr 1835
+  2 PLAC Elbert District, Georgia, United States
+  1 _MILT
+  2 PLAC Georgia
+  2 SOUR @S_964091279@
+  3 _APID 1,1138::1777491
+  1 DEAT
+  2 DATE 1863
+  2 PLAC Elbert District, Georgia, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 6026607751:1030:5056939
+  2 _APID 232055995154:1030:100451823
+  2 _APID 272089742058:1030:104609177
+  2 _APID 300011662693:1030:101613372
+  2 _APID 412194912207:1030:106029099
+  1 SOUR @S_964091279@
+  2 _APID 1,1138::1777491
+  1 SOUR @S401606147@
+  2 PAGE National Archives and Records Administration (Nara); Washington, D.c.; Compiled Service Records of Confederate Soldiers Who Served in Organizations From the State of Georgia; Catalog Name: Carded Records Showing Military Service of Soldiers Who Fou
+  3 CONC ght in C
+  2 DATA
+  3 WWW https://www.fold3.com/image/43404654?xid=6794
+  2 _APID 1,2322::43404654
+  1 OBJE @O223@
+  1 OBJE @O478@

@@ -1,0 +1,86 @@
+Name: Timothy Reverend CARRINGTON
+Person ID: 162785004076
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162785004076/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Timothy Reverend CARRINGTON
+
+BIRTH 1750 • Cambridgeshire, England
+
+DEATH SEP 1822 • Comer, Madison, Georgia, USA
+
+6th great-grandfatherAdd tags
+Hints14Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1750
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1750 • Cambridgeshire, England
+
+Possible marriage records
+Search
+Close
+
+1786
+Age
+36
+
+Birth of son Osborn Carrington (1786–1840)
+
+28 September 1786 • Wilkes Co., Georgia, USA
+
+1822
+Age
+72
+
+Select fact
+Death
+
+Sep 1822 • Comer, Madison, Georgia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Winnifred "Winney" King
+
+1758–1852
+
+Osborn Carrington
+
+1786–1840
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Timothy Reverend /CARRINGTON/
+  2 GIVN Timothy Reverend
+  2 SURN CARRINGTON
+  1 SEX M
+  1 FAMS @F78@
+  1 BIRT
+  2 DATE 1750
+  2 PLAC Cambridgeshire, England
+  1 DEAT
+  2 DATE Sep 1822
+  2 PLAC Comer, Madison, Georgia, USA

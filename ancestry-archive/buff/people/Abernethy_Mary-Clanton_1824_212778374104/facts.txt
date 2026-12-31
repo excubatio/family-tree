@@ -1,0 +1,142 @@
+Name: Mary Clanton Abernethy
+Person ID: 212778374104
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212778374104/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Mary Clanton Abernethy
+
+BIRTH 1824 • Lincoln, North Carolina, USA
+
+DEATH Unknown
+
+3rd great-grandmotherAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1824
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1824 • Lincoln, North Carolina, USA
+
+Description
+1 source
+Possible marriage records
+Hints
+Close
+
+1865
+Age
+41
+
+Birth of son Elijah Hill Abernethy (1865–1902)
+
+Oct 1865 • North Carolina, USA
+
+1869
+Age
+45
+
+Death of husband Miles Alexander Abernathy (1812–1869)
+
+1869 • Gaston County, North Carolina, USA
+
+1874
+Age
+50
+
+Death of mother Sarah "Sally" Englefinger (1798–1874)
+
+1874 • Gastonia, Gaston, North Carolina
+
+1890
+Age
+66
+
+Death of father Isaac Clanton (1801–1890)
+
+1890 • Gaston,North Carolina, USA
+
+1902
+Age
+78
+
+Death of son Elijah Hill Abernethy (1865–1902)
+
+11 May 1902
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Geneanet Community Trees Index
+
+Select source
+
+U.S., Family History Books
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Isaac Clanton
+
+1801–1890
+
+Sarah "Sally" Englefinger
+
+1798–1874
+
+Spouse and children
+Miles Alexander Abernathy
+
+1812–1869
+
+Elijah Hill Abernethy
+
+1865–1902
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Mary Clanton /Abernethy/
+    GIVN: Mary Clanton
+    SURN: Abernethy
+    SOUR: U.S., Family History Books @S680876984@
+      PAGE: Abernethy or Abernathy Family Records; Author: Urbahns, Mary Frances Klipsch
+      _APID: 1,62282::4491451041
+    SOUR: Geneanet Community Trees Index @S680867783@
+      DATA: 
+        WWW: https://gw.geneanet.org/pattycate2022?n=clanton&oc=1&p=mary+ann
+      _APID: 1,62476::7258372046
+  SEX: F
+  FAMC: @F2@
+  FAMS: @F61@
+  BIRT: 
+    DATE: 1824
+    PLAC: Lincoln, North Carolina, USA
+    SOUR: Geneanet Community Trees Index @S680867783@
+      DATA: 
+        WWW: https://gw.geneanet.org/pattycate2022?n=clanton&oc=1&p=mary+ann
+      _APID: 1,62476::7258372046
+  SOUR: U.S., Family History Books @S680876984@
+    PAGE: Abernethy or Abernathy Family Records; Author: Urbahns, Mary Frances Klipsch
+    _APID: 1,62282::4491451041
+  SOUR: Geneanet Community Trees Index @S680867783@
+    DATA: 
+      WWW: https://gw.geneanet.org/pattycate2022?n=clanton&oc=1&p=mary+ann
+    _APID: 1,62476::7258372046

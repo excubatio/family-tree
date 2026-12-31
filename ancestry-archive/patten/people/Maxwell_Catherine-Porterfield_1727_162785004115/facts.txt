@@ -1,0 +1,87 @@
+Name: Catherine Porterfield Maxwell
+Person ID: 162785004115
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162785004115/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Catherine Maxwell Porterfield
+
+BIRTH 1727 • , Lancaster, Pennsylvania, USA
+
+DEATH 1800 • Savannah, Chatham, Georgia, United States
+
+7th great-grandmotherAdd tags
+Hints6Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1727
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1727 • , Lancaster, Pennsylvania, USA
+
+Possible marriage records
+Hints
+Close
+
+1760
+Age
+33
+
+Birth of son David Porterfield (1760–1835)
+
+1760 • Drumore, Lancaster, Pennsylvania, United States
+
+1800
+Age
+73
+
+Select fact
+Death
+
+1800 • Savannah, Chatham, Georgia, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+James N Porterfield
+
+1732–1800
+
+David Porterfield
+
+1760–1835
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Catherine /Maxwell/ Porterfield
+  2 GIVN Catherine
+  2 SURN Maxwell
+  2 NSFX Porterfield
+  1 SEX F
+  1 FAMS @F83@
+  1 BIRT
+  2 DATE 1727
+  2 PLAC , Lancaster, Pennsylvania, USA
+  1 DEAT
+  2 DATE 1800
+  2 PLAC Savannah, Chatham, Georgia, United States

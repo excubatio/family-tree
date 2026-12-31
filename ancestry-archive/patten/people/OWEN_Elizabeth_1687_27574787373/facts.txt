@@ -1,0 +1,99 @@
+Name: Elizabeth OWEN
+Person ID: 27574787373
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574787373/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Elizabeth OWEN
+
+BIRTH 1687 • Fron Goch, , Merion, Wales
+
+DEATH 22 OCT 1753 • Philadelphia, Delaware, Pennsylvania, United States
+
+wife of 9th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1687
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1687 • Fron Goch, , Merion, Wales
+
+1707
+Age
+20
+
+Select fact
+Marriage
+
+1707 • Philadelphia, Delaware, Pennsylvania, United States
+
+David Evans
+
+1664–1710
+
+1710
+Age
+23
+
+Death of husband David Evans (1664–1710)
+
+17 May 1710 • Radnor, Chester, Pennsylvania, United States
+
+1753
+Age
+66
+
+Select fact
+Death
+
+22 Oct 1753 • Philadelphia, Delaware, Pennsylvania, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse
+David Evans
+
+1664–1710
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Elizabeth /OWEN/
+  2 GIVN Elizabeth
+  2 SURN OWEN
+  1 SEX F
+  1 FAMS @F81@
+  1 BIRT
+  2 DATE 1687
+  2 PLAC Fron Goch, , Merion, Wales
+  1 DEAT
+  2 DATE 22 Oct 1753
+  2 PLAC Philadelphia, Delaware, Pennsylvania, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 30002764788:1030:55932020

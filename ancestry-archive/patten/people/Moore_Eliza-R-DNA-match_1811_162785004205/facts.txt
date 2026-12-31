@@ -1,0 +1,87 @@
+Name: Eliza R * (DNA match) Moore
+Person ID: 162785004205
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162785004205/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Eliza R Moore * (DNA match)
+
+BIRTH ABT. 1811 • Madison County, Georgia
+
+DEATH AFT. 11 JUN 1870 • Franklin or Madison Georgia
+
+5th great-grandmotherAdd tags
+Hints13Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1811
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Abt. 1811 • Madison County, Georgia
+
+Possible marriage records
+Hints
+Close
+
+1838
+Age
+27
+
+Birth of daughter Elizabeth Anne "Betsy" Powers (1838–1890)
+
+15 February 1838 • Madison County, Georgia, United States of America
+
+1870
+Age
+59
+
+Select fact
+Death
+
+Aft. 11 Jun 1870 • Franklin or Madison Georgia
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Spouse and children
+Rev. JAMES Mankin Power
+
+1813–1886
+
+Elizabeth Anne "Betsy" Powers
+
+1838–1890
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Eliza R /Moore/ * (DNA match)
+  2 GIVN Eliza R
+  2 SURN Moore
+  2 NSFX * (DNA match)
+  1 SEX F
+  1 FAMS @F19@
+  1 BIRT
+  2 DATE Abt. 1811
+  2 PLAC Madison County, Georgia
+  1 DEAT
+  2 DATE Aft. 11 Jun 1870
+  2 PLAC Franklin or Madison Georgia
+  1 OBJE @O465@
+  2 _PRIM Y

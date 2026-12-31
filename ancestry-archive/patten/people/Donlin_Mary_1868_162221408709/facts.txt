@@ -1,0 +1,198 @@
+Name: Mary Donlin
+Person ID: 162221408709
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162221408709/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Mary Donlin
+
+BIRTH ABT 1868 • Pennsylvania
+
+DEATH 14 DEC 1948 • Pittsburgh, Allegheny, Pennsylvania, USA
+
+2nd great-grandauntAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1868
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+abt 1868 • Pennsylvania
+
+Description
+3 sources
+
+1869
+Age
+1
+
+Birth of brother Thomas Donlin (1869–1954)
+
+6 May 1869 • Barnesville, Schuylkill, Pennsylvania, United States
+
+1870
+Age
+2
+
+Select fact
+Residence
+
+1870 • Rush, Schuylkill, Pennsylvania, USA
+
+Residence Post Office: Barnesville
+
+1 source
+
+1880
+Age
+12
+
+Select fact
+Residence
+
+1880 • Paddock and Steel Creek, Holt, Nebraska, USA
+
+Marital Status: Single; Relation to Head: Daughter
+
+1 source
+Possible marriage records
+Search
+Close
+
+1904
+Age
+36
+
+Death of mother Margaret Mary Reynolds (1830–1904)
+
+14 March 1904 • Nebraska
+
+1924
+Age
+56
+
+Death of father John Donlin (1828–1924)
+
+5 December 1924 • Nebraska
+
+1933
+Age
+65
+
+Death of brother Stephen Donlin (1860–1933)
+
+1933
+
+1948
+Age
+80
+
+Select fact
+Death
+
+14 Dec 1948 • Pittsburgh, Allegheny, Pennsylvania, USA
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1870 United States Federal Census
+
+Select source
+
+1880 United States Federal Census
+
+Select source
+
+Pennsylvania, Death Certificates, 1906-1967
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+John Donlin
+
+1828–1924
+
+Margaret Mary Reynolds
+
+1830–1904
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Mary /Donlin/
+  2 GIVN Mary
+  2 SURN Donlin
+  2 SOUR @S349946808@
+  3 PAGE Pennsylvania Historic and Museum Commission; Harrisburg, Pennsylvania; Pennsylvania (State). Death certificates, 1906–1967; Certificate Number Range: 112601-113984
+  3 _APID 1,5164::7262282
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Paddock and Steel Creek, Holt, Nebraska; Roll: 750; Page: 477D; Enumeration District: 147
+  3 _APID 1,6742::33489333
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Rush, Schuylkill, Pennsylvania; Roll: M593_1448; Page: 415A; Family History Library Film: 552947
+  3 _APID 1,7163::11255682
+  1 SEX F
+  1 FAMC @F109@
+  1 BIRT
+  2 DATE abt 1868
+  2 PLAC Pennsylvania
+  2 SOUR @S349946808@
+  3 PAGE Pennsylvania Historic and Museum Commission; Harrisburg, Pennsylvania; Pennsylvania (State). Death certificates, 1906–1967; Certificate Number Range: 112601-113984
+  3 _APID 1,5164::7262282
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Paddock and Steel Creek, Holt, Nebraska; Roll: 750; Page: 477D; Enumeration District: 147
+  3 _APID 1,6742::33489333
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Rush, Schuylkill, Pennsylvania; Roll: M593_1448; Page: 415A; Family History Library Film: 552947
+  3 _APID 1,7163::11255682
+  1 RESI
+  2 DATE 1870
+  2 PLAC Rush, Schuylkill, Pennsylvania, USA
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Rush, Schuylkill, Pennsylvania; Roll: M593_1448; Page: 415A; Family History Library Film: 552947
+  3 _APID 1,7163::11255682
+  2 NOTE Residence Post Office: Barnesville
+  1 RESI
+  2 DATE 1880
+  2 PLAC Paddock and Steel Creek, Holt, Nebraska, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Paddock and Steel Creek, Holt, Nebraska; Roll: 750; Page: 477D; Enumeration District: 147
+  3 _APID 1,6742::33489333
+  2 NOTE Marital Status: Single; Relation to Head: Daughter
+  1 DEAT
+  2 DATE 14 Dec 1948
+  2 PLAC Pittsburgh, Allegheny, Pennsylvania, USA
+  2 SOUR @S349946808@
+  3 PAGE Pennsylvania Historic and Museum Commission; Harrisburg, Pennsylvania; Pennsylvania (State). Death certificates, 1906–1967; Certificate Number Range: 112601-113984
+  3 _APID 1,5164::7262282
+  1 SOUR @S349946808@
+  2 PAGE Pennsylvania Historic and Museum Commission; Harrisburg, Pennsylvania; Pennsylvania (State). Death certificates, 1906–1967; Certificate Number Range: 112601-113984
+  2 _APID 1,5164::7262282
+  1 SOUR @S_2081925444@
+  2 PAGE Year: 1880; Census Place: Paddock and Steel Creek, Holt, Nebraska; Roll: 750; Page: 477D; Enumeration District: 147
+  2 _APID 1,6742::33489333
+  1 SOUR @S_964072434@
+  2 PAGE Year: 1870; Census Place: Rush, Schuylkill, Pennsylvania; Roll: M593_1448; Page: 415A; Family History Library Film: 552947
+  2 _APID 1,7163::11255682
+  1 OBJE @O97@
+  2 _PRIM Y

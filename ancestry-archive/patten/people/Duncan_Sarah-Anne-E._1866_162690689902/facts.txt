@@ -1,0 +1,155 @@
+Name: Sarah Anne E. Duncan
+Person ID: 162690689902
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162690689902/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Sarah Anne E. Duncan
+
+BIRTH 26 JUNE 1866 • Elbert County, Georgia, United States of America
+
+DEATH 22 APRIL 1905 • Elbert County, Georgia, United States of America
+
+1st cousin 5x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1866
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+26 June 1866 • Elbert County, Georgia, United States of America
+
+Description
+1 source
+
+1871
+Age
+5
+
+Birth of sister Mary Thetta Seymour (1871–1962)
+
+12 August 1871 • Elbert County, Georgia, United States of America
+
+1875
+Age
+8
+
+Birth of sister Ida Seymour (1875–1937)
+
+14 June 1875
+
+1877
+Age
+11
+
+Birth of brother William Columbus White (1877–1962)
+
+16 July 1877 • Elbert County, Georgia, United States of America
+
+1879
+Age
+12
+
+Birth of sister Esther Jane Webb (1879–1971)
+
+13 May 1879 • Elbert County, Georgia, United States of America
+
+1885
+Age
+19
+
+Birth of sister Zadie Jane Moore (1885–1922)
+
+1885 • Bowman, Elbert County, Georgia, United States of America
+
+Possible marriage records
+Search
+Close
+
+1905
+Age
+38
+
+Select fact
+Death
+
+22 April 1905 • Elbert County, Georgia, United States of America
+
+1 source
+Select fact
+Burial
+
+Bowman, Elbert County, Georgia, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Cpl. Archibald Lacy "Archie" White, CSA
+
+1840–1922
+
+Martha Henderson White
+
+1842–1918
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Sarah Anne E. /Duncan/
+  2 GIVN Sarah Anne E.
+  2 SURN Duncan
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/97825537/sarah-anne_e.-duncan
+  3 _APID 1,60525::57103866
+  1 SEX F
+  1 FAMC @F29@
+  1 BIRT
+  2 DATE 26 June 1866
+  2 PLAC Elbert County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/97825537/sarah-anne_e.-duncan
+  3 _APID 1,60525::57103866
+  1 DEAT
+  2 DATE 22 April 1905
+  2 PLAC Elbert County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/97825537/sarah-anne_e.-duncan
+  3 _APID 1,60525::57103866
+  1 BURI
+  2 PLAC Bowman, Elbert County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/97825537/sarah-anne_e.-duncan
+  3 _APID 1,60525::57103866
+  1 SOUR @S_964092360@
+  2 DATA
+  3 WWW https://www.findagrave.com/memorial/97825537/sarah-anne_e.-duncan
+  2 _APID 1,60525::57103866

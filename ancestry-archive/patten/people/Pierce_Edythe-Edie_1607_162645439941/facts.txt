@@ -1,0 +1,148 @@
+Name: Edythe "Edie" Pierce
+Person ID: 162645439941
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162645439941/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Edythe "Edie" Pierce
+
+BIRTH 1607 • London, London, London, England, United Kingdom
+
+DEATH 1644 • Jamestown, James City County, Virginia, Colonial America
+
+5th great-grandmother of husband of 1st cousin 5x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1607
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1607 • London, London, London, England, United Kingdom
+
+1606
+
+Select fact
+Marriage
+
+BET 1606 AND 1645
+
+1617
+Age
+10
+
+Select fact
+Marriage
+
+Bef. 1617 • Virginia
+
+1620
+Age
+13
+
+Select fact
+Marriage
+
+1620 • Jamestown, Virginia Colony
+
+1630
+Age
+23
+
+Select fact
+Marriage
+
+1630 • Jamestown, James or Surry County, Virginia
+
+1631
+Age
+24
+
+Birth of son Captain John Jeremiah Clements  (1631–1710)
+
+1631 • Southwark, Surry, Virginia, United States
+
+1634
+Age
+27
+
+Select fact
+Marriage
+
+1634 • Jamestown, James City County, Virginia, United States
+
+1634
+Age
+27
+
+Select fact
+Marriage
+
+1634 • James City Virginia, Virginia, USA
+
+1644
+Age
+37
+
+Select fact
+Death
+
+1644 • Jamestown, James City County, Virginia, Colonial America
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Add spouse
+Captain John Jeremiah Clements
+
+1631–1710
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Edythe "Edie" /Pierce/
+  2 GIVN Edythe "Edie"
+  2 SURN Pierce
+  1 SEX F
+  1 FAMS @F174@
+  1 BIRT
+  2 DATE 1607
+  2 PLAC London, London, London, England, United Kingdom
+  1 MARR
+  2 DATE BET 1606 AND 1645
+  1 MARR
+  2 DATE Bef. 1617
+  2 PLAC Virginia
+  1 MARR
+  2 DATE 1620
+  2 PLAC Jamestown, Virginia Colony
+  1 MARR
+  2 DATE 1630
+  2 PLAC Jamestown, James or Surry County, Virginia
+  1 MARR
+  2 DATE 1634
+  2 PLAC James City Virginia, Virginia, USA
+  1 MARR
+  2 DATE 1634
+  2 PLAC Jamestown, James City County, Virginia, United States
+  1 DEAT
+  2 DATE 1644
+  2 PLAC Jamestown, James City County, Virginia, Colonial America

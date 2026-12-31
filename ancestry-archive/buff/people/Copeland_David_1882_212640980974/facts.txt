@@ -1,0 +1,145 @@
+Name: David Copeland
+Person ID: 212640980974
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212640980974/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+David Copeland
+
+BIRTH 1882 • Vilna, Vilniaus, Lithuania
+
+DEATH 1949 • Utica, Oneida, New York
+
+husband of 1st cousin 3x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1882
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1882 • Vilna, Vilniaus, Lithuania
+
+1910
+Age
+28
+
+Select fact
+Marriage
+
+9 Nov 1910 • Oneida, New York, USA
+
+Anna Boff
+
+1889–1925
+
+1912
+Age
+30
+
+Birth of daughter Ruth Copeland (1912–2006)
+
+1912 • Utica, Oneida, New York
+
+1915
+Age
+33
+
+Birth of daughter Harriet Copeland (1915–2008)
+
+1915 • Utica, Oneida, New York
+
+1919
+Age
+37
+
+Birth of daughter Esther Copeland (1919–2016)
+
+1919 • Utica, Oneida, New York
+
+1925
+Age
+43
+
+Death of wife Anna Boff (1889–1925)
+
+1925 • Saranac Lake, New York
+
+1949
+Age
+67
+
+Select fact
+Death
+
+1949 • Utica, Oneida, New York
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+SUGGESTED
+Hunt through the headlines—see if David's story awaits in Newspapers.com
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Anna Boff
+
+1889–1925
+
+Ruth Copeland
+
+1912–2006
+
+Harriet Copeland
+
+1915–2008
+
+Esther Copeland
+
+1919–2016
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: David /Copeland/
+    GIVN: David
+    SURN: Copeland
+  SEX: M
+  FAMS: @F74@
+  BIRT: 
+    DATE: 1882
+    PLAC: Vilna, Vilniaus, Lithuania
+  DEAT: 
+    DATE: 1949
+    PLAC: Utica, Oneida, New York
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 242629681481:1030:201837478
+  OBJE: @O121@ (Anna Boff (D of William))
+    _PRIM: Y
+    _CROP: 
+      _LEFT: 502
+      _TOP: 120
+      _WDTH: 415
+      _HGHT: 415
+      _TYPE: primary

@@ -1,0 +1,92 @@
+Name: Isaac Clanton
+Person ID: 212778396068
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212778396068/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Isaac Clanton
+
+BIRTH 1801 • North Carolina, USA
+
+DEATH 1890 • Gaston,North Carolina, USA
+
+4th great-grandfatherAdd tags
+Hints14Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1801
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1801 • North Carolina, USA
+
+Possible marriage records
+Hints
+Close
+
+1824
+Age
+23
+
+Birth of daughter Mary Clanton Abernethy (1824–)
+
+1824 • Lincoln, North Carolina, USA
+
+1874
+Age
+73
+
+Death of wife Sarah "Sally" Englefinger (1798–1874)
+
+1874 • Gastonia, Gaston, North Carolina
+
+1890
+Age
+89
+
+Select fact
+Death
+
+1890 • Gaston,North Carolina, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Spouse and children
+Sarah "Sally" Englefinger
+
+1798–1874
+
+Mary Clanton Abernethy
+
+1824–
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Isaac /Clanton/
+    GIVN: Isaac
+    SURN: Clanton
+  SEX: M
+  FAMS: @F2@
+  BIRT: 
+    DATE: 1801
+    PLAC: North Carolina, USA
+  DEAT: 
+    DATE: 1890
+    PLAC: Gaston,North Carolina, USA

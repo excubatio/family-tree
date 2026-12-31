@@ -1,0 +1,119 @@
+Name: Abel Gardner
+Person ID: 27574790887
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574790887/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Abel Gardner
+
+BIRTH 01 AUG 1788 • Guilford, North Carolina, USA
+
+DEATH 26 NOV 1873 • Deep River, Guilford, North Carolina, USA
+
+5th great-grandfatherAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1788
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+01 AUG 1788 • Guilford, North Carolina, USA
+
+1810
+Age
+22
+
+Select fact
+Marriage
+
+ABT 1810 • North Carolina, USA
+
+Mary Jane Bullock
+
+1788–1867
+
+1813
+Age
+24
+
+Birth of daughter Aseneth Gardner-Beeson (1813–1873)
+
+10 March 1813 • North Carolina, USA
+
+1867
+Age
+78
+
+Death of wife Mary Jane Bullock (1788–1867)
+
+17 MAR 1867 • Pettis, Missouri, USA
+
+1873
+Age
+85
+
+Death of daughter Aseneth Gardner-Beeson (1813–1873)
+
+26 November 1873 • Appanoose County, Iowa, USA
+
+1873
+Age
+85
+
+Select fact
+Death
+
+26 NOV 1873 • Deep River, Guilford, North Carolina, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Spouse and children
+Mary Jane Bullock
+
+1788–1867
+
+Aseneth Gardner-Beeson
+
+1813–1873
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Abel /Gardner/
+  2 GIVN Abel
+  2 SURN Gardner
+  1 SEX M
+  1 FAMS @F133@
+  1 BIRT
+  2 DATE 01 AUG 1788
+  2 PLAC Guilford, North Carolina, USA
+  1 DEAT
+  2 DATE 26 NOV 1873
+  2 PLAC Deep River, Guilford, North Carolina, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 1820817329:1030:26319329
+  1 OBJE @O480@
+  2 _PRIM Y

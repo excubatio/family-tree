@@ -1,0 +1,122 @@
+Name: Johannes Matthias Voss
+Person ID: 27574789093
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574789093/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Johannes Matthias Voss
+
+BIRTH 26 OCT 1757
+
+DEATH Unknown
+
+5th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1757
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+26 Oct 1757
+
+Description
+1 source
+
+1757
+
+Select fact
+Baptism
+
+30 Oct 1757 • Evangelisch, Meinerzhagen, Westfalen, Prussia
+
+Description
+1 source
+Possible marriage records
+Search
+Close
+Birth of daughter Maria Margretha Voss (1796–1845)
+
+1796-March-22 • Fretter, Olpe, Nordrhein-Westfalen, Deutschland
+
+1834
+Age
+77
+
+Death of father Johann Engelbert Voss (1813–1834)
+
+14 Dec 1834 • Redlendorf, Westfalen, Prussia
+
+Death of daughter Maria Margretha Voss (1796–1845)
+
+1845-Jan-14 • Olpe, Nordrhein-Westfalen (North Rhine-Westphalia), Germany
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Germany, Select Births and Baptisms, 1558-1898
+
+Select source
+
+Germany, Select Marriages, 1558-1929
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Johann Engelbert Voss
+
+1813–1834
+
+Add mother
+Spouse and children
+Maria Elisabeth Wulf
+
+1742–
+
+Maria Margretha Voss
+
+1796–1845
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Johannes Matthias /Voss/
+  2 GIVN Johannes Matthias
+  2 SURN Voss
+  2 SOUR @S_964091564@
+  3 _APID 1,9866::33849422
+  2 SOUR @S_964091720@
+  3 _APID 1,9870::16666287
+  1 SEX M
+  1 FAMC @F154@
+  1 FAMS @F45@
+  1 BIRT
+  2 DATE 26 Oct 1757
+  2 SOUR @S_964091564@
+  3 _APID 1,9866::33849422
+  1 BAPM
+  2 DATE 30 Oct 1757
+  2 PLAC Evangelisch, Meinerzhagen, Westfalen, Prussia
+  2 SOUR @S_964091564@
+  3 _APID 1,9866::33849422
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  1 SOUR @S_964091564@
+  2 _APID 1,9866::33849422
+  1 SOUR @S_964091720@
+  2 _APID 1,9870::16666287

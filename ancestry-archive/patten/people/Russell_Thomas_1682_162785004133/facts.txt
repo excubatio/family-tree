@@ -1,0 +1,84 @@
+Name: Thomas Russell
+Person ID: 162785004133
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162785004133/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Thomas Russell
+
+BIRTH 1682 • Craven, North Carolina, United States
+
+DEATH 1744 • Craven, North Carolina, USA
+
+9th great-grandfatherAdd tags
+Hints7Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1682
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1682 • Craven, North Carolina, United States
+
+1695
+Age
+13
+
+Birth of daughter Jemima West (1695–1756)
+
+1695 • Old Bath Co Area, Chowan, Craven, NC, North Carolina, USA
+
+Possible marriage records
+Search
+Close
+
+1744
+Age
+62
+
+Select fact
+Death
+
+1744 • Craven, North Carolina, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Spouse and children
+Elisabeth Russell
+
+1679–1790
+
+Jemima West
+
+1695–1756
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Thomas /Russell/
+  2 GIVN Thomas
+  2 SURN Russell
+  1 SEX M
+  1 FAMS @F100@
+  1 BIRT
+  2 DATE 1682
+  2 PLAC Craven, North Carolina, United States
+  1 DEAT
+  2 DATE 1744
+  2 PLAC Craven, North Carolina, USA

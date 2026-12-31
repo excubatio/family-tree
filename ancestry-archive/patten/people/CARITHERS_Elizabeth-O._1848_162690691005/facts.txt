@@ -1,0 +1,141 @@
+Name: Elizabeth O. CARITHERS
+Person ID: 162690691005
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162690691005/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Elizabeth O. CARITHERS
+
+BIRTH 1848 • Madison County, Georgia USA
+
+DEATH 1878 • , Madison, Georgia, USA
+
+3rd great-grandauntAdd tags
+Hints12Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1848
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1848 • Madison County, Georgia USA
+
+1849
+Age
+1
+
+Birth of brother Walton "Walt" Monroe Carithers (1849–1924)
+
+26 Jun 1849 • Madison Co.
+
+1852
+Age
+4
+
+Birth of brother William T. CARITHERS (1852–)
+
+Dec 1852 • Madison County, Georgia USA
+
+1854
+Age
+6
+
+Birth of brother George CARITHERS (1854–)
+
+1854 • Madison County, Georgia USA
+
+1854
+Age
+6
+
+Birth of brother Cornelius CARITHERS (1854–)
+
+1854 • Madison County, Georgia USA
+
+1854
+Age
+6
+
+Birth of sister Amy Carithers (1854–)
+
+abt 1854 • Georgia, USA
+
+1859
+Age
+11
+
+Birth of brother Cornelius CARITHERS (1859–)
+
+1859 • Madison County, Georgia USA
+
+Possible marriage records
+Hints
+Close
+
+1878
+Age
+30
+
+Select fact
+Death
+
+1878 • , Madison, Georgia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+James Walton Carithers
+
+1815–
+
+Mary Frances Thompson
+
+1827–1897
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Elizabeth O. /CARITHERS/
+  2 GIVN Elizabeth O.
+  2 SURN CARITHERS
+  1 SEX F
+  1 FAMC @F117@
+  1 BIRT
+  2 DATE 1848
+  2 PLAC Madison County, Georgia USA
+  1 DEAT
+  2 DATE 1878
+  2 PLAC , Madison, Georgia, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID -2065209708:1030:232563
+  2 _APID -1178096901:1030:3926812
+  2 _APID -1023208808:1030:7870580
+  2 _APID 1219104297:1030:11289027
+  2 _APID 24435876620:1030:7613889
+  2 _APID 102097241828:1030:85551650
+  2 _APID 270145208791:1030:101290913
+  2 _APID 352168933139:1030:164821927

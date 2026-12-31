@@ -1,0 +1,103 @@
+Name: Capt William Parr
+Person ID: 212778396361
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212778396361/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Capt William Parr
+
+BIRTH 1707 • Migrated Caswell, Sussex, , England
+
+DEATH OCT 1788 • , Caswell, North Carolina, USA
+
+6th great-grandfatherAdd tags
+Hints13Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1707
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1707 • Migrated Caswell, Sussex, , England
+
+Possible marriage records
+Hints
+Close
+
+1756
+Age
+49
+
+Birth of son John Arthur Parr Sr (1756–1825)
+
+1756 • Essex County, Virginia, British Colonial America
+
+1759
+Age
+52
+
+Death of father Richard Parr (1680–1759)
+
+11 Feb 1759 • Rattlesden, Suffolk, England
+
+1788
+Age
+81
+
+Select fact
+Death
+
+Oct 1788 • , Caswell, North Carolina, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Richard Parr
+
+1680–1759
+
+Judith Elizabeth Fletcher
+
+1680–
+
+Spouse and children
+Mary Agnes Bush
+
+1724–1793
+
+John Arthur Parr Sr
+
+1756–1825
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Capt William /Parr/
+    GIVN: Capt William
+    SURN: Parr
+  SEX: M
+  FAMC: @F38@
+  FAMS: @F53@
+  BIRT: 
+    DATE: 1707
+    PLAC: Migrated Caswell, Sussex, , England
+  DEAT: 
+    DATE: Oct 1788
+    PLAC: , Caswell, North Carolina, USA
+  OBJE: @O117@ (Parr Coat of Arms)
+    _PRIM: Y

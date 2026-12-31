@@ -1,0 +1,102 @@
+Name: Reverend Patrick Adair
+Person ID: 212220318400
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212220318400/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Reverend Patrick Adair
+
+BIRTH 1625
+
+DEATH 1694
+
+9th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1625
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1625
+
+Possible marriage records
+Search
+Close
+
+1658
+Age
+33
+
+Birth of son Alexander Adair (1658–1715)
+
+1658 • Scotland
+
+1675
+Age
+50
+
+Death of wife Jean Margaret Beatty (1631–1675)
+
+1675
+
+1694
+Age
+69
+
+Select fact
+Death
+
+1694
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Web links
+Select source
+
+Find a Grave of Son Alexander Adair
+
+https://www.findagrave.com/memorial/179165780/alexander-adair
+
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Jean Margaret Beatty
+
+1631–1675
+
+Alexander Adair
+
+1658–1715
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Reverend Patrick /Adair/
+    GIVN: Reverend Patrick
+    SURN: Adair
+  SEX: M
+  FAMS: @F68@
+  BIRT: 
+    DATE: 1625
+  _WLNK: 
+    TITL: Find a Grave of Son Alexander Adair
+    NOTE: https://www.findagrave.com/memorial/179165780/alexander-adair
+  DEAT: 
+    DATE: 1694

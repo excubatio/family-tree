@@ -1,0 +1,103 @@
+Name: Joannis Adami Bischof
+Person ID: 162207393201
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162207393201/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Joannis Adami Bischof
+
+BIRTH 28 NOV 1713 • Hundheim
+
+DEATH 20 MAY 1763 • Hambrücken, Baden-Württemberg, Deutschland
+
+6th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1713
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+28 NOV 1713 • Hundheim
+
+1750
+Age
+36
+
+Select fact
+Marriage
+
+27 JAN 1750 • Hambrücken, Baden-Württemberg, Deutschland
+
+Catarina Bohn
+
+1722–1768
+
+1754
+Age
+40
+
+Birth of son Joannis Bischof (1754–1806)
+
+22 NOV 1754 • Hambrücken, Karlsruhe, Baden-Württemberg, Deutschland
+
+1763
+Age
+49
+
+Select fact
+Death
+
+20 MAY 1763 • Hambrücken, Baden-Württemberg, Deutschland
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Catarina Bohn
+
+1722–1768
+
+Joannis Bischof
+
+1754–1806
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Joannis Adami /Bischof/
+  2 GIVN Joannis Adami
+  2 SURN Bischof
+  1 SEX M
+  1 FAMS @F142@
+  1 BIRT
+  2 DATE 28 NOV 1713
+  2 PLAC Hundheim
+  1 DEAT
+  2 DATE 20 MAY 1763
+  2 PLAC Hambrücken, Baden-Württemberg, Deutschland
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 210173602593:1030:119208873

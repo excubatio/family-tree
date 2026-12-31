@@ -1,0 +1,195 @@
+Name: JANE E. PATTEN
+Person ID: 162201434798
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162201434798/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+JANE E. PATTEN
+
+BIRTH 16 AUG 1828 • Madison Co., GA
+
+DEATH 08 MAY 1900 • Madison Co., GA
+
+4th great-grandauntAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1828
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+16 Aug 1828 • Madison Co., GA
+
+1832
+Age
+4
+
+Birth of sister SARAH A. PATTEN (1832–)
+
+1832 • Madison Co., GA
+
+1834
+Age
+6
+
+Birth of sister MARY L. PATTEN (1834–1876)
+
+1834 • Madison Co., GA
+
+1835
+Age
+7
+
+Birth of brother JOHN WYNN PATTEN (1835–1864)
+
+1835 • Madison Co., GA
+
+1837
+Age
+8
+
+Birth of brother Hezekiah Daniel Patten (1837–1923)
+
+04 Mar 1837 • Madison Co., GA
+
+1839
+Age
+11
+
+Birth of brother HENRY R. PATTEN (1839–1864)
+
+1839 • Madison Co., GA
+
+1840
+Age
+12
+
+Birth of sister MARTHA F. PATTEN (1840–)
+
+1840 • Madison Co., GA
+
+1842
+Age
+13
+
+Death of mother Martha "Patsy" Wynn (1803–1842)
+
+5 Mar 1842 • Madison, Georgia, USA
+
+1850
+Age
+21
+
+Birth of brother WILLIAM FREDERICK ALEXANDER PATTEN (1850–1886)
+
+14 Feb 1850 • Madison Co., GA
+
+Possible marriage records
+Hints
+Close
+
+1864
+Age
+35
+
+Death of brother JOHN WYNN PATTEN (1835–1864)
+
+14 May 1864 • Resaca, Chattanooga, TN CSA in Civil War
+
+1864
+Age
+35
+
+Death of father John Henry Patton (1804–1864)
+
+25 May 1864 • Madison Co., GA
+
+1864
+Age
+36
+
+Death of brother HENRY R. PATTEN (1839–1864)
+
+18 Aug 1864 • CSA Hosp, Macon, Bibb Co., GA
+
+1864
+Age
+36
+
+Death of brother Pvt. Samuel Warren Patten, CSA (1822–1864)
+
+20 September 1864 • CAMP CHASE PRISON COLUMBUS OHIO
+
+Death of sister MARY L. PATTEN (1834–1876)
+
+Bet. 23 Mar–Apr 1876 • Madison Co., GA
+
+1886
+Age
+58
+
+Death of brother WILLIAM FREDERICK ALEXANDER PATTEN (1850–1886)
+
+15 Sep 1886 • Madison Co., GA
+
+1900
+Age
+71
+
+Select fact
+Death
+
+08 May 1900 • Madison Co., GA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+John Henry Patton
+
+1804–1864
+
+Martha "Patsy" Wynn
+
+1803–1842
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME JANE E. /PATTEN/
+  2 GIVN JANE E.
+  2 SURN PATTEN
+  1 SEX F
+  1 FAMC @F86@
+  1 BIRT
+  2 DATE 16 Aug 1828
+  2 PLAC Madison Co., GA
+  1 DEAT
+  2 DATE 08 May 1900
+  2 PLAC Madison Co., GA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 46036506796:1030:58437448
+  2 _APID 190003417268:1030:83320171

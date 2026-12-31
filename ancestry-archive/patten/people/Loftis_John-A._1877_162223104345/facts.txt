@@ -1,0 +1,175 @@
+Name: John A. Loftis
+Person ID: 162223104345
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162223104345/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+John A. Loftis
+
+BIRTH NOV 1877 • Georgia, USA
+
+DEATH Unknown
+
+3rd great-granduncleAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1877
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Nov 1877 • Georgia, USA
+
+Description
+2 sources
+
+1880
+Age
+3
+
+Select fact
+Residence
+
+1880 • Brookline, Madison, Georgia, USA
+
+Marital Status: Single; Relation to Head: Son
+
+1 source
+Possible marriage records
+Hints
+Close
+
+1900
+Age
+23
+
+Select fact
+Residence
+
+1900 • Brookline, Madison, Georgia, USA
+
+Marital Status: Single; Relation to Head: Son
+
+1 source
+
+1912
+Age
+34
+
+Death of father William F. Loftis (1828–1912)
+
+17 January 1912 • Georgia, USA
+
+1913
+Age
+35
+
+Death of mother Elizabeth Satterwhite Hall (1834–1913)
+
+14 July 1913
+
+1928
+Age
+50
+
+Death of sibling Sarah Ann Amanda Loftis (1858–1928)
+
+12 January 1928 • Carlton, Madison County, Georgia, United States of America
+
+1928
+Age
+50
+
+Death of sister Emily Frances Loftis (1853–1928)
+
+10 May 1928 • ,Madison,Georgia,USA
+
+1944
+Age
+66
+
+Death of brother George W Loftis (1866–1944)
+
+8 September 1944 • Anderson, Anderson County, South Carolina, United States of America
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1880 United States Federal Census
+
+Select source
+
+1900 United States Federal Census
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+William F. Loftis
+
+1828–1912
+
+Elizabeth Satterwhite Hall
+
+1834–1913
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME John A. /Loftis/
+  2 GIVN John A.
+  2 SURN Loftis
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Brookline, Madison, Georgia; Roll: 157; Page: 13B; Enumeration District: 071
+  3 _APID 1,6742::8800327
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Brookline, Madison, Georgia; Page: 7; Enumeration District: 0065; FHL microfilm: 1240210
+  3 _APID 1,7602::54656468
+  1 SEX M
+  1 FAMC @F138@
+  1 BIRT
+  2 DATE Nov 1877
+  2 PLAC Georgia, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Brookline, Madison, Georgia; Roll: 157; Page: 13B; Enumeration District: 071
+  3 _APID 1,6742::8800327
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Brookline, Madison, Georgia; Page: 7; Enumeration District: 0065; FHL microfilm: 1240210
+  3 _APID 1,7602::54656468
+  1 RESI
+  2 DATE 1880
+  2 PLAC Brookline, Madison, Georgia, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Brookline, Madison, Georgia; Roll: 157; Page: 13B; Enumeration District: 071
+  3 _APID 1,6742::8800327
+  2 NOTE Marital Status: Single; Relation to Head: Son
+  1 RESI
+  2 DATE 1900
+  2 PLAC Brookline, Madison, Georgia, USA
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Brookline, Madison, Georgia; Page: 7; Enumeration District: 0065; FHL microfilm: 1240210
+  3 _APID 1,7602::54656468
+  2 NOTE Marital Status: Single; Relation to Head: Son
+  1 SOUR @S_2081925444@
+  2 PAGE Year: 1880; Census Place: Brookline, Madison, Georgia; Roll: 157; Page: 13B; Enumeration District: 071
+  2 _APID 1,6742::8800327
+  1 SOUR @S_2081936676@
+  2 PAGE Year: 1900; Census Place: Brookline, Madison, Georgia; Page: 7; Enumeration District: 0065; FHL microfilm: 1240210
+  2 _APID 1,7602::54656468

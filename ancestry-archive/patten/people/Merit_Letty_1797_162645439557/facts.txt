@@ -1,0 +1,147 @@
+Name: Letty Merit
+Person ID: 162645439557
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162645439557/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Letty Merit
+
+BIRTH 1797 • Elbert County, Georgia, USA
+
+DEATH 1870 • Comer, Madison, Georgia, USA
+
+paternal grandmother of husband of 2nd cousin 4x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1797
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1797 • Elbert County, Georgia, USA
+
+1817
+Age
+20
+
+Select fact
+Marriage
+
+30 Mar 1817 • Elbert County, Georgia, USA
+
+1817
+Age
+20
+
+Select fact
+Marriage
+
+30 Mar 1817 • Elbert, Georgia
+
+1818
+Age
+21
+
+Birth of son James M Landers (1818–1864)
+
+2/21/1818 • Elbert, Georgia, USA
+
+1841
+Age
+44
+
+Death of mother Priscilla Harbin (1759–1841)
+
+1841 • Elbert, Georgia, USA
+
+1843
+Age
+46
+
+Death of father Toren Merit 5 (1762–1843)
+
+1843 • Georgia
+
+1861
+Age
+64
+
+Death of husband John Thomas K Landers (1794–1861)
+
+23 Dec 1861 • Comer, Madison, Georgia, USA
+
+1864
+Age
+67
+
+Death of son James M Landers (1818–1864)
+
+8/24/1864 • Andersonville, Sumter, Georgia, USA
+
+1870
+Age
+73
+
+Select fact
+Death
+
+1870 • Comer, Madison, Georgia, USA
+
+Select fact
+Marriage
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Toren Merit 5
+
+1762–1843
+
+Priscilla Harbin
+
+1759–1841
+
+Spouse and children
+John Thomas K Landers
+
+1794–1861
+
+James M Landers
+
+1818–1864
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Letty /Merit/
+  2 GIVN Letty
+  2 SURN Merit
+  1 SEX F
+  1 FAMC @F11@
+  1 FAMS @F7@
+  1 BIRT
+  2 DATE 1797
+  2 PLAC Elbert County, Georgia, USA
+  1 MARR
+  2 DATE 30 Mar 1817
+  2 PLAC Elbert County, Georgia, USA
+  1 MARR
+  2 DATE 30 Mar 1817
+  2 PLAC Elbert, Georgia
+  1 DEAT
+  2 DATE 1870
+  2 PLAC Comer, Madison, Georgia, USA

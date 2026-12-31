@@ -1,0 +1,175 @@
+Name: Delilah Embry
+Person ID: 162645439798
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162645439798/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Delilah Embry
+
+BIRTH 1795 • Jackson, Georgia
+
+DEATH 1869 • Madison, Georgia
+
+mother-in-law of 1st cousin 5x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1795
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1795 • Jackson, Georgia
+
+1802
+Age
+7
+
+Select fact
+Marriage
+
+1802
+
+1817
+Age
+22
+
+Select fact
+Marriage
+
+12 Jul 1817 • Jefferson County, Georgia, USA
+
+1817
+Age
+22
+
+Select fact
+Marriage
+
+13 Jul 1817 • Jackson, Georgia
+
+1837
+Age
+42
+
+Birth of son Joseph Judson Key (1837–1863)
+
+20 Jan 1837 • , Meriwether, Georgia, USA
+
+1852
+Age
+57
+
+Select fact
+Marriage
+
+30 Aug 1852 • Madison, Georgia, USA
+
+1863
+Age
+68
+
+Death of son Joseph Judson Key (1837–1863)
+
+29 Nov 1863 • Knoxville, Knox, Tennessee, USA
+
+1869
+Age
+74
+
+Select fact
+Death
+
+1869 • Madison, Georgia
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+George Washington Key
+
+1791–
+
+Joseph Judson Key
+
+1837–1863
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Delilah /Embry/
+  2 GIVN Delilah
+  2 SURN Embry
+  1 NAME Delila /Embry/
+  2 GIVN Delila
+  2 SURN Embry
+  1 SEX F
+  1 FAMS @F132@
+  1 BIRT
+  2 DATE 1795
+  2 PLAC Jackson, Georgia
+  1 BIRT
+  2 DATE abt 1797
+  2 PLAC Jackson, Georgia, USA
+  1 BIRT
+  2 DATE abt 1795
+  2 PLAC Jackson County,Georgia
+  1 BIRT
+  2 DATE abt 1795
+  2 PLAC Georgia
+  1 BIRT
+  2 DATE 1795
+  2 PLAC Jackson, Georgia, United States
+  1 BIRT
+  2 DATE 1795
+  2 PLAC Jackson, Georgia, USA
+  1 BIRT
+  2 DATE 1795
+  2 PLAC , Jackson, Georgia, USA
+  1 MARR
+  2 DATE 1802
+  1 MARR
+  2 DATE 12 Jul 1817
+  2 PLAC Jefferson County, Georgia, USA
+  1 MARR
+  2 DATE 13 Jul 1817
+  2 PLAC Jackson, Georgia
+  1 MARR
+  2 DATE 30 Aug 1852
+  2 PLAC Madison, Georgia, USA
+  1 DEAT
+  2 DATE 1869
+  2 PLAC Madison, Georgia
+  1 DEAT
+  2 DATE 1869
+  2 PLAC , Madison, Georgia, USA
+  1 DEAT
+  2 DATE abt 1882
+  2 PLAC Madison, Georgia, USA
+  1 DEAT
+  2 DATE aft 1870
+  2 PLAC Madison, Morgan, Georgia
+  1 DEAT
+  2 DATE 1869
+  2 PLAC Madison, Georgia, United States
+  1 DEAT
+  2 DATE 1869
+  2 PLAC Madison, Georgia, USA
+  1 DEAT
+  2 DATE aft 1880

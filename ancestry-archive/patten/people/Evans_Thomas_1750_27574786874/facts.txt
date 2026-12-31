@@ -1,0 +1,237 @@
+Name: Thomas Evans
+Person ID: 27574786874
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574786874/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Thomas Evans
+
+BIRTH 1750 • Prince George's Maryland, United States
+
+DEATH 1838 • Madison, Georgia, USA
+
+6th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1750
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1750 • Prince George's Maryland, United States
+
+Description
+2 sources
+
+1770
+Age
+20
+
+Select fact
+Marriage
+
+1770 • Prince George, Prince George, Virginia, United States
+
+Martha Crenshaw
+
+1759–1841
+
+1776
+Age
+26
+
+Select fact
+Military
+
+1 Dec, Jun 1776, 1779 • Maryland, USA
+
+Description
+1 source
+
+1784
+Age
+34
+
+Death of father Arden Evans (1720–1784)
+
+1784 • Pittsylvania, Virginia, United States
+
+1784
+Age
+34
+
+Death of mother Susannah Ball (1720–1784)
+
+1784 • Wilkes, Georgia, United States
+
+1789
+Age
+39
+
+Birth of son DAVID EVANS (1789–1866)
+
+1789 • Wilkes, Georgia, United States
+
+1819
+Age
+69
+
+Select fact
+Residence
+
+1819 • Maryland
+
+Description
+1 source
+
+1838
+Age
+88
+
+Select fact
+Death
+
+1838 • Madison, Georgia, USA
+
+Select fact
+Residence
+
+Maryland
+
+Description
+1 source
+Select fact
+Residence
+
+Maryland, United States
+
+Description
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+American Genealogical-Biographical Index (AGBI)
+
+Select source
+
+American Genealogical-Biographical Index (AGBI)
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Maryland Revolutionary War Records
+
+Select source
+
+U.S., Revolutionary War Pension and Bounty-Land Warrant Application Files, 1800-1900
+
+Select source
+
+U.S., Revolutionary War Rolls, 1775-1783
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Arden Evans
+
+1720–1784
+
+Susannah Ball
+
+1720–1784
+
+Spouse and children
+Martha Crenshaw
+
+1759–1841
+
+DAVID EVANS
+
+1789–1866
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Thomas /Evans/
+  2 GIVN Thomas
+  2 SURN Evans
+  2 SOUR @S_964048214@
+  3 _APID 1,1995::19826
+  2 SOUR @S_964085755@
+  3 _APID 1,3599::2698603
+  3 _APID 1,3599::2698604
+  2 SOUR @S306586465@
+  3 _APID 1,4260::536
+  2 SOUR @S306574017@
+  3 _APID 1,4282::1398165
+  1 SEX M
+  1 FAMC @F31@
+  1 FAMS @F73@
+  1 BIRT
+  2 DATE 1750
+  2 PLAC Prince George's Maryland, United States
+  2 SOUR @S_964085755@
+  3 _APID 1,3599::2698603
+  2 SOUR @S306586465@
+  3 _APID 1,4260::536
+  1 BIRT
+  2 DATE 1750
+  2 PLAC Prince George's Maryland, United States
+  2 SOUR @S_964085755@
+  3 _APID 1,3599::2698604
+  1 _MILT
+  2 DATE 1 Dec, Jun 1776, 1779
+  2 PLAC Maryland, USA
+  2 SOUR @S306574017@
+  3 _APID 1,4282::1398165
+  1 RESI
+  2 DATE 1819
+  2 PLAC Maryland
+  2 SOUR @S_964048214@
+  3 _APID 1,1995::19826
+  1 RESI
+  2 PLAC Maryland
+  2 SOUR @S306586465@
+  3 _APID 1,4260::536
+  1 RESI
+  2 PLAC Maryland, United States
+  2 SOUR @S_964048214@
+  3 _APID 1,1995::19826
+  1 DEAT
+  2 DATE 1838
+  2 PLAC Madison, Georgia, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID -484318890:1030:10877271
+  2 _APID 19086535538:1030:37343632
+  2 _APID 24443800427:1030:65625
+  1 SOUR @S_964048214@
+  2 _APID 1,1995::19826
+  1 SOUR @S_964085755@
+  2 _APID 1,3599::2698603
+  2 _APID 1,3599::2698604
+  1 SOUR @S306586465@
+  2 _APID 1,4260::536
+  1 SOUR @S306574017@
+  2 _APID 1,4282::1398165
+  1 OBJE @O483@
+  2 _PRIM Y
+  1 OBJE @O53@

@@ -1,0 +1,111 @@
+Name: Hans An�helm Eberhardt
+Person ID: 27575134032
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27575134032/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Hans Anßhelm Eberhardt
+
+BIRTH 20 MAR 1686 • Enzberg, Enzkreis, Baden-Wuerttemberg, Germany
+
+DEATH 10 MAR 1767 • Oeschelbronn, Baden-Wuerttemberg, Germany
+
+8th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1686
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+20 Mar 1686 • Enzberg, Enzkreis, Baden-Wuerttemberg, Germany
+
+1715
+Age
+29
+
+Select fact
+Marriage
+
+30 Apr 1715 • Öschelbronn, Boblingen, Baden-Wuerttemberg, Germany
+
+Anna Margaretha Kalber
+
+1691–1750
+
+1728
+Age
+42
+
+Birth of son Jacob Eberhardt (1728–1811)
+
+1728 • Rowan, North Carolina, USA
+
+1750
+Age
+64
+
+Death of wife Anna Margaretha Kalber (1691–1750)
+
+24 Oct 1750 • Oschelbronn, Pforzheim, Baden-Wuerttemberg, Germany
+
+1767
+Age
+80
+
+Select fact
+Death
+
+10 Mar 1767 • Oeschelbronn, Baden-Wuerttemberg, Germany
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Anna Margaretha Kalber
+
+1691–1750
+
+Jacob Eberhardt
+
+1728–1811
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Hans Anßhelm /Eberhardt/
+  2 GIVN Hans Anßhelm
+  2 SURN Eberhardt
+  1 SEX M
+  1 FAMS @F88@
+  1 BIRT
+  2 DATE 20 Mar 1686
+  2 PLAC Enzberg, Enzkreis, Baden-Wuerttemberg, Germany
+  1 DEAT
+  2 DATE 10 Mar 1767
+  2 PLAC Oeschelbronn, Baden-Wuerttemberg, Germany
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 12509382947:1030:12537193

@@ -1,0 +1,376 @@
+Name: Ann Foley
+Person ID: 1836885823
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/1836885823/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Ann Foley
+
+BIRTH NOVEMBER 1842 • Ireland
+
+DEATH 22 MAY 1905 • Gross, Boyd, Nebraska, United States
+
+3rd great-grandmotherAdd tags
+Hints10Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1842
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+November 1842 • Ireland
+
+Description
+5 sources
+
+1851
+Age
+9
+
+Select fact
+Residence
+
+1851 • Stockton on Tees, Durham, England
+
+Relation to Head of House: Daughter
+
+1 source
+
+1861
+Age
+19
+
+Select fact
+Residence
+
+1861 • Darlington St John, Durham, England
+
+Relation to Head of House: Daughter
+
+1 source
+
+1869
+Age
+26
+
+Select fact
+Marriage
+
+October 1869 • Stockton, Durham
+
+1869
+Age
+27
+
+Select fact
+Marriage
+
+30 December 1869 • Yorkshire, England
+
+James Cassidy
+
+1840–1921
+
+1 source
+
+1871
+Age
+28
+
+Birth of daughter Catherine Cassidy (1871–1909)
+
+Jul 1871 • England
+
+1871
+Age
+29
+
+Select fact
+Residence
+
+1871 • St James, Durham, England
+
+Relation to Head of House: Wife
+
+1 source
+
+1874
+Age
+32
+
+Select fact
+Arrival
+
+1874
+
+Description
+1 source
+
+1876
+Age
+33
+
+Death of father Owen Foley (1811–1876)
+
+22 Mar 1876 • Stockton-on-Tees, England
+
+1877
+Age
+34
+
+Birth of son Andrew T Cassidy (1877–)
+
+4 Mar 1877 • Scranton, Pennsylvania
+
+1880
+Age
+38
+
+Select fact
+Residence
+
+1880 • Yankton, Yankton, Dakota Territory, USA
+
+Marital Status: Married; Relation to Head of House: Wife
+
+1 source
+
+1900
+Age
+58
+
+Select fact
+Residence
+
+1900 • Gross, Boyd, Nebraska, USA
+
+Marital Status: Married; Relation to Head of House: Wife
+
+1 source
+
+1905
+Age
+62
+
+Select fact
+Death
+
+22 May 1905 • Gross, Boyd, Nebraska, United States
+
+1 source
+Select fact
+Burial
+
+Spencer, Boyd County, Nebraska, USA
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1851 England Census
+
+Select source
+
+1861 England Census
+
+Select source
+
+1871 England Census
+
+Select source
+
+1880 United States Federal Census
+
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Nebraska, Marriage Records, 1855-1908
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Select source
+
+U.S., Social Security Applications and Claims Index, 1936-2007
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Owen Foley
+
+1811–1876
+
+Mary Foley
+
+1816–
+
+Spouse and children
+James Cassidy
+
+1840–1921
+
+Catherine Cassidy
+
+1871–1909
+
+Andrew T Cassidy
+
+1877–
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Ann /Foley/
+  2 GIVN Ann
+  2 SURN Foley
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Yankton, Yankton, Dakota Territory; Roll: 115; Family History Film: 1254115; Page: 478C; Enumeration District: 106; Image: 0162
+  3 _APID 1,6742::48917899
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Gross, Boyd, Nebraska; Roll: 917; Page: 15B; Enumeration District: 0013; FHL microfilm: 1240917
+  3 _APID 1,7602::65108748
+  2 SOUR @S_963975347@
+  3 PAGE Class: RG10; Piece: 4903; Folio: 92; Page: 15; GSU roll: 848010
+  3 _APID 1,7619::10325343
+  2 SOUR @S_963975335@
+  3 PAGE Class: RG 9; Piece: 3679; Folio: 32; Page: 6; GSU roll: 543171
+  3 _APID 1,8767::12253826
+  2 SOUR @S_963975333@
+  3 PAGE Class: HO107; Piece: 2383; Folio: 732; Page: 21; GSU roll: 87061
+  3 _APID 1,8860::14435981
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::58398715
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::761557800
+  2 SOUR @S349937376@
+  3 PAGE Library and Archives of the Nebraska State Historical Society; Lincoln, Nebraska
+  3 _APID 1,61335::1200057276
+  1 SEX F
+  1 FAMC @F22@
+  1 FAMS @F28@
+  1 BIRT
+  2 DATE November 1842
+  2 PLAC Ireland
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Yankton, Yankton, Dakota Territory; Roll: 115; Family History Film: 1254115; Page: 478C; Enumeration District: 106; Image: 0162
+  3 _APID 1,6742::48917899
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Gross, Boyd, Nebraska; Roll: 917; Page: 15B; Enumeration District: 0013; FHL microfilm: 1240917
+  3 _APID 1,7602::65108748
+  2 SOUR @S_963975347@
+  3 PAGE Class: RG10; Piece: 4903; Folio: 92; Page: 15; GSU roll: 848010
+  3 _APID 1,7619::10325343
+  2 SOUR @S_963975333@
+  3 PAGE Class: HO107; Piece: 2383; Folio: 732; Page: 21; GSU roll: 87061
+  3 _APID 1,8860::14435981
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::58398715
+  1 BIRT
+  2 DATE 1839
+  2 PLAC Ireland
+  2 SOUR @S_963975335@
+  3 PAGE Class: RG 9; Piece: 3679; Folio: 32; Page: 6; GSU roll: 543171
+  3 _APID 1,8767::12253826
+  1 MARR
+  2 DATE October 1869
+  2 PLAC Stockton, Durham
+  1 RESI
+  2 DATE 1851
+  2 PLAC Stockton on Tees, Durham, England
+  2 SOUR @S_963975333@
+  3 PAGE Class: HO107; Piece: 2383; Folio: 732; Page: 21; GSU roll: 87061
+  3 _APID 1,8860::14435981
+  2 NOTE Relation to Head of House: Daughter
+  1 RESI
+  2 DATE 1861
+  2 PLAC Darlington St John, Durham, England
+  2 SOUR @S_963975335@
+  3 PAGE Class: RG 9; Piece: 3679; Folio: 32; Page: 6; GSU roll: 543171
+  3 _APID 1,8767::12253826
+  2 NOTE Relation to Head of House: Daughter
+  1 RESI
+  2 DATE 1871
+  2 PLAC St James, Durham, England
+  2 SOUR @S_963975347@
+  3 PAGE Class: RG10; Piece: 4903; Folio: 92; Page: 15; GSU roll: 848010
+  3 _APID 1,7619::10325343
+  2 NOTE Relation to Head of House: Wife
+  1 EVEN
+  2 TYPE Arrival
+  2 DATE 1874
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Gross, Boyd, Nebraska; Roll: 917; Page: 15B; Enumeration District: 0013; FHL microfilm: 1240917
+  3 _APID 1,7602::65108748
+  1 RESI
+  2 DATE 1880
+  2 PLAC Yankton, Yankton, Dakota Territory, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Yankton, Yankton, Dakota Territory; Roll: 115; Family History Film: 1254115; Page: 478C; Enumeration District: 106; Image: 0162
+  3 _APID 1,6742::48917899
+  2 NOTE Marital Status: Married; Relation to Head of House: Wife
+  1 RESI
+  2 DATE 1900
+  2 PLAC Gross, Boyd, Nebraska, USA
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Gross, Boyd, Nebraska; Roll: 917; Page: 15B; Enumeration District: 0013; FHL microfilm: 1240917
+  3 _APID 1,7602::65108748
+  2 NOTE Marital Status: Married; Relation to Head of House: Wife
+  1 DEAT
+  2 DATE 22 May 1905
+  2 PLAC Gross, Boyd, Nebraska, United States
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::58398715
+  1 BURI
+  2 PLAC Spencer, Boyd County, Nebraska, USA
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::58398715
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Trees
+  2 _APID -176086789:1030:1561726
+  2 _APID 1494123928:1030:24241934
+  2 _APID 6091730094:1030:4839172
+  1 SOUR @S_2081925444@
+  2 PAGE Year: 1880; Census Place: Yankton, Yankton, Dakota Territory; Roll: 115; Family History Film: 1254115; Page: 478C; Enumeration District: 106; Image: 0162
+  2 _APID 1,6742::48917899
+  1 SOUR @S_2081936676@
+  2 PAGE Year: 1900; Census Place: Gross, Boyd, Nebraska; Roll: 917; Page: 15B; Enumeration District: 0013; FHL microfilm: 1240917
+  2 _APID 1,7602::65108748
+  1 SOUR @S_963975347@
+  2 PAGE Class: RG10; Piece: 4903; Folio: 92; Page: 15; GSU roll: 848010
+  2 _APID 1,7619::10325343
+  1 SOUR @S_963975335@
+  2 PAGE Class: RG 9; Piece: 3679; Folio: 32; Page: 6; GSU roll: 543171
+  2 _APID 1,8767::12253826
+  1 SOUR @S_963975333@
+  2 PAGE Class: HO107; Piece: 2383; Folio: 732; Page: 21; GSU roll: 87061
+  2 _APID 1,8860::14435981
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::58398715
+  1 SOUR @S_964090844@
+  2 _APID 1,60901::761557800
+  1 SOUR @S349937376@
+  2 PAGE Library and Archives of the Nebraska State Historical Society; Lincoln, Nebraska
+  2 _APID 1,61335::1200057276

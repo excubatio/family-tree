@@ -1,0 +1,243 @@
+Name: HENRY R. PATTEN
+Person ID: 162201434808
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162201434808/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+HENRY R. PATTEN
+
+BIRTH 1839 • Madison Co., GA
+
+DEATH 18 AUG 1864 • CSA Hosp, Macon, Bibb Co., GA
+
+4th great-granduncleAdd tags
+Hints4Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1839
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1839 • Madison Co., GA
+
+Description
+3 sources
+
+1840
+Age
+1
+
+Birth of sister MARTHA F. PATTEN (1840–)
+
+1840 • Madison Co., GA
+
+1842
+Age
+3
+
+Death of mother Martha "Patsy" Wynn (1803–1842)
+
+5 Mar 1842 • Madison, Georgia, USA
+
+1850
+Age
+11
+
+Select fact
+Residence
+
+1850 • Subdivision 56, Madison, Georgia, USA
+
+Description
+1 source
+
+1850
+Age
+11
+
+Birth of brother WILLIAM FREDERICK ALEXANDER PATTEN (1850–1886)
+
+14 Feb 1850 • Madison Co., GA
+
+1860
+Age
+21
+
+Select fact
+Residence
+
+1860 • Danielsville, Madison, Georgia, USA
+
+Description
+1 source
+Possible marriage records
+Search
+Close
+
+1864
+Age
+25
+
+Death of brother JOHN WYNN PATTEN (1835–1864)
+
+14 May 1864 • Resaca, Chattanooga, TN CSA in Civil War
+
+1864
+Age
+25
+
+Death of father John Henry Patton (1804–1864)
+
+25 May 1864 • Madison Co., GA
+
+1864
+Age
+25
+
+Select fact
+Death
+
+18 Aug 1864 • CSA Hosp, Macon, Bibb Co., GA
+
+1 source
+Select fact
+Burial
+
+Carlton, Madison County, Georgia, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1850 United States Federal Census
+
+Select source
+
+1860 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+U.S., Find a Grave® Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+John Henry Patton
+
+1804–1864
+
+Martha "Patsy" Wynn
+
+1803–1842
+
+Siblings
+Spouse
+Martha F Patton
+
+1842–
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME HENRY R. /PATTEN/
+  2 GIVN HENRY R.
+  2 SURN PATTEN
+  2 SOUR @S_964048327@
+  3 PAGE The National Archives in Washington D.C.; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M653; Residence Date: 1860; Home in 1860: Madison, Georgia; Roll: M653_130; Page: 215; Family History Library Film
+  4 CONC : 803130
+  3 _APID 1,7667::11435260
+  2 SOUR @S_964085763@
+  3 PAGE The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: Subdivision 56, Madison, Georgia; Roll: 76; Page: 175b
+  3 _APID 1,8054::18797293
+  2 SOUR @S418661043@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/112324178/henry-p-patton
+  3 _APID 1,60525::72895196
+  1 SEX M
+  2 SOUR @S_964048327@
+  3 PAGE The National Archives in Washington D.C.; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M653; Residence Date: 1860; Home in 1860: Madison, Georgia; Roll: M653_130; Page: 215; Family History Library Film
+  4 CONC : 803130
+  3 _APID 1,7667::11435260
+  2 SOUR @S_964085763@
+  3 PAGE The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: Subdivision 56, Madison, Georgia; Roll: 76; Page: 175b
+  3 _APID 1,8054::18797293
+  2 SOUR @S418661043@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/112324178/henry-p-patton
+  3 _APID 1,60525::72895196
+  1 FAMC @F86@
+  1 FAMS @F44@
+  1 BIRT
+  2 DATE 1839
+  2 PLAC Madison Co., GA
+  2 SOUR @S_964048327@
+  3 PAGE The National Archives in Washington D.C.; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M653; Residence Date: 1860; Home in 1860: Madison, Georgia; Roll: M653_130; Page: 215; Family History Library Film
+  4 CONC : 803130
+  3 _APID 1,7667::11435260
+  2 SOUR @S_964085763@
+  3 PAGE The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: Subdivision 56, Madison, Georgia; Roll: 76; Page: 175b
+  3 _APID 1,8054::18797293
+  2 SOUR @S418661043@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/112324178/henry-p-patton
+  3 _APID 1,60525::72895196
+  1 RESI
+  2 DATE 1850
+  2 PLAC Subdivision 56, Madison, Georgia, USA
+  2 SOUR @S_964085763@
+  3 PAGE The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: Subdivision 56, Madison, Georgia; Roll: 76; Page: 175b
+  3 _APID 1,8054::18797293
+  1 RESI
+  2 DATE 1860
+  2 PLAC Danielsville, Madison, Georgia, USA
+  2 SOUR @S_964048327@
+  3 PAGE The National Archives in Washington D.C.; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M653; Residence Date: 1860; Home in 1860: Madison, Georgia; Roll: M653_130; Page: 215; Family History Library Film
+  4 CONC : 803130
+  3 _APID 1,7667::11435260
+  1 DEAT
+  2 DATE 18 Aug 1864
+  2 PLAC CSA Hosp, Macon, Bibb Co., GA
+  2 SOUR @S418661043@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/112324178/henry-p-patton
+  3 _APID 1,60525::72895196
+  1 BURI
+  2 PLAC Carlton, Madison County, Georgia, United States of America
+  2 SOUR @S418661043@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/112324178/henry-p-patton
+  3 _APID 1,60525::72895196
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 46036506805:1030:58437448
+  1 SOUR @S_964048327@
+  2 PAGE The National Archives in Washington D.C.; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M653; Residence Date: 1860; Home in 1860: Madison, Georgia; Roll: M653_130; Page: 215; Family History Library Film
+  3 CONC : 803130
+  2 _APID 1,7667::11435260
+  1 SOUR @S_964085763@
+  2 PAGE The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: Subdivision 56, Madison, Georgia; Roll: 76; Page: 175b
+  2 _APID 1,8054::18797293
+  1 SOUR @S418661043@
+  2 DATA
+  3 WWW https://www.findagrave.com/memorial/112324178/henry-p-patton
+  2 _APID 1,60525::72895196
+  1 OBJE @O455@

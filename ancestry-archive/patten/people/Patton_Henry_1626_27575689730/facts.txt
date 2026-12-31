@@ -1,0 +1,119 @@
+Name: Henry Patton
+Person ID: 27575689730
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27575689730/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Henry Patton
+
+BIRTH 31/1/1626 • Donegal, Ireland
+
+DEATH 1689 • Donegal, Ireland
+
+10th great-grandfatherAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1626
+
+Select fact
+Birth
+
+31/1/1626 • Donegal, Ireland
+
+1642
+
+Death of father Rev. William Patton (1590–1642)
+
+31/1/1642 • Donegal, Ireland
+
+Possible marriage records
+Hints
+Close
+
+1659
+Age
+33
+
+Death of mother Margaret Johnstone (1590–1659)
+
+1659 • Ireland
+
+1663
+Age
+37
+
+Birth of son Henry Patton Jr (1663–1743)
+
+1663 • Scotland
+
+1689
+Age
+63
+
+Select fact
+Death
+
+1689 • Donegal, Ireland
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Web links
+Select source
+
+Bio
+
+http://freepages.genealogy.rootsweb.ancestry.com/~swva/The Descendants of William Patton2.htm
+
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Rev. William Patton
+
+1590–1642
+
+Margaret Johnstone
+
+1590–1659
+
+Spouse and children
+Jane Guthrie Spears
+
+1620–1710
+
+Henry Patton Jr
+
+1663–1743
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Henry /Patton/
+  2 GIVN Henry
+  2 SURN Patton
+  1 SEX M
+  1 FAMC @F82@
+  1 FAMS @F39@
+  1 BIRT
+  2 DATE 31/1/1626
+  2 PLAC Donegal, Ireland
+  1 _WLNK
+  2 TITL Bio
+  2 NOTE http://freepages.genealogy.rootsweb.ancestry.com/~swva/The%20Descendants%20of%20William%20Patton2.htm
+  1 DEAT
+  2 DATE 1689
+  2 PLAC Donegal, Ireland
+  1 OBJE @O441@
+  2 _PRIM Y
+  1 OBJE @O370@
+  1 OBJE @O294@

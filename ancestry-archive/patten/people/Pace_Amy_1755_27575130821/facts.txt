@@ -1,0 +1,117 @@
+Name: Amy Pace
+Person ID: 27575130821
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27575130821/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Amy Pace
+
+BIRTH 1755 • Prince George, Prince George, Virginia, United States
+
+DEATH 1832 • Surry, Virginia, USA
+
+6th great-grandmotherAdd tags
+Hints5Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1755
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1755 • Prince George, Prince George, Virginia, United States
+
+1765
+Age
+10
+
+Select fact
+Marriage
+
+1765 • Surry, North Carolina, United States
+
+David Bray
+
+1743–1836
+
+1772
+Age
+17
+
+Select fact
+Marriage
+
+1772 • Surry, North Carolina, United States
+
+David Bray
+
+1743–1836
+
+1779
+Age
+24
+
+Birth of son Hanon David Bray (1779–1850)
+
+22 Feb 1779 • Eldora, Surry, North Carolina, United States
+
+1832
+Age
+77
+
+Select fact
+Death
+
+1832 • Surry, Virginia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Spouse and children
+David Bray
+
+1743–1836
+
+Hanon David Bray
+
+1779–1850
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Amy /Pace/
+  2 GIVN Amy
+  2 SURN Pace
+  1 SEX F
+  1 FAMS @F126@
+  1 BIRT
+  2 DATE 1755
+  2 PLAC Prince George, Prince George, Virginia, United States
+  1 DEAT
+  2 DATE 1832
+  2 PLAC Surry, Virginia, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 1820814337:1030:26319329
+  2 _APID 2016105668:1030:26541412
+  2 _APID 6895251706:1030:6525812

@@ -1,0 +1,170 @@
+Name: Frances Bullock
+Person ID: 27574784808
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574784808/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Frances Bullock
+
+BIRTH 9 APR 1770 • Warren County, North Carolina, USA
+
+DEATH 19 MAY 1820 • Danielsville, Madison, Georgia, United States
+
+6th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1770
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+9 Apr 1770 • Warren County, North Carolina, USA
+
+1787
+Age
+17
+
+Select fact
+Marriage
+
+1787 • , Wilkes, Georgia, USA
+
+George Allen
+
+1760–1806
+
+1790
+Age
+20
+
+Select fact
+Marriage
+
+Abt 1790 • Wilkes Co., Georgia
+
+George Allen
+
+1760–1806
+
+1793
+Age
+23
+
+Select fact
+Marriage
+
+24 Dec 1793 • Wilkes County, Georgia, USA
+
+George Allen
+
+1760–1806
+
+1794
+Age
+24
+
+Death of father Nathaniel Benjamin Bullock (1738–1794)
+
+1794 • Oglethorpe, Macon, Georgia, USA
+
+1795
+Age
+25
+
+Birth of daughter MARY HAWKINS ALLEN (1795–1880)
+
+1795 • Oglethorpe, Macon, Georgia, USA
+
+1806
+Age
+36
+
+Death of husband George Allen (1760–1806)
+
+Sep 1806 • , Oglethorpe, Georgia, USA
+
+1820
+Age
+50
+
+Select fact
+Death
+
+19 May 1820 • Danielsville, Madison, Georgia, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Nathaniel Benjamin Bullock
+
+1738–1794
+
+Mary Hawkins
+
+1746–1830
+
+Spouse and children
+George Allen
+
+1760–1806
+
+MARY HAWKINS ALLEN
+
+1795–1880
+
+Spouse
+Dabney L. Gholston
+
+1767–1825
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Frances /Bullock/
+  2 GIVN Frances
+  2 SURN Bullock
+  1 SEX F
+  1 FAMC @F111@
+  1 FAMS @F75@
+  1 FAMS @F80@
+  1 BIRT
+  2 DATE 9 Apr 1770
+  2 PLAC Warren County, North Carolina, USA
+  1 DEAT
+  2 DATE 19 May 1820
+  2 PLAC Danielsville, Madison, Georgia, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID -1272106220:1030:6483852
+  2 _APID -675051969:1030:9576075
+  2 _APID -595092810:1030:8122920
+  2 _APID 6159331219:1030:7383701
+  2 _APID 12523076931:1030:24209983
+  2 _APID 13895680065:1030:28874262
+  2 _APID 18566606745:1030:33996872
+  2 _APID 19086686909:1030:37343632
+  2 _APID 19783978296:1030:21920228
+  2 _APID 24072920313:1030:6503914
+  2 _APID 29564896399:1030:39837782
+  2 _APID 29784413469:1030:38722788
+  2 _APID 44096066578:1030:56440797

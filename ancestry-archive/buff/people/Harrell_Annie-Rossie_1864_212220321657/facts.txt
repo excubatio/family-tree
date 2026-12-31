@@ -1,0 +1,242 @@
+Name: Annie Rossie Harrell
+Person ID: 212220321657
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212220321657/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Annie Rossie Harrell
+
+BIRTH 5 MARCH 1864 • Georgia
+
+DEATH 9 NOVEMBER 1945
+
+2nd great-grandauntAdd tags
+Hints1Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1864
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+5 March 1864 • Georgia
+
+Description
+4 sources
+
+1866
+Age
+2
+
+Birth of brother Frank Owens Harrell (1866–1935)
+
+abt 1866 • Bainbridge, GA
+
+1869
+Age
+5
+
+Birth of sister Evelyn Haynes Harrell (1869–1953)
+
+21 July 1869 • Georgia, USA
+
+1870
+Age
+6
+
+Select fact
+Residence
+
+1870 • Bainbridge, Decatur, Georgia, USA
+
+Residence Post Office: Bainbridge
+
+1 source
+
+1880
+Age
+16
+
+Select fact
+Residence
+
+1880 • Bainbridge, Decatur, Georgia, USA
+
+Marital Status: Single; Relation to Head: Daughter
+
+1 source
+Possible marriage records
+Search
+Close
+
+1900
+Age
+36
+
+Select fact
+Residence
+
+1900 • Bainbridge, Decatur, Georgia, USA
+
+Marital Status: Widowed; Relation to Head: Daughter
+
+1 source
+
+1905
+Age
+41
+
+Death of father 2nd Lt. John Duke Harrell, CSA (1844–1905)
+
+10 Oct 1905 • Bainbridge, Decatur, Georgia, USA
+
+1927
+Age
+63
+
+Death of mother Annie E Owens (1845–1927)
+
+16 Oct 1927 • Bainbridge, Decatur, Georgia, USA
+
+1935
+Age
+71
+
+Death of brother Frank Owens Harrell (1866–1935)
+
+1935 • Massachusetts, United States of America
+
+1945
+Age
+81
+
+Select fact
+Death
+
+9 November 1945
+
+1 source
+Select fact
+Burial
+
+Bainbridge, Decatur County, Georgia, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1870 United States Federal Census
+
+Select source
+
+1880 United States Federal Census
+
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+2nd Lt. John Duke Harrell, CSA
+
+1844–1905
+
+Annie E Owens
+
+1845–1927
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Annie Rossie /Harrell/
+    GIVN: Annie Rossie
+    SURN: Harrell
+    SOUR: 1880 United States Federal Census @S598775828@
+      PAGE: Year: 1880; Census Place: Bainbridge, Decatur, Georgia; Roll: 143; Page: 118B; Enumeration District: 015
+      _APID: 1,6742::40805470
+    SOUR: 1870 United States Federal Census @S598775861@
+      PAGE: Year: 1870; Census Place: Bainbridge, Decatur, Georgia; Roll: M593_146; Page: 5A; Family History Library Film: 545645
+      _APID: 1,7163::14090416
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Bainbridge, Decatur, Georgia; Page: 5; Enumeration District: 0029; FHL microfilm: 1240191
+      _APID: 1,7602::8636177
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::57627259
+  SEX: F
+  FAMC: @F11@
+  BIRT: 
+    DATE: 5 March 1864
+    PLAC: Georgia
+    SOUR: 1880 United States Federal Census @S598775828@
+      PAGE: Year: 1880; Census Place: Bainbridge, Decatur, Georgia; Roll: 143; Page: 118B; Enumeration District: 015
+      _APID: 1,6742::40805470
+    SOUR: 1870 United States Federal Census @S598775861@
+      PAGE: Year: 1870; Census Place: Bainbridge, Decatur, Georgia; Roll: M593_146; Page: 5A; Family History Library Film: 545645
+      _APID: 1,7163::14090416
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Bainbridge, Decatur, Georgia; Page: 5; Enumeration District: 0029; FHL microfilm: 1240191
+      _APID: 1,7602::8636177
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::57627259
+  RESI: 
+    DATE: 1870
+    PLAC: Bainbridge, Decatur, Georgia, USA
+    SOUR: 1870 United States Federal Census @S598775861@
+      PAGE: Year: 1870; Census Place: Bainbridge, Decatur, Georgia; Roll: M593_146; Page: 5A; Family History Library Film: 545645
+      _APID: 1,7163::14090416
+    NOTE: Residence Post Office: Bainbridge
+  RESI: 
+    DATE: 1880
+    PLAC: Bainbridge, Decatur, Georgia, USA
+    SOUR: 1880 United States Federal Census @S598775828@
+      PAGE: Year: 1880; Census Place: Bainbridge, Decatur, Georgia; Roll: 143; Page: 118B; Enumeration District: 015
+      _APID: 1,6742::40805470
+    NOTE: Marital Status: Single; Relation to Head: Daughter
+  RESI: 
+    DATE: 1900
+    PLAC: Bainbridge, Decatur, Georgia, USA
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Bainbridge, Decatur, Georgia; Page: 5; Enumeration District: 0029; FHL microfilm: 1240191
+      _APID: 1,7602::8636177
+    NOTE: Marital Status: Widowed; Relation to Head: Daughter
+  DEAT: 
+    DATE: 9 November 1945
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::57627259
+  BURI: 
+    PLAC: Bainbridge, Decatur County, Georgia, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::57627259
+  SOUR: 1880 United States Federal Census @S598775828@
+    PAGE: Year: 1880; Census Place: Bainbridge, Decatur, Georgia; Roll: 143; Page: 118B; Enumeration District: 015
+    _APID: 1,6742::40805470
+  SOUR: 1870 United States Federal Census @S598775861@
+    PAGE: Year: 1870; Census Place: Bainbridge, Decatur, Georgia; Roll: M593_146; Page: 5A; Family History Library Film: 545645
+    _APID: 1,7163::14090416
+  SOUR: 1900 United States Federal Census @S598775819@
+    PAGE: Year: 1900; Census Place: Bainbridge, Decatur, Georgia; Page: 5; Enumeration District: 0029; FHL microfilm: 1240191
+    _APID: 1,7602::8636177
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    _APID: 1,60525::57627259

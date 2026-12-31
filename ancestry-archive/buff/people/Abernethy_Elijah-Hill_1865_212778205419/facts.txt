@@ -1,0 +1,397 @@
+Name: Elijah Hill Abernethy
+Person ID: 212778205419
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212778205419/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Elijah Hill Abernethy
+
+BIRTH OCT 1865 • North Carolina, USA
+
+DEATH 11 MAY 1902
+
+2nd great-grandfatherAdd tags
+Hints5Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1865
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Oct 1865 • North Carolina, USA
+
+Description
+7 sources
+
+1860
+
+Select fact
+Residence
+
+1860 • Morganton, Burke, North Carolina, USA
+
+Description
+1 source
+
+1869
+Age
+4
+
+Death of father Miles Alexander Abernathy (1812–1869)
+
+1869 • Gaston County, North Carolina, USA
+
+1888
+Age
+22
+
+Select fact
+Marriage
+
+17 January 1888 • Lincoln County, NC, North Carolina, USA
+
+Mary Ida Lineberger
+
+1869–1946
+
+2 sources
+
+1889
+Age
+24
+
+Birth of daughter Margaret Connie Abernathy (1889–1973)
+
+14 November 1889 • North Carolina, United States of America
+
+1890
+Age
+25
+
+Birth of daughter Cannie Abernethy (1890–1973)
+
+1890 • North Carolina
+
+1892
+Age
+27
+
+Birth of son Walter Abernethy (1892–1970)
+
+1892 • North Carolina
+
+1893
+Age
+27
+
+Birth of child Annie Bernice Litaker (1893–1942)
+
+30 September 1893 • Gaston County, North Carolina, United States of America
+
+1895
+Age
+30
+
+Birth of daughter Mary Eva Long (1895–1969)
+
+21 November 1895
+
+1896
+Age
+30
+
+Birth of son Lawrence Coleman Abernathy (1896–1919)
+
+29 May 1896 • Gaston Co
+
+1897
+Age
+31
+
+Birth of daughter Annie Bernice Abernathy (1897–1942)
+
+29 September 1897
+
+1899
+Age
+33
+
+Birth of son Ernest Abernethy (1899–1906)
+
+Mar 1899 • North Carolina, USA
+
+1900
+Age
+35
+
+Birth of daughter Virginia Lillian Jennie (Lineberger) Abernathy (1900–1947)
+
+21 December 1900 • Greenville, Greenville, South Carolina, USA
+
+1900
+Age
+35
+
+Select fact
+Residence
+
+1900 • Stanley, Gaston, North Carolina, USA
+
+Occupation: Farmer; Marital Status: Married; Relation to Head of House: Head
+
+1 source
+
+1902
+Age
+36
+
+Select fact
+Death
+
+11 May 1902
+
+2 sources
+Select fact
+Burial
+
+Alexis, Lincoln County, North Carolina, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1860 United States Federal Census
+
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+Geneanet Community Trees Index
+
+Select source
+
+North Carolina, Marriage Records, 1741-2011
+
+Select source
+
+North Carolina, U.S., Death Certificates, 1909-1976
+
+Select source
+
+North Carolina, U.S., Deaths, 1906-1930
+
+Select source
+
+U.S. City Directories, 1822-1995
+
+Select source
+
+U.S., Family History Books
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Miles Alexander Abernathy
+
+1812–1869
+
+Mary Clanton Abernethy
+
+1824–
+
+Spouse and children
+Mary Ida Lineberger
+
+1869–1946
+
+Margaret Connie Abernathy
+
+1889–1973
+
+Cannie Abernethy
+
+1890–1973
+
+Walter Abernethy
+
+1892–1970
+
+Annie Bernice Litaker
+
+1893–1942
+
+Mary Eva Long
+
+1895–1969
+
+Lawrence Coleman Abernathy
+
+1896–1919
+
+Annie Bernice Abernathy
+
+1897–1942
+
+Ernest Abernethy
+
+1899–1906
+
+Virginia Lillian Jennie (Lineberger) Abernathy
+
+1900–1947
+
+Ruby Hill Abernathy
+
+1903–1955
+
+Spouse
+Ida Lou Lineberger
+
+1869–1946
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Elijah Hill /Abernethy/
+    GIVN: Elijah Hill
+    SURN: Abernethy
+    SOUR: North Carolina, U.S., Death Certificates, 1909-1976 @S680876987@
+      PAGE: North Carolina State Archives; Raleigh, North Carolina; North Carolina Death Certificates
+      _APID: 1,1121::600224378
+    SOUR: U.S. City Directories, 1822-1995 @S598762372@
+      _APID: 1,2469::599853059
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Stanley, Gaston, North Carolina; Roll: 1196; Page: 7; Enumeration District: 0081
+      _APID: 1,7602::57085136
+    SOUR: 1860 United States Federal Census @S598775867@
+      PAGE: The National Archives in Washington D.C.; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M653; Residence Date: 1860; Home in 1860: Burke, North Carolina; Roll: M653_889; Page: 433; Family History Library Film: 80
+      _APID: 1,7667::41057386
+    SOUR: North Carolina, U.S., Deaths, 1906-1930 @S670283295@
+      DATA: 
+        WWW: https://familysearch.org/ark:/61903/1:1:F3H6-PLJ
+      _APID: 1,60090::353162
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/157255932/elijah-hill-abernethy
+      _APID: 1,60525::129416032
+    SOUR: North Carolina, Marriage Records, 1741-2011 @S600649471@
+      _APID: 1,60548::7183268
+    SOUR: U.S., Family History Books @S680876984@
+      PAGE: Abernethy or Abernathy Family Records; Author: Urbahns, Mary Frances Klipsch
+      _APID: 1,62282::4491451040
+    SOUR: Geneanet Community Trees Index @S680867783@
+      DATA: 
+        WWW: https://gw.geneanet.org/pattycate2022?n=abernathy&oc=1&p=elijah+hill
+      _APID: 1,62476::7258321628
+  SEX: M
+  FAMC: @F61@
+  FAMS: @F40@
+  FAMS: @F41@
+  BIRT: 
+    DATE: Oct 1865
+    PLAC: North Carolina, USA
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Stanley, Gaston, North Carolina; Roll: 1196; Page: 7; Enumeration District: 0081
+      _APID: 1,7602::57085136
+    SOUR: 1860 United States Federal Census @S598775867@
+      PAGE: The National Archives in Washington D.C.; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M653; Residence Date: 1860; Home in 1860: Burke, North Carolina; Roll: M653_889; Page: 433; Family History Library Film: 80
+      _APID: 1,7667::41057386
+    SOUR: North Carolina, U.S., Deaths, 1906-1930 @S670283295@
+      DATA: 
+        WWW: https://familysearch.org/ark:/61903/1:1:F3H6-PLJ
+      _APID: 1,60090::353162
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/157255932/elijah-hill-abernethy
+      _APID: 1,60525::129416032
+    SOUR: North Carolina, Marriage Records, 1741-2011 @S600649471@
+      _APID: 1,60548::7183268
+    SOUR: U.S., Family History Books @S680876984@
+      PAGE: Abernethy or Abernathy Family Records; Author: Urbahns, Mary Frances Klipsch
+      _APID: 1,62282::4491451040
+    SOUR: Geneanet Community Trees Index @S680867783@
+      DATA: 
+        WWW: https://gw.geneanet.org/pattycate2022?n=abernathy&oc=1&p=elijah+hill
+      _APID: 1,62476::7258321628
+  RESI: 
+    DATE: 1860
+    PLAC: Morganton, Burke, North Carolina, USA
+    SOUR: 1860 United States Federal Census @S598775867@
+      PAGE: The National Archives in Washington D.C.; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M653; Residence Date: 1860; Home in 1860: Burke, North Carolina; Roll: M653_889; Page: 433; Family History Library Film: 80
+      _APID: 1,7667::41057386
+  RESI: 
+    DATE: 1900
+    PLAC: Stanley, Gaston, North Carolina, USA
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Stanley, Gaston, North Carolina; Roll: 1196; Page: 7; Enumeration District: 0081
+      _APID: 1,7602::57085136
+    NOTE: Occupation: Farmer; Marital Status: Married; Relation to Head of House: Head
+  DEAT: 
+    DATE: 11 May 1902
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/157255932/elijah-hill-abernethy
+      _APID: 1,60525::129416032
+    SOUR: Geneanet Community Trees Index @S680867783@
+      DATA: 
+        WWW: https://gw.geneanet.org/pattycate2022?n=abernathy&oc=1&p=elijah+hill
+      _APID: 1,62476::7258321628
+  BURI: 
+    PLAC: Alexis, Lincoln County, North Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/157255932/elijah-hill-abernethy
+      _APID: 1,60525::129416032
+  SOUR: North Carolina, U.S., Death Certificates, 1909-1976 @S680876987@
+    PAGE: North Carolina State Archives; Raleigh, North Carolina; North Carolina Death Certificates
+    _APID: 1,1121::600224378
+  SOUR: U.S. City Directories, 1822-1995 @S598762372@
+    _APID: 1,2469::599853059
+  SOUR: 1900 United States Federal Census @S598775819@
+    PAGE: Year: 1900; Census Place: Stanley, Gaston, North Carolina; Roll: 1196; Page: 7; Enumeration District: 0081
+    _APID: 1,7602::57085136
+  SOUR: 1860 United States Federal Census @S598775867@
+    PAGE: The National Archives in Washington D.C.; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M653; Residence Date: 1860; Home in 1860: Burke, North Carolina; Roll: M653_889; Page: 433; Family History Library Film: 80
+    _APID: 1,7667::41057386
+  SOUR: North Carolina, U.S., Deaths, 1906-1930 @S670283295@
+    DATA: 
+      WWW: https://familysearch.org/ark:/61903/1:1:F3H6-PLJ
+    _APID: 1,60090::353162
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    DATA: 
+      WWW: https://www.findagrave.com/memorial/157255932/elijah-hill-abernethy
+    _APID: 1,60525::129416032
+  SOUR: North Carolina, Marriage Records, 1741-2011 @S600649471@
+    _APID: 1,60548::7183268
+  SOUR: U.S., Family History Books @S680876984@
+    PAGE: Abernethy or Abernathy Family Records; Author: Urbahns, Mary Frances Klipsch
+    _APID: 1,62282::4491451040
+  SOUR: Geneanet Community Trees Index @S680867783@
+    DATA: 
+      WWW: https://gw.geneanet.org/pattycate2022?n=abernathy&oc=1&p=elijah+hill
+    _APID: 1,62476::7258321628
+  OBJE: @O162@ (Death of E Hill Abernethy 1902)
+    _PRIM: Y
+  OBJE: @O48@ (12 May 1902, Page 1 -  at Newspapers.com)
+  OBJE: @O135@ (Death of E Hill Abernethy 1902)

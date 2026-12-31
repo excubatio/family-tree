@@ -1,0 +1,212 @@
+Name: Mary Frances carithers
+Person ID: 162690691067
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162690691067/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Mary Frances carithers
+
+BIRTH 21 DEC 1816
+
+DEATH Unknown
+
+4th great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1816
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+21 Dec 1816
+
+1817
+Age
+1
+
+Birth of brother Augustus W. CARITHERS (1817–)
+
+1817 • Madison County, Georgia USA
+
+1819
+Age
+3
+
+Birth of brother Robert D. CARITHERS (1819–)
+
+1819 • Madison County, Georgia USA
+
+1821
+Age
+5
+
+Birth of brother Berry T. CARITHERS (1821–)
+
+1821 • Madison County, Georgia USA
+
+1825
+Age
+9
+
+Birth of brother John J. CARITHERS (1825–1897)
+
+1825 • Madison County, Georgia USA
+
+1826
+Age
+10
+
+Birth of sister Elizabeth Jane CARITHERS (1826–)
+
+1826 • Madison County, Georgia USA
+
+1827
+Age
+11
+
+Birth of brother Russell Jones CARITHERS (1827–1880)
+
+1827 • Madison County, Georgia USA
+
+1828
+Age
+11
+
+Birth of brother Hugh Matthew carithers (1828–1891)
+
+28 Apr 1828 • , Madison, Georgia, USA
+
+1830
+Age
+14
+
+Birth of sister Emerline CARITHERS (1830–)
+
+1830 • Madison County, Georgia USA
+
+1834
+Age
+18
+
+Birth of sister Nancy A. CARITHERS (1834–1918)
+
+1834 • Madison County, Georgia, USA
+
+Possible marriage records
+Search
+Close
+
+1842
+Age
+25
+
+Death of father James Walton CARITHERS (1784–1842)
+
+29 Jan 1842 • Madison, Georgia, USA
+
+1860
+Age
+44
+
+Death of brother William D. CARITHERS (1812–1860)
+
+1860 • Madison County, Georgia USA
+
+1868
+Age
+51
+
+Death of brother Amos Carithers (1814–1868)
+
+25 Mar 1868 • Madison County, Georgia, United States
+
+1872
+Age
+55
+
+Death of mother Penelope P Tillman (1782–1872)
+
+6 Aug 1872 • Madison County, GA
+
+1880
+Age
+64
+
+Death of brother Russell Jones CARITHERS (1827–1880)
+
+1880 • Madison County, Georgia USA
+
+1891
+Age
+75
+
+Death of brother Hugh Matthew carithers (1828–1891)
+
+21 Dec 1891 • Elberton, Elbert, Georgia, USA
+
+1897
+Age
+80
+
+Death of brother John J. CARITHERS (1825–1897)
+
+20 Jan 1897 • , Madison, Georgia, USA
+
+1918
+Age
+101
+
+Death of sister Nancy A. CARITHERS (1834–1918)
+
+5 September 1918
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+James Walton CARITHERS
+
+1784–1842
+
+Penelope P Tillman
+
+1782–1872
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Mary Frances /carithers/
+  2 GIVN Mary Frances
+  2 SURN carithers
+  1 SEX M
+  1 FAMC @F69@
+  1 BIRT
+  2 DATE 21 Dec 1816
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID -1177797675:1030:3926812
+  2 _APID -1023204977:1030:7870580
+  2 _APID 270145207806:1030:101290913
+  2 _APID 352168933130:1030:164821927

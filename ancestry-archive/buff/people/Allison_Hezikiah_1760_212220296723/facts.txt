@@ -1,0 +1,110 @@
+Name: Hezikiah Allison
+Person ID: 212220296723
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212220296723/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Hezikiah Allison
+
+BIRTH 1760
+
+DEATH 1835
+
+3rd great-grandauntAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1760
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1760
+
+Possible marriage records
+Search
+Close
+
+1800
+Age
+40
+
+Birth of sister Sarah Mctyer (1800–1880)
+
+1800 • South Carolina
+
+1802
+Age
+42
+
+Birth of brother Robert Adair McTyer Sr (1802–1888)
+
+12 September 1802 • Blenheim, Marlboro County, South Carolina, United States of America
+
+1806
+Age
+46
+
+Birth of brother William Mctyre (1806–1854)
+
+26 Feb 1806 • Marlboro County, South Carolina, USA
+
+1817
+Age
+57
+
+Death of father William Andrew McTyer Jr (1760–1817)
+
+1817 • Marlboro, South Carolina, United States
+
+1835
+Age
+75
+
+Select fact
+Death
+
+1835
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+William Andrew McTyer Jr
+
+1760–1817
+
+Elizabeth Whittington
+
+1780–1862
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Hezikiah /Allison/
+    GIVN: Hezikiah
+    SURN: Allison
+  SEX: F
+  FAMC: @F55@
+  BIRT: 
+    DATE: 1760
+  DEAT: 
+    DATE: 1835
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree

@@ -1,0 +1,85 @@
+Name: Jacob Harrell
+Person ID: 212685218019
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212685218019/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Jacob Harrell
+
+BIRTH 1763 • Bertie County, North Carolina Province
+
+DEATH 04 FEB 1837 • Decatur, Georgia, USA
+
+6th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1763
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1763 • Bertie County, North Carolina Province
+
+Possible marriage records
+Search
+Close
+
+1802
+Age
+39
+
+Birth of son John Honeywell Harrell (Sr .) (Reverend) (1802–1876)
+
+18 Nov 1802 • Windsor, Bertie, North Carolina, United States
+
+1837
+Age
+74
+
+Select fact
+Death
+
+04 Feb 1837 • Decatur, Georgia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Add spouse
+John Honeywell Harrell (Sr .) (Reverend)
+
+1802–1876
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Jacob /Harrell/
+    GIVN: Jacob
+    SURN: Harrell
+  SEX: M
+  FAMS: @F87@
+  BIRT: 
+    DATE: 1763
+    PLAC: Bertie County, North Carolina Province
+  DEAT: 
+    DATE: 04 Feb 1837
+    PLAC: Decatur, Georgia, USA
+  OBJE: @O9@ (Numbered Records Books Concerning Military Operations and Service, Pay and Settlement of Accounts, and Supplies in the War Depar)
+    _PRIM: Y

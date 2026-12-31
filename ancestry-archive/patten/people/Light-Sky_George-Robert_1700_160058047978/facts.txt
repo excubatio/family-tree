@@ -1,0 +1,127 @@
+Name: George Robert Light Sky
+Person ID: 160058047978
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/160058047978/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+George Robert Light Sky
+
+BIRTH 1700 • Virginia, USA
+
+DEATH Burke County, North Carolina USA
+
+8th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1700
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1700 • Virginia, USA
+
+1723
+Age
+23
+
+Select fact
+Marriage
+
+Abt 1723
+
+MARY ELIZABETH "POLLY" WYESHA SHERWILL*
+
+1701–1769
+
+1724
+Age
+24
+
+Birth of daughter Charity Isabella Leyestisky 'Lightsky' (Cherokee-"Appearing Day") (1724–1803)
+
+1724 • North Carolina, USA
+
+1769
+Age
+69
+
+Death of wife MARY ELIZABETH "POLLY" WYESHA SHERWILL* (1701–1769)
+
+11 DEC 1769 • Burke, Fairfax, Virginia, USA
+
+1803
+Age
+103
+
+Death of daughter Charity Isabella Leyestisky 'Lightsky' (Cherokee-"Appearing Day") (1724–1803)
+
+29 May 1803 • Newtown, Madison County, Georgia, United States of America
+
+Select fact
+Death
+
+Burke County, North Carolina USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Chief/ Medicine Man Cherokee*
+
+1680–
+
+Appearing Day Lightsky*
+
+1680–
+
+Spouse and children
+MARY ELIZABETH "POLLY" WYESHA SHERWILL*
+
+1701–1769
+
+Charity Isabella Leyestisky 'Lightsky' (Cherokee-"Appearing Day")
+
+1724–1803
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME George Robert /Light Sky/
+  2 GIVN George Robert
+  2 SURN Light Sky
+  1 SEX M
+  1 FAMC @F130@
+  1 FAMS @F131@
+  1 BIRT
+  2 DATE 1700
+  2 PLAC Virginia, USA
+  1 DEAT
+  2 PLAC Burke County, North Carolina  USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 210025995917:1030:90080869
+  1 OBJE @O435@
+  2 _PRIM Y
+  1 OBJE @O188@
+  1 OBJE @O103@
+  1 OBJE @O442@
+  1 OBJE @O376@

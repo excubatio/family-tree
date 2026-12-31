@@ -1,0 +1,76 @@
+Name: Margaret White
+Person ID: 162207033425
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162207033425/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Margaret White
+
+BIRTH ABT 1824 • Georgia
+
+DEATH Unknown
+
+wife of 5th great-grandfatherAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1824
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Abt 1824 • Georgia
+
+Possible marriage records
+Hints
+Close
+
+1889
+Age
+65
+
+Death of husband Martin V. White (1802–1889)
+
+1889 • Elberton, Elbert, Georgia, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Spouse
+Martin V. White
+
+1802–1889
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Margaret /White/
+  2 GIVN Margaret
+  2 SURN White
+  1 SEX F
+  1 FAMS @F25@
+  1 BIRT
+  2 DATE Abt 1824
+  2 PLAC Georgia
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 412194911222:1030:106029099

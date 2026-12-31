@@ -1,0 +1,348 @@
+Name: James Walton CARITHERS
+Person ID: 27575129913
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27575129913/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+James Walton CARITHERS
+
+BIRTH 25 OCT 1784 • Union, South Carolina, USA
+
+DEATH 29 JAN 1842 • Madison, Georgia, USA
+
+5th great-grandfatherAdd tags
+Hints7Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1784
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+25 Oct 1784 • Union, South Carolina, USA
+
+Description
+1 source
+
+0
+
+Select fact
+Marriage
+
+00
+
+Penelope P Tillman
+
+1782–1872
+
+1812
+Age
+27
+
+Select fact
+Marriage
+
+January 29, 1812 • Madison County, Georgia, United States
+
+Penelope P Tillman
+
+1782–1872
+
+1812
+Age
+27
+
+Select fact
+Marriage
+
+01 Jun 1812 • , Madison, Georgia, USA
+
+Penelope P Tillman
+
+1782–1872
+
+1812
+Age
+27
+
+Select fact
+Marriage
+
+01 Jun 1812 • Madison County, Georgia, USA
+
+1812
+Age
+28
+
+Birth of son William D. CARITHERS (1812–1860)
+
+1812 • Madison County, Georgia USA
+
+1814
+Age
+29
+
+Birth of son Amos Carithers (1814–1868)
+
+17 Apr 1814 • Madison County, Georgia, United States
+
+1815
+Age
+30
+
+Birth of son James Walton Carithers (1815–)
+
+29 Mar 1815 • Madison County, Georgia
+
+1816
+Age
+32
+
+Birth of son Mary Frances carithers (1816–)
+
+21 Dec 1816
+
+1817
+Age
+33
+
+Birth of son Augustus W. CARITHERS (1817–)
+
+1817 • Madison County, Georgia USA
+
+1819
+Age
+35
+
+Birth of son Robert D. CARITHERS (1819–)
+
+1819 • Madison County, Georgia USA
+
+1821
+Age
+37
+
+Birth of son Berry T. CARITHERS (1821–)
+
+1821 • Madison County, Georgia USA
+
+1825
+Age
+41
+
+Birth of son John J. CARITHERS (1825–1897)
+
+1825 • Madison County, Georgia USA
+
+1826
+Age
+42
+
+Birth of daughter Elizabeth Jane CARITHERS (1826–)
+
+1826 • Madison County, Georgia USA
+
+1827
+Age
+43
+
+Birth of son Russell Jones CARITHERS (1827–1880)
+
+1827 • Madison County, Georgia USA
+
+1828
+Age
+43
+
+Birth of son Hugh Matthew carithers (1828–1891)
+
+28 Apr 1828 • , Madison, Georgia, USA
+
+1830
+Age
+46
+
+Birth of daughter Emerline CARITHERS (1830–)
+
+1830 • Madison County, Georgia USA
+
+1832
+Age
+47
+
+Death of father Robert A CARITHERS (1744–1832)
+
+04 Oct 1832 • Madison, Georgia, USA
+
+1834
+Age
+50
+
+Birth of daughter Nancy A. CARITHERS (1834–1918)
+
+1834 • Madison County, Georgia, USA
+
+1842
+Age
+57
+
+Select fact
+Death
+
+29 Jan 1842 • Madison, Georgia, USA
+
+1 source
+
+1848
+
+Select fact
+Marriage
+
+1848
+
+Penelope P Tillman
+
+1782–1872
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Geneanet Community Trees Index
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Robert A CARITHERS
+
+1744–1832
+
+Mary LUCKIE
+
+1758–1842
+
+Spouse and children
+Penelope P Tillman
+
+1782–1872
+
+William D. CARITHERS
+
+1812–1860
+
+Amos Carithers
+
+1814–1868
+
+James Walton Carithers
+
+1815–
+
+Mary Frances carithers
+
+1816–
+
+Augustus W. CARITHERS
+
+1817–
+
+Robert D. CARITHERS
+
+1819–
+
+Berry T. CARITHERS
+
+1821–
+
+John J. CARITHERS
+
+1825–1897
+
+Elizabeth Jane CARITHERS
+
+1826–
+
+Russell Jones CARITHERS
+
+1827–1880
+
+Hugh Matthew carithers
+
+1828–1891
+
+Emerline CARITHERS
+
+1830–
+
+Nancy A. CARITHERS
+
+1834–1918
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME James Walton /CARITHERS/
+  2 GIVN James Walton
+  2 SURN CARITHERS
+  2 SOUR @S401604776@
+  3 DATA
+  4 WWW https://gw.geneanet.org/cschlienger?n=carithers&oc=&p=james+walton
+  3 _APID 1,62476::7076754018
+  1 SEX M
+  1 FAMC @F26@
+  1 FAMS @F69@
+  1 BIRT
+  2 DATE 25 Oct 1784
+  2 PLAC Union, South Carolina, USA
+  2 SOUR @S401604776@
+  3 DATA
+  4 WWW https://gw.geneanet.org/cschlienger?n=carithers&oc=&p=james+walton
+  3 _APID 1,62476::7076754018
+  1 BIRT
+  2 DATE 25 Oct 1784
+  2 PLAC Abbeville, South Carolina
+  1 MARR
+  2 DATE 01 Jun 1812
+  2 PLAC Madison County, Georgia, USA
+  1 DEAT
+  2 DATE 29 Jan 1842
+  2 PLAC Madison, Georgia, USA
+  2 SOUR @S401604776@
+  3 DATA
+  4 WWW https://gw.geneanet.org/cschlienger?n=carithers&oc=&p=james+walton
+  3 _APID 1,62476::7076754018
+  1 DEAT
+  2 DATE 29 jan 1842
+  2 PLAC Madison County, Georgia, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID -2101846330:1030:232563
+  2 _APID -1177843707:1030:3926812
+  2 _APID -1023208826:1030:7870580
+  2 _APID 1854667904:1030:3342976
+  2 _APID 38238789144:1030:69451174
+  2 _APID 40306666988:1030:69985665
+  2 _APID 102492286769:1030:85551650
+  2 _APID 270009564853:1030:101290913
+  2 _APID 352168933120:1030:164821927
+  1 SOUR @S401604776@
+  2 DATA
+  3 WWW https://gw.geneanet.org/cschlienger?n=carithers&oc=&p=james+walton
+  2 _APID 1,62476::7076754018

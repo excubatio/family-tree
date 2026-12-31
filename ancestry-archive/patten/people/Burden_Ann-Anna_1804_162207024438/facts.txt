@@ -1,0 +1,175 @@
+Name: Ann "Anna" Burden
+Person ID: 162207024438
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162207024438/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Ann "Anna" Burden
+
+BIRTH 10 OCT 1804 • Elbert District, Georgia, United States
+
+DEATH AFT 1860 • Elbert District, Georgia, United States
+
+5th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1804
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+10 Oct 1804 • Elbert District, Georgia, United States
+
+1823
+Age
+18
+
+Select fact
+Marriage
+
+27 Feb 1823 • Elbert District, Georgia, United States
+
+Martin V. White
+
+1802–1889
+
+1 source
+
+1823
+Age
+19
+
+Birth of son Pvt./Cpl. William B. White, CSA (1823–1862)
+
+18 November 1823 • Elbert County, Georgia, United States of America
+
+1825
+Age
+20
+
+Birth of son Pvt. Steven Joshua White, CSA (1825–1862)
+
+5 October 1825 • Elbert County, Georgia, United States of America
+
+1834
+Age
+30
+
+Birth of son 5th Sgt. Luke Hiram White, CSA (1834–1863)
+
+1834 • Madison County, Georgia, United States of America
+
+1835
+Age
+30
+
+Birth of son Pvt. Nelson A. White, CSA (1835–1863)
+
+22 Apr 1835 • Elbert District, Georgia, United States
+
+1840
+Age
+35
+
+Birth of son Cpl. Archibald Lacy "Archie" White, CSA (1840–1922)
+
+28 August 1840 • Elbert County, Georgia, United States of America
+
+1860
+Age
+56
+
+Select fact
+Death
+
+Aft 1860 • Elbert District, Georgia, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Georgia Marriages to 1850
+
+Select source
+
+Georgia, Deaths Index, 1914-1927
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Martin V. White
+
+1802–1889
+
+Pvt./Cpl. William B. White, CSA
+
+1823–1862
+
+Pvt. Steven Joshua White, CSA
+
+1825–1862
+
+5th Sgt. Luke Hiram White, CSA
+
+1834–1863
+
+Pvt. Nelson A. White, CSA
+
+1835–1863
+
+Cpl. Archibald Lacy "Archie" White, CSA
+
+1840–1922
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Ann "Anna" /Burden/
+  2 GIVN Ann "Anna"
+  2 SURN Burden
+  2 SOUR @S_964092069@
+  3 _APID 1,2085::18577
+  2 SOUR @S_964048359@
+  3 PAGE Georgia Department of Health and Vital Statistics; Atlanta, Georgia
+  3 _APID 1,2562::75067997
+  1 SEX F
+  1 FAMS @F119@
+  1 BIRT
+  2 DATE 10 Oct 1804
+  2 PLAC Elbert District, Georgia, United States
+  1 DEAT
+  2 DATE Aft 1860
+  2 PLAC Elbert District, Georgia, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 6026606497:1030:5056939
+  2 _APID 232055994735:1030:100451823
+  2 _APID 272089740020:1030:104609177
+  2 _APID 300011277723:1030:101613372
+  2 _APID 412188539602:1030:106029099
+  1 SOUR @S_964092069@
+  2 _APID 1,2085::18577
+  1 SOUR @S_964048359@
+  2 PAGE Georgia Department of Health and Vital Statistics; Atlanta, Georgia
+  2 _APID 1,2562::75067997

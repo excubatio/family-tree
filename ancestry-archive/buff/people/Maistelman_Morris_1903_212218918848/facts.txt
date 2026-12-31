@@ -1,0 +1,269 @@
+Name: Morris Maistelman
+Person ID: 212218918848
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212218918848/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Morris Maistelman
+
+BIRTH ABT 1903 • Russia
+
+DEATH 14 JUN 1982 • Fort Lauderdale, Broward, Florida, USA
+
+great-granduncleAdd tags
+Hints10Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1903
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+abt 1903 • Russia
+
+Description
+3 sources
+
+1906
+Age
+3
+
+Select fact
+Arrival
+
+1906
+
+Description
+1 source
+
+1910
+Age
+7
+
+Select fact
+Residence
+
+1910 • Albany Ward 4, Albany, New York, USA
+
+Marital Status: Single; Relation to Head of House: Son
+
+1 source
+
+1910
+Age
+7
+
+Select fact
+Arrival
+
+1910
+
+Description
+1 source
+
+1915
+Age
+12
+
+Select fact
+Residence
+
+1 June 1915 • Albany Ward 4, Albany, New York, United States
+
+Relation to Head of House: Son
+
+1 source
+
+1920
+Age
+17
+
+Select fact
+Residence
+
+1920 • Albany Ward 5, Albany, New York, USA
+
+Marital Status: Single; Relation to Head: Son
+
+1 source
+Possible marriage records
+Hints
+Close
+
+1928
+Age
+25
+
+Death of father Abram Maistelman (1869–1928)
+
+2 Sep 1928 • Albany, N.Y.
+
+1931
+Age
+28
+
+Death of brother Louis Maistelman (1902–1931)
+
+1931
+
+1955
+Age
+52
+
+Death of brother Harry Maistelman (1891–1955)
+
+21 Jan 1955 • Albany, Albany, New York, USA
+
+1963
+Age
+60
+
+Death of brother Meyer Stanley Maistelman (1896–1963)
+
+18 Feb 1963 • Utica, Oneida, New York, USA
+
+1971
+Age
+68
+
+Death of sister Rese B Maistelman (1893–1971)
+
+1971 • Albany, Albany, New York, USA
+
+1982
+Age
+79
+
+Select fact
+Death
+
+14 Jun 1982 • Fort Lauderdale, Broward, Florida, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+1920 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+New York, State Census, 1915
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Abram Maistelman
+
+1869–1928
+
+Chana Leah (Jennie) Stein
+
+1870–
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Morris /Maistelman/
+    GIVN: Morris
+    SURN: Maistelman
+    SOUR: New York, State Census, 1915 @S598762158@
+      PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1915; Election District: 03; Assembly District: 02; City: Albany Ward 4; County: Albany; Page: 03
+      _APID: 1,2703::156924
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Albany Ward 4, Albany, New York; Roll: T624_920; Page: 10B; Enumeration District: 0019; FHL microfilm: 1374933
+      _APID: 1,7884::103594465
+  NAME: Morris /Marzelman/
+    GIVN: Morris
+    SURN: Marzelman
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Albany Ward 5, Albany, New York; Roll: T625_1081; Page: 2A; Enumeration District: 27
+      _APID: 1,6061::61050913
+  SEX: M
+  FAMC: @F17@
+  BIRT: 
+    DATE: abt 1903
+    PLAC: Russia
+    SOUR: New York, State Census, 1915 @S598762158@
+      PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1915; Election District: 03; Assembly District: 02; City: Albany Ward 4; County: Albany; Page: 03
+      _APID: 1,2703::156924
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Albany Ward 5, Albany, New York; Roll: T625_1081; Page: 2A; Enumeration District: 27
+      _APID: 1,6061::61050913
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Albany Ward 4, Albany, New York; Roll: T624_920; Page: 10B; Enumeration District: 0019; FHL microfilm: 1374933
+      _APID: 1,7884::103594465
+  EVEN: 
+    TYPE: Arrival
+    DATE: 1906
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Albany Ward 4, Albany, New York; Roll: T624_920; Page: 10B; Enumeration District: 0019; FHL microfilm: 1374933
+      _APID: 1,7884::103594465
+  EVEN: 
+    TYPE: Arrival
+    DATE: 1910
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Albany Ward 5, Albany, New York; Roll: T625_1081; Page: 2A; Enumeration District: 27
+      _APID: 1,6061::61050913
+  RESI: 
+    DATE: 1910
+    PLAC: Albany Ward 4, Albany, New York, USA
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Albany Ward 4, Albany, New York; Roll: T624_920; Page: 10B; Enumeration District: 0019; FHL microfilm: 1374933
+      _APID: 1,7884::103594465
+    NOTE: Marital Status: Single; Relation to Head of House: Son
+  RESI: 
+    DATE: 1 June 1915
+    PLAC: Albany Ward 4, Albany, New York, United States
+    SOUR: New York, State Census, 1915 @S598762158@
+      PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1915; Election District: 03; Assembly District: 02; City: Albany Ward 4; County: Albany; Page: 03
+      _APID: 1,2703::156924
+    NOTE: Relation to Head of House: Son
+  RESI: 
+    DATE: 1920
+    PLAC: Albany Ward 5, Albany, New York, USA
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Albany Ward 5, Albany, New York; Roll: T625_1081; Page: 2A; Enumeration District: 27
+      _APID: 1,6061::61050913
+    NOTE: Marital Status: Single; Relation to Head: Son
+  DEAT: 
+    DATE: 14 Jun 1982
+    PLAC: Fort Lauderdale, Broward, Florida, USA
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 24065551480:1030:47010686
+    _APID: 48450416553:1030:82097079
+    _APID: 48592786382:1030:89262933
+    _APID: 282651239377:1030:202501366
+  SOUR: New York, State Census, 1915 @S598762158@
+    PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1915; Election District: 03; Assembly District: 02; City: Albany Ward 4; County: Albany; Page: 03
+    _APID: 1,2703::156924
+  SOUR: 1920 United States Federal Census @S598762338@
+    PAGE: Year: 1920; Census Place: Albany Ward 5, Albany, New York; Roll: T625_1081; Page: 2A; Enumeration District: 27
+    _APID: 1,6061::61050913
+  SOUR: 1910 United States Federal Census @S598763223@
+    PAGE: Year: 1910; Census Place: Albany Ward 4, Albany, New York; Roll: T624_920; Page: 10B; Enumeration District: 0019; FHL microfilm: 1374933
+    _APID: 1,7884::103594465

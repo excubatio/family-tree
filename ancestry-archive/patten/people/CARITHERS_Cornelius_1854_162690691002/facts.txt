@@ -1,0 +1,115 @@
+Name: Cornelius CARITHERS
+Person ID: 162690691002
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162690691002/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Cornelius CARITHERS
+
+BIRTH 1854 • Madison County, Georgia USA
+
+DEATH Unknown
+
+3rd great-granduncleAdd tags
+Hints10Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1854
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1854 • Madison County, Georgia USA
+
+1859
+Age
+5
+
+Birth of brother Cornelius CARITHERS (1859–)
+
+1859 • Madison County, Georgia USA
+
+1878
+Age
+24
+
+Death of sister Elizabeth O. CARITHERS (1848–1878)
+
+1878 • , Madison, Georgia, USA
+
+1887
+Age
+33
+
+Death of sister Amanda Evelina "Pinkie" CARITHERS (1846–1887)
+
+11 Mar 1887 • Jackson County, Georgia, USA
+
+1897
+Age
+43
+
+Death of mother Mary Frances Thompson (1827–1897)
+
+03 Jun 1897 • Madison, Georgia, USA
+
+1924
+Age
+70
+
+Death of brother Walton "Walt" Monroe Carithers (1849–1924)
+
+7 Mar 1924 • Madison, Georgia, USA
+
+Possible death records
+Hints
+Close
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+James Walton Carithers
+
+1815–
+
+Mary Frances Thompson
+
+1827–1897
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Cornelius /CARITHERS/
+  2 GIVN Cornelius
+  2 SURN CARITHERS
+  1 SEX M
+  1 FAMC @F117@
+  1 BIRT
+  2 DATE 1854
+  2 PLAC Madison County, Georgia USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID -2065201735:1030:232563
+  2 _APID -1023208796:1030:7870580
+  2 _APID 102142851146:1030:85551650

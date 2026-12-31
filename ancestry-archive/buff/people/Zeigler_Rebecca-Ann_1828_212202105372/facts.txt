@@ -1,0 +1,184 @@
+Name: Rebecca Ann Zeigler
+Person ID: 212202105372
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212202105372/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Rebecca Ann Zeigler
+
+BIRTH 17 AUG 1828 • Quincy, Gadsden County, Florida, USA
+
+DEATH 23 FEB 1910 • Quincy Gadsden County Florida USA
+
+3rd great-grandmotherAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1828
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+17 Aug 1828 • Quincy, Gadsden County, Florida, USA
+
+Description
+1 source
+
+1832
+Age
+3
+
+Birth of brother Jacob Aquilla Zeigler (1832–1873)
+
+24 April 1832 • Barnwell County, South Carolina, USA
+
+1846
+Age
+17
+
+Select fact
+Marriage
+
+27 Jan 1846 • Quincy, Gadsden, Florida
+
+Robert Fitzgerald Jones
+
+1820–1890
+
+1847
+Age
+19
+
+Birth of daughter Mary Eugenia Jones (1847–1918)
+
+04 October 1847 • Quincy, Gadsden Co., Florida
+
+1859
+Age
+30
+
+Death of mother Mary Elizabeth Burton (1807–1859)
+
+19 Jan 1859 • Quincy, Florida
+
+1873
+Age
+45
+
+Death of brother Jacob Aquilla Zeigler (1832–1873)
+
+31 October 1873 • Gadsden County, Florida, USA
+
+1876
+Age
+48
+
+Death of father Nathaniel Daniel Zeigler (1807–1876)
+
+26 Dec 1876 • Quincy, Gadsden County, Florida, USA
+
+1890
+Age
+61
+
+Death of husband Robert Fitzgerald Jones (1820–1890)
+
+11 MAR 1890 • Quincy, Gadsden, Florida
+
+1910
+Age
+81
+
+Select fact
+Death
+
+23 Feb 1910 • Quincy Gadsden County Florida USA
+
+1 source
+Select fact
+Burial
+
+Quincy, Gadsden County, Florida, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Nathaniel Daniel Zeigler
+
+1807–1876
+
+Mary Elizabeth Burton
+
+1807–1859
+
+Siblings
+Spouse and children
+Robert Fitzgerald Jones
+
+1820–1890
+
+Mary Eugenia Jones
+
+1847–1918
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Rebecca Ann /Zeigler/
+    GIVN: Rebecca Ann
+    SURN: Zeigler
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::6397638
+  SEX: F
+  FAMC: @F9@
+  FAMS: @F8@
+  BIRT: 
+    DATE: 17 Aug 1828
+    PLAC: Quincy, Gadsden County, Florida, USA
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::6397638
+  DEAT: 
+    DATE: 23 Feb 1910
+    PLAC: Quincy Gadsden County Florida USA
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::6397638
+  BURI: 
+    PLAC: Quincy, Gadsden County, Florida, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::6397638
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 48578407560:1030:82023
+    _APID: 380082072705:1030:60022812
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    _APID: 1,60525::6397638
+  OBJE: @O125@ (Rebecca Ann Zeigler Jones of Quincy 1)
+    _PRIM: Y
+  OBJE: @O235@ (Rebecca Ann Zeigler Jones of Quincy 2)
+  OBJE: @O32@ (Rebecca Ann Zeigler Jones of Quincy 2)
+  OBJE: @O94@ (Rebecca Ann Zeigler Jones of Quincy)
+  OBJE: @O190@ (Rebecca Ann Zeigler Jones of Quincy 1)

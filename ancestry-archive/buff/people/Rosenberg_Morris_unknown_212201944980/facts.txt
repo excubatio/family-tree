@@ -1,0 +1,83 @@
+Name: Morris Rosenberg
+Person ID: 212201944980
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212201944980/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Morris Rosenberg
+
+BIRTH Shumsk, Poland
+
+DEATH 1925 • Sturgeon Falls, Nipissing, Ontario, Canada
+
+2nd great-grandfatherAdd tags
+Hints1Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+Select fact
+Birth
+
+Shumsk, Poland
+
+Possible marriage records
+Search
+Close
+
+1900
+Age
+1900
+
+Birth of daughter Miriam Rosenberg (1900–1969)
+
+1900 • Poland
+
+1925
+Age
+1925
+
+Select fact
+Death
+
+1925 • Sturgeon Falls, Nipissing, Ontario, Canada
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Chaim Rosenberg
+
+1818–1925
+
+Spouse and children
+Gittel Stein
+
+–1926
+
+Miriam Rosenberg
+
+1900–1969
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Morris /Rosenberg/
+    GIVN: Morris
+    SURN: Rosenberg
+  SEX: M
+  FAMC: @F91@
+  FAMS: @F67@
+  BIRT: 
+    PLAC: Shumsk, Poland
+  DEAT: 
+    DATE: 1925
+    PLAC: Sturgeon Falls, Nipissing, Ontario, Canada

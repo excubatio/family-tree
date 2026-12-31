@@ -1,0 +1,234 @@
+Name: Robert Lee Lineberger
+Person ID: 212261359082
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212261359082/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Robert Lee Lineberger
+
+BIRTH 1883
+
+DEATH 1967
+
+2nd great-granduncleAdd tags
+Hints15Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1883
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1883
+
+Description
+1 source
+
+1885
+Age
+2
+
+Birth of brother Coleman Avery Lineberger (1885–1958)
+
+29 August 1885
+
+Possible marriage records
+Search
+Close
+
+1906
+Age
+23
+
+Death of mother Margaret Gabriella Lineberger (1849–1906)
+
+23 December 1906
+
+1909
+Age
+26
+
+Birth of child Ormand Reid Lineberger (1909–1989)
+
+1 December 1909 • Gaston County, North Carolina, United States of America
+
+1911
+Age
+28
+
+Birth of child Robert Max Lineberger (1911–1996)
+
+15 August 1911 • Gaston County, North Carolina, United States of America
+
+1913
+Age
+30
+
+Death of sister Laura Eva Linebarger (1877–1913)
+
+21 Nov 1913
+
+1926
+Age
+43
+
+Death of sister Addie Linebarger (1876–1926)
+
+21 Jun 1926 • Lincoln, North Carolina
+
+1940
+Age
+57
+
+Death of father Adolphus Coleman Lineberger (1851–1940)
+
+23 June 1940 • Lincoln County, North Carolina, United States of America
+
+1946
+Age
+63
+
+Death of sister Mary Ida Lineberger (1869–1946)
+
+10 July 1946 • Charlotte, Mecklenburg County, North Carolina, United States of America
+
+1952
+Age
+69
+
+Death of brother Daniel Edgar Linebarger (1870–1952)
+
+8 July 1952 • Greenville, Greenville, South Carolina, USA
+
+1954
+Age
+71
+
+Death of brother Samuel Linebarger (1873–1954)
+
+15 February 1954 • Richland County, South Carolina, United States of America
+
+1958
+Age
+75
+
+Death of brother Coleman Avery Lineberger (1885–1958)
+
+1 May 1958
+
+1963
+Age
+80
+
+Death of sister Bessie Susan Dellinger (1879–1963)
+
+8 January 1963
+
+1967
+Age
+84
+
+Select fact
+Death
+
+1967
+
+1 source
+Select fact
+Burial
+
+Catawba, Catawba County, North Carolina, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Adolphus Coleman Lineberger
+
+1851–1940
+
+Margaret Gabriella Lineberger
+
+1849–1906
+
+Siblings
+Spouse and children
+Mary Bland Lineberger
+
+1880–1967
+
+Ormand Reid Lineberger
+
+1909–1989
+
+Robert Max Lineberger
+
+1911–1996
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Robert Lee /Lineberger/
+    GIVN: Robert Lee
+    SURN: Lineberger
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/79142697/robert_lee-lineberger
+      _APID: 1,60525::36736404
+  SEX: M
+  FAMC: @F45@
+  FAMS: @F13@
+  BIRT: 
+    DATE: 1883
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/79142697/robert_lee-lineberger
+      _APID: 1,60525::36736404
+  DEAT: 
+    DATE: 1967
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/79142697/robert_lee-lineberger
+      _APID: 1,60525::36736404
+  BURI: 
+    PLAC: Catawba, Catawba County, North Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/79142697/robert_lee-lineberger
+      _APID: 1,60525::36736404
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    DATA: 
+      WWW: https://www.findagrave.com/memorial/79142697/robert_lee-lineberger
+    _APID: 1,60525::36736404
+  OBJE: @O35@ (Robert Lee Lineberger)
+    _PRIM: Y
+    _CROP: 
+      _LEFT: 0
+      _TOP: 61
+      _WDTH: 1018
+      _HGHT: 1018
+      _TYPE: primary
+  OBJE: @O173@ (Robert Lee Lineberger)
+  OBJE: @O20@ (Adolphus Coleman Lineberger  Family)
+  OBJE: @O255@ (Lee Lineberger and his work horses)
+  OBJE: @O83@ (Ormand Reid Lineberger)
+  OBJE: @O143@ (Robert Lee Lineberger)

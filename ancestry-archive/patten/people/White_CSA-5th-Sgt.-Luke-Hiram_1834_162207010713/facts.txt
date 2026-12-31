@@ -1,0 +1,321 @@
+Name: CSA, 5th Sgt. Luke Hiram White
+Person ID: 162207010713
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162207010713/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+5th Sgt. Luke Hiram White, CSA
+
+BIRTH 1834 • Madison County, Georgia, United States of America
+
+DEATH 19 NOV 1863 • Point Lookout, St. Mary's County, Maryland, United States of America
+
+4th great-grandfatherAdd tags
+Hints18Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1834
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1834 • Madison County, Georgia, United States of America
+
+Description
+2 sources
+
+1835
+Age
+1
+
+Birth of brother Pvt. Nelson A. White, CSA (1835–1863)
+
+22 Apr 1835 • Elbert District, Georgia, United States
+
+1840
+Age
+6
+
+Birth of brother Cpl. Archibald Lacy "Archie" White, CSA (1840–1922)
+
+28 August 1840 • Elbert County, Georgia, United States of America
+
+1855
+Age
+21
+
+Select fact
+Marriage
+
+6 Nov 1855 • Madison, Georgia, USA
+
+Elizabeth Anne "Betsy" Powers
+
+1838–1890
+
+1 source
+
+1857
+Age
+23
+
+Birth of son Rev. James Mankin White + (1857–1920)
+
+18 December 1857 • Madison County, Georgia, United States of America
+
+1860
+Age
+26
+
+Select fact
+Residence
+
+1860 • Madison, Georgia, USA
+
+Residence Post Office: Danielsville
+
+1 source
+
+1860
+Age
+26
+
+Death of mother Ann "Anna" Burden (1804–1860)
+
+Aft 1860 • Elbert District, Georgia, United States
+
+1861
+Age
+27
+
+Select fact
+Military
+
+15 Jul 1861 • Georgia
+
+Description
+1 source
+
+1862
+Age
+28
+
+Death of brother Pvt. Steven Joshua White, CSA (1825–1862)
+
+23 May 1862 • Savannah, Chatham County, Georgia
+
+1862
+Age
+28
+
+Death of brother Pvt./Cpl. William B. White, CSA (1823–1862)
+
+12 August 1862 • Battles of Garnette's & Golding's Farms, Henrico County, Virginia
+
+1863
+Age
+29
+
+Select fact
+Death
+
+19 Nov 1863 • Point Lookout, St. Mary's County, Maryland, United States of America
+
+2 sources
+Select fact
+Burial
+
+Scotland, St. Mary's County, Maryland, United States of America
+
+2 sources
+Select fact
+Residence
+
+Elbert County, Georgia
+
+Description
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1860 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Georgia, Deaths Index, 1914-1927
+
+Select source
+
+Georgia, Marriage Records From Select Counties, 1828-1978
+
+Select source
+
+U.S., Burial Registers, Military Posts and National Cemeteries, 1862-1960
+
+Select source
+
+U.S., Civil War Soldier Records and Profiles, 1861-1865
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Martin V. White
+
+1802–1889
+
+Ann "Anna" Burden
+
+1804–1860
+
+Siblings
+Spouse and children
+Elizabeth Anne "Betsy" Powers
+
+1838–1890
+
+Rev. James Mankin White +
+
+1857–1920
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME 5th Sgt. Luke Hiram /White, CSA/
+  2 GIVN 5th Sgt. Luke Hiram
+  2 SURN White, CSA
+  2 SOUR @S347882141@
+  3 _APID 1,1555::3713853
+  2 SOUR @S_964048359@
+  3 PAGE Georgia Department of Health and Vital Statistics; Atlanta, Georgia
+  3 _APID 1,2562::60123063
+  2 SOUR @S348435211@
+  3 _APID 1,3135::263605
+  2 SOUR @S_964089717@
+  3 _APID 1,4766::894151
+  2 SOUR @S_964048327@
+  3 PAGE Year: 1860; Census Place: Madison, Georgia; Page: 179; Family History Library Film: 803130
+  3 _APID 1,7667::11432395
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::83591802
+  1 SEX M
+  1 FAMC @F119@
+  1 FAMS @F149@
+  1 BIRT
+  2 DATE 1834
+  2 PLAC Madison County, Georgia, United States of America
+  2 SOUR @S_964048327@
+  3 PAGE Year: 1860; Census Place: Madison, Georgia; Page: 179; Family History Library Film: 803130
+  3 _APID 1,7667::11432395
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::83591802
+  1 RESI
+  2 DATE 1860
+  2 PLAC Madison, Georgia, USA
+  2 SOUR @S_964048327@
+  3 PAGE Year: 1860; Census Place: Madison, Georgia; Page: 179; Family History Library Film: 803130
+  3 _APID 1,7667::11432395
+  2 NOTE Residence Post Office: Danielsville
+  1 _MILT
+  2 DATE 15 Jul 1861
+  2 PLAC Georgia
+  2 SOUR @S347882141@
+  3 _APID 1,1555::3713853
+  1 RESI
+  2 PLAC Elbert County, Georgia
+  2 SOUR @S347882141@
+  3 _APID 1,1555::3713853
+  1 DEAT
+  2 DATE 19 Nov 1863
+  2 PLAC Point Lookout, St. Mary's County, Maryland, United States of America
+  2 SOUR @S348435211@
+  3 _APID 1,3135::263605
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::83591802
+  1 BURI
+  2 PLAC Scotland, St. Mary's County, Maryland, United States of America
+  2 SOUR @S348435211@
+  3 _APID 1,3135::263605
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::83591802
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 24887693142:1030:5056939
+  2 _APID 170199772616:1030:41367025
+  2 _APID 232055995153:1030:100451823
+  2 _APID 272089742055:1030:104609177
+  2 _APID 300011662678:1030:101613372
+  2 _APID 412194912205:1030:106029099
+  2 _APID 24887693142:1030:5056939
+  2 _APID 170199772616:1030:41367025
+  2 _APID 232055995153:1030:100451823
+  2 _APID 272089742055:1030:104609177
+  2 _APID 300011662678:1030:101613372
+  2 _APID 412194912205:1030:106029099
+  1 SOUR @S347882141@
+  2 _APID 1,1555::3713853
+  1 SOUR @S_964048359@
+  2 PAGE Georgia Department of Health and Vital Statistics; Atlanta, Georgia
+  2 _APID 1,2562::60123063
+  1 SOUR @S348435211@
+  2 _APID 1,3135::263605
+  1 SOUR @S_964089717@
+  2 _APID 1,4766::894151
+  1 SOUR @S_964048327@
+  2 PAGE Year: 1860; Census Place: Madison, Georgia; Page: 179; Family History Library Film: 803130
+  2 _APID 1,7667::11432395
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::83591802
+  1 OBJE @O19@
+  2 _PRIM Y
+  1 OBJE @O183@
+  1 OBJE @O249@
+  1 OBJE @O145@
+  1 OBJE @O303@
+  1 OBJE @O411@
+  1 OBJE @O137@
+  1 OBJE @O222@
+  1 OBJE @O454@
+  1 OBJE @O400@
+  1 OBJE @O299@
+  1 OBJE @O426@
+  1 OBJE @O101@
+  1 OBJE @O106@
+  1 OBJE @O384@
+  1 OBJE @O151@
+  1 OBJE @O194@
+  1 OBJE @O27@
+  1 OBJE @O336@
+  1 OBJE @O334@
+  1 OBJE @O102@
+  1 OBJE @O416@
+  1 OBJE @O107@
+  1 OBJE @O358@
+  1 OBJE @O17@
+  1 OBJE @O350@
+  1 OBJE @O197@

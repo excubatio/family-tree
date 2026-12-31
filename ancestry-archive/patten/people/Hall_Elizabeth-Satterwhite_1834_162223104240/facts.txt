@@ -1,0 +1,379 @@
+Name: Elizabeth Satterwhite Hall
+Person ID: 162223104240
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162223104240/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Elizabeth Satterwhite Hall
+
+BIRTH 28 FEBRUARY 1834 • Georgia, USA
+
+DEATH 14 JULY 1913
+
+4th great-grandmotherAdd tags
+Hints8Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1834
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+28 February 1834 • Georgia, USA
+
+Description
+3 sources
+
+1838
+Age
+4
+
+Death of father John Pryor HALL (1797–1838)
+
+Apr 1838 • Elberton, Elbert, Georgia
+
+1850
+Age
+16
+
+Select fact
+Marriage
+
+19 Dec 1850 • Elbert, Georgia, USA
+
+William F. Loftis
+
+1828–1912
+
+3 sources
+
+1853
+Age
+18
+
+Birth of daughter Emily Frances Loftis (1853–1928)
+
+11 Feb 1853 • Elbert, Georgia
+
+1858
+Age
+24
+
+Birth of child Sarah Ann Amanda Loftis (1858–1928)
+
+18 August 1858 • Georgia, United States of America
+
+1865
+Age
+31
+
+Birth of daughter Laura L. Loftis (1865–)
+
+Abt 1865 • Georgia
+
+1866
+Age
+32
+
+Birth of son George W Loftis (1866–1944)
+
+25 December 1866 • Madison County, Georgia, United States of America
+
+1869
+Age
+35
+
+Birth of daughter Mary E. Loftis (1869–)
+
+Abt 1869 • Georgia
+
+1870
+Age
+36
+
+Select fact
+Residence
+
+1870 • Elbert, Georgia, USA
+
+Residence Post Office: Elberton
+
+1872
+Age
+38
+
+Birth of son James W. Loftis (1872–)
+
+Abt 1872 • Georgia
+
+1873
+Age
+39
+
+Birth of daughter Mollie Loftis (1873–)
+
+Nov 1873 • Georgia, USA
+
+1875
+Age
+41
+
+Birth of son Thomas E. Loftis (1875–)
+
+Sep 1875 • Georgia, USA
+
+1877
+Age
+43
+
+Birth of son John A. Loftis (1877–)
+
+Nov 1877 • Georgia, USA
+
+1881
+Age
+46
+
+Death of mother Mariah Louisa Turman (1808–1881)
+
+19 Feb 1881 • Elbert County, Georgia, USA
+
+1900
+Age
+66
+
+Select fact
+Residence
+
+1900 • Brookline, Madison, Georgia, USA
+
+Marital Status: Married; Relation to Head: Wife
+
+1 source
+
+1910
+Age
+76
+
+Select fact
+Residence
+
+1910 • Danielsville, Madison, Georgia, USA
+
+Marital Status: Married; Relation to Head of House: Mother
+
+1 source
+
+1912
+Age
+77
+
+Death of husband William F. Loftis (1828–1912)
+
+17 January 1912 • Georgia, USA
+
+1913
+Age
+79
+
+Select fact
+Death
+
+14 July 1913
+
+1 source
+Select fact
+Burial
+
+Madison County, Georgia, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1870 United States Federal Census
+
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+Georgia Marriages to 1850
+
+Select source
+
+Georgia, Deaths Index, 1914-1927
+
+Select source
+
+Georgia, Marriage Records From Select Counties, 1828-1978
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+SUGGESTED
+Hunt through the headlines—see if Elizabeth's story awaits in Newspapers.com
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+John Pryor HALL
+
+1797–1838
+
+Mariah Louisa Turman
+
+1808–1881
+
+Spouse and children
+William F. Loftis
+
+1828–1912
+
+Emily Frances Loftis
+
+1853–1928
+
+Sarah Ann Amanda Loftis
+
+1858–1928
+
+Laura L. Loftis
+
+1865–
+
+George W Loftis
+
+1866–1944
+
+Mary E. Loftis
+
+1869–
+
+James W. Loftis
+
+1872–
+
+Mollie Loftis
+
+1873–
+
+Thomas E. Loftis
+
+1875–
+
+John A. Loftis
+
+1877–
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Elizabeth Satterwhite /Hall/
+  2 GIVN Elizabeth Satterwhite
+  2 SURN Hall
+  2 SOUR @S_964092069@
+  3 _APID 1,2085::20013
+  2 SOUR @S_964089717@
+  3 _APID 1,4766::21183045
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Brookline, Madison, Georgia; Page: 7; Enumeration District: 0065; FHL microfilm: 1240210
+  3 _APID 1,7602::54656465
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Danielsville, Madison, Georgia; Roll: T624_203; Page: 2A; Enumeration District: 0091; FHL microfilm: 1374216
+  3 _APID 1,7884::151953120
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::11078196
+  1 NAME Elizabeth /Hall/
+  2 GIVN Elizabeth
+  2 SURN Hall
+  1 NAME Elizabeth /Loftice/
+  2 GIVN Elizabeth
+  2 SURN Loftice
+  1 SEX F
+  1 FAMC @F27@
+  1 FAMS @F138@
+  1 BIRT
+  2 DATE 28 February 1834
+  2 PLAC Georgia, USA
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Brookline, Madison, Georgia; Page: 7; Enumeration District: 0065; FHL microfilm: 1240210
+  3 _APID 1,7602::54656465
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Danielsville, Madison, Georgia; Roll: T624_203; Page: 2A; Enumeration District: 0091; FHL microfilm: 1374216
+  3 _APID 1,7884::151953120
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::11078196
+  1 BIRT
+  2 DATE abt 1834
+  2 PLAC Georgia
+  1 RESI
+  2 DATE 1870
+  2 PLAC Elbert, Georgia, USA
+  2 NOTE Residence Post Office: Elberton
+  1 RESI
+  2 DATE 1900
+  2 PLAC Brookline, Madison, Georgia, USA
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Brookline, Madison, Georgia; Page: 7; Enumeration District: 0065; FHL microfilm: 1240210
+  3 _APID 1,7602::54656465
+  2 NOTE Marital Status: Married; Relation to Head: Wife
+  1 RESI
+  2 DATE 1910
+  2 PLAC Danielsville, Madison, Georgia, USA
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Danielsville, Madison, Georgia; Roll: T624_203; Page: 2A; Enumeration District: 0091; FHL microfilm: 1374216
+  3 _APID 1,7884::151953120
+  2 NOTE Marital Status: Married; Relation to Head of House: Mother
+  1 DEAT
+  2 DATE 14 July 1913
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::11078196
+  1 BURI
+  2 PLAC Madison County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::11078196
+  1 SOUR @S_964092069@
+  2 _APID 1,2085::20013
+  1 SOUR @S_964048359@
+  2 PAGE Georgia Department of Health and Vital Statistics; Atlanta, Georgia
+  2 _APID 1,2562::75726061
+  1 SOUR @S_964089717@
+  2 _APID 1,4766::21183045
+  1 SOUR @S_964072434@
+  2 PAGE Year: 1870; Census Place: Elbert, Georgia; Roll: M593_148; Page: 237B; Family History Library Film: 545647
+  2 _APID 1,7163::1014948
+  1 SOUR @S_2081936676@
+  2 PAGE Year: 1900; Census Place: Brookline, Madison, Georgia; Page: 7; Enumeration District: 0065; FHL microfilm: 1240210
+  2 _APID 1,7602::54656465
+  1 SOUR @S_2081925528@
+  2 PAGE Year: 1910; Census Place: Danielsville, Madison, Georgia; Roll: T624_203; Page: 2A; Enumeration District: 0091; FHL microfilm: 1374216
+  2 _APID 1,7884::151953120
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::11078196
+  1 OBJE @O330@
+  2 _PRIM Y
+  1 OBJE @O363@
+  1 OBJE @O77@
+  1 OBJE @O277@
+  1 OBJE @O424@
+  1 OBJE @O243@

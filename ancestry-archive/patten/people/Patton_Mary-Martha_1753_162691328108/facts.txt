@@ -1,0 +1,110 @@
+Name: Mary Martha Patton
+Person ID: 162691328108
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162691328108/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Mary Martha Patton
+
+BIRTH 4 APR 1753 • Rowan, Bladen, North Carolina, United States
+
+DEATH 1800 • Burke County, , North Carolina Buried at Drucilla Presbyterian Cemetery, Dysartsville, N
+
+6th great-grandauntAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1753
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+4 Apr 1753 • Rowan, Bladen, North Carolina, United States
+
+1761
+Age
+8
+
+Birth of brother Samuel Patton Sr (1761–1810)
+
+1761 • Rowan County, North Carolina, United States of America
+
+1772
+Age
+19
+
+Death of father Capt. Robert Patton (1715–1772)
+
+6 May 1772 • Hiwassee Reservoir, Cherokee, North Carolina, United States
+
+Possible marriage records
+Search
+Close
+
+1795
+Age
+42
+
+Death of brother Francis Patton (1746–1795)
+
+1795 • Morgantown, Alamance, North Carolina, United States
+
+1800
+Age
+47
+
+Select fact
+Death
+
+1800 • Burke County, , North Carolina Buried at Drucilla Presbyterian Cemetery, Dysartsville, N
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Capt. Robert Patton
+
+1715–1772
+
+Charity Isabella Leyestisky 'Lightsky' (Cherokee-"Appearing Day")
+
+1724–1803
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Mary Martha /Patton/
+  2 GIVN Mary Martha
+  2 SURN Patton
+  1 SEX F
+  1 FAMC @F99@
+  1 BIRT
+  2 DATE 4 Apr 1753
+  2 PLAC Rowan, Bladen, North Carolina, United States
+  1 DEAT
+  2 DATE 1800
+  2 PLAC Burke County, , North Carolina   Buried at  Drucilla Presbyterian Cemetery, Dysartsville, N
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 112141201274:1030:90494741

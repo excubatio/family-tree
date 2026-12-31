@@ -1,0 +1,84 @@
+Name: James N Porterfield
+Person ID: 162785004122
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162785004122/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+James N Porterfield
+
+BIRTH 1732 • Lancaster, Lancaster, Pennsylvania, USA
+
+DEATH 1800 • Wilkes County, Georgia, USA
+
+7th great-grandfatherAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1732
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1732 • Lancaster, Lancaster, Pennsylvania, USA
+
+Possible marriage records
+Hints
+Close
+
+1760
+Age
+28
+
+Birth of son David Porterfield (1760–1835)
+
+1760 • Drumore, Lancaster, Pennsylvania, United States
+
+1800
+Age
+68
+
+Select fact
+Death
+
+1800 • Wilkes County, Georgia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Spouse and children
+Catherine Maxwell Porterfield
+
+1727–1800
+
+David Porterfield
+
+1760–1835
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME James N /Porterfield/
+  2 GIVN James N
+  2 SURN Porterfield
+  1 SEX M
+  1 FAMS @F83@
+  1 BIRT
+  2 DATE 1732
+  2 PLAC Lancaster, Lancaster, Pennsylvania, USA
+  1 DEAT
+  2 DATE 1800
+  2 PLAC Wilkes County, Georgia, USA

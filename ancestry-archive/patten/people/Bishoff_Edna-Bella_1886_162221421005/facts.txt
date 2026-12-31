@@ -1,0 +1,353 @@
+Name: Edna Bella Bishoff
+Person ID: 162221421005
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162221421005/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Edna Bella Bishoff
+
+BIRTH 11 AUG 1886 • St Leo, Pasco, Florida, USA
+
+DEATH AUG 1970 • Atlantic Highlands, New Jersey
+
+great-grandauntAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1886
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+11 Aug 1886 • St Leo, Pasco, Florida, USA
+
+Description
+5 sources
+
+1889
+Age
+3
+
+Birth of brother Boniventure Liles Bishoff (1889–1948)
+
+3 Oct 1889 • St Leo, Pasco, Florida, USA
+
+1898
+Age
+11
+
+Birth of brother Francis James Bishoff Sr. (1898–1966)
+
+25 Jun 1898 • Tampa, Hillsborough County, Florida, USA
+
+1900
+Age
+14
+
+Select fact
+Residence
+
+1900 • Tampa, Hillsborough, Florida, USA
+
+Marital Status: Single; Relation to Head: Daughter
+
+1 source
+
+1901
+Age
+14
+
+Birth of brother Norbert Bishoff (1901–)
+
+17 Mar 1901 • Tampa, Hillsborough County, Florida, USA
+
+Possible marriage records
+Search
+Close
+
+1910
+Age
+24
+
+Select fact
+Residence
+
+1910 • Pueblo Ward 8, Pueblo, Colorado, USA
+
+Marital Status: Single; Relation to Head of House: Daughter
+
+1 source
+
+1919
+Age
+32
+
+Death of mother Harriet Mary Cantwell (1866–1919)
+
+28 Feb 1919 • Pueblo County, Colorado, USA
+
+1920
+Age
+34
+
+Select fact
+Residence
+
+1920 • Pueblo, Pueblo, Colorado, USA
+
+Marital Status: Single; Relation to Head: Daughter
+
+1 source
+
+1929
+Age
+43
+
+Select fact
+Residence
+
+1929 • Newark, New Jersey, USA
+
+Description
+1 source
+
+1930
+Age
+44
+
+Select fact
+Residence
+
+1930 • Newark, Essex, New Jersey, USA
+
+Marital Status: Single; Relation to Head: Daughter
+
+1 source
+
+1935
+Age
+49
+
+Select fact
+Residence
+
+1935 • Malden, Middlesex, Massachusetts
+
+Description
+1 source
+
+1940
+Age
+54
+
+Select fact
+Residence
+
+1940 • Malden, Middlesex, Massachusetts, USA
+
+Marital Status: Single; Relation to Head: Sister
+
+1 source
+
+1942
+Age
+56
+
+Death of father Nicholas Peter Bishoff (1858–1942)
+
+18 Dec 1942 • Pueblo, Colorado, USA
+
+1948
+Age
+61
+
+Death of brother Boniventure Liles Bishoff (1889–1948)
+
+16 March 1948 • Pueblo County, Colorado, United States of America
+
+1966
+Age
+79
+
+Death of brother Francis James Bishoff Sr. (1898–1966)
+
+19 Apr 1966 • Red Bank, Monmouth, New Jersey, USA
+
+1970
+Age
+84
+
+Select fact
+Death
+
+Aug 1970 • Atlantic Highlands, New Jersey
+
+Select fact
+Burial
+
+mt. olivet cemetary, New Jersey, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+1920 United States Federal Census
+
+Select source
+
+1930 United States Federal Census
+
+Select source
+
+1940 United States Federal Census
+
+Select source
+
+U.S. City Directories, 1821-1989
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Nicholas Peter Bishoff
+
+1858–1942
+
+Harriet Mary Cantwell
+
+1866–1919
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Edna Bella /Bishoff/
+  2 GIVN Edna Bella
+  2 SURN Bishoff
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: Malden, Middlesex, Massachusetts; Roll: m-t0627-01609; Page: 61B; Enumeration District: 9-249
+  3 _APID 1,2442::88853238
+  2 SOUR @S_964091527@
+  3 _APID 1,2469::660783660
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Pueblo, Pueblo, Colorado; Roll: T625_170; Page: 14B; Enumeration District: 237
+  3 _APID 1,6061::19532786
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: Newark, Essex, New Jersey; Page: 11B; Enumeration District: 0152; FHL microfilm: 2341072
+  3 _APID 1,6224::4398492
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Tampa, Hillsborough, Florida; Page: 1; Enumeration District: 0067; FHL microfilm: 1240170
+  3 _APID 1,7602::8023130
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Pueblo Ward 8, Pueblo, Colorado; Roll: T624_124; Page: 2B; Enumeration District: 0179; FHL microfilm: 1374137
+  3 _APID 1,7884::187379420
+  1 SEX F
+  1 FAMC @F101@
+  1 BIRT
+  2 DATE 11 Aug 1886
+  2 PLAC St Leo, Pasco, Florida, USA
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: Malden, Middlesex, Massachusetts; Roll: m-t0627-01609; Page: 61B; Enumeration District: 9-249
+  3 _APID 1,2442::88853238
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Pueblo, Pueblo, Colorado; Roll: T625_170; Page: 14B; Enumeration District: 237
+  3 _APID 1,6061::19532786
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: Newark, Essex, New Jersey; Page: 11B; Enumeration District: 0152; FHL microfilm: 2341072
+  3 _APID 1,6224::4398492
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Tampa, Hillsborough, Florida; Page: 1; Enumeration District: 0067; FHL microfilm: 1240170
+  3 _APID 1,7602::8023130
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Pueblo Ward 8, Pueblo, Colorado; Roll: T624_124; Page: 2B; Enumeration District: 0179; FHL microfilm: 1374137
+  3 _APID 1,7884::187379420
+  1 RESI
+  2 DATE 1900
+  2 PLAC Tampa, Hillsborough, Florida, USA
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Tampa, Hillsborough, Florida; Page: 1; Enumeration District: 0067; FHL microfilm: 1240170
+  3 _APID 1,7602::8023130
+  2 NOTE Marital Status: Single; Relation to Head: Daughter
+  1 RESI
+  2 DATE 1910
+  2 PLAC Pueblo Ward 8, Pueblo, Colorado, USA
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Pueblo Ward 8, Pueblo, Colorado; Roll: T624_124; Page: 2B; Enumeration District: 0179; FHL microfilm: 1374137
+  3 _APID 1,7884::187379420
+  2 NOTE Marital Status: Single; Relation to Head of House: Daughter
+  1 RESI
+  2 DATE 1920
+  2 PLAC Pueblo, Pueblo, Colorado, USA
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Pueblo, Pueblo, Colorado; Roll: T625_170; Page: 14B; Enumeration District: 237
+  3 _APID 1,6061::19532786
+  2 NOTE Marital Status: Single; Relation to Head: Daughter
+  1 RESI
+  2 DATE 1929
+  2 PLAC Newark, New Jersey, USA
+  2 SOUR @S_964091527@
+  3 _APID 1,2469::660783660
+  1 RESI
+  2 DATE 1930
+  2 PLAC Newark, Essex, New Jersey, USA
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: Newark, Essex, New Jersey; Page: 11B; Enumeration District: 0152; FHL microfilm: 2341072
+  3 _APID 1,6224::4398492
+  2 NOTE Marital Status: Single; Relation to Head: Daughter
+  1 RESI
+  2 DATE 1935
+  2 PLAC Malden, Middlesex, Massachusetts
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: Malden, Middlesex, Massachusetts; Roll: m-t0627-01609; Page: 61B; Enumeration District: 9-249
+  3 _APID 1,2442::88853238
+  1 RESI
+  2 DATE 1940
+  2 PLAC Malden, Middlesex, Massachusetts, USA
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: Malden, Middlesex, Massachusetts; Roll: m-t0627-01609; Page: 61B; Enumeration District: 9-249
+  3 _APID 1,2442::88853238
+  2 NOTE Marital Status: Single; Relation to Head: Sister
+  1 DEAT
+  2 DATE Aug 1970
+  2 PLAC Atlantic Highlands, New Jersey
+  1 BURI
+  2 PLAC mt. olivet cemetary, New Jersey, USA
+  1 SOUR @S_964090994@
+  2 PAGE Year: 1940; Census Place: Malden, Middlesex, Massachusetts; Roll: m-t0627-01609; Page: 61B; Enumeration District: 9-249
+  2 _APID 1,2442::88853238
+  1 SOUR @S_964091527@
+  2 _APID 1,2469::660783660
+  1 SOUR @S_2082833031@
+  2 PAGE Year: 1920; Census Place: Pueblo, Pueblo, Colorado; Roll: T625_170; Page: 14B; Enumeration District: 237
+  2 _APID 1,6061::19532786
+  1 SOUR @S_2081921299@
+  2 PAGE Year: 1930; Census Place: Newark, Essex, New Jersey; Page: 11B; Enumeration District: 0152; FHL microfilm: 2341072
+  2 _APID 1,6224::4398492
+  1 SOUR @S_2081936676@
+  2 PAGE Year: 1900; Census Place: Tampa, Hillsborough, Florida; Page: 1; Enumeration District: 0067; FHL microfilm: 1240170
+  2 _APID 1,7602::8023130
+  1 SOUR @S_2081925528@
+  2 PAGE Year: 1910; Census Place: Pueblo Ward 8, Pueblo, Colorado; Roll: T624_124; Page: 2B; Enumeration District: 0179; FHL microfilm: 1374137
+  2 _APID 1,7884::187379420

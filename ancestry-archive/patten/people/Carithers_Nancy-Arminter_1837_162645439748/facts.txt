@@ -1,0 +1,152 @@
+Name: Nancy Arminter Carithers
+Person ID: 162645439748
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162645439748/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Nancy Arminter Carithers
+
+BIRTH 02 JUN 1837 • Madison, Georgia, USA
+
+DEATH 05 SEP 1918 • Madison, Georgia, USA
+
+1st cousin 5x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1837
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+02 Jun 1837 • Madison, Georgia, USA
+
+1844
+Age
+7
+
+Birth of sister Harriett Johnson (1844–1927)
+
+abt 1844 • Madison Co. GA.
+
+1855
+Age
+17
+
+Select fact
+Marriage
+
+01 Mar 1855 • Madison County, Georgia, USA
+
+1860
+Age
+23
+
+Birth of daughter Emma Key (1860–1913)
+
+1860 • Madison, Georgia, USA
+
+1863
+Age
+26
+
+Death of husband Joseph Judson Key (1837–1863)
+
+29 Nov 1863 • Knoxville, Knox, Tennessee, USA
+
+1868
+Age
+30
+
+Death of father Amos Carithers (1814–1868)
+
+25 Mar 1868 • Madison County, Georgia, United States
+
+1897
+Age
+60
+
+Death of mother Eleanor Elizabeth "Esther" Thompson (1817–1897)
+
+3 June 1897 • Madison County, Georgia, United States of America
+
+1913
+Age
+76
+
+Death of daughter Emma Key (1860–1913)
+
+1913 • Madison, Georgia, USA
+
+1918
+Age
+81
+
+Select fact
+Death
+
+05 Sep 1918 • Madison, Georgia, USA
+
+2000
+
+Select fact
+Marriage
+
+2000 • Madison, Georgia, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Amos Carithers
+
+1814–1868
+
+Eleanor Elizabeth "Esther" Thompson
+
+1817–1897
+
+Siblings
+Spouse and children
+Joseph Judson Key
+
+1837–1863
+
+Emma Key
+
+1860–1913
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Nancy Arminter /Carithers/
+  2 GIVN Nancy Arminter
+  2 SURN Carithers
+  1 SEX F
+  1 FAMC @F33@
+  1 FAMS @F121@
+  1 BIRT
+  2 DATE 02 Jun 1837
+  2 PLAC Madison, Georgia, USA
+  1 MARR
+  2 DATE 01 Mar 1855
+  2 PLAC Madison County, Georgia, USA
+  1 MARR
+  2 DATE 2000
+  2 PLAC Madison, Georgia, United States
+  1 DEAT
+  2 DATE 05 Sep 1918
+  2 PLAC Madison, Georgia, USA

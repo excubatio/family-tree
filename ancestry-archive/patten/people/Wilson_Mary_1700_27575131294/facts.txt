@@ -1,0 +1,92 @@
+Name: Mary Wilson
+Person ID: 27575131294
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27575131294/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Mary Wilson
+
+BIRTH 1700 • England
+
+DEATH 1758 • , , , England
+
+8th great-grandmotherAdd tags
+Hints8Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1700
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1700 • England
+
+1718
+Age
+18
+
+Birth of son Peter Minister Bray (1718–1810)
+
+1718 • England
+
+Possible marriage records
+Search
+Close
+
+1758
+Age
+58
+
+Select fact
+Death
+
+1758 • , , , England
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Spouse and children
+John Bray
+
+1696–
+
+Peter Minister Bray
+
+1718–1810
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Mary /Wilson/
+  2 GIVN Mary
+  2 SURN Wilson
+  1 SEX F
+  1 FAMS @F103@
+  1 BIRT
+  2 DATE 1700
+  2 PLAC England
+  1 DEAT
+  2 DATE 1758
+  2 PLAC , , , England
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 26050413799:1030:23635109

@@ -1,0 +1,214 @@
+Name: Leroy Dalton Patten
+Person ID: 1836718888
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/1836718888/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Leroy Dalton Patten
+
+BIRTH 28 FEB 1918 • Madison Co, GA
+
+DEATH 23 SEP 1997 • Raleigh, NC
+
+great-granduncleAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1918
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+28 FEB 1918 • Madison Co, GA
+
+Description
+3 sources
+
+1930
+Age
+12
+
+Select fact
+Residence
+
+1930 • Danielsville, Madison, Georgia, USA
+
+Marital Status: Single; Relation to Head: Son
+
+1 source
+Possible marriage records
+Hints
+Close
+
+1953
+Age
+34
+
+Death of father James David Patten Sr (1878–1953)
+
+6 Jan 1953 • Clarke, Georgia, USA
+
+1963
+Age
+45
+
+Death of brother Alan Daniel [Sr] Patten (1916–1963)
+
+18 JUN 1963 • Greenville, SC
+
+1977
+Age
+59
+
+Death of mother Amanda Evie Lelia Carithers (1886–1977)
+
+23 MAR 1977 • Oakmont Nursing Home, Greenville, Greenville Co, SC
+
+1982
+Age
+64
+
+Death of brother Carice Newton "Pat" Patten (1912–1982)
+
+14 MAY 1982 • Greenville, SC
+
+1989
+Age
+71
+
+Death of brother James Quillan Patten (1910–1989)
+
+5 May 1989 • Raleigh, Wake, North Carolina, United States
+
+1997
+Age
+79
+
+Select fact
+Death
+
+23 SEP 1997 • Raleigh, NC
+
+2 sources
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1930 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Beta: Newspapers.com Obituary Index, 1940-1955
+
+Select source
+
+Geneanet Community Trees Index
+
+Select source
+
+U.S., Social Security Applications and Claims Index, 1936-2007
+
+SUGGESTED
+Hunt through the headlines—see if Leroy's story awaits in Newspapers.com
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+James David Patten Sr
+
+1878–1953
+
+Amanda Evie Lelia Carithers
+
+1886–1977
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Leroy Dalton /Patten/
+  2 GIVN Leroy Dalton
+  2 SURN Patten
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: Danielsville, Madison, Georgia; Page: 20A; Enumeration District: 0004; FHL microfilm: 2340109
+  3 _APID 1,6224::19399897
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::48305083
+  2 SOUR @S340086946@
+  3 PAGE The Greenville News; Publication Date: 24/ Mar/ 1977; Publication Place: Greenville, South Carolina, United States of America; URL: https://www.newspapers.com/image/188244862/?article=ba29700c-2c14-42a9-890f-4b728dc9696c&focus=0.33510396,0.5641139,
+  4 CONC 0.439077
+  3 _APID 1,61843::202792345
+  2 SOUR @S401604776@
+  3 _APID 1,62476::5595293660
+  1 SEX M
+  2 SOUR @S401604776@
+  3 _APID 1,62476::5595293660
+  1 FAMC @F20@
+  1 BIRT
+  2 DATE 28 FEB 1918
+  2 PLAC Madison Co, GA
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: Danielsville, Madison, Georgia; Page: 20A; Enumeration District: 0004; FHL microfilm: 2340109
+  3 _APID 1,6224::19399897
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::48305083
+  2 SOUR @S401604776@
+  3 _APID 1,62476::5595293660
+  1 RESI
+  2 DATE 1930
+  2 PLAC Danielsville, Madison, Georgia, USA
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: Danielsville, Madison, Georgia; Page: 20A; Enumeration District: 0004; FHL microfilm: 2340109
+  3 _APID 1,6224::19399897
+  2 NOTE Marital Status: Single; Relation to Head: Son
+  1 DEAT
+  2 DATE 23 SEP 1997
+  2 PLAC Raleigh, NC
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::48305083
+  2 SOUR @S401604776@
+  3 _APID 1,62476::5595293660
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Trees
+  2 _APID 663121161:1030:18466835
+  2 _APID 352133883157:1030:163862549
+  2 _APID 420138821957:1030:67895244
+  1 SOUR @S_2081921299@
+  2 PAGE Year: 1930; Census Place: Danielsville, Madison, Georgia; Page: 20A; Enumeration District: 0004; FHL microfilm: 2340109
+  2 _APID 1,6224::19399897
+  1 SOUR @S_964090844@
+  2 _APID 1,60901::48305083
+  1 SOUR @S340086946@
+  2 PAGE The Greenville News; Publication Date: 24/ Mar/ 1977; Publication Place: Greenville, South Carolina, United States of America; URL: https://www.newspapers.com/image/188244862/?article=ba29700c-2c14-42a9-890f-4b728dc9696c&focus=0.33510396,0.5641139,
+  3 CONC 0.439077
+  2 _APID 1,61843::202792345
+  1 SOUR @S401604776@
+  2 _APID 1,62476::5595293660
+  1 OBJE @O279@
+  2 _PRIM Y
+  2 _CROP
+  3 _LEFT 0
+  3 _TOP 257
+  3 _WDTH 2250
+  3 _HGHT 2250
+  3 _TYPE primary
+  1 OBJE @O85@
+  1 OBJE @O196@

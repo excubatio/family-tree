@@ -1,0 +1,168 @@
+Name: Hunter Pope Woodbery
+Person ID: 212776898436
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212776898436/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Hunter Pope Woodbery
+
+BIRTH 1854
+
+DEATH 1937
+
+2nd great-granduncleAdd tags
+Hints15Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1854
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1854
+
+Description
+1 source
+Possible marriage records
+Hints
+Close
+
+1878
+Age
+24
+
+Death of brother Edwin Welford Woodberry (1851–1878)
+
+24 May 1878 • Tallahassee, FL
+
+1888
+Age
+34
+
+Death of mother Eleanor Matilda Welford/Smith (1821–1888)
+
+1888 • Mount Pleasant, Gadsden County, Florida, United States of America
+
+1892
+Age
+38
+
+Death of brother Edward Benson Woodbery (1846–1892)
+
+24 October 1892 • Thomas, Georgia
+
+1894
+Age
+40
+
+Death of father Samuel Collins Woodbery (1813–1894)
+
+20 Oct 1894 • Quincy, Gadsden, Florida, United States
+
+1895
+Age
+41
+
+Death of sister Florida Smith (1843–1895)
+
+18 January 1895
+
+1915
+Age
+61
+
+Death of sister Margaret "Maggie" Florida Woodberry (1844–1915)
+
+13 Jun 1915 • Jacksonville, Duval, Florida, United States
+
+1921
+Age
+67
+
+Death of brother Aaron Smith Woodbery (1852–1921)
+
+7 Aug 1921 • Gadsden, Florida, United States
+
+1937
+Age
+83
+
+Select fact
+Death
+
+1937
+
+1 source
+Select fact
+Burial
+
+Tallahassee, Leon County, Florida, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Samuel Collins Woodbery
+
+1813–1894
+
+Eleanor Matilda Welford/Smith
+
+1821–1888
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Hunter Pope /Woodbery/
+    GIVN: Hunter Pope
+    SURN: Woodbery
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/36672074/hunter-pope-woodbery
+      _APID: 1,60525::11665485
+  SEX: M
+  FAMC: @F79@
+  BIRT: 
+    DATE: 1854
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/36672074/hunter-pope-woodbery
+      _APID: 1,60525::11665485
+  DEAT: 
+    DATE: 1937
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/36672074/hunter-pope-woodbery
+      _APID: 1,60525::11665485
+  BURI: 
+    PLAC: Tallahassee, Leon County, Florida, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/36672074/hunter-pope-woodbery
+      _APID: 1,60525::11665485
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    DATA: 
+      WWW: https://www.findagrave.com/memorial/36672074/hunter-pope-woodbery
+    _APID: 1,60525::11665485

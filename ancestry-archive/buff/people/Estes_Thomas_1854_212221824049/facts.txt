@@ -1,0 +1,158 @@
+Name: Thomas Estes
+Person ID: 212221824049
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212221824049/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Thomas Estes
+
+BIRTH ABT 1854 • Alabama
+
+DEATH 23 NOV 1886
+
+2nd great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1854
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+abt 1854 • Alabama
+
+Description
+1 source
+
+1857
+Age
+3
+
+Birth of brother Irey Wythe Estes (1857–1937)
+
+Abt 1857 • Alabama
+
+1859
+Age
+5
+
+Birth of brother Samuel Bumpus Estes (1859–1941)
+
+7 February 1859 • Centre, Cherokee County, Alabama, USA
+
+1860
+Age
+6
+
+Death of brother Sanders Eaton Estes (1853–1860)
+
+Bef 1860 • Alabama
+
+1862
+Age
+8
+
+Birth of sister Mary Alice Estes (1862–1920)
+
+3 Apr 1862 • , , Alabama, USA
+
+1864
+Age
+10
+
+Birth of sister Joanna Florence Estes (1864–1911)
+
+28 May 1864 • , , Alabama, USA
+
+1870
+Age
+16
+
+Select fact
+Residence
+
+1870 • Township 12 Range 9, Cherokee, Alabama, USA
+
+Description
+1 source
+Possible marriage records
+Search
+Close
+
+1886
+Age
+32
+
+Select fact
+Death
+
+23 Nov 1886
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1870 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+James Arthur Estes
+
+1821–1893
+
+Harriet Martha Holmes
+
+1825–1889
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Thomas /Estes/
+    GIVN: Thomas
+    SURN: Estes
+    SOUR: 1870 United States Federal Census @S598775861@
+      PAGE: Year: 1870; Census Place: Township 12 Range 9, Cherokee, Alabama; Roll: M593_7; Page: 284B; Family History Library Film: 545506
+      _APID: 1,7163::12635774
+  SEX: M
+  FAMC: @F72@
+  BIRT: 
+    DATE: abt 1854
+    PLAC: Alabama
+    SOUR: 1870 United States Federal Census @S598775861@
+      PAGE: Year: 1870; Census Place: Township 12 Range 9, Cherokee, Alabama; Roll: M593_7; Page: 284B; Family History Library Film: 545506
+      _APID: 1,7163::12635774
+  RESI: 
+    DATE: 1870
+    PLAC: Township 12 Range 9, Cherokee, Alabama, USA
+    SOUR: 1870 United States Federal Census @S598775861@
+      PAGE: Year: 1870; Census Place: Township 12 Range 9, Cherokee, Alabama; Roll: M593_7; Page: 284B; Family History Library Film: 545506
+      _APID: 1,7163::12635774
+  DEAT: 
+    DATE: 23 Nov 1886
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 382094816359:1030:49054888
+  SOUR: 1870 United States Federal Census @S598775861@
+    PAGE: Year: 1870; Census Place: Township 12 Range 9, Cherokee, Alabama; Roll: M593_7; Page: 284B; Family History Library Film: 545506
+    _APID: 1,7163::12635774

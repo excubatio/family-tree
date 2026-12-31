@@ -1,0 +1,142 @@
+Name: John N. Bray
+Person ID: 162226924779
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162226924779/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+John N. Bray
+
+BIRTH ABT 1873 • Iowa
+
+DEATH Unknown
+
+2nd great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1873
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Abt 1873 • Iowa
+
+Description
+1 source
+
+1874
+Age
+1
+
+Birth of brother Oliver M. Bray (1874–)
+
+Abt 1874 • Iowa
+
+1879
+Age
+6
+
+Birth of brother Dr William Henry Bray (1879–1965)
+
+14 Jan 1879 • Centerville, Appanoose, Iowa, United States
+
+1880
+Age
+7
+
+Select fact
+Residence
+
+1880 • Washington, Appanoose, Iowa, USA
+
+Marital Status: Single; Relation to Head: Son
+
+1 source
+Possible marriage records
+Search
+Close
+
+1901
+Age
+28
+
+Death of father Pvt. Nathan Junius Bray, USA (1839–1901)
+
+11 Jan 1901 • Springfield, Baca, Colorado, USA
+
+1933
+Age
+60
+
+Death of mother Rebecca Susan Redburn (1842–1933)
+
+12 SEP 1933 • Springfield, Baca, Colorado, United States
+
+1965
+Age
+92
+
+Death of brother Dr William Henry Bray (1879–1965)
+
+14 Nov 1965 • Fowler, Otero, Colorado, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1880 United States Federal Census
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Pvt. Nathan Junius Bray, USA
+
+1839–1901
+
+Rebecca Susan Redburn
+
+1842–1933
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME John N. /Bray/
+  2 GIVN John N.
+  2 SURN Bray
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Washington, Appanoose, Iowa; Roll: 326; Page: 616D; Enumeration District: 022
+  3 _APID 1,6742::32217908
+  1 SEX M
+  1 FAMC @F35@
+  1 BIRT
+  2 DATE Abt 1873
+  2 PLAC Iowa
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Washington, Appanoose, Iowa; Roll: 326; Page: 616D; Enumeration District: 022
+  3 _APID 1,6742::32217908
+  1 RESI
+  2 DATE 1880
+  2 PLAC Washington, Appanoose, Iowa, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Washington, Appanoose, Iowa; Roll: 326; Page: 616D; Enumeration District: 022
+  3 _APID 1,6742::32217908
+  2 NOTE Marital Status: Single; Relation to Head: Son
+  1 SOUR @S_2081925444@
+  2 PAGE Year: 1880; Census Place: Washington, Appanoose, Iowa; Roll: 326; Page: 616D; Enumeration District: 022
+  2 _APID 1,6742::32217908

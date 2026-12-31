@@ -1,0 +1,427 @@
+Name: Narcissus Dorcia Benton
+Person ID: 1836718406
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/1836718406/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Narcissus Dorcia Benton
+
+BIRTH 06 JUN 1857 • Madison, Georgia, United States
+
+DEATH 23 JUN 1922 • Madison, Georgia, United States
+
+3rd great-grandmotherAdd tags
+Hints5Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1857
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+06 Jun 1857 • Madison, Georgia, United States
+
+Description
+8 sources
+
+1860
+Age
+3
+
+Select fact
+Residence
+
+1860 • Madison, Georgia, USA
+
+Residence Post Office: Danielsville
+
+1 source
+
+1862
+Age
+5
+
+Death of brother James M. Benton (1848–1862)
+
+12 Jun 1862 • Madison, Georgia, United States
+
+1870
+Age
+13
+
+Select fact
+Residence
+
+1870 • Madison, Georgia, USA
+
+Residence Post Office: Danielsville
+
+1 source
+
+1875
+Age
+18
+
+Select fact
+Marriage
+
+5 Nov 1875 • Madison County, Georgia, USA
+
+Walton "Walt" Monroe Carithers
+
+1849–1924
+
+2 sources
+
+1880
+Age
+23
+
+Select fact
+Residence
+
+1880 • Danielsville, Madison, Georgia, USA
+
+Marital Status: Married; Relation to Head of House: Wife
+
+1 source
+
+1886
+Age
+29
+
+Birth of daughter Amanda Evie Lelia Carithers (1886–1977)
+
+3 October 1886 • Georgia
+
+1900
+Age
+43
+
+Select fact
+Residence
+
+1900 • Danielsville, Madison, Georgia, USA
+
+Marital Status: Married; Relation to Head of House: Wife
+
+1 source
+
+1910
+Age
+53
+
+Select fact
+Residence
+
+1910 • Danielsville, Madison, Georgia, USA
+
+Marital Status: Married; Relation to Head of House: Wife
+
+1 source
+
+1910
+Age
+53
+
+Death of father Pvt. Willis R Benton, CSA Sr (1826–1910)
+
+1910 • Madison County, Georgia, USA
+
+1920
+Age
+63
+
+Death of mother Sarah Susannah Wood (1827–1920)
+
+before 1920 • Madison County, Georgia, USA
+
+1920
+Age
+63
+
+Select fact
+Residence
+
+1920 • Dainielsville, Madison, Georgia, USA
+
+Marital Status: Married; Relation to Head of House: Wife
+
+1 source
+
+1922
+Age
+65
+
+Select fact
+Death
+
+23 Jun 1922 • Madison, Georgia, United States
+
+3 sources
+Select fact
+Burial
+
+Neese, Madison County, Georgia, USA
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1860 United States Federal Census
+
+Select source
+
+1870 United States Federal Census
+
+Select source
+
+1880 United States Federal Census
+
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+1920 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Georgia Deaths, 1919-98
+
+Select source
+
+Georgia, Deaths Index, 1914-1927
+
+Select source
+
+Georgia, Marriage Records From Select Counties, 1828-1978
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Web links
+Select source
+
+Grave Bio
+
+http://www.findagrave.com/cgi-bin/fg.cgi?page=gr&GRid=56925144
+
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Pvt. Willis R Benton, CSA Sr
+
+1826–1910
+
+Sarah Susannah Wood
+
+1827–1920
+
+Siblings
+Spouse and children
+Walton "Walt" Monroe Carithers
+
+1849–1924
+
+Amanda Evie Lelia Carithers
+
+1886–1977
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Narcissus Dorcia /Benton/
+  2 GIVN Narcissus Dorcia
+  2 SURN Benton
+  2 SOUR @S_964048359@
+  3 PAGE Georgia Department of Health and Vital Statistics; Atlanta, Georgia
+  3 _APID 1,2562::56255
+  2 SOUR @S_964089717@
+  3 _APID 1,4766::20894603
+  2 SOUR @S_964089701@
+  3 PAGE Georgia Health Department, Office of Vital Records; Georgia, USA; Indexes of Vital Records for Georgia: Deaths, 1919-1998; Certificate Number: 15570-D
+  3 _APID 1,5426::95355
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Dainielsville, Madison, Georgia; Roll: T625_268; Page: 13A; Enumeration District: 80; Image: 644
+  3 _APID 1,6061::71062671
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Danielsville, Madison, Georgia; Roll: 157; Family History Film: 1254157; Page: 70A; Enumeration District: 074; Image: 0142
+  3 _APID 1,6742::40937175
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Madison, Georgia; Roll: M593_164; Page: 36B; Family History Library Film: 545663
+  3 _APID 1,7163::1300079
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Danielsville, Madison, Georgia; Roll: 210; Page: 7A; Enumeration District: 0064; FHL microfilm: 1240210
+  3 _APID 1,7602::54654568
+  2 SOUR @S_964048327@
+  3 PAGE Year: 1860; Census Place: Madison, Georgia; Page: 222; Family History Library Film: 803130
+  3 _APID 1,7667::11435802
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Danielsville, Madison, Georgia; Roll: T624_203; Page: 25B; Enumeration District: 0091; FHL microfilm: 1374216
+  3 _APID 1,7884::151955411
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::90361095
+  1 NAME Narsissus /Carothers/
+  2 GIVN Narsissus
+  2 SURN Carothers
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Danielsville, Madison, Georgia; Roll: 210; Page: 7A; Enumeration District: 0064; FHL microfilm: 1240210
+  3 _APID 1,7602::54654568
+  1 SEX F
+  1 FAMC @F56@
+  1 FAMS @F24@
+  1 BIRT
+  2 DATE 06 Jun 1857
+  2 PLAC Madison, Georgia, United States
+  2 SOUR @S_964048359@
+  3 PAGE Georgia Department of Health and Vital Statistics; Atlanta, Georgia
+  3 _APID 1,2562::56255
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Dainielsville, Madison, Georgia; Roll: T625_268; Page: 13A; Enumeration District: 80; Image: 644
+  3 _APID 1,6061::71062671
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Danielsville, Madison, Georgia; Roll: 157; Family History Film: 1254157; Page: 70A; Enumeration District: 074; Image: 0142
+  3 _APID 1,6742::40937175
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Madison, Georgia; Roll: M593_164; Page: 36B; Family History Library Film: 545663
+  3 _APID 1,7163::1300079
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Danielsville, Madison, Georgia; Roll: 210; Page: 7A; Enumeration District: 0064; FHL microfilm: 1240210
+  3 _APID 1,7602::54654568
+  2 SOUR @S_964048327@
+  3 PAGE Year: 1860; Census Place: Madison, Georgia; Page: 222; Family History Library Film: 803130
+  3 _APID 1,7667::11435802
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Danielsville, Madison, Georgia; Roll: T624_203; Page: 25B; Enumeration District: 0091; FHL microfilm: 1374216
+  3 _APID 1,7884::151955411
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::90361095
+  1 RESI
+  2 DATE 1860
+  2 PLAC Madison, Georgia, USA
+  2 SOUR @S_964048327@
+  3 PAGE Year: 1860; Census Place: Madison, Georgia; Page: 222; Family History Library Film: 803130
+  3 _APID 1,7667::11435802
+  2 NOTE Residence Post Office: Danielsville
+  1 RESI
+  2 DATE 1870
+  2 PLAC Madison, Georgia, USA
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Madison, Georgia; Roll: M593_164; Page: 36B; Family History Library Film: 545663
+  3 _APID 1,7163::1300079
+  2 NOTE Residence Post Office: Danielsville
+  1 RESI
+  2 DATE 1880
+  2 PLAC Danielsville, Madison, Georgia, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Danielsville, Madison, Georgia; Roll: 157; Family History Film: 1254157; Page: 70A; Enumeration District: 074; Image: 0142
+  3 _APID 1,6742::40937175
+  2 NOTE Marital Status: Married; Relation to Head of House: Wife
+  1 RESI
+  2 DATE 1900
+  2 PLAC Danielsville, Madison, Georgia, USA
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Danielsville, Madison, Georgia; Roll: 210; Page: 7A; Enumeration District: 0064; FHL microfilm: 1240210
+  3 _APID 1,7602::54654568
+  2 NOTE Marital Status: Married; Relation to Head of House: Wife
+  1 RESI
+  2 DATE 1910
+  2 PLAC Danielsville, Madison, Georgia, USA
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Danielsville, Madison, Georgia; Roll: T624_203; Page: 25B; Enumeration District: 0091; FHL microfilm: 1374216
+  3 _APID 1,7884::151955411
+  2 NOTE Marital Status: Married; Relation to Head of House: Wife
+  1 RESI
+  2 DATE 1920
+  2 PLAC Dainielsville, Madison, Georgia, USA
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Dainielsville, Madison, Georgia; Roll: T625_268; Page: 13A; Enumeration District: 80; Image: 644
+  3 _APID 1,6061::71062671
+  2 NOTE Marital Status: Married; Relation to Head of House: Wife
+  1 _WLNK
+  2 TITL Grave Bio
+  2 NOTE http://www.findagrave.com/cgi-bin/fg.cgi?page=gr&GRid=56925144
+  1 DEAT
+  2 DATE 23 Jun 1922
+  2 PLAC Madison, Georgia, United States
+  2 SOUR @S_964048359@
+  3 PAGE Georgia Department of Health and Vital Statistics; Atlanta, Georgia
+  3 _APID 1,2562::56255
+  2 SOUR @S_964089701@
+  3 PAGE Georgia Health Department, Office of Vital Records; Georgia, USA; Indexes of Vital Records for Georgia: Deaths, 1919-1998; Certificate Number: 15570-D
+  3 _APID 1,5426::95355
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::90361095
+  1 BURI
+  2 PLAC Neese, Madison County, Georgia, USA
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::90361095
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Trees
+  2 _APID -1036824551:1030:3926812
+  2 _APID -1023223480:1030:7870580
+  2 _APID -1023211795:1030:7870580
+  2 _APID 663105901:1030:18466835
+  2 _APID 1218403399:1030:11289027
+  2 _APID 1599852456:1030:24865177
+  2 _APID 24435876513:1030:7613889
+  2 _APID 40217711583:1030:69985665
+  2 _APID 44284326100:1030:70479527
+  2 _APID 200187511144:1030:54046546
+  2 _APID 382091205326:1030:61098504
+  1 SOUR @S_964048359@
+  2 PAGE Georgia Department of Health and Vital Statistics; Atlanta, Georgia
+  2 _APID 1,2562::56255
+  1 SOUR @S_964089717@
+  2 _APID 1,4766::20894603
+  1 SOUR @S_964089701@
+  2 PAGE Georgia Health Department, Office of Vital Records; Georgia, USA; Indexes of Vital Records for Georgia: Deaths, 1919-1998; Certificate Number: 15570-D
+  2 _APID 1,5426::95355
+  1 SOUR @S_2082833031@
+  2 PAGE Year: 1920; Census Place: Dainielsville, Madison, Georgia; Roll: T625_268; Page: 13A; Enumeration District: 80; Image: 644
+  2 _APID 1,6061::71062671
+  1 SOUR @S_2081925444@
+  2 PAGE Year: 1880; Census Place: Danielsville, Madison, Georgia; Roll: 157; Family History Film: 1254157; Page: 70A; Enumeration District: 074; Image: 0142
+  2 _APID 1,6742::40937175
+  1 SOUR @S_964072434@
+  2 PAGE Year: 1870; Census Place: Madison, Georgia; Roll: M593_164; Page: 36B; Family History Library Film: 545663
+  2 _APID 1,7163::1300079
+  1 SOUR @S_2081936676@
+  2 PAGE Year: 1900; Census Place: Danielsville, Madison, Georgia; Roll: 210; Page: 7A; Enumeration District: 0064; FHL microfilm: 1240210
+  2 _APID 1,7602::54654568
+  1 SOUR @S_964048327@
+  2 PAGE Year: 1860; Census Place: Madison, Georgia; Page: 222; Family History Library Film: 803130
+  2 _APID 1,7667::11435802
+  1 SOUR @S_2081925528@
+  2 PAGE Year: 1910; Census Place: Danielsville, Madison, Georgia; Roll: T624_203; Page: 25B; Enumeration District: 0091; FHL microfilm: 1374216
+  2 _APID 1,7884::151955411
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::90361095
+  1 OBJE @O393@
+  2 _PRIM Y
+  1 OBJE @O387@

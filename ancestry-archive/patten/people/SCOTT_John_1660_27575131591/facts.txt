@@ -1,0 +1,97 @@
+Name: John SCOTT
+Person ID: 27575131591
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27575131591/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+John SCOTT
+
+BIRTH FEB/03/1660 • Chuckatuck, Nansemond, Virginia, United States
+
+DEATH AUG/28/1707 • Nansemond, Virginia, USA
+
+10th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1660
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Feb/03/1660 • Chuckatuck, Nansemond, Virginia, United States
+
+1680
+Age
+20
+
+Birth of son FRANCIS SCOTT (1680–)
+
+1680 • Henrico, Virginia, USA
+
+1682
+Age
+22
+
+Select fact
+Marriage
+
+Aug/19/1682 • Chuckatuck, Nansemond, Virginia, United States
+
+Elizabeth HOLLOWELL
+
+1666–1717
+
+1707
+Age
+47
+
+Select fact
+Death
+
+Aug/28/1707 • Nansemond, Virginia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Elizabeth HOLLOWELL
+
+1666–1717
+
+FRANCIS SCOTT
+
+1680–
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME John /SCOTT/
+  2 GIVN John
+  2 SURN SCOTT
+  1 SEX M
+  1 FAMS @F36@
+  1 BIRT
+  2 DATE Feb/03/1660
+  2 PLAC Chuckatuck, Nansemond, Virginia, United States
+  1 DEAT
+  2 DATE Aug/28/1707
+  2 PLAC Nansemond, Virginia, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree

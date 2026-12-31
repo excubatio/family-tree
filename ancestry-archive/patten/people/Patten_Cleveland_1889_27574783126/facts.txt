@@ -1,0 +1,111 @@
+Name: Cleveland Patten
+Person ID: 27574783126
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574783126/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Cleveland Patten
+
+BIRTH 27 SEPTEMBER 1889 • Madison, Georgia
+
+DEATH 18 AUGUST 1894 • Madison, Georgia
+
+2nd great-granduncleAdd tags
+Hints2Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1889
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+27 September 1889 • Madison, Georgia
+
+Description
+1 source
+
+1892
+Age
+2
+
+Birth of brother Henry Grady Patton (1892–1925)
+
+25 Jan 1892 • Madison County, Georgia
+
+1894
+Age
+4
+
+Select fact
+Death
+
+18 August 1894 • Madison, Georgia
+
+1 source
+Select fact
+Burial
+
+Paoli, Madison County, Georgia, USA
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+David Newton Patten
+
+1851–1940
+
+Emily Frances Loftis
+
+1853–1928
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Cleveland /Patten/
+  2 GIVN Cleveland
+  2 SURN Patten
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::20722412
+  1 SEX M
+  1 FAMC @F50@
+  1 BIRT
+  2 DATE 27 September 1889
+  2 PLAC  Madison, Georgia
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::20722412
+  1 DEAT
+  2 DATE 18 August 1894
+  2 PLAC  Madison, Georgia
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::20722412
+  1 BURI
+  2 PLAC Paoli, Madison County, Georgia, USA
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::20722412
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::20722412

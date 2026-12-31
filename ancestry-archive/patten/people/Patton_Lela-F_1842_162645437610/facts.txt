@@ -1,0 +1,113 @@
+Name: Lela F Patton
+Person ID: 162645437610
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162645437610/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Lela F Patton
+
+BIRTH ABT 1842 • Georgia
+
+DEATH Unknown
+
+wife of 4th great-granduncleAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1842
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+abt 1842 • Georgia
+
+Description
+1 source
+
+1859
+Age
+17
+
+Birth of daughter Not Named Patton (1859–)
+
+abt 1859 • Georgia
+
+1860
+Age
+18
+
+Select fact
+Residence
+
+1860 • Danielsville, Madison, Georgia, USA
+
+Description
+1 source
+
+1864
+Age
+22
+
+Death of husband JOHN WYNN PATTEN (1835–1864)
+
+14 May 1864 • Resaca, Chattanooga, TN CSA in Civil War
+
+Possible marriage records
+Hints
+Close
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1860 United States Federal Census
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add mother
+Spouse and children
+JOHN WYNN PATTEN
+
+1835–1864
+
+Not Named Patton
+
+1859–
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Lela F /Patton/
+  2 GIVN Lela F
+  2 SURN Patton
+  2 SOUR @S_964048327@
+  3 _APID 1,7667::11435251
+  1 SEX F
+  2 SOUR @S_964048327@
+  3 _APID 1,7667::11435251
+  1 FAMS @F95@
+  1 BIRT
+  2 DATE abt 1842
+  2 PLAC Georgia
+  2 SOUR @S_964048327@
+  3 _APID 1,7667::11435251
+  1 RESI
+  2 DATE 1860
+  2 PLAC Danielsville, Madison, Georgia, USA
+  2 SOUR @S_964048327@
+  3 _APID 1,7667::11435251
+  1 SOUR @S_964048327@
+  2 _APID 1,7667::11435251

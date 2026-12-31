@@ -1,0 +1,127 @@
+Name: Virginia Jenny Wade
+Person ID: 162645439812
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162645439812/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Virginia Jenny Wade
+
+BIRTH 1755 • Bedford, Bedford, Virginia, USA
+
+DEATH 1835 • Franklin, Georgia, USA
+
+paternal grandmother of husband of 1st cousin 5x removedAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1755
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1755 • Bedford, Bedford, Virginia, USA
+
+1773
+Age
+18
+
+Select fact
+Marriage
+
+1773
+
+1783
+Age
+28
+
+Select fact
+Marriage
+
+1783
+
+1790
+Age
+35
+
+Death of mother Mary "Polly" "Letty" Clements (m. Wade) ((Age 60)) (1730–1790)
+
+1790 • Greene County, Georgia, USA
+
+1791
+Age
+36
+
+Birth of son George Washington Key (1791–)
+
+1791-1800 • Franklin, Georgia, USA
+
+1835
+Age
+80
+
+Select fact
+Death
+
+1835 • Franklin, Georgia, USA
+
+Select fact
+Marriage
+
+of VA
+
+Select fact
+Marriage
+
+of GA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Mary "Polly" "Letty" Clements (m. Wade) ((Age 60))
+
+1730–1790
+
+Spouse and children
+Add spouse
+George Washington Key
+
+1791–
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Virginia Jenny /Wade/
+  2 GIVN Virginia Jenny
+  2 SURN Wade
+  1 SEX F
+  1 FAMC @F165@
+  1 FAMS @F172@
+  1 BIRT
+  2 DATE 1755
+  2 PLAC Bedford, Bedford, Virginia, USA
+  1 MARR
+  2 DATE 1773
+  1 MARR
+  2 DATE 1783
+  1 MARR
+  2 PLAC of GA
+  1 MARR
+  2 PLAC of VA
+  1 DEAT
+  2 DATE 1835
+  2 PLAC Franklin, Georgia, USA

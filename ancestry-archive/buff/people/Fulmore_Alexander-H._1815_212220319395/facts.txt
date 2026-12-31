@@ -1,0 +1,145 @@
+Name: Alexander H. Fulmore
+Person ID: 212220319395
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212220319395/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Alexander H. Fulmore
+
+BIRTH 11 JUNE 1815
+
+DEATH 5 JULY 1890
+
+3rd great-grandaunt/granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1815
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+11 June 1815
+
+Description
+1 source
+
+1820
+Age
+5
+
+Birth of sister Caroline Heizer Fulmore (1820–1903)
+
+3 August 1820 • Robeson County, North Carolina, USA
+
+Possible marriage records
+Search
+Close
+
+1842
+Age
+27
+
+Death of mother Agnes Cade (1775–1842)
+
+1842
+
+1844
+Age
+28
+
+Death of father Andrew Fulmore (1765–1844)
+
+2 February 1844
+
+1863
+Age
+48
+
+Death of sister Annie M. Fulmore Harllee (1809–1863)
+
+12 December 1863 • Marion County, South Carolina, United States of America
+
+1890
+Age
+75
+
+Select fact
+Death
+
+5 July 1890
+
+1 source
+Select fact
+Burial
+
+Columbia, Houston County, Alabama, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Andrew Fulmore
+
+1765–1844
+
+Agnes Cade
+
+1775–1842
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Alexander H. /Fulmore/
+    GIVN: Alexander H.
+    SURN: Fulmore
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::21781001
+  FAMC: @F76@
+  BIRT: 
+    DATE: 11 June 1815
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::21781001
+  DEAT: 
+    DATE: 5 July 1890
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::21781001
+  BURI: 
+    PLAC: Columbia, Houston County, Alabama, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::21781001
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    _APID: 1,60525::21781001
+  OBJE: @O18@ (Alexander H Fulmore 1815-1890)
+    _PRIM: Y
+    _CROP: 
+      _LEFT: 0
+      _TOP: -1
+      _WDTH: 1181
+      _HGHT: 1181
+      _TYPE: primary
+  OBJE: @O149@ (61673742_138064548025)
+  OBJE: @O239@ (61673742_128986249345)
+  OBJE: @O157@ (61673742_136286445719)

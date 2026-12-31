@@ -1,0 +1,118 @@
+Name: Collin Woodbery Jr.
+Person ID: 212776897548
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212776897548/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Collin Woodbery Jr.
+
+BIRTH 1785 • Georgetown, South Carolina
+
+DEATH 22 JUN 1856 • Gadsden County, Florida
+
+4th great-grandfatherAdd tags
+Hints14Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1785
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1785 • Georgetown, South Carolina
+
+1800
+Age
+15
+
+Death of father Jonah Woodbery Sr (1741–1800)
+
+1800 • Brittons Neck, Marion, South Carolina, United States
+
+Possible marriage records
+Hints
+Close
+
+1813
+Age
+28
+
+Birth of son Samuel Collins Woodbery (1813–1894)
+
+12 Nov 1813 • Marion, Marion, South Carolina, United States
+
+1831
+Age
+46
+
+Death of mother Elizabeth Dunham/Dunnam (1748–1831)
+
+1831 • Marion County, South Carolina
+
+1841
+Age
+56
+
+Death of wife Margaret Paisley (1788–1841)
+
+19 Nov 1841 • Gadsden, Florida
+
+1856
+Age
+71
+
+Select fact
+Death
+
+22 JUN 1856 • Gadsden County, Florida
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Jonah Woodbery Sr
+
+1741–1800
+
+Elizabeth Dunham/Dunnam
+
+1748–1831
+
+Spouse and children
+Margaret Paisley
+
+1788–1841
+
+Samuel Collins Woodbery
+
+1813–1894
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Collin /Woodbery/ Jr.
+    GIVN: Collin
+    SURN: Woodbery
+    NSFX: Jr.
+  SEX: M
+  FAMC: @F5@
+  FAMS: @F31@
+  BIRT: 
+    DATE: 1785
+    PLAC: Georgetown, South Carolina
+  DEAT: 
+    DATE: 22 JUN 1856
+    PLAC: Gadsden County, Florida

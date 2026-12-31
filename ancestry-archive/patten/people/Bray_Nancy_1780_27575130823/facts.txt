@@ -1,0 +1,116 @@
+Name: Nancy Bray
+Person ID: 27575130823
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27575130823/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Nancy Bray
+
+BIRTH 1780 • North Carolina, United States
+
+DEATH UNKNOWN • Bell, Kentucky, United States
+
+5th great-grandmotherAdd tags
+Hints1Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1780
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1780 • North Carolina, United States
+
+1794
+Age
+14
+
+Select fact
+Marriage
+
+1794
+
+Hanon David Bray
+
+1779–1850
+
+1809
+Age
+29
+
+Birth of son John W Bray (1809–1863)
+
+18 May 1809 • Surry County, North Carolina, USA
+
+1863
+Age
+83
+
+Death of son John W Bray (1809–1863)
+
+9 February 1863 • Appanoose County, Washington Township, Iowa, USA
+
+Select fact
+Death
+
+UNKNOWN • Bell, Kentucky, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Hanon David Bray
+
+1779–1850
+
+John W Bray
+
+1809–1863
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Nancy /Bray/
+  2 GIVN Nancy
+  2 SURN Bray
+  1 NAME Nancy //
+  2 GIVN Nancy
+  1 SEX F
+  1 FAMS @F128@
+  1 BIRT
+  2 DATE 1780
+  2 PLAC North Carolina, United States
+  1 BIRT
+  2 DATE abt 1828
+  2 PLAC Georgia
+  1 DEAT
+  2 DATE UNKNOWN
+  2 PLAC Bell, Kentucky, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 1820814335:1030:26319329
+  2 _APID 2016105685:1030:26541412
+  2 _APID 6895247878:1030:6525812
+  2 _APID 12567473253:1030:26201151
+  2 _APID 152155195268:1030:715739

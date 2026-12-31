@@ -1,0 +1,214 @@
+Name: REBECCA ELIZABETH PATTEN
+Person ID: 162201434811
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162201434811/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+REBECCA ELIZABETH PATTEN
+
+BIRTH 31 DEC 1825 • Madison Co. GA
+
+DEATH 03 MAY 1909 • Georgia
+
+4th great-grandauntAdd tags
+Hints16Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1825
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+31 Dec 1825 • Madison Co. GA
+
+1828
+Age
+2
+
+Birth of sister JANE E. PATTEN (1828–1900)
+
+16 Aug 1828 • Madison Co., GA
+
+1832
+Age
+7
+
+Birth of sister SARAH A. PATTEN (1832–)
+
+1832 • Madison Co., GA
+
+1834
+Age
+9
+
+Birth of sister MARY L. PATTEN (1834–1876)
+
+1834 • Madison Co., GA
+
+1835
+Age
+10
+
+Birth of brother JOHN WYNN PATTEN (1835–1864)
+
+1835 • Madison Co., GA
+
+1837
+Age
+11
+
+Birth of brother Hezekiah Daniel Patten (1837–1923)
+
+04 Mar 1837 • Madison Co., GA
+
+1839
+Age
+14
+
+Birth of brother HENRY R. PATTEN (1839–1864)
+
+1839 • Madison Co., GA
+
+1840
+Age
+15
+
+Birth of sister MARTHA F. PATTEN (1840–)
+
+1840 • Madison Co., GA
+
+1842
+Age
+16
+
+Death of mother Martha "Patsy" Wynn (1803–1842)
+
+5 Mar 1842 • Madison, Georgia, USA
+
+Possible marriage records
+Hints
+Close
+
+1850
+Age
+24
+
+Birth of brother WILLIAM FREDERICK ALEXANDER PATTEN (1850–1886)
+
+14 Feb 1850 • Madison Co., GA
+
+1864
+Age
+38
+
+Death of brother JOHN WYNN PATTEN (1835–1864)
+
+14 May 1864 • Resaca, Chattanooga, TN CSA in Civil War
+
+1864
+Age
+38
+
+Death of father John Henry Patton (1804–1864)
+
+25 May 1864 • Madison Co., GA
+
+1864
+Age
+38
+
+Death of brother HENRY R. PATTEN (1839–1864)
+
+18 Aug 1864 • CSA Hosp, Macon, Bibb Co., GA
+
+1864
+Age
+38
+
+Death of brother Pvt. Samuel Warren Patten, CSA (1822–1864)
+
+20 September 1864 • CAMP CHASE PRISON COLUMBUS OHIO
+
+Death of sister MARY L. PATTEN (1834–1876)
+
+Bet. 23 Mar–Apr 1876 • Madison Co., GA
+
+1886
+Age
+60
+
+Death of brother WILLIAM FREDERICK ALEXANDER PATTEN (1850–1886)
+
+15 Sep 1886 • Madison Co., GA
+
+1900
+Age
+74
+
+Death of sister JANE E. PATTEN (1828–1900)
+
+08 May 1900 • Madison Co., GA
+
+1909
+Age
+83
+
+Select fact
+Death
+
+03 May 1909 • Georgia
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+John Henry Patton
+
+1804–1864
+
+Martha "Patsy" Wynn
+
+1803–1842
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME REBECCA ELIZABETH /PATTEN/
+  2 GIVN REBECCA ELIZABETH
+  2 SURN PATTEN
+  1 SEX F
+  1 FAMC @F86@
+  1 BIRT
+  2 DATE 31 Dec 1825
+  2 PLAC Madison Co. GA
+  1 DEAT
+  2 DATE 03 May 1909
+  2 PLAC Georgia
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 46036506824:1030:58437448
+  2 _APID 182237088606:1030:171660772
+  2 _APID 192549853633:1030:83320171
+  1 OBJE @O232@
+  1 OBJE @O378@

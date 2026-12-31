@@ -1,0 +1,130 @@
+Name: Maude Esther Fallon
+Person ID: 212778205156
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212778205156/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Maude Esther Fallon
+
+BIRTH 5 SEPTEMBER 1915 • Marshallberg, Carteret County, North Carolina, United States of America
+
+DEATH 12 JULY 1990 • Sarasota County, Florida, United States of America
+
+1st cousin 3x removedAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1915
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+5 September 1915 • Marshallberg, Carteret County, North Carolina, United States of America
+
+Description
+1 source
+Possible marriage records
+Hints
+Close
+
+1958
+Age
+42
+
+Death of father Coleman Avery Lineberger (1885–1958)
+
+1 May 1958
+
+1968
+Age
+52
+
+Death of mother Lula Lineberger (1887–1968)
+
+15 April 1968
+
+1990
+Age
+74
+
+Select fact
+Death
+
+12 July 1990 • Sarasota County, Florida, United States of America
+
+1 source
+Select fact
+Burial
+
+Venice, Sarasota County, Florida, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Coleman Avery Lineberger
+
+1885–1958
+
+Lula Lineberger
+
+1887–1968
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Maude Esther /Fallon/
+    GIVN: Maude Esther
+    SURN: Fallon
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/288724698/maude-esther-fallon
+      _APID: 1,60525::285729009
+  SEX: F
+  FAMC: @F33@
+  BIRT: 
+    DATE: 5 September 1915
+    PLAC: Marshallberg, Carteret County, North Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/288724698/maude-esther-fallon
+      _APID: 1,60525::285729009
+  DEAT: 
+    DATE: 12 July 1990
+    PLAC: Sarasota County, Florida, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/288724698/maude-esther-fallon
+      _APID: 1,60525::285729009
+  BURI: 
+    PLAC: Venice, Sarasota County, Florida, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/288724698/maude-esther-fallon
+      _APID: 1,60525::285729009
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    DATA: 
+      WWW: https://www.findagrave.com/memorial/288724698/maude-esther-fallon
+    _APID: 1,60525::285729009

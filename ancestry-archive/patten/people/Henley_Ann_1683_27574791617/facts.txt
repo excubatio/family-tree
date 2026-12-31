@@ -1,0 +1,118 @@
+Name: Ann Henley
+Person ID: 27574791617
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574791617/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Ann Henley
+
+BIRTH 1683 • Virginia, United States
+
+DEATH 1764 • Granville, North Carolina, United States
+
+8th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1683
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1683 • Virginia, United States
+
+1706
+Age
+23
+
+Select fact
+Marriage
+
+1706 • New Kent, Virginia, United States
+
+Richard Henry Bullock
+
+1690–1764
+
+1710
+Age
+27
+
+Select fact
+Marriage
+
+Dec 1710 • New Kent, New Kent, Virginia, United States
+
+Richard Henry Bullock
+
+1690–1764
+
+1737
+Age
+54
+
+Birth of son John Bullock (1737–1799)
+
+1737 • Hanover, VA, USA
+
+1764
+Age
+81
+
+Select fact
+Death
+
+1764 • Granville, North Carolina, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Richard Henry Bullock
+
+1690–1764
+
+John Bullock
+
+1737–1799
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Ann /Henley/
+  2 GIVN Ann
+  2 SURN Henley
+  1 SEX F
+  1 FAMS @F32@
+  1 BIRT
+  2 DATE 1683
+  2 PLAC Virginia, United States
+  1 DEAT
+  2 DATE 1764
+  2 PLAC Granville, North Carolina, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 28878148796:1030:21389398
+  1 OBJE @O446@
+  2 _PRIM Y

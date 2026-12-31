@@ -1,0 +1,469 @@
+Name: Gussie Belle White
+Person ID: 1836677097
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/1836677097/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Gussie Belle White
+
+BIRTH 18 DEC 1883 • Madison, Georgia, United States
+
+DEATH 9 MAR 1980 • Madison, Georgia, United States
+
+2nd great-grandmotherAdd tags
+Hints4Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1883
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+18 Dec 1883 • Madison, Georgia, United States
+
+Description
+10 sources
+
+1900
+Age
+17
+
+Select fact
+Residence
+
+1900 • Danielsville, Madison, Georgia, USA
+
+Marital Status: Single; Relation to Head: Son
+
+1 source
+
+1901
+Age
+17
+
+Select fact
+Marriage
+
+16 Jun 1901 • Madison, Georgia, USA
+
+Otha Thomas Bud Patten
+
+1880–1925
+
+2 sources
+
+1910
+Age
+26
+
+Birth of daughter Agnes Mozelle Patten (1910–2002)
+
+8 Sep 1910 • Madison, Georgia, United States
+
+1910
+Age
+27
+
+Select fact
+Residence
+
+1910 • Brookline, Madison, Georgia, USA
+
+Marital Status: Married; Relation to Head of House: Wife
+
+1 source
+
+1917
+Age
+33
+
+Death of mother Matilda Frances Cannington (1851–1917)
+
+18 November 1917 • South Carolina, USA
+
+1920
+Age
+36
+
+Death of father Rev. James Mankin White + (1857–1920)
+
+20 May 1920 • Madison, Georgia, USA
+
+1925
+Age
+41
+
+Death of husband Otha Thomas Bud Patten (1880–1925)
+
+26 Aug 1925 • Madison, Georgia, United States
+
+1930
+Age
+47
+
+Select fact
+Residence
+
+1930 • Danielsville, Madison, Georgia, USA
+
+Marital Status: Widowed; Relation to Head: Head
+
+1 source
+
+1935
+Age
+52
+
+Select fact
+Residence
+
+1935 • Mill, Madison, Georgia
+
+Description
+1 source
+
+1940
+Age
+57
+
+Select fact
+Residence
+
+1940 • Mill, Madison, Georgia, USA
+
+Marital Status: Widowed; Relation to Head: Mother-in-law
+
+1 source
+
+1963
+Age
+80
+
+Select fact
+Residence
+
+1963 • Georgia
+
+Description
+1 source
+
+1980
+Age
+96
+
+Select fact
+Death
+
+9 Mar 1980 • Madison, Georgia, United States
+
+5 sources
+Select fact
+Burial
+
+Madison County, Georgia, United States of America
+
+1 source
+Select fact
+Residence
+
+Madison, Georgia, USA
+
+Description
+1 source
+Select fact
+Residence
+
+Comer, Georgia
+
+Description
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+1930 United States Federal Census
+
+Select source
+
+1940 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Beta: Newspapers.com Obituary Index, 1940-1955
+
+Select source
+
+Beta: Newspapers.com Obituary Index, 1940-1955
+
+Select source
+
+Geneanet Community Trees Index
+
+Select source
+
+Georgia Deaths, 1919-98
+
+Select source
+
+Georgia, Deaths Index, 1914-1927
+
+Select source
+
+Georgia, Marriage Records From Select Counties, 1828-1978
+
+Select source
+
+North Carolina, Death Certificates, 1909-1976
+
+Select source
+
+Social Security Death Index
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Select source
+
+U.S., Social Security Applications and Claims Index, 1936-2007
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Rev. James Mankin White +
+
+1857–1920
+
+Matilda Frances Cannington
+
+1851–1917
+
+Spouse and children
+Otha Thomas Bud Patten
+
+1880–1925
+
+Agnes Mozelle Patten
+
+1910–2002
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Gussie Belle /White/
+  2 GIVN Gussie Belle
+  2 SURN White
+  2 SOUR @S348434752@
+  3 PAGE North Carolina State Archives; Raleigh, North Carolina; North Carolina Death Certificates
+  3 _APID 1,1121::751575794
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: Mill, Madison, Georgia; Roll: m-t0627-00693; Page: 16B; Enumeration District: 97-17
+  3 _APID 1,2442::54141329
+  2 SOUR @S_964048359@
+  3 PAGE Georgia Department of Health and Vital Statistics; Atlanta, Georgia
+  3 _APID 1,2562::75120792
+  2 SOUR @S_2081920567@
+  3 PAGE Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+  3 _APID 1,3693::47694069
+  2 SOUR @S_964089717@
+  3 _APID 1,4766::20812527
+  2 SOUR @S_964089701@
+  3 PAGE Georgia Health Department, Office of Vital Records; Georgia, USA; Indexes of Vital Records for Georgia: Deaths, 1919-1998; Certificate Number: 007143
+  3 _APID 1,5426::2299453
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: Danielsville, Madison, Georgia; Page: 5B; Enumeration District: 0004; FHL microfilm: 2340109
+  3 _APID 1,6224::21558692
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Danielsville, Madison, Georgia; Page: 11; Enumeration District: 0064; FHL microfilm: 1240210
+  3 _APID 1,7602::54654989
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Brookline, Madison, Georgia; Roll: T624_203; Page: 7B; Enumeration District: 0092; FHL microfilm: 1374216
+  3 _APID 1,7884::151956214
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::12189809
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::789489970
+  2 SOUR @S340086946@
+  3 PAGE The Atlanta Constitution; Publication Date: 17/ Apr/ 1962; Publication Place: Atlanta, Georgia, United States of America; URL: https://www.newspapers.com/image/398274872/?article=052ff523-8255-47ff-ad0d-b58b8c447b9a&focus=0.61066866,0.033658963,0.9
+  4 CONC 491858,0
+  3 _APID 1,61843::95780696
+  2 SOUR @S340086946@
+  3 _APID 1,61843::1022378104
+  2 SOUR @S401604776@
+  3 _APID 1,62476::5595499327
+  1 SEX F
+  2 SOUR @S340086946@
+  3 _APID 1,61843::1022378104
+  2 SOUR @S401604776@
+  3 _APID 1,62476::5595499327
+  1 FAMC @F74@
+  1 FAMS @F4@
+  1 BIRT
+  2 DATE 18 Dec 1883
+  2 PLAC Madison, Georgia, United States
+  2 SOUR @S348434752@
+  3 PAGE North Carolina State Archives; Raleigh, North Carolina; North Carolina Death Certificates
+  3 _APID 1,1121::751575794
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: Mill, Madison, Georgia; Roll: m-t0627-00693; Page: 16B; Enumeration District: 97-17
+  3 _APID 1,2442::54141329
+  2 SOUR @S_2081920567@
+  3 PAGE Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+  3 _APID 1,3693::47694069
+  2 SOUR @S_964089701@
+  3 PAGE Georgia Health Department, Office of Vital Records; Georgia, USA; Indexes of Vital Records for Georgia: Deaths, 1919-1998; Certificate Number: 007143
+  3 _APID 1,5426::2299453
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: Danielsville, Madison, Georgia; Page: 5B; Enumeration District: 0004; FHL microfilm: 2340109
+  3 _APID 1,6224::21558692
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Danielsville, Madison, Georgia; Page: 11; Enumeration District: 0064; FHL microfilm: 1240210
+  3 _APID 1,7602::54654989
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Brookline, Madison, Georgia; Roll: T624_203; Page: 7B; Enumeration District: 0092; FHL microfilm: 1374216
+  3 _APID 1,7884::151956214
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::12189809
+  2 SOUR @S340086946@
+  3 _APID 1,61843::1022378104
+  2 SOUR @S401604776@
+  3 _APID 1,62476::5595499327
+  1 RESI
+  2 DATE 1900
+  2 PLAC Danielsville, Madison, Georgia, USA
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Danielsville, Madison, Georgia; Page: 11; Enumeration District: 0064; FHL microfilm: 1240210
+  3 _APID 1,7602::54654989
+  2 NOTE Marital Status: Single; Relation to Head: Son
+  1 RESI
+  2 DATE 1910
+  2 PLAC Brookline, Madison, Georgia, USA
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Brookline, Madison, Georgia; Roll: T624_203; Page: 7B; Enumeration District: 0092; FHL microfilm: 1374216
+  3 _APID 1,7884::151956214
+  2 NOTE Marital Status: Married; Relation to Head of House: Wife
+  1 RESI
+  2 DATE 1930
+  2 PLAC Danielsville, Madison, Georgia, USA
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: Danielsville, Madison, Georgia; Page: 5B; Enumeration District: 0004; FHL microfilm: 2340109
+  3 _APID 1,6224::21558692
+  2 NOTE Marital Status: Widowed; Relation to Head: Head
+  1 RESI
+  2 DATE 1935
+  2 PLAC Mill, Madison, Georgia
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: Mill, Madison, Georgia; Roll: m-t0627-00693; Page: 16B; Enumeration District: 97-17
+  3 _APID 1,2442::54141329
+  1 RESI
+  2 DATE 1940
+  2 PLAC Mill, Madison, Georgia, USA
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: Mill, Madison, Georgia; Roll: m-t0627-00693; Page: 16B; Enumeration District: 97-17
+  3 _APID 1,2442::54141329
+  2 NOTE Marital Status: Widowed; Relation to Head: Mother-in-law
+  1 RESI
+  2 DATE 1963
+  2 PLAC Georgia
+  2 SOUR @S_2081920567@
+  3 PAGE Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+  3 _APID 1,3693::47694069
+  1 RESI
+  2 PLAC Comer, Georgia
+  2 SOUR @S340086946@
+  3 _APID 1,61843::1022378104
+  1 RESI
+  2 PLAC Madison, Georgia, USA
+  2 SOUR @S_964089701@
+  3 PAGE Georgia Health Department, Office of Vital Records; Georgia, USA; Indexes of Vital Records for Georgia: Deaths, 1919-1998; Certificate Number: 007143
+  3 _APID 1,5426::2299453
+  1 DEAT
+  2 DATE 9 Mar 1980
+  2 PLAC Madison, Georgia, United States
+  2 SOUR @S_2081920567@
+  3 PAGE Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+  3 _APID 1,3693::47694069
+  2 SOUR @S_964089701@
+  3 PAGE Georgia Health Department, Office of Vital Records; Georgia, USA; Indexes of Vital Records for Georgia: Deaths, 1919-1998; Certificate Number: 007143
+  3 _APID 1,5426::2299453
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::12189809
+  2 SOUR @S340086946@
+  3 _APID 1,61843::1022378104
+  2 SOUR @S401604776@
+  3 _APID 1,62476::5595499327
+  1 BURI
+  2 PLAC Madison County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::12189809
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Trees
+  2 _APID -1079691007:1030:7517583
+  2 _APID -289561495:1030:12318925
+  2 _APID 663127566:1030:18466835
+  1 SOUR @S348434752@
+  2 PAGE North Carolina State Archives; Raleigh, North Carolina; North Carolina Death Certificates
+  2 _APID 1,1121::751575794
+  1 SOUR @S_964090994@
+  2 PAGE Year: 1940; Census Place: Mill, Madison, Georgia; Roll: m-t0627-00693; Page: 16B; Enumeration District: 97-17
+  2 _APID 1,2442::54141329
+  1 SOUR @S_964048359@
+  2 PAGE Georgia Department of Health and Vital Statistics; Atlanta, Georgia
+  2 _APID 1,2562::75120792
+  1 SOUR @S_2081920567@
+  2 PAGE Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+  2 _APID 1,3693::47694069
+  1 SOUR @S_964089717@
+  2 _APID 1,4766::20812527
+  1 SOUR @S_964089701@
+  2 PAGE Georgia Health Department, Office of Vital Records; Georgia, USA; Indexes of Vital Records for Georgia: Deaths, 1919-1998; Certificate Number: 007143
+  2 _APID 1,5426::2299453
+  1 SOUR @S_2081921299@
+  2 PAGE Year: 1930; Census Place: Danielsville, Madison, Georgia; Page: 5B; Enumeration District: 0004; FHL microfilm: 2340109
+  2 _APID 1,6224::21558692
+  1 SOUR @S_2081936676@
+  2 PAGE Year: 1900; Census Place: Danielsville, Madison, Georgia; Page: 11; Enumeration District: 0064; FHL microfilm: 1240210
+  2 _APID 1,7602::54654989
+  1 SOUR @S_2081925528@
+  2 PAGE Year: 1910; Census Place: Brookline, Madison, Georgia; Roll: T624_203; Page: 7B; Enumeration District: 0092; FHL microfilm: 1374216
+  2 _APID 1,7884::151956214
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::12189809
+  1 SOUR @S_964090844@
+  2 _APID 1,60901::789489970
+  1 SOUR @S340086946@
+  2 PAGE The Atlanta Constitution; Publication Date: 17/ Apr/ 1962; Publication Place: Atlanta, Georgia, United States of America; URL: https://www.newspapers.com/image/398274872/?article=052ff523-8255-47ff-ad0d-b58b8c447b9a&focus=0.61066866,0.033658963,0.9
+  3 CONC 491858,0
+  2 _APID 1,61843::95780696
+  1 SOUR @S340086946@
+  2 _APID 1,61843::1022378104
+  1 SOUR @S401604776@
+  2 _APID 1,62476::5595499327
+  1 OBJE @O458@
+  2 _PRIM Y
+  1 OBJE @O420@

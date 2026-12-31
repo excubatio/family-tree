@@ -1,0 +1,138 @@
+Name: Ormand Reid Lineberger
+Person ID: 212778205329
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212778205329/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Ormand Reid Lineberger
+
+BIRTH 1 DECEMBER 1909 • Gaston County, North Carolina, United States of America
+
+DEATH 21 MAY 1989 • Hickory, Catawba County, North Carolina, United States of America
+
+1st cousin 3x removedAdd tags
+Hints18Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1909
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1 December 1909 • Gaston County, North Carolina, United States of America
+
+Description
+1 source
+
+1911
+Age
+1
+
+Birth of sibling Robert Max Lineberger (1911–1996)
+
+15 August 1911 • Gaston County, North Carolina, United States of America
+
+Possible marriage records
+Hints
+Close
+
+1967
+Age
+57
+
+Death of mother Mary Bland Lineberger (1880–1967)
+
+17 August 1967 • Morganton, Burke County, North Carolina, United States of America
+
+1967
+Age
+58
+
+Death of father Robert Lee Lineberger (1883–1967)
+
+1967
+
+1989
+Age
+79
+
+Select fact
+Death
+
+21 May 1989 • Hickory, Catawba County, North Carolina, United States of America
+
+1 source
+Select fact
+Burial
+
+Hickory, Catawba County, North Carolina, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Robert Lee Lineberger
+
+1883–1967
+
+Mary Bland Lineberger
+
+1880–1967
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Ormand Reid /Lineberger/
+    GIVN: Ormand Reid
+    SURN: Lineberger
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/18832026/ormand-reid-lineberger
+      _APID: 1,60525::83721984
+  FAMC: @F13@
+  BIRT: 
+    DATE: 1 December 1909
+    PLAC: Gaston County, North Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/18832026/ormand-reid-lineberger
+      _APID: 1,60525::83721984
+  DEAT: 
+    DATE: 21 May 1989
+    PLAC: Hickory, Catawba County, North Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/18832026/ormand-reid-lineberger
+      _APID: 1,60525::83721984
+  BURI: 
+    PLAC: Hickory, Catawba County, North Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/18832026/ormand-reid-lineberger
+      _APID: 1,60525::83721984
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    DATA: 
+      WWW: https://www.findagrave.com/memorial/18832026/ormand-reid-lineberger
+    _APID: 1,60525::83721984

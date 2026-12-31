@@ -1,0 +1,137 @@
+Name: Mary Garner
+Person ID: 212220318134
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212220318134/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Mary Garner
+
+BIRTH 1716 • North Carolina, United States of America
+
+DEATH 1786 • Montgomery, Montgomery County, Virginia, United States of America
+
+6th great-grandauntAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1716
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1716 • North Carolina, United States of America
+
+Description
+1 source
+
+1719
+Age
+3
+
+Birth of brother William Adair (1719–1812)
+
+1719 • County Antrim, Northern Ireland
+
+Possible marriage records
+Search
+Close
+
+1750
+Age
+34
+
+Death of mother Margaret Adair (1680–1750)
+
+1750 • Clinton, Laurens County, South Carolina, United States of America
+
+1755
+Age
+39
+
+Death of father Thomas Benjamin Adair (1680–1755)
+
+1755 • Laurens, Laurens County, South Carolina, United States of America
+
+1783
+Age
+67
+
+Death of brother Dr. James Robert Adair (1709–1783)
+
+Jan 1783 • Bladen later, Rowland, Robeson, North Carolina, United States
+
+1786
+Age
+70
+
+Select fact
+Death
+
+1786 • Montgomery, Montgomery County, Virginia, United States of America
+
+1 source
+Select fact
+Burial
+
+Kinsale, Westmoreland County, Virginia, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Thomas Benjamin Adair
+
+1680–1755
+
+Margaret Adair
+
+1680–1750
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Mary /Garner/
+    GIVN: Mary
+    SURN: Garner
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::138345049
+  SEX: F
+  FAMC: @F77@
+  BIRT: 
+    DATE: 1716
+    PLAC: North Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::138345049
+  DEAT: 
+    DATE: 1786
+    PLAC: Montgomery, Montgomery County, Virginia, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::138345049
+  BURI: 
+    PLAC: Kinsale, Westmoreland County, Virginia, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::138345049
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    _APID: 1,60525::138345049

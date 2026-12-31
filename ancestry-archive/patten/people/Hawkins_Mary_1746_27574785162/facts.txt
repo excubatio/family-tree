@@ -1,0 +1,131 @@
+Name: Mary Hawkins
+Person ID: 27574785162
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574785162/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Mary Hawkins
+
+BIRTH 1746 • Granville, NC, USA
+
+DEATH SEP 1830 • Oglethorpe, Macon, Georgia, USA
+
+7th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1746
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1746 • Granville, NC, USA
+
+1760
+Age
+14
+
+Select fact
+Marriage
+
+12 Aug 1760 • Oxford, Granville, North Carolina, USA
+
+Nathaniel Benjamin Bullock
+
+1738–1794
+
+1 source
+
+1770
+Age
+24
+
+Birth of daughter Frances Bullock (1770–1820)
+
+9 Apr 1770 • Warren County, North Carolina, USA
+
+1794
+Age
+48
+
+Death of husband Nathaniel Benjamin Bullock (1738–1794)
+
+1794 • Oglethorpe, Macon, Georgia, USA
+
+1820
+Age
+74
+
+Death of daughter Frances Bullock (1770–1820)
+
+19 May 1820 • Danielsville, Madison, Georgia, United States
+
+1830
+Age
+84
+
+Select fact
+Death
+
+Sep 1830 • Oglethorpe, Macon, Georgia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+North Carolina, Marriage Records, 1741-2011
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Nathaniel Benjamin Bullock
+
+1738–1794
+
+Frances Bullock
+
+1770–1820
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Mary /Hawkins/
+  2 GIVN Mary
+  2 SURN Hawkins
+  2 SOUR @S306588341@
+  3 _APID 1,60548::11054429
+  1 SEX F
+  1 FAMS @F111@
+  1 BIRT
+  2 DATE 1746
+  2 PLAC Granville, NC, USA
+  1 DEAT
+  2 DATE Sep 1830
+  2 PLAC Oglethorpe, Macon, Georgia, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID -130499867:1030:9545720
+  2 _APID 12964948029:1030:47963152
+  2 _APID 29565391683:1030:39837782
+  1 SOUR @S306588341@
+  2 _APID 1,60548::11054429

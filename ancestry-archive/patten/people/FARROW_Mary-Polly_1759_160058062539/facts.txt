@@ -1,0 +1,110 @@
+Name: Mary "Polly" FARROW
+Person ID: 160058062539
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/160058062539/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Mary "Polly" FARROW
+
+BIRTH 13 OCT 1759 • St. Paul's Parish, Kent, Maryland
+
+DEATH 1805
+
+6th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1759
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+13 Oct 1759 • St. Paul's Parish, Kent, Maryland
+
+1768
+Age
+9
+
+Select fact
+Marriage
+
+1768 • Virginia
+
+William TILLMAN
+
+1736–1786
+
+1782
+Age
+23
+
+Birth of daughter Penelope P Tillman (1782–1872)
+
+17 Dec 1782 • Madison County, Georgia USA
+
+1786
+Age
+27
+
+Death of husband William TILLMAN (1736–1786)
+
+1786 • Burke County, Georgia, USA
+
+1805
+Age
+46
+
+Select fact
+Death
+
+1805
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+William TILLMAN
+
+1736–1786
+
+Penelope P Tillman
+
+1782–1872
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Mary "Polly" /FARROW/
+  2 GIVN Mary "Polly"
+  2 SURN FARROW
+  1 SEX F
+  1 FAMS @F93@
+  1 BIRT
+  2 DATE 13 Oct 1759
+  2 PLAC St. Paul's Parish, Kent, Maryland
+  1 DEAT
+  2 DATE 1805
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 38238791544:1030:69451174

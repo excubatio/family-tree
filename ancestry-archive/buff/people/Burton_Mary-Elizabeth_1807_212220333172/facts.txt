@@ -1,0 +1,147 @@
+Name: Mary Elizabeth Burton
+Person ID: 212220333172
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212220333172/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Mary Elizabeth Burton
+
+BIRTH 14 SEPT 1807 • South Carolina, USA
+
+DEATH 19 JAN 1859 • Quincy, Florida
+
+4th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1807
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+14 Sept 1807 • South Carolina, USA
+
+Description
+1 source
+
+1827
+Age
+20
+
+Select fact
+Marriage
+
+2 Nov 1827 • Barnwell County, South Carolina, USA
+
+Nathaniel Daniel Zeigler
+
+1807–1876
+
+1828
+Age
+20
+
+Birth of daughter Rebecca Ann Zeigler (1828–1910)
+
+17 Aug 1828 • Quincy, Gadsden County, Florida, USA
+
+1832
+Age
+24
+
+Birth of son Jacob Aquilla Zeigler (1832–1873)
+
+24 April 1832 • Barnwell County, South Carolina, USA
+
+1859
+Age
+51
+
+Select fact
+Death
+
+19 Jan 1859 • Quincy, Florida
+
+Select fact
+Burial
+
+Quincy, Gadsden County, Florida, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Nathaniel Daniel Zeigler
+
+1807–1876
+
+Rebecca Ann Zeigler
+
+1828–1910
+
+Jacob Aquilla Zeigler
+
+1832–1873
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Mary Elizabeth /Burton/
+    GIVN: Mary Elizabeth
+    SURN: Burton
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::55962812
+  SEX: F
+  FAMS: @F9@
+  BIRT: 
+    DATE: 14 Sept 1807
+    PLAC: South Carolina, USA
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::55962812
+  DEAT: 
+    DATE: 19 Jan 1859
+    PLAC: Quincy, Florida
+  BURI: 
+    PLAC: Quincy, Gadsden County, Florida, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::55962812
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 48578407554:1030:82023
+    _APID: 292008663518:1030:2496503
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    _APID: 1,60525::55962812
+  OBJE: @O188@ (nathanielAndWife)
+    _PRIM: Y
+    _CROP: 
+      _LEFT: 280
+      _TOP: 14
+      _WDTH: 200
+      _HGHT: 200
+      _TYPE: primary

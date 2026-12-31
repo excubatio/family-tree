@@ -1,0 +1,106 @@
+Name: Sanders Eaton Estes
+Person ID: 212221824379
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212221824379/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Sanders Eaton Estes
+
+BIRTH 06 JUL 1853 • ,Cherokee County,Alabama,United States (?)
+
+DEATH BEF 1860 • Alabama
+
+2nd great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1853
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+06 Jul 1853 • ,Cherokee County,Alabama,United States (?)
+
+1854
+Age
+1
+
+Birth of brother Thomas Estes (1854–1886)
+
+abt 1854 • Alabama
+
+1857
+Age
+4
+
+Birth of brother Irey Wythe Estes (1857–1937)
+
+Abt 1857 • Alabama
+
+1859
+Age
+5
+
+Birth of brother Samuel Bumpus Estes (1859–1941)
+
+7 February 1859 • Centre, Cherokee County, Alabama, USA
+
+1860
+Age
+7
+
+Select fact
+Death
+
+Bef 1860 • Alabama
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+James Arthur Estes
+
+1821–1893
+
+Harriet Martha Holmes
+
+1825–1889
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Sanders Eaton /Estes/
+    GIVN: Sanders Eaton
+    SURN: Estes
+  SEX: M
+  FAMC: @F72@
+  BIRT: 
+    DATE: 06 Jul 1853
+    PLAC: ,Cherokee County,Alabama,United States (?)
+  DEAT: 
+    DATE: Bef 1860
+    PLAC: Alabama
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 382094816288:1030:49054888

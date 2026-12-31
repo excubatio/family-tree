@@ -1,0 +1,116 @@
+Name: Andrew T Cassidy
+Person ID: 162221407823
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162221407823/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Andrew T Cassidy
+
+BIRTH 4 MAR 1877 • Scranton, Pennsylvania
+
+DEATH Unknown
+
+2nd great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1877
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+4 Mar 1877 • Scranton, Pennsylvania
+
+Description
+2 sources
+Possible marriage records
+Search
+Close
+
+1905
+Age
+28
+
+Death of mother Ann Foley (1842–1905)
+
+22 May 1905 • Gross, Boyd, Nebraska, United States
+
+1909
+Age
+32
+
+Death of sister Catherine Cassidy (1871–1909)
+
+6 March 1909 • Charles Mix County, Nebraska, United States
+
+1921
+Age
+44
+
+Death of father James Cassidy (1840–1921)
+
+6 November 1921 • Gross, Boyd, Nebraska, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Nebraska, Marriage Records, 1855-1908
+
+Select source
+
+U.S., Social Security Applications and Claims Index, 1936-2007
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+James Cassidy
+
+1840–1921
+
+Ann Foley
+
+1842–1905
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Andrew T /Cassidy/
+  2 GIVN Andrew T
+  2 SURN Cassidy
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::11557800
+  2 SOUR @S349937376@
+  3 PAGE Library and Archives of the Nebraska State Historical Society; Lincoln, Nebraska
+  3 _APID 1,61335::57276
+  1 SEX M
+  1 FAMC @F28@
+  1 BIRT
+  2 DATE 4 Mar 1877
+  2 PLAC Scranton, Pennsylvania
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::11557800
+  2 SOUR @S349937376@
+  3 PAGE Library and Archives of the Nebraska State Historical Society; Lincoln, Nebraska
+  3 _APID 1,61335::57276
+  1 SOUR @S_964090844@
+  2 _APID 1,60901::11557800
+  1 SOUR @S349937376@
+  2 PAGE Library and Archives of the Nebraska State Historical Society; Lincoln, Nebraska
+  2 _APID 1,61335::57276

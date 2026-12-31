@@ -1,0 +1,223 @@
+Name: Lucie Ferdinande Joseph Delmer
+Person ID: 162220706989
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162220706989/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Lucie Ferdinande Joseph Delmer
+
+BIRTH 24 JAN 1859 • Bours, Pas-de-Calais, Nord-Pas-de-Calais, France
+
+DEATH 1 AUG 1935 • Waterford, Ireland
+
+wife of 2nd great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1859
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+24 Jan 1859 • Bours, Pas-de-Calais, Nord-Pas-de-Calais, France
+
+Description
+3 sources
+
+1883
+Age
+24
+
+Select fact
+Marriage
+
+13 Aug 1883 • Kilmoremoy, Mayo, Ireland
+
+Martin W Duggan
+
+1843–1912
+
+2 sources
+
+1901
+Age
+42
+
+Select fact
+Residence
+
+31 Mar 1901 • Waterford Urban No. 5, Waterford, Ireland
+
+Marital Status: Married; Relation to Head: Wife
+
+1 source
+
+1911
+Age
+52
+
+Select fact
+Residence
+
+2 April 1911 • Waterford No. 2 Urban, Waterford, Ireland
+
+Relation to Head: Wife; Residence Marital Status: Married
+
+1 source
+
+1912
+Age
+53
+
+Death of husband Martin W Duggan (1843–1912)
+
+11 May 1912 • Waterford City, Waterford, Ireland
+
+1935
+Age
+76
+
+Select fact
+Death
+
+1 Aug 1935 • Waterford, Ireland
+
+2 sources
+
+1935
+
+Select fact
+Probate
+
+30 Sep 1935 • London, England
+
+Description
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+England & Wales, National Probate Calendar (Index of Wills and Administrations), 1858-1966
+
+Select source
+
+Ireland, Civil Registration Deaths Index, 1864-1958
+
+Select source
+
+Ireland, Select Catholic Marriage Registers, 1778-1942
+
+Select source
+
+Web: Ireland, Census, 1901
+
+Select source
+
+Web: Ireland, Census, 1911
+
+Search on Ancestry
+Add source
+Web links
+Select source
+
+Lucy Delmer WikiTree
+
+https://www.wikitree.com/wiki/Delmer-9
+
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse
+Martin W Duggan
+
+1843–1912
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Lucie Ferdinande Joseph /Delmer/
+  2 GIVN Lucie Ferdinande Joseph
+  2 SURN Delmer
+  2 SOUR @S_963975327@
+  3 _APID 1,1904::3784985
+  2 SOUR @S306571647@
+  3 _APID 1,2534::6475749
+  2 SOUR @S349862230@
+  3 PAGE Digital images provided by E-Celtic Ltd; Dublin, Ireland; Irish Catholic Registers
+  3 _APID 1,9054::8476042
+  2 SOUR @S349862248@
+  3 PAGE Class: RG14
+  3 _APID 1,70564::14373325
+  2 SOUR @S349862217@
+  3 PAGE Class: RG14
+  3 _APID 1,70667::10418999
+  1 SEX F
+  1 FAMS @F136@
+  1 BIRT
+  2 DATE 24 Jan 1859
+  2 PLAC Bours, Pas-de-Calais, Nord-Pas-de-Calais, France
+  2 SOUR @S306571647@
+  3 _APID 1,2534::6475749
+  2 SOUR @S349862248@
+  3 PAGE Class: RG14
+  3 _APID 1,70564::14373325
+  2 SOUR @S349862217@
+  3 PAGE Class: RG14
+  3 _APID 1,70667::10418999
+  1 RESI
+  2 DATE 31 Mar 1901
+  2 PLAC Waterford Urban No. 5, Waterford, Ireland
+  2 SOUR @S349862217@
+  3 PAGE Class: RG14
+  3 _APID 1,70667::10418999
+  2 NOTE Marital Status: Married; Relation to Head: Wife
+  1 RESI
+  2 DATE 2 April 1911
+  2 PLAC Waterford No. 2 Urban, Waterford, Ireland
+  2 SOUR @S349862248@
+  3 PAGE Class: RG14
+  3 _APID 1,70564::14373325
+  2 NOTE Relation to Head: Wife; Residence Marital Status: Married
+  1 _WLNK
+  2 TITL Lucy Delmer WikiTree
+  2 NOTE https://www.wikitree.com/wiki/Delmer-9
+  1 DEAT
+  2 DATE 1 Aug 1935
+  2 PLAC Waterford, Ireland
+  2 SOUR @S_963975327@
+  3 _APID 1,1904::3784985
+  2 SOUR @S306571647@
+  3 _APID 1,2534::6475749
+  1 PROB
+  2 DATE 30 Sep 1935
+  2 PLAC London, England
+  2 SOUR @S_963975327@
+  3 _APID 1,1904::3784985
+  1 SOUR @S_963975327@
+  2 _APID 1,1904::3784985
+  1 SOUR @S306571647@
+  2 _APID 1,2534::6475749
+  1 SOUR @S349862230@
+  2 PAGE Digital images provided by E-Celtic Ltd; Dublin, Ireland; Irish Catholic Registers
+  2 _APID 1,9054::8476042
+  1 SOUR @S349862248@
+  2 PAGE Class: RG14
+  2 _APID 1,70564::14373325
+  1 SOUR @S349862217@
+  2 PAGE Class: RG14
+  2 _APID 1,70667::10418999
+  1 OBJE @O69@
+  2 _PRIM Y

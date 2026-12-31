@@ -1,0 +1,83 @@
+Name: Mary Ann "Jenny" Wiebelhaus
+Person ID: 162221344427
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162221344427/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Mary Ann "Jenny" Wiebelhaus
+
+BIRTH 28 APR 1887 • Bow Valley, Cedar County, Nebraska, USA
+
+DEATH 9 NOV 1887 • Bow Valley, Cedar County, Nebraska, USA
+
+2nd great-grandauntAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1887
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+28 Apr 1887 • Bow Valley, Cedar County, Nebraska, USA
+
+1887
+
+Select fact
+Death
+
+9 Nov 1887 • Bow Valley, Cedar County, Nebraska, USA
+
+Possible marriage records
+Hints
+Close
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Herman Wiebelhaus
+
+1826–1893
+
+Ann Marie Pietz
+
+1843–1922
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Mary Ann  "Jenny" /Wiebelhaus/
+  2 GIVN Mary Ann  "Jenny"
+  2 SURN Wiebelhaus
+  1 SEX F
+  1 FAMC @F9@
+  1 BIRT
+  2 DATE 28 Apr 1887
+  2 PLAC Bow Valley, Cedar County, Nebraska, USA
+  1 DEAT
+  2 DATE 9 Nov 1887
+  2 PLAC Bow Valley, Cedar County, Nebraska, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 192042327556:1030:69858823

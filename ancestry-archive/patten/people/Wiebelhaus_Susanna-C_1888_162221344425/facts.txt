@@ -1,0 +1,134 @@
+Name: Susanna C Wiebelhaus
+Person ID: 162221344425
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162221344425/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Susanna C Wiebelhaus
+
+BIRTH 13 MAR 1888 • Bow Valley , Cedar County, Nebraska, USA
+
+DEATH 2 JUL 1963 • Fordyce, Cedar County, Nebraska
+
+2nd great-grandauntAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1888
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+13 Mar 1888 • Bow Valley , Cedar County, Nebraska, USA
+
+1892
+Age
+3
+
+Birth of sister Johanna Wiebelhaus (1892–1893)
+
+15 Jan 1892
+
+1893
+Age
+4
+
+Death of sister Johanna Wiebelhaus (1892–1893)
+
+25 Jan 1893
+
+1893
+Age
+5
+
+Death of father Herman Wiebelhaus (1826–1893)
+
+13 Aug 1893 • Bow Valley, Cedar, Nebraska, United States
+
+Possible marriage records
+Hints
+Close
+
+1922
+Age
+34
+
+Death of mother Ann Marie Pietz (1843–1922)
+
+13 Apr 1922 • Bow Valley, Cedar, Nebraska, United States
+
+1925
+Age
+37
+
+Death of sister Theresa Wiebelhaus (1876–1925)
+
+02 Nov 1925 • Bow Valley, Cedar, Nebraska, USA,
+
+1960
+Age
+72
+
+Death of brother Joseph Francis Wiebelhaus (1875–1960)
+
+6 November 1960 • Hartford, Washington County, Wisconsin, United States of America
+
+1963
+Age
+75
+
+Select fact
+Death
+
+2 Jul 1963 • Fordyce, Cedar County, Nebraska
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Herman Wiebelhaus
+
+1826–1893
+
+Ann Marie Pietz
+
+1843–1922
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Susanna C /Wiebelhaus/
+  2 GIVN Susanna C
+  2 SURN Wiebelhaus
+  1 SEX F
+  1 FAMC @F9@
+  1 BIRT
+  2 DATE 13 Mar 1888
+  2 PLAC Bow Valley , Cedar County, Nebraska, USA
+  1 DEAT
+  2 DATE 2 Jul 1963
+  2 PLAC Fordyce, Cedar County, Nebraska
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 192042330539:1030:69858823

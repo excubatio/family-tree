@@ -1,0 +1,96 @@
+Name: A M Harrill
+Person ID: 212685217931
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212685217931/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+A M Harrill
+
+BIRTH 22 APR 1790 • Halifax, North Carolina, USA
+
+DEATH 30 NOV 1873 • Blakely, Early County, Georgia, USA
+
+5th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1790
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+22 APR 1790 • Halifax, North Carolina, USA
+
+Possible marriage records
+Search
+Close
+
+1826
+Age
+35
+
+Birth of daughter Ann Beatrice Streeter Bird (1826–1882)
+
+15 January 1826 • Hancock County, Georgia, United States of America
+
+1855
+Age
+65
+
+Death of husband James Bird (1784–1855)
+
+16 Jun 1855 • Blakely, Early Co., Georgia, USA
+
+1873
+Age
+83
+
+Select fact
+Death
+
+30 Nov 1873 • Blakely, Early County, Georgia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+James Bird
+
+1784–1855
+
+Ann Beatrice Streeter Bird
+
+1826–1882
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: A M /Harrill/
+    GIVN: A M
+    SURN: Harrill
+  SEX: F
+  FAMS: @F73@
+  BIRT: 
+    DATE: 22 APR 1790
+    PLAC: Halifax, North Carolina, USA
+  DEAT: 
+    DATE: 30 Nov 1873
+    PLAC: Blakely, Early County, Georgia, USA
+  OBJE: @O44@ (Nancy Ann Jones)
+    _PRIM: Y

@@ -1,0 +1,182 @@
+Name: James Peyton/Patton
+Person ID: 162691328106
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162691328106/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+James Peyton/Patton
+
+BIRTH 1730 • Londonderry, County Londonderry, Ireland
+
+DEATH 03 MAY 1803 • Clark, Kentucky, USA
+
+7th great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1730
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1730 • Londonderry, County Londonderry, Ireland
+
+1731
+Age
+1
+
+Birth of half-brother Hugh Patton (1731–1795)
+
+1731 • Chester County, Pennsylvania, USA
+
+1742
+Age
+12
+
+Death of father William Patton (1691–1742)
+
+5 Sep 1742 • West Marlborough Township, Chester County, Pennsylvania, United States
+
+Possible marriage records
+Search
+Close
+
+1753
+Age
+23
+
+Death of sister Jane Patton (1711–1753)
+
+1753 • Rowan County, North Carolina, United States
+
+1755
+Age
+25
+
+Death of brother James PATTON (1713–1755)
+
+08 JUL 1755 • Virginia, USA
+
+1760
+Age
+30
+
+Death of sister Mary Elizabeth Patton (1710–1760)
+
+10 Aug 1760 • Rowan County, North Carolina USA
+
+1770
+Age
+40
+
+Death of brother John Logan PATTON (1718–1770)
+
+1770 • Rowan County, North Carolina, United States
+
+1771
+Age
+41
+
+Death of sister Prudence Hathaway Patton (1706–1771)
+
+1771 • Fayette City, Fayette, Pennsylvania, United States
+
+1772
+Age
+42
+
+Death of brother Capt. Robert Patton (1715–1772)
+
+6 May 1772 • Hiwassee Reservoir, Cherokee, North Carolina, United States
+
+1772
+Age
+42
+
+Death of brother Matthew Patton (1730–1772)
+
+1772 • , Rowan, North Carolina, USA
+
+1780
+Age
+50
+
+Death of brother William Patton (1716–1780)
+
+1780 • Guilford County, North Carolina, USA
+
+1784
+Age
+54
+
+Death of brother David Patton (1721–1784)
+
+September, 1784 • Paxtan Township, Dauphin County, Pennsylvania, USA
+
+1795
+Age
+65
+
+Death of half-brother Hugh Patton (1731–1795)
+
+May, 1795 • Bourbon County, Kentucky, USA
+
+1803
+Age
+73
+
+Select fact
+Death
+
+03 May 1803 • Clark, Kentucky, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+William Patton
+
+1691–1742
+
+Mary Byrne
+
+1692–1730
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME James /Peyton\Patton/
+  2 GIVN James
+  2 SURN Peyton\Patton
+  1 SEX M
+  1 FAMC @F72@
+  1 BIRT
+  2 DATE 1730
+  2 PLAC Londonderry, County Londonderry, Ireland
+  1 DEAT
+  2 DATE 03 May 1803
+  2 PLAC Clark, Kentucky, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 112382776526:1030:90494741

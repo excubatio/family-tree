@@ -1,0 +1,617 @@
+Name: John Donlin
+Person ID: 1836863021
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/1836863021/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+John Donlin
+
+BIRTH JUN 1828 • Longford, Ireland
+
+DEATH 5 DECEMBER 1924 • Nebraska
+
+3rd great-grandfatherAdd tags
+Hints12Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1828
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Jun 1828 • Longford, Ireland
+
+Description
+8 sources
+
+1852
+Age
+24
+
+Select fact
+Marriage
+
+1852 • Pottsville, Pennsylvania
+
+Margaret Mary Reynolds
+
+1830–1904
+
+1852
+Age
+24
+
+Select fact
+Arrival
+
+1852
+
+Description
+1 source
+
+1853
+Age
+25
+
+Select fact
+Arrival
+
+1853
+
+Description
+1 source
+
+1858
+Age
+30
+
+Select fact
+Marriage
+
+1858
+
+Margaret Mary Reynolds
+
+1830–1904
+
+1 source
+
+1858
+Age
+30
+
+Birth of son Michael Donlin (1858–)
+
+abt 1858 • Pennsylvania
+
+1860
+Age
+32
+
+Birth of son Stephen Donlin (1860–1933)
+
+abt 1860 • Pennsylvania
+
+1863
+Age
+35
+
+Birth of daughter Bridget Donlin (1863–)
+
+abt 1863 • Pennsylvania
+
+1864
+Age
+36
+
+Select fact
+Residence
+
+1864 • Pennsylvania, USA
+
+Description
+1 source
+
+1867
+Age
+39
+
+Birth of son John Donlin (1867–)
+
+abt 1867 • Pennsylvania
+
+1868
+Age
+40
+
+Birth of daughter Mary Donlin (1868–1948)
+
+abt 1868 • Pennsylvania
+
+1869
+Age
+40
+
+Birth of son Thomas Donlin (1869–1954)
+
+6 May 1869 • Barnesville, Schuylkill, Pennsylvania, United States
+
+1870
+Age
+42
+
+Select fact
+Residence
+
+1870 • Rush, Schuylkill, Pennsylvania, USA
+
+Residence Post Office: Barnesville
+
+1 source
+
+1880
+Age
+52
+
+Select fact
+Residence
+
+1880 • Paddock and Steel Creek, Holt, Nebraska, USA
+
+Marital Status: Married; Relation to Head: Self
+
+1 source
+
+1885
+Age
+57
+
+Select fact
+Residence
+
+1885 • Saratoga, Holt, Nebraska
+
+Description
+1 source
+
+1897
+Age
+69
+
+Select fact
+Residence
+
+1897 • Pittsburgh, Pennsylvania, USA
+
+Description
+1 source
+
+1900
+Age
+72
+
+Select fact
+Residence
+
+1900 • Paddock & Saratoga Townships, Holt, Nebraska
+
+Marital Status: Married; Relation to Head of House: Head
+
+1 source
+
+1904
+Age
+75
+
+Death of wife Margaret Mary Reynolds (1830–1904)
+
+14 March 1904 • Nebraska
+
+1904
+Age
+76
+
+Select fact
+Residence
+
+1904 • Stuart; Stafford, Holt, Nebraska
+
+Description
+1 source
+
+1910
+Age
+82
+
+Select fact
+Residence
+
+1910 • Saratoga, Holt, Nebraska, USA
+
+Marital Status: Widowed; Relation to Head of House: Head
+
+1 source
+
+1920
+Age
+92
+
+Select fact
+Residence
+
+1920 • Grattan, Holt, Nebraska, USA
+
+Marital Status: Widowed; Marital Status: Widow; Relation to Head of House: Father
+
+1 source
+
+1924
+Age
+96
+
+Select fact
+Death
+
+5 December 1924 • Nebraska
+
+1 source
+Select fact
+Burial
+
+O'Neill, Holt County, Nebraska, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1870 United States Federal Census
+
+Select source
+
+1880 United States Federal Census
+
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+1920 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Beta: Newspapers.com Obituary Index, 1940-1955
+
+Select source
+
+Nebraska, Marriage Records, 1855-1908
+
+Select source
+
+Nebraska, State Census Collection, 1860-1885
+
+Select source
+
+Pennsylvania, Death Certificates, 1906-1967
+
+Select source
+
+U.S. City Directories, 1821-1989
+
+Select source
+
+U.S. IRS Tax Assessment Lists, 1862-1918
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Select source
+
+U.S., Indexed County Land Ownership Maps, 1860-1918
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Spouse and children
+Margaret Mary Reynolds
+
+1830–1904
+
+Michael Donlin
+
+1858–
+
+Stephen Donlin
+
+1860–1933
+
+Bridget Donlin
+
+1863–
+
+John Donlin
+
+1867–
+
+Mary Donlin
+
+1868–1948
+
+Thomas Donlin
+
+1869–1954
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME John /Donlin/
+  2 GIVN John
+  2 SURN Donlin
+  2 SOUR @S349947092@
+  3 PAGE Collection Number: G&M_104; Roll Number: 104
+  3 _APID 1,1127::3572979
+  2 SOUR @S349946871@
+  3 _APID 1,1264::7527298
+  2 SOUR @S_963975038@
+  3 PAGE National Archives and Records Administration; Nebraska State Census; Year: 1885; Series/Record Group: M352; County: Holt; Township: Saratoga; Page: 6
+  3 _APID 1,1668::1306251
+  2 SOUR @S_964091527@
+  3 _APID 1,2469::179495477
+  2 SOUR @S349946808@
+  3 PAGE Pennsylvania Historic and Museum Commission; Harrisburg, Pennsylvania; Pennsylvania (State). Death certificates, 1906–1967; Certificate Number Range: 112601-113984
+  3 _APID 1,5164::607262282
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Grattan, Holt, Nebraska; Roll: T625_993; Page: 20B; Enumeration District: 152; Image: 895
+  3 _APID 1,6061::18250235
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Paddock and Steel Creek, Holt, Nebraska; Roll: 750; Page: 477D; Enumeration District: 147
+  3 _APID 1,6742::33489593
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Rush, Schuylkill, Pennsylvania; Roll: M593_1448; Page: 415A; Family History Library Film: 552947
+  3 _APID 1,7163::9521499
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Saratoga, Holt, Nebraska; Roll: T623_930; Page: 1A; Enumeration District: 120.
+  3 DATA
+  4 TEXT Birth date:  Jun 1828
+  5 CONT Birth place:  Ireland
+  5 CONT Marriage date:  1858
+  5 CONT Marriage place:  
+  5 CONT Residence date:  1900
+  5 CONT Residence place:  Paddock &amp; Saratoga Townships, Holt, Nebraska
+  5 CONT Arrival date:  1852
+  5 CONT Arrival place:
+  4 WWW http://search.ancestry.com/cgi-bin/sse.dll?db=1900usfedcen&h=65200382&ti=0&indiv=try&gss=pt
+  3 _APID 1,7602::65200382
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Saratoga, Holt, Nebraska; Roll: T624_848; Page: 7B; Enumeration District: 0140; FHL microfilm: 1374861
+  3 _APID 1,7884::15570851
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::78727668
+  2 SOUR @S349937376@
+  3 PAGE Library and Archives of the Nebraska State Historical Society; Lincoln, Nebraska
+  3 _APID 1,61335::1050179112
+  2 SOUR @S340086946@
+  3 PAGE The Minneapolis Star; Publication Date: 1/ Feb/ 1933; Publication Place: Minneapolis, Minnesota, United States of America; URL: https://www.newspapers.com/image/187275651/?article=7d33b420-6813-438f-9c2c-af9b8fa7a9d0&focus=0.2535036,0.6394537,0.373
+  4 CONC 80883,0.
+  3 _APID 1,61843::58172665
+  1 SEX M
+  1 FAMS @F109@
+  1 BIRT
+  2 DATE Jun 1828
+  2 PLAC Longford, Ireland
+  2 SOUR @S_963975038@
+  3 PAGE National Archives and Records Administration; Nebraska State Census; Year: 1885; Series/Record Group: M352; County: Holt; Township: Saratoga; Page: 6
+  3 _APID 1,1668::1306251
+  2 SOUR @S349946808@
+  3 PAGE Pennsylvania Historic and Museum Commission; Harrisburg, Pennsylvania; Pennsylvania (State). Death certificates, 1906–1967; Certificate Number Range: 112601-113984
+  3 _APID 1,5164::607262282
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Grattan, Holt, Nebraska; Roll: T625_993; Page: 20B; Enumeration District: 152; Image: 895
+  3 _APID 1,6061::18250235
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Paddock and Steel Creek, Holt, Nebraska; Roll: 750; Page: 477D; Enumeration District: 147
+  3 _APID 1,6742::33489593
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Rush, Schuylkill, Pennsylvania; Roll: M593_1448; Page: 415A; Family History Library Film: 552947
+  3 _APID 1,7163::9521499
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Saratoga, Holt, Nebraska; Roll: T623_930; Page: 1A; Enumeration District: 120.
+  3 DATA
+  4 TEXT Birth date:  Jun 1828
+  5 CONT Birth place:  Ireland
+  5 CONT Marriage date:  1858
+  5 CONT Marriage place:  
+  5 CONT Residence date:  1900
+  5 CONT Residence place:  Paddock &amp; Saratoga Townships, Holt, Nebraska
+  5 CONT Arrival date:  1852
+  5 CONT Arrival place:
+  4 WWW http://search.ancestry.com/cgi-bin/sse.dll?db=1900usfedcen&h=65200382&ti=0&indiv=try&gss=pt
+  3 _APID 1,7602::65200382
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Saratoga, Holt, Nebraska; Roll: T624_848; Page: 7B; Enumeration District: 0140; FHL microfilm: 1374861
+  3 _APID 1,7884::15570851
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::78727668
+  1 EVEN
+  2 TYPE Arrival
+  2 DATE 1852
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Saratoga, Holt, Nebraska; Roll: T623_930; Page: 1A; Enumeration District: 120.
+  3 DATA
+  4 TEXT Birth date:  Jun 1828
+  5 CONT Birth place:  Ireland
+  5 CONT Marriage date:  1858
+  5 CONT Marriage place:  
+  5 CONT Residence date:  1900
+  5 CONT Residence place:  Paddock &amp; Saratoga Townships, Holt, Nebraska
+  5 CONT Arrival date:  1852
+  5 CONT Arrival place:
+  4 WWW http://search.ancestry.com/cgi-bin/sse.dll?db=1900usfedcen&h=65200382&ti=0&indiv=try&gss=pt
+  3 _APID 1,7602::65200382
+  1 EVEN
+  2 TYPE Arrival
+  2 DATE 1853
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Saratoga, Holt, Nebraska; Roll: T624_848; Page: 7B; Enumeration District: 0140; FHL microfilm: 1374861
+  3 _APID 1,7884::15570851
+  1 RESI
+  2 DATE 1864
+  2 PLAC Pennsylvania, USA
+  2 SOUR @S349946871@
+  3 _APID 1,1264::7527298
+  1 RESI
+  2 DATE 1870
+  2 PLAC Rush, Schuylkill, Pennsylvania, USA
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Rush, Schuylkill, Pennsylvania; Roll: M593_1448; Page: 415A; Family History Library Film: 552947
+  3 _APID 1,7163::9521499
+  2 NOTE Residence Post Office: Barnesville
+  1 RESI
+  2 DATE 1880
+  2 PLAC Paddock and Steel Creek, Holt, Nebraska, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Paddock and Steel Creek, Holt, Nebraska; Roll: 750; Page: 477D; Enumeration District: 147
+  3 _APID 1,6742::33489593
+  2 NOTE Marital Status: Married; Relation to Head: Self
+  1 RESI
+  2 DATE 1885
+  2 PLAC Saratoga, Holt, Nebraska
+  2 SOUR @S_963975038@
+  3 PAGE National Archives and Records Administration; Nebraska State Census; Year: 1885; Series/Record Group: M352; County: Holt; Township: Saratoga; Page: 6
+  3 _APID 1,1668::1306251
+  1 RESI
+  2 DATE 1897
+  2 PLAC Pittsburgh, Pennsylvania, USA
+  2 SOUR @S_964091527@
+  3 _APID 1,2469::179495477
+  1 RESI
+  2 DATE 1900
+  2 PLAC Paddock & Saratoga Townships, Holt, Nebraska
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Saratoga, Holt, Nebraska; Roll: T623_930; Page: 1A; Enumeration District: 120.
+  3 DATA
+  4 TEXT Birth date:  Jun 1828
+  5 CONT Birth place:  Ireland
+  5 CONT Marriage date:  1858
+  5 CONT Marriage place:  
+  5 CONT Residence date:  1900
+  5 CONT Residence place:  Paddock &amp; Saratoga Townships, Holt, Nebraska
+  5 CONT Arrival date:  1852
+  5 CONT Arrival place:
+  4 WWW http://search.ancestry.com/cgi-bin/sse.dll?db=1900usfedcen&h=65200382&ti=0&indiv=try&gss=pt
+  3 _APID 1,7602::65200382
+  2 NOTE Marital Status: Married; Relation to Head of House: Head
+  1 RESI
+  2 DATE 1904
+  2 PLAC Stuart;  Stafford, Holt, Nebraska
+  2 SOUR @S349947092@
+  3 PAGE Collection Number: G&M_104; Roll Number: 104
+  3 _APID 1,1127::3572979
+  1 RESI
+  2 DATE 1910
+  2 PLAC Saratoga, Holt, Nebraska, USA
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Saratoga, Holt, Nebraska; Roll: T624_848; Page: 7B; Enumeration District: 0140; FHL microfilm: 1374861
+  3 _APID 1,7884::15570851
+  2 NOTE Marital Status: Widowed; Relation to Head of House: Head
+  1 RESI
+  2 DATE 1920
+  2 PLAC Grattan, Holt, Nebraska, USA
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Grattan, Holt, Nebraska; Roll: T625_993; Page: 20B; Enumeration District: 152; Image: 895
+  3 _APID 1,6061::18250235
+  2 NOTE Marital Status: Widowed; Marital Status: Widow; Relation to Head of House: Father
+  1 DEAT
+  2 DATE 5 December 1924
+  2 PLAC Nebraska
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::78727668
+  1 BURI
+  2 PLAC O'Neill, Holt County, Nebraska, United States of America
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::78727668
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Trees
+  2 _APID 1494123948:1030:24241934
+  2 _APID 5014596088:1030:3150484
+  1 SOUR @S349947092@
+  2 PAGE Collection Number: G&M_104; Roll Number: 104
+  2 _APID 1,1127::3572979
+  1 SOUR @S349946871@
+  2 _APID 1,1264::7527298
+  1 SOUR @S_963975038@
+  2 PAGE National Archives and Records Administration; Nebraska State Census; Year: 1885; Series/Record Group: M352; County: Holt; Township: Saratoga; Page: 6
+  2 _APID 1,1668::1306251
+  1 SOUR @S_964091527@
+  2 _APID 1,2469::179495477
+  1 SOUR @S349946808@
+  2 PAGE Pennsylvania Historic and Museum Commission; Harrisburg, Pennsylvania; Pennsylvania (State). Death certificates, 1906–1967; Certificate Number Range: 112601-113984
+  2 _APID 1,5164::607262282
+  1 SOUR @S_2082833031@
+  2 PAGE Year: 1920; Census Place: Grattan, Holt, Nebraska; Roll: T625_993; Page: 20B; Enumeration District: 152; Image: 895
+  2 _APID 1,6061::18250235
+  1 SOUR @S_2081925444@
+  2 PAGE Year: 1880; Census Place: Paddock and Steel Creek, Holt, Nebraska; Roll: 750; Page: 477D; Enumeration District: 147
+  2 _APID 1,6742::33489593
+  1 SOUR @S_964072434@
+  2 PAGE Year: 1870; Census Place: Rush, Schuylkill, Pennsylvania; Roll: M593_1448; Page: 415A; Family History Library Film: 552947
+  2 _APID 1,7163::9521499
+  1 SOUR @S_2081936676@
+  2 PAGE Year: 1900; Census Place: Saratoga, Holt, Nebraska; Roll: T623_930; Page: 1A; Enumeration District: 120.
+  2 DATA
+  3 TEXT Birth date:  Jun 1828
+  4 CONT Birth place:  Ireland
+  4 CONT Marriage date:  1858
+  4 CONT Marriage place:  
+  4 CONT Residence date:  1900
+  4 CONT Residence place:  Paddock &amp; Saratoga Townships, Holt, Nebraska
+  4 CONT Arrival date:  1852
+  4 CONT Arrival place:
+  3 WWW http://search.ancestry.com/cgi-bin/sse.dll?db=1900usfedcen&h=65200382&ti=0&indiv=try&gss=pt
+  2 _APID 1,7602::65200382
+  1 SOUR @S_2081925528@
+  2 PAGE Year: 1910; Census Place: Saratoga, Holt, Nebraska; Roll: T624_848; Page: 7B; Enumeration District: 0140; FHL microfilm: 1374861
+  2 _APID 1,7884::15570851
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::78727668
+  1 SOUR @S349937376@
+  2 PAGE Library and Archives of the Nebraska State Historical Society; Lincoln, Nebraska
+  2 _APID 1,61335::1050179112
+  1 SOUR @S340086946@
+  2 PAGE The Minneapolis Star; Publication Date: 1/ Feb/ 1933; Publication Place: Minneapolis, Minnesota, United States of America; URL: https://www.newspapers.com/image/187275651/?article=7d33b420-6813-438f-9c2c-af9b8fa7a9d0&focus=0.2535036,0.6394537,0.373
+  3 CONC 80883,0.
+  2 _APID 1,61843::58172665
+  1 OBJE @O261@
+  2 _PRIM Y
+  2 _CROP
+  3 _LEFT 412
+  3 _TOP 161
+  3 _WDTH 200
+  3 _HGHT 200
+  3 _TYPE primary
+  1 OBJE @O95@
+  1 OBJE @O309@

@@ -1,0 +1,303 @@
+Name: Margaret Connie Abernathy
+Person ID: 212778375271
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212778375271/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Margaret Connie Abernathy
+
+BIRTH 14 NOVEMBER 1889 • North Carolina, United States of America
+
+DEATH 7 JULY 1973 • Charlotte, Mecklenburg County, North Carolina, United States of America
+
+great-grandauntAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1889
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+14 November 1889 • North Carolina, United States of America
+
+Description
+2 sources
+
+1890
+Age
+1
+
+Birth of sister Cannie Abernethy (1890–1973)
+
+1890 • North Carolina
+
+1892
+Age
+3
+
+Birth of brother Walter Abernethy (1892–1970)
+
+1892 • North Carolina
+
+1893
+Age
+3
+
+Birth of sibling Annie Bernice Litaker (1893–1942)
+
+30 September 1893 • Gaston County, North Carolina, United States of America
+
+1895
+Age
+6
+
+Birth of sister Mary Eva Long (1895–1969)
+
+21 November 1895
+
+1896
+Age
+6
+
+Birth of brother Lawrence Coleman Abernathy (1896–1919)
+
+29 May 1896 • Gaston Co
+
+1897
+Age
+7
+
+Birth of sister Annie Bernice Abernathy (1897–1942)
+
+29 September 1897
+
+1898
+Age
+9
+
+Birth of half-sister Burnice Abernethy (1898–)
+
+1898 • North Carolina
+
+1899
+Age
+9
+
+Birth of brother Ernest Abernethy (1899–1906)
+
+Mar 1899 • North Carolina, USA
+
+1900
+Age
+11
+
+Birth of sister Virginia Lillian Jennie (Lineberger) Abernathy (1900–1947)
+
+21 December 1900 • Greenville, Greenville, South Carolina, USA
+
+1902
+Age
+12
+
+Death of father Elijah Hill Abernethy (1865–1902)
+
+11 May 1902
+
+1903
+Age
+13
+
+Birth of sister Ruby Hill Abernathy (1903–1955)
+
+6 Jan 1903 • Lincoln, North Carolina, United States
+
+1906
+Age
+16
+
+Death of brother Ernest Abernethy (1899–1906)
+
+16 August 1906
+
+Possible marriage records
+Hints
+Close
+
+1919
+Age
+29
+
+Death of brother Lawrence Coleman Abernathy (1896–1919)
+
+13 Oct 1919 • Dallas, Gaston, North Carolina
+
+1942
+Age
+52
+
+Death of sibling Annie Bernice Litaker (1893–1942)
+
+1 January 1942 • Asheville, Buncombe County, North Carolina, United States of America
+
+1942
+Age
+52
+
+Death of sister Annie Bernice Abernathy (1897–1942)
+
+1 January 1942 • Charlotte, Mecklen, North Carolina, USA
+
+1946
+Age
+56
+
+Death of mother Mary Ida Lineberger (1869–1946)
+
+10 July 1946 • Charlotte, Mecklenburg County, North Carolina, United States of America
+
+1947
+Age
+58
+
+Death of sister Virginia Lillian Jennie (Lineberger) Abernathy (1900–1947)
+
+1947 • Jacksonville, Duval, Florida, USA
+
+1955
+Age
+65
+
+Death of sister Ruby Hill Abernathy (1903–1955)
+
+26 Apr 1955 • Charlotte, Mecklenburg, North Carolina, USA
+
+1969
+Age
+79
+
+Death of sister Mary Eva Long (1895–1969)
+
+5 January 1969
+
+1970
+Age
+80
+
+Death of brother Walter Abernethy (1892–1970)
+
+15 March 1970 • Lincolnton, Lincoln County, North Carolina, United States of America
+
+1973
+Age
+83
+
+Death of sister Cannie Abernethy (1890–1973)
+
+7 July 1973 • Charlotte, Mecklenburg County, NC., North Carolina, USA
+
+1973
+Age
+83
+
+Select fact
+Death
+
+7 July 1973 • Charlotte, Mecklenburg County, North Carolina, United States of America
+
+2 sources
+Select fact
+Burial
+
+Charlotte, Mecklenburg County, North Carolina, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Geneanet Community Trees Index
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Elijah Hill Abernethy
+
+1865–1902
+
+Mary Ida Lineberger
+
+1869–1946
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Margaret Connie /Abernathy/
+    GIVN: Margaret Connie
+    SURN: Abernathy
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/91774422/margaret-cora-morris
+      _APID: 1,60525::50108446
+    SOUR: Geneanet Community Trees Index @S680867783@
+      DATA: 
+        WWW: https://gw.geneanet.org/pattycate2022?n=abernathy&oc=1&p=margaret+connie
+      _APID: 1,62476::6865090976
+  SEX: F
+  FAMC: @F40@
+  BIRT: 
+    DATE: 14 November 1889
+    PLAC: North Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/91774422/margaret-cora-morris
+      _APID: 1,60525::50108446
+    SOUR: Geneanet Community Trees Index @S680867783@
+      DATA: 
+        WWW: https://gw.geneanet.org/pattycate2022?n=abernathy&oc=1&p=margaret+connie
+      _APID: 1,62476::6865090976
+  DEAT: 
+    DATE: 7 July 1973
+    PLAC: Charlotte, Mecklenburg County, North Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/91774422/margaret-cora-morris
+      _APID: 1,60525::50108446
+    SOUR: Geneanet Community Trees Index @S680867783@
+      DATA: 
+        WWW: https://gw.geneanet.org/pattycate2022?n=abernathy&oc=1&p=margaret+connie
+      _APID: 1,62476::6865090976
+  BURI: 
+    PLAC: Charlotte, Mecklenburg County, North Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/91774422/margaret-cora-morris
+      _APID: 1,60525::50108446
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    DATA: 
+      WWW: https://www.findagrave.com/memorial/91774422/margaret-cora-morris
+    _APID: 1,60525::50108446
+  SOUR: Geneanet Community Trees Index @S680867783@
+    DATA: 
+      WWW: https://gw.geneanet.org/pattycate2022?n=abernathy&oc=1&p=margaret+connie
+    _APID: 1,62476::6865090976

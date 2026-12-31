@@ -1,0 +1,88 @@
+Name: Jennie Scheine Berg
+Person ID: 212759195360
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212759195360/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Jennie Scheine Berg
+
+BIRTH 1870 • Russia
+
+DEATH 1924
+
+wife of 2nd great-grandfatherAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1870
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1870 • Russia
+
+1893
+Age
+23
+
+Select fact
+Marriage
+
+1893
+
+Abram Maistelman
+
+1869–1928
+
+1924
+Age
+54
+
+Select fact
+Death
+
+1924
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Spouse
+Abram Maistelman
+
+1869–1928
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Jennie Scheine /Berg/
+    GIVN: Jennie Scheine
+    SURN: Berg
+  SEX: F
+  FAMS: @F75@
+  BIRT: 
+    DATE: 1870
+    PLAC: Russia
+  DEAT: 
+    DATE: 1924
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 282651239191:1030:202501366

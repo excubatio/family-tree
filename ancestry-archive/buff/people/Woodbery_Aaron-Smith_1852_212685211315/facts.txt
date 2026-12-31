@@ -1,0 +1,179 @@
+Name: Aaron Smith Woodbery
+Person ID: 212685211315
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212685211315/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Aaron Smith Woodbery
+
+BIRTH 4 JUNE 1852 • Florida
+
+DEATH 7 AUG 1921 • Gadsden, Florida, United States
+
+2nd great-granduncleAdd tags
+Hints1Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1852
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+4 June 1852 • Florida
+
+Description
+1 source
+
+1854
+Age
+2
+
+Birth of brother Hunter Pope Woodbery (1854–1937)
+
+1854
+
+Possible marriage records
+Search
+Close
+
+1878
+Age
+25
+
+Death of brother Edwin Welford Woodberry (1851–1878)
+
+24 May 1878 • Tallahassee, FL
+
+1888
+Age
+36
+
+Death of mother Eleanor Matilda Welford/Smith (1821–1888)
+
+1888 • Mount Pleasant, Gadsden County, Florida, United States of America
+
+1892
+Age
+40
+
+Death of brother Edward Benson Woodbery (1846–1892)
+
+24 October 1892 • Thomas, Georgia
+
+1894
+Age
+42
+
+Death of father Samuel Collins Woodbery (1813–1894)
+
+20 Oct 1894 • Quincy, Gadsden, Florida, United States
+
+1895
+Age
+42
+
+Death of sister Florida Smith (1843–1895)
+
+18 January 1895
+
+1915
+Age
+63
+
+Death of sister Margaret "Maggie" Florida Woodberry (1844–1915)
+
+13 Jun 1915 • Jacksonville, Duval, Florida, United States
+
+1921
+Age
+69
+
+Select fact
+Death
+
+7 Aug 1921 • Gadsden, Florida, United States
+
+1 source
+Select fact
+Burial
+
+Quincy, Gadsden County, Florida, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Samuel Collins Woodbery
+
+1813–1894
+
+Eleanor Matilda Welford/Smith
+
+1821–1888
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Aaron Smith /Woodbery/
+    GIVN: Aaron Smith
+    SURN: Woodbery
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/117596441/aaron-smith-woodbery
+      _APID: 1,60525::57530466
+  SEX: M
+  FAMC: @F79@
+  BIRT: 
+    DATE: 4 June 1852
+    PLAC: Florida
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/117596441/aaron-smith-woodbery
+      _APID: 1,60525::57530466
+  DEAT: 
+    DATE: 7 Aug 1921
+    PLAC: Gadsden, Florida, United States
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/117596441/aaron-smith-woodbery
+      _APID: 1,60525::57530466
+  BURI: 
+    PLAC: Quincy, Gadsden County, Florida, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/117596441/aaron-smith-woodbery
+      _APID: 1,60525::57530466
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 192096487256:1030:22731763
+    _APID: 272396309902:1030:12249571
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    DATA: 
+      WWW: https://www.findagrave.com/memorial/117596441/aaron-smith-woodbery
+    _APID: 1,60525::57530466

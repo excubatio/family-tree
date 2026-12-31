@@ -1,0 +1,265 @@
+Name: Ann Beatrice Streeter Bird
+Person ID: 212309592484
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212309592484/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Ann Beatrice Streeter Bird
+
+BIRTH 15 JANUARY 1826 • Hancock County, Georgia, United States of America
+
+DEATH 30 JULY 1882 • Bainbridge, Decatur County, Georgia, United States of America
+
+4th great-grandmotherAdd tags
+Hints1Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1826
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+15 January 1826 • Hancock County, Georgia, United States of America
+
+Description
+3 sources
+
+1844
+Age
+18
+
+Birth of son 2nd Lt. John Duke Harrell, CSA (1844–1905)
+
+9 April 1844 • Decatur, Georgia, USA
+
+1846
+Age
+20
+
+Birth of daughter Martha Isabella Bruton (1846–1874)
+
+28 January 1846
+
+1847
+Age
+21
+
+Birth of son William J P Harrell (1847–)
+
+abt 1847
+
+Possible marriage records
+Hints
+Close
+
+1850
+Age
+24
+
+Select fact
+Residence
+
+1850 • District 22, Decatur, Georgia, USA
+
+Description
+1 source
+
+1852
+Age
+26
+
+Birth of son Charles Harrell (1852–1895)
+
+16 June 1852 • Bainbridge, Decatur County, Georgia, United States of America
+
+1855
+Age
+29
+
+Death of father James Bird (1784–1855)
+
+16 Jun 1855 • Blakely, Early Co., Georgia, USA
+
+1860
+Age
+34
+
+Select fact
+Residence
+
+1860 • Bainbridge, Bainbridge, Decatur, Georgia, USA
+
+Description
+1 source
+
+1866
+Age
+40
+
+Birth of daughter Annie Clifford Wilson (1866–1916)
+
+27 April 1866 • Bainbridge, Decatur County, Georgia, United States of America
+
+1873
+Age
+47
+
+Death of mother A M Harrill (1790–1873)
+
+30 Nov 1873 • Blakely, Early County, Georgia, USA
+
+1874
+Age
+48
+
+Death of daughter Martha Isabella Bruton (1846–1874)
+
+11 August 1874
+
+1882
+Age
+56
+
+Select fact
+Death
+
+30 July 1882 • Bainbridge, Decatur County, Georgia, United States of America
+
+1 source
+Select fact
+Burial
+
+Bainbridge, Decatur County, Georgia, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1850 United States Federal Census
+
+Select source
+
+1860 United States Federal Census
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+James Bird
+
+1784–1855
+
+A M Harrill
+
+1790–1873
+
+Spouse and children
+Col. William Washington Harrell, CSA
+
+1822–1913
+
+2nd Lt. John Duke Harrell, CSA
+
+1844–1905
+
+Martha Isabella Bruton
+
+1846–1874
+
+William J P Harrell
+
+1847–
+
+Charles Harrell
+
+1852–1895
+
+Annie Clifford Wilson
+
+1866–1916
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Ann Beatrice Streeter /Bird/
+    GIVN: Ann Beatrice Streeter
+    SURN: Bird
+    SOUR: 1860 United States Federal Census @S598775867@
+      PAGE: The National Archives in Washington D.C.; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M653; Residence Date: 1860; Home in 1860: Bainbridge, Decatur, Georgia; Roll: M653_119; Page: 101; Family History Library F
+      _APID: 1,7667::10993369
+    SOUR: 1850 United States Federal Census @S598775873@
+      PAGE: The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: District 22, Decatur, Georgia; Roll: 67; Page: 57a
+      _APID: 1,8054::18597215
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/73141416/ann-beatrice-harrell
+      _APID: 1,60525::41472900
+  SEX: F
+  FAMC: @F73@
+  FAMS: @F4@
+  BIRT: 
+    DATE: 15 January 1826
+    PLAC: Hancock County, Georgia, United States of America
+    SOUR: 1860 United States Federal Census @S598775867@
+      PAGE: The National Archives in Washington D.C.; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M653; Residence Date: 1860; Home in 1860: Bainbridge, Decatur, Georgia; Roll: M653_119; Page: 101; Family History Library F
+      _APID: 1,7667::10993369
+    SOUR: 1850 United States Federal Census @S598775873@
+      PAGE: The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: District 22, Decatur, Georgia; Roll: 67; Page: 57a
+      _APID: 1,8054::18597215
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/73141416/ann-beatrice-harrell
+      _APID: 1,60525::41472900
+  RESI: 
+    DATE: 1850
+    PLAC: District 22, Decatur, Georgia, USA
+    SOUR: 1850 United States Federal Census @S598775873@
+      PAGE: The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: District 22, Decatur, Georgia; Roll: 67; Page: 57a
+      _APID: 1,8054::18597215
+  RESI: 
+    DATE: 1860
+    PLAC: Bainbridge, Bainbridge, Decatur, Georgia, USA
+    SOUR: 1860 United States Federal Census @S598775867@
+      PAGE: The National Archives in Washington D.C.; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M653; Residence Date: 1860; Home in 1860: Bainbridge, Decatur, Georgia; Roll: M653_119; Page: 101; Family History Library F
+      _APID: 1,7667::10993369
+  DEAT: 
+    DATE: 30 July 1882
+    PLAC: Bainbridge, Decatur County, Georgia, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/73141416/ann-beatrice-harrell
+      _APID: 1,60525::41472900
+  BURI: 
+    PLAC: Bainbridge, Decatur County, Georgia, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/73141416/ann-beatrice-harrell
+      _APID: 1,60525::41472900
+  SOUR: 1860 United States Federal Census @S598775867@
+    PAGE: The National Archives in Washington D.C.; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M653; Residence Date: 1860; Home in 1860: Bainbridge, Decatur, Georgia; Roll: M653_119; Page: 101; Family History Library F
+    _APID: 1,7667::10993369
+  SOUR: 1850 United States Federal Census @S598775873@
+    PAGE: The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: District 22, Decatur, Georgia; Roll: 67; Page: 57a
+    _APID: 1,8054::18597215
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    DATA: 
+      WWW: https://www.findagrave.com/memorial/73141416/ann-beatrice-harrell
+    _APID: 1,60525::41472900
+  OBJE: @O2@ (Harrell - Bird Marriage License)

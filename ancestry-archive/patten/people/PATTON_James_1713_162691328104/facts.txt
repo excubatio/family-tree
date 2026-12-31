@@ -1,0 +1,182 @@
+Name: James PATTON
+Person ID: 162691328104
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162691328104/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+James PATTON
+
+BIRTH 1713 • Ulster, Ireland
+
+DEATH 08 JUL 1755 • Virginia, USA
+
+7th great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1713
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1713 • Ulster, Ireland
+
+1715
+Age
+2
+
+Birth of brother Capt. Robert Patton (1715–1772)
+
+1715 • Londonderry, Derry, Ulster, Ireland
+
+1716
+Age
+3
+
+Birth of brother William Patton (1716–1780)
+
+1716 • Londonderry, Donegal, Ireland
+
+1718
+Age
+5
+
+Birth of brother John Logan PATTON (1718–1770)
+
+1718 • Newton, Limavady Co., Londonderry, Ulster, Ireland
+
+1721
+Age
+8
+
+Birth of brother David Patton (1721–1784)
+
+1721 • Londonderry, Northern Ireland
+
+1725
+Age
+12
+
+Birth of brother Captain Henry Patton (1725–)
+
+abt 1725 • Virginia
+
+1727
+Age
+14
+
+Birth of half-sister Elizabeth Patton (1727–1818)
+
+1727 • Chester County, Pennsylvania, USA
+
+1730
+Age
+17
+
+Death of mother Mary Byrne (1692–1730)
+
+09 Jan 1730 • Marlboro, Chester County, Pennsylvania, USA
+
+1730
+Age
+17
+
+Birth of brother James Peyton/Patton (1730–1803)
+
+1730 • Londonderry, County Londonderry, Ireland
+
+1730
+Age
+17
+
+Birth of brother Matthew Patton (1730–1772)
+
+ABT 1730 • Londonderry, County Londonderry, Ireland
+
+1731
+Age
+18
+
+Birth of half-brother Hugh Patton (1731–1795)
+
+1731 • Chester County, Pennsylvania, USA
+
+Possible marriage records
+Search
+Close
+
+1742
+Age
+29
+
+Death of father William Patton (1691–1742)
+
+5 Sep 1742 • West Marlborough Township, Chester County, Pennsylvania, United States
+
+1753
+Age
+40
+
+Death of sister Jane Patton (1711–1753)
+
+1753 • Rowan County, North Carolina, United States
+
+1755
+Age
+42
+
+Select fact
+Death
+
+08 JUL 1755 • Virginia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+William Patton
+
+1691–1742
+
+Mary Byrne
+
+1692–1730
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME James /PATTON/
+  2 GIVN James
+  2 SURN PATTON
+  1 SEX M
+  1 FAMC @F72@
+  1 BIRT
+  2 DATE 1713
+  2 PLAC Ulster, Ireland
+  1 DEAT
+  2 DATE 08 JUL 1755
+  2 PLAC Virginia, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 112175947472:1030:90494741

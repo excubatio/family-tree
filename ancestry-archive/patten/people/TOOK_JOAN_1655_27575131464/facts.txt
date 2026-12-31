@@ -1,0 +1,120 @@
+Name: JOAN TOOK
+Person ID: 27575131464
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27575131464/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+JOAN TOOK
+
+BIRTH 1655 • Henrico, Frederick, Virginia, United States
+
+DEATH Unknown
+
+9th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1655
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1655 • Henrico, Frederick, Virginia, United States
+
+1675
+Age
+20
+
+Death of father Thomas Native American TOOK (1635–1675)
+
+1675 • Isle of Wight Co
+
+1676
+Age
+21
+
+Death of mother Native Amercan WOMAN (1635–1676)
+
+1676 • Varina, Henrico, Virginia, United States
+
+Possible marriage records
+Search
+Close
+
+1710
+Age
+55
+
+Birth of son Abraham Scott (1710–1750)
+
+1710 • Bertie, (now Northhampton Co.) North Carolina, USA
+
+1750
+Age
+95
+
+Death of son Abraham Scott (1710–1750)
+
+1750 • North Carolina, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Thomas Native American TOOK
+
+1635–1675
+
+Native Amercan WOMAN
+
+1635–1676
+
+Spouse and children
+FRANCIS SCOTT
+
+1680–
+
+Abraham Scott
+
+1710–1750
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME JOAN /TOOK/
+  2 GIVN JOAN
+  2 SURN TOOK
+  1 NAME Joan Native American /TOOK/
+  2 GIVN Joan Native American
+  2 SURN TOOK
+  1 NAME Joan Native American /TOOK/
+  2 GIVN Joan Native American
+  2 SURN TOOK
+  1 SEX F
+  1 FAMC @F135@
+  1 FAMS @F92@
+  1 BIRT
+  2 DATE 1655
+  2 PLAC Henrico, Frederick, Virginia, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 5053562090:1030:27123041
+  2 _APID 42290829352:1030:74234126

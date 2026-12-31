@@ -1,0 +1,146 @@
+Name: Annie M. Fulmore Harllee
+Person ID: 212220319401
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212220319401/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Annie M. Fulmore Harllee
+
+BIRTH 27 SEPTEMBER 1809 • North Carolina, United States of America
+
+DEATH 12 DECEMBER 1863 • Marion County, South Carolina, United States of America
+
+3rd great-grandauntAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1809
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+27 September 1809 • North Carolina, United States of America
+
+Description
+1 source
+
+1815
+Age
+5
+
+Birth of sibling Alexander H. Fulmore (1815–1890)
+
+11 June 1815
+
+1820
+Age
+10
+
+Birth of sister Caroline Heizer Fulmore (1820–1903)
+
+3 August 1820 • Robeson County, North Carolina, USA
+
+Possible marriage records
+Search
+Close
+
+1842
+Age
+33
+
+Death of mother Agnes Cade (1775–1842)
+
+1842
+
+1844
+Age
+34
+
+Death of father Andrew Fulmore (1765–1844)
+
+2 February 1844
+
+1863
+Age
+54
+
+Select fact
+Death
+
+12 December 1863 • Marion County, South Carolina, United States of America
+
+1 source
+Select fact
+Burial
+
+Little Rock, Dillon County, South Carolina, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Andrew Fulmore
+
+1765–1844
+
+Agnes Cade
+
+1775–1842
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Annie M. /Fulmore Harllee/
+    GIVN: Annie M.
+    SURN: Fulmore Harllee
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::38397033
+  SEX: F
+  FAMC: @F76@
+  BIRT: 
+    DATE: 27 September 1809
+    PLAC: North Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::38397033
+  DEAT: 
+    DATE: 12 December 1863
+    PLAC: Marion County, South Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::38397033
+  BURI: 
+    PLAC: Little Rock, Dillon County, South Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::38397033
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    _APID: 1,60525::38397033
+  OBJE: @O53@ (annfulmore)
+    _PRIM: Y
+    _CROP: 
+      _LEFT: 65
+      _TOP: 88
+      _WDTH: 861
+      _HGHT: 861
+      _TYPE: primary
+  OBJE: @O124@ (Annie M Fulmore Harllee Gravemarker)

@@ -1,0 +1,239 @@
+Name: Judge Courts of Amelia, Honorable Judge William Jeremiah Clements (John)
+Person ID: 162645439891
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162645439891/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Honorable Judge William Jeremiah Clements (John), Judge Courts of Amelia
+
+BIRTH 12 JAN 1680 • Gloucester County, Virginia, United States of America
+
+DEATH 28 FEBRUARY 1760 • Amelia County, Virginia, USA
+
+3rd great-grandfather of husband of 1st cousin 5x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1680
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+12 Jan 1680 • Gloucester County, Virginia, United States of America
+
+1692
+Age
+12
+
+Select fact
+Marriage
+
+Abt. 1692 • Virginia
+
+1692
+Age
+12
+
+Select fact
+Marriage
+
+About:1692-00-00
+
+1692
+Age
+12
+
+Select fact
+Marriage
+
+Abt. 1692 • Virginia
+
+1692
+Age
+12
+
+Select fact
+Marriage
+
+Abt. 1692 • Virginia
+
+1698
+Age
+18
+
+Select fact
+Marriage
+
+1698 -or- 1699 • Gloucester, King & Queen, Virginia British Colonies, Colonial America, United States
+
+1698
+Age
+18
+
+Select fact
+Marriage
+
+1698 • Gloucester, Gloucester, Virginia, United States
+
+1698
+Age
+18
+
+Select fact
+Marriage
+
+1698 • King - Queen, Williams, Gloucester, Virginia, United States
+
+1698
+Age
+18
+
+Select fact
+Marriage
+
+1698 • King, Queen, Williams, Gloucester, Virginia, USA
+
+1700
+Age
+19
+
+Birth of son Benjamin J. Clement Captian (1700–1780)
+
+02 Jan 1700 • King William City, King & Queen, Virginia Colony, United States
+
+1704
+Age
+24
+
+Select fact
+Marriage
+
+1704 • , King & Queen, Virginia, USA
+
+1710
+Age
+30
+
+Death of father Captain John Jeremiah Clements  (1631–1710)
+
+Apr 1710 • Southwark, Surry, Virginia, British Colonial America
+
+1731
+Age
+51
+
+Death of wife Ann Catherine Taylor (1684–1731)
+
+5 October 1731 • St George Parish, Spotsylvania, Virginia, USA
+
+1738
+Age
+58
+
+Select fact
+Marriage
+
+23 Nov 1738 • Amelia County, Virginia, USA
+
+1758
+Age
+78
+
+Select fact
+Marriage
+
+23 Nov 1758 • Amelia County, Virginia, USA
+
+1760
+Age
+80
+
+Select fact
+Death
+
+28 February 1760 • Amelia County, Virginia, USA
+
+Select fact
+Marriage
+
+VA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Captain John Jeremiah Clements
+
+1631–1710
+
+Judith Woodman
+
+1622–1679
+
+Spouse and children
+Ann Catherine Taylor
+
+1684–1731
+
+Benjamin J. Clement Captian
+
+1700–1780
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Honorable Judge William Jeremiah /Clements (John), Judge Courts of Amelia/
+  2 GIVN Honorable Judge William Jeremiah
+  2 SURN Clements (John), Judge Courts of Amelia
+  1 SEX M
+  1 FAMC @F137@
+  1 FAMS @F141@
+  1 BIRT
+  2 DATE 12 Jan 1680
+  2 PLAC Gloucester County, Virginia, United States of America
+  1 MARR
+  2 DATE 1698 -or- 1699
+  2 PLAC Gloucester, King & Queen, Virginia British Colonies, Colonial America, United States
+  1 MARR
+  2 DATE About:1692-00-00
+  1 MARR
+  2 DATE Abt. 1692
+  2 PLAC Virginia
+  1 MARR
+  2 DATE 1698
+  2 PLAC Gloucester, Gloucester, Virginia, United States
+  1 MARR
+  2 DATE 1698
+  2 PLAC King - Queen, Williams, Gloucester, Virginia, United States
+  1 MARR
+  2 DATE 1698
+  2 PLAC King, Queen, Williams, Gloucester, Virginia, USA
+  1 MARR
+  2 DATE 1704
+  2 PLAC , King & Queen, Virginia, USA
+  1 MARR
+  2 DATE 23 Nov 1738
+  2 PLAC Amelia County, Virginia, USA
+  1 MARR
+  2 DATE 23 Nov 1758
+  2 PLAC Amelia County, Virginia, USA
+  1 MARR
+  2 PLAC VA
+  1 DEAT
+  2 DATE 28 February 1760
+  2 PLAC Amelia County, Virginia, USA
+  1 OBJE @O394@
+  2 _PRIM Y

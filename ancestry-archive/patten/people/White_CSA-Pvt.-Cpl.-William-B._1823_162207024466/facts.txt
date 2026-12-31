@@ -1,0 +1,212 @@
+Name: CSA, Pvt./Cpl. William B. White
+Person ID: 162207024466
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162207024466/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Pvt./Cpl. William B. White, CSA
+
+BIRTH 18 NOVEMBER 1823 • Elbert County, Georgia, United States of America
+
+DEATH 12 AUGUST 1862 • Battles of Garnette's & Golding's Farms, Henrico County, Virginia
+
+4th great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1823
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+18 November 1823 • Elbert County, Georgia, United States of America
+
+Description
+1 source
+
+1825
+Age
+1
+
+Birth of brother Pvt. Steven Joshua White, CSA (1825–1862)
+
+5 October 1825 • Elbert County, Georgia, United States of America
+
+1834
+Age
+11
+
+Birth of brother 5th Sgt. Luke Hiram White, CSA (1834–1863)
+
+1834 • Madison County, Georgia, United States of America
+
+1835
+Age
+11
+
+Birth of brother Pvt. Nelson A. White, CSA (1835–1863)
+
+22 Apr 1835 • Elbert District, Georgia, United States
+
+1840
+Age
+16
+
+Birth of brother Cpl. Archibald Lacy "Archie" White, CSA (1840–1922)
+
+28 August 1840 • Elbert County, Georgia, United States of America
+
+Possible marriage records
+Search
+Close
+
+1850
+Age
+27
+
+Select fact
+Residence
+
+1850 • Elbert, Elbert, Georgia, USA
+
+Description
+1 source
+
+1860
+Age
+37
+
+Death of mother Ann "Anna" Burden (1804–1860)
+
+Aft 1860 • Elbert District, Georgia, United States
+
+1862
+Age
+38
+
+Death of brother Pvt. Steven Joshua White, CSA (1825–1862)
+
+23 May 1862 • Savannah, Chatham County, Georgia
+
+1862
+Age
+38
+
+Select fact
+Death
+
+12 August 1862 • Battles of Garnette's & Golding's Farms, Henrico County, Virginia
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1850 U.S. Federal Census - Slave Schedules
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Global, Find A Grave Index for Burials at Sea and other Select Burial Locations, 1300s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Martin V. White
+
+1802–1889
+
+Ann "Anna" Burden
+
+1804–1860
+
+Siblings
+Spouse
+Mary M. White
+
+1826–
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Pvt.\Cpl. William B. /White, CSA/
+  2 GIVN Pvt.\Cpl. William B.
+  2 SURN White, CSA
+  2 SOUR @S423166423@
+  3 PAGE The National Archive in Washington Dc; Washington, DC; NARA Microform Publication: M432; Title: Seventh Census of the United States, 1850; Record Group: Records of the Bureau of the Census; Record Group Number: 29
+  3 _APID 1,8055::92158987
+  1 NAME William B. /White/
+  2 GIVN William B.
+  2 SURN White
+  2 SOUR @S_963981410@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/32588250/william-b.-white
+  3 _APID 1,60541::443268
+  1 SEX M
+  1 FAMC @F119@
+  1 FAMS @F38@
+  1 BIRT
+  2 DATE 18 November 1823
+  2 PLAC Elbert County, Georgia, United States of America
+  2 SOUR @S_963981410@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/32588250/william-b.-white
+  3 _APID 1,60541::443268
+  1 RESI
+  2 DATE 1850
+  2 PLAC Elbert, Elbert, Georgia, USA
+  2 SOUR @S423166423@
+  3 PAGE The National Archive in Washington Dc; Washington, DC; NARA Microform Publication: M432; Title: Seventh Census of the United States, 1850; Record Group: Records of the Bureau of the Census; Record Group Number: 29
+  3 _APID 1,8055::92158987
+  1 DEAT
+  2 DATE 12 August 1862
+  2 PLAC Battles of Garnette's & Golding's Farms, Henrico County, Virginia
+  2 SOUR @S_963981410@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/32588250/william-b.-white
+  3 _APID 1,60541::443268
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 24887691592:1030:5056939
+  2 _APID 232055995150:1030:100451823
+  2 _APID 272089742050:1030:104609177
+  2 _APID 300011662691:1030:101613372
+  2 _APID 412194912202:1030:106029099
+  1 SOUR @S423166423@
+  2 PAGE The National Archive in Washington Dc; Washington, DC; NARA Microform Publication: M432; Title: Seventh Census of the United States, 1850; Record Group: Records of the Bureau of the Census; Record Group Number: 29
+  2 _APID 1,8055::92158987
+  1 SOUR @S_963981410@
+  2 DATA
+  3 WWW https://www.findagrave.com/memorial/32588250/william-b.-white
+  2 _APID 1,60541::443268
+  1 OBJE @O269@
+  2 _PRIM Y
+  1 OBJE @O288@
+  1 OBJE @O81@
+  1 OBJE @O347@
+  1 OBJE @O123@
+  1 OBJE @O212@
+  1 OBJE @O213@
+  1 OBJE @O447@
+  1 OBJE @O105@
+  1 OBJE @O331@
+  1 OBJE @O386@
+  1 OBJE @O368@
+  1 OBJE @O412@
+  1 OBJE @O71@

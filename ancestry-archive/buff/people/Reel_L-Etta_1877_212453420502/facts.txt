@@ -1,0 +1,99 @@
+Name: L Etta Reel
+Person ID: 212453420502
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212453420502/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+L Etta Reel
+
+BIRTH ABT 1877
+
+DEATH Unknown
+
+wife of 3rd great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1877
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+abt 1877
+
+Description
+1 source
+
+1907
+Age
+30
+
+Select fact
+Marriage
+
+21 Nov 1907 • Lincoln, North Carolina, USA
+
+Adolphus Coleman Lineberger
+
+1851–1940
+
+1 source
+
+1940
+Age
+63
+
+Death of husband Adolphus Coleman Lineberger (1851–1940)
+
+23 June 1940 • Lincoln County, North Carolina, United States of America
+
+Possible death records
+Search
+Close
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+North Carolina, Marriage Records, 1741-2011
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse
+Adolphus Coleman Lineberger
+
+1851–1940
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: L Etta /Reel/
+    GIVN: L Etta
+    SURN: Reel
+    SOUR: North Carolina, Marriage Records, 1741-2011 @S600649471@
+      _APID: 1,60548::10382625
+  SEX: F
+    SOUR: North Carolina, Marriage Records, 1741-2011 @S600649471@
+      _APID: 1,60548::10382625
+  FAMS: @F62@
+  BIRT: 
+    DATE: abt 1877
+    SOUR: North Carolina, Marriage Records, 1741-2011 @S600649471@
+      _APID: 1,60548::10382625
+  SOUR: North Carolina, Marriage Records, 1741-2011 @S600649471@
+    _APID: 1,60548::10382625

@@ -1,0 +1,109 @@
+Name: David Porterfield
+Person ID: 162785003942
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162785003942/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+David Porterfield
+
+BIRTH 1790 • Madison,GA
+
+DEATH 1860 • Madison, Georgia, United States
+
+5th great-grandfatherAdd tags
+Hints10Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1790
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1790 • Madison,GA
+
+Possible marriage records
+Hints
+Close
+
+1827
+Age
+37
+
+Birth of daughter Sarah C Porterfield (1827–1885)
+
+1827 • Madison Co., Georgia, USA
+
+1835
+Age
+45
+
+Death of father David Porterfield (1760–1835)
+
+1835 • Madison, Georgia, United States
+
+1850
+Age
+60
+
+Death of mother Sarah Nunn (1763–1850)
+
+1850 • ,,Georgia,USA
+
+1860
+Age
+70
+
+Select fact
+Death
+
+1860 • Madison, Georgia, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+David Porterfield
+
+1760–1835
+
+Sarah Nunn
+
+1763–1850
+
+Spouse and children
+Sarah "Sally" New
+
+1796–1860
+
+Sarah C Porterfield
+
+1827–1885
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME David /Porterfield/
+  2 GIVN David
+  2 SURN Porterfield
+  1 SEX M
+  1 FAMC @F112@
+  1 FAMS @F114@
+  1 BIRT
+  2 DATE 1790
+  2 PLAC Madison,GA
+  1 DEAT
+  2 DATE 1860
+  2 PLAC Madison, Georgia, United States

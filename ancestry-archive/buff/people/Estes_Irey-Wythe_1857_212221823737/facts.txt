@@ -1,0 +1,243 @@
+Name: Irey Wythe Estes
+Person ID: 212221823737
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212221823737/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Irey Wythe Estes
+
+BIRTH ABT 1857 • Alabama
+
+DEATH 06 APR 1937 • Jackson, Oklahoma, USA
+
+2nd great-granduncleAdd tags
+Hints20Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1857
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Abt 1857 • Alabama
+
+Description
+2 sources
+
+1859
+Age
+2
+
+Birth of brother Samuel Bumpus Estes (1859–1941)
+
+7 February 1859 • Centre, Cherokee County, Alabama, USA
+
+1860
+Age
+3
+
+Death of brother Sanders Eaton Estes (1853–1860)
+
+Bef 1860 • Alabama
+
+1862
+Age
+5
+
+Birth of sister Mary Alice Estes (1862–1920)
+
+3 Apr 1862 • , , Alabama, USA
+
+1864
+Age
+7
+
+Birth of sister Joanna Florence Estes (1864–1911)
+
+28 May 1864 • , , Alabama, USA
+
+1870
+Age
+13
+
+Select fact
+Residence
+
+1870 • Township 12 Range 9, Cherokee, Alabama, USA
+
+Description
+1 source
+Possible marriage records
+Hints
+Close
+
+1880
+Age
+23
+
+Select fact
+Residence
+
+1880 • Cherokee, Alabama, USA
+
+Marital Status: Single; Relation to Head: Son
+
+1 source
+
+1886
+Age
+29
+
+Death of brother Thomas Estes (1854–1886)
+
+23 Nov 1886
+
+1889
+Age
+32
+
+Death of mother Harriet Martha Holmes (1825–1889)
+
+29 Oct 1889 • ,Cherokee County,Alabama,United States (?)
+
+1893
+Age
+36
+
+Death of father James Arthur Estes (1821–1893)
+
+4 January 1893 • Cherokee County,Alabama,United States (?)
+
+1911
+Age
+54
+
+Death of sister Joanna Florence Estes (1864–1911)
+
+27 Jun 1911 • , , Alabama, USA
+
+1920
+Age
+63
+
+Death of sister Mary Alice Estes (1862–1920)
+
+16 Apr 1920 • , , Alabama, USA
+
+1932
+Age
+75
+
+Death of sister Virginia Blount Estes (1849–1932)
+
+24 Apr 1932 • Crossville, DeKalb, Alabama, USA
+
+1937
+Age
+80
+
+Select fact
+Death
+
+06 Apr 1937 • Jackson, Oklahoma, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1870 United States Federal Census
+
+Select source
+
+1880 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+James Arthur Estes
+
+1821–1893
+
+Harriet Martha Holmes
+
+1825–1889
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Irey Wythe /Estes/
+    GIVN: Irey Wythe
+    SURN: Estes
+    SOUR: 1880 United States Federal Census @S598775828@
+      PAGE: Year: 1880; Census Place: Cherokee, Alabama; Roll: 6; Page: 442B; Enumeration District: 030
+      _APID: 1,6742::39814108
+    SOUR: 1870 United States Federal Census @S598775861@
+      PAGE: Year: 1870; Census Place: Township 12 Range 9, Cherokee, Alabama; Roll: M593_7; Page: 284B; Family History Library Film: 545506
+      _APID: 1,7163::12635772
+  SEX: M
+  FAMC: @F72@
+  BIRT: 
+    DATE: Abt 1857
+    PLAC: Alabama
+    SOUR: 1880 United States Federal Census @S598775828@
+      PAGE: Year: 1880; Census Place: Cherokee, Alabama; Roll: 6; Page: 442B; Enumeration District: 030
+      _APID: 1,6742::39814108
+    SOUR: 1870 United States Federal Census @S598775861@
+      PAGE: Year: 1870; Census Place: Township 12 Range 9, Cherokee, Alabama; Roll: M593_7; Page: 284B; Family History Library Film: 545506
+      _APID: 1,7163::12635772
+  RESI: 
+    DATE: 1870
+    PLAC: Township 12 Range 9, Cherokee, Alabama, USA
+    SOUR: 1870 United States Federal Census @S598775861@
+      PAGE: Year: 1870; Census Place: Township 12 Range 9, Cherokee, Alabama; Roll: M593_7; Page: 284B; Family History Library Film: 545506
+      _APID: 1,7163::12635772
+  RESI: 
+    DATE: 1880
+    PLAC: Cherokee, Alabama, USA
+    SOUR: 1880 United States Federal Census @S598775828@
+      PAGE: Year: 1880; Census Place: Cherokee, Alabama; Roll: 6; Page: 442B; Enumeration District: 030
+      _APID: 1,6742::39814108
+    NOTE: Marital Status: Single; Relation to Head: Son
+  DEAT: 
+    DATE: 06 Apr 1937
+    PLAC: Jackson, Oklahoma, USA
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 382094816599:1030:49054888
+  SOUR: 1880 United States Federal Census @S598775828@
+    PAGE: Year: 1880; Census Place: Cherokee, Alabama; Roll: 6; Page: 442B; Enumeration District: 030
+    _APID: 1,6742::39814108
+  SOUR: 1870 United States Federal Census @S598775861@
+    PAGE: Year: 1870; Census Place: Township 12 Range 9, Cherokee, Alabama; Roll: M593_7; Page: 284B; Family History Library Film: 545506
+    _APID: 1,7163::12635772
+  OBJE: @O153@ (Ira Estes)
+    _PRIM: Y
+  OBJE: @O7@ (Estes Family Home)
+  OBJE: @O161@ (Estes Family Home)
+  OBJE: @O14@ (Estes Ira Wythe - 1900 Census)
+  OBJE: @O177@ (Estes Ira Wythe - 1900 Census)
+  OBJE: @O112@ (Estes Ira Wythe - 1930 Census)
+  OBJE: @O110@ (Ira Estes)
+  OBJE: @O176@ (Ira Estes)
+  OBJE: @O128@ (Ira and Mary C Estes)
+  OBJE: @O212@ (Ira and Mary C Estes)

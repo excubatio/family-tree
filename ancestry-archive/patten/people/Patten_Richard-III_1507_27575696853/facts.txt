@@ -1,0 +1,86 @@
+Name: Richard III Patten
+Person ID: 27575696853
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27575696853/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Richard Patten III
+
+BIRTH 1507 • Derbyshire, England
+
+DEATH 1532
+
+14th great-grandfatherAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1507
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1507 • Derbyshire, England
+
+Possible marriage records
+Search
+Close
+
+1532
+Age
+25
+
+Select fact
+Death
+
+1532
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Richard Patten II
+
+1507–1556
+
+Add mother
+Spouse and children
+Grace Baskerville
+
+1511–1536
+
+William Patten (The Historian)
+
+1533–1571
+
+Alice Patten
+
+–1557
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Richard /Patten/ III
+  2 GIVN Richard
+  2 SURN Patten
+  2 NSFX III
+  1 SEX M
+  1 FAMC @F153@
+  1 FAMS @F43@
+  1 BIRT
+  2 DATE 1507
+  2 PLAC Derbyshire, England
+  1 DEAT
+  2 DATE 1532

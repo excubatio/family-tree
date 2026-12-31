@@ -1,0 +1,95 @@
+Name: Margaret Agnew
+Person ID: 212220318451
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212220318451/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Margaret Agnew
+
+BIRTH 1657
+
+DEATH 1715
+
+8th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1657
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1657
+
+1678
+Age
+21
+
+Select fact
+Marriage
+
+1678
+
+From Find a Grave https://www.findagrave.com/memorial/179165780/alexander-adair
+
+Alexander Adair
+
+1658–1715
+
+1680
+Age
+23
+
+Birth of son Thomas Benjamin Adair (1680–1755)
+
+1680 • Ireland
+
+1715
+Age
+58
+
+Select fact
+Death
+
+1715
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Alexander Adair
+
+1658–1715
+
+Thomas Benjamin Adair
+
+1680–1755
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Margaret /Agnew/
+    GIVN: Margaret
+    SURN: Agnew
+  SEX: F
+  FAMS: @F63@
+  BIRT: 
+    DATE: 1657
+  DEAT: 
+    DATE: 1715

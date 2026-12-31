@@ -1,0 +1,113 @@
+Name: Mary LUCKIE
+Person ID: 160058054226
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/160058054226/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Mary LUCKIE
+
+BIRTH 24 SEP 1758 • North Carolina, USA
+
+DEATH 08 FEB 1842 • Madison, Georgia, USA
+
+6th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1758
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+24 Sep 1758 • North Carolina, USA
+
+1782
+Age
+23
+
+Select fact
+Marriage
+
+18 Apr 1782 • Abbeville, South Carolina, USA
+
+Robert A CARITHERS
+
+1744–1832
+
+1784
+Age
+26
+
+Birth of son James Walton CARITHERS (1784–1842)
+
+25 Oct 1784 • Union, South Carolina, USA
+
+1832
+Age
+74
+
+Death of husband Robert A CARITHERS (1744–1832)
+
+04 Oct 1832 • Madison, Georgia, USA
+
+1842
+Age
+83
+
+Death of son James Walton CARITHERS (1784–1842)
+
+29 Jan 1842 • Madison, Georgia, USA
+
+1842
+Age
+83
+
+Select fact
+Death
+
+08 Feb 1842 • Madison, Georgia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Robert A CARITHERS
+
+1744–1832
+
+James Walton CARITHERS
+
+1784–1842
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Mary /LUCKIE/
+  2 GIVN Mary
+  2 SURN LUCKIE
+  1 SEX F
+  1 FAMS @F26@
+  1 BIRT
+  2 DATE 24 Sep 1758
+  2 PLAC North Carolina, USA
+  1 DEAT
+  2 DATE 08 Feb 1842
+  2 PLAC Madison, Georgia, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree

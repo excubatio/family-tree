@@ -1,0 +1,369 @@
+Name: James Cassidy
+Person ID: 1836885708
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/1836885708/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+James Cassidy
+
+BIRTH 16 NOVEMBER 1840 • Wicklow, Ireland
+
+DEATH 6 NOVEMBER 1921 • Gross, Boyd, Nebraska, United States
+
+3rd great-grandfatherAdd tags
+Hints4Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1840
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+16 November 1840 • Wicklow, Ireland
+
+Description
+5 sources
+
+1869
+Age
+28
+
+Select fact
+Marriage
+
+October 1869 • Stockton, Durham
+
+1869
+Age
+29
+
+Select fact
+Marriage
+
+30 December 1869 • Yorkshire, England
+
+Ann Foley
+
+1842–1905
+
+1 source
+
+1869
+Age
+29
+
+Death of father John Cassidy (1815–1869)
+
+1869
+
+1871
+Age
+30
+
+Birth of daughter Catherine Cassidy (1871–1909)
+
+Jul 1871 • England
+
+1871
+Age
+31
+
+Select fact
+Residence
+
+1871 • St James, Durham, England
+
+Relation to Head of House: Head
+
+1 source
+
+1873
+Age
+33
+
+Select fact
+Arrival
+
+1873
+
+Description
+2 sources
+
+1877
+Age
+36
+
+Birth of son Andrew T Cassidy (1877–)
+
+4 Mar 1877 • Scranton, Pennsylvania
+
+1880
+Age
+40
+
+Select fact
+Residence
+
+1880 • Yankton, Yankton, Dakota Territory, USA
+
+Marital Status: Married; Relation to Head of House: Self
+
+1 source
+
+1900
+Age
+60
+
+Select fact
+Residence
+
+1900 • Gross, Boyd, Nebraska, USA
+
+Marital Status: Married; Relation to Head of House: Head
+
+1 source
+
+1905
+Age
+64
+
+Death of wife Ann Foley (1842–1905)
+
+22 May 1905 • Gross, Boyd, Nebraska, United States
+
+1909
+Age
+68
+
+Death of daughter Catherine Cassidy (1871–1909)
+
+6 March 1909 • Charles Mix County, Nebraska, United States
+
+1920
+Age
+80
+
+Select fact
+Residence
+
+1920 • Morton, Boyd, Nebraska, USA
+
+Marital Status: Widowed; Marital Status: Widow; Relation to Head of House: Head
+
+1 source
+
+1921
+Age
+80
+
+Select fact
+Death
+
+6 November 1921 • Gross, Boyd, Nebraska, United States
+
+1 source
+Select fact
+Burial
+
+Spencer, Boyd County, Nebraska, USA
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1871 England Census
+
+Select source
+
+1880 United States Federal Census
+
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+1920 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Nebraska, Marriage Records, 1855-1908
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Select source
+
+U.S., Social Security Applications and Claims Index, 1936-2007
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+John Cassidy
+
+1815–1869
+
+Betty Keating
+
+1799–1815
+
+Spouse and children
+Ann Foley
+
+1842–1905
+
+Catherine Cassidy
+
+1871–1909
+
+Andrew T Cassidy
+
+1877–
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME James /Cassidy/
+  2 GIVN James
+  2 SURN Cassidy
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Morton, Boyd, Nebraska; Roll: T625_980; Page: 6A; Enumeration District: 24; Image: 513
+  3 _APID 1,6061::85143306
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Yankton, Yankton, Dakota Territory; Roll: 115; Family History Film: 1254115; Page: 478C; Enumeration District: 106; Image: 0162
+  3 _APID 1,6742::34908799
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Gross, Boyd, Nebraska; Roll: 917; Page: 15B; Enumeration District: 0013; FHL microfilm: 1240917
+  3 _APID 1,7602::65108747
+  2 SOUR @S_963975347@
+  3 PAGE Class: RG10; Piece: 4903; Folio: 92; Page: 15; GSU roll: 848010
+  3 _APID 1,7619::10325342
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::58398861
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::611557800
+  2 SOUR @S349937376@
+  3 PAGE Library and Archives of the Nebraska State Historical Society; Lincoln, Nebraska
+  3 _APID 1,61335::1050057276
+  1 SEX M
+  1 FAMC @F148@
+  1 FAMS @F28@
+  1 BIRT
+  2 DATE 16 November 1840
+  2 PLAC Wicklow, Ireland
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Morton, Boyd, Nebraska; Roll: T625_980; Page: 6A; Enumeration District: 24; Image: 513
+  3 _APID 1,6061::85143306
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Yankton, Yankton, Dakota Territory; Roll: 115; Family History Film: 1254115; Page: 478C; Enumeration District: 106; Image: 0162
+  3 _APID 1,6742::34908799
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Gross, Boyd, Nebraska; Roll: 917; Page: 15B; Enumeration District: 0013; FHL microfilm: 1240917
+  3 _APID 1,7602::65108747
+  2 SOUR @S_963975347@
+  3 PAGE Class: RG10; Piece: 4903; Folio: 92; Page: 15; GSU roll: 848010
+  3 _APID 1,7619::10325342
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::58398861
+  1 MARR
+  2 DATE October 1869
+  2 PLAC Stockton, Durham
+  1 RESI
+  2 DATE 1871
+  2 PLAC St James, Durham, England
+  2 SOUR @S_963975347@
+  3 PAGE Class: RG10; Piece: 4903; Folio: 92; Page: 15; GSU roll: 848010
+  3 _APID 1,7619::10325342
+  2 NOTE Relation to Head of House: Head
+  1 EVEN
+  2 TYPE Arrival
+  2 DATE 1873
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Morton, Boyd, Nebraska; Roll: T625_980; Page: 6A; Enumeration District: 24; Image: 513
+  3 _APID 1,6061::85143306
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Gross, Boyd, Nebraska; Roll: 917; Page: 15B; Enumeration District: 0013; FHL microfilm: 1240917
+  3 _APID 1,7602::65108747
+  1 RESI
+  2 DATE 1880
+  2 PLAC Yankton, Yankton, Dakota Territory, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Yankton, Yankton, Dakota Territory; Roll: 115; Family History Film: 1254115; Page: 478C; Enumeration District: 106; Image: 0162
+  3 _APID 1,6742::34908799
+  2 NOTE Marital Status: Married; Relation to Head of House: Self
+  1 RESI
+  2 DATE 1900
+  2 PLAC Gross, Boyd, Nebraska, USA
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Gross, Boyd, Nebraska; Roll: 917; Page: 15B; Enumeration District: 0013; FHL microfilm: 1240917
+  3 _APID 1,7602::65108747
+  2 NOTE Marital Status: Married; Relation to Head of House: Head
+  1 RESI
+  2 DATE 1920
+  2 PLAC Morton, Boyd, Nebraska, USA
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Morton, Boyd, Nebraska; Roll: T625_980; Page: 6A; Enumeration District: 24; Image: 513
+  3 _APID 1,6061::85143306
+  2 NOTE Marital Status: Widowed; Marital Status: Widow; Relation to Head of House: Head
+  1 DEAT
+  2 DATE 6 November 1921
+  2 PLAC Gross, Boyd, Nebraska, United States
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::58398861
+  1 BURI
+  2 PLAC Spencer, Boyd County, Nebraska, USA
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::58398861
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Trees
+  2 _APID -176087177:1030:1561726
+  2 _APID 1494123927:1030:24241934
+  2 _APID 6091730090:1030:4839172
+  1 SOUR @S_2082833031@
+  2 PAGE Year: 1920; Census Place: Morton, Boyd, Nebraska; Roll: T625_980; Page: 6A; Enumeration District: 24; Image: 513
+  2 _APID 1,6061::85143306
+  1 SOUR @S_2081925444@
+  2 PAGE Year: 1880; Census Place: Yankton, Yankton, Dakota Territory; Roll: 115; Family History Film: 1254115; Page: 478C; Enumeration District: 106; Image: 0162
+  2 _APID 1,6742::34908799
+  1 SOUR @S_2081936676@
+  2 PAGE Year: 1900; Census Place: Gross, Boyd, Nebraska; Roll: 917; Page: 15B; Enumeration District: 0013; FHL microfilm: 1240917
+  2 _APID 1,7602::65108747
+  1 SOUR @S_963975347@
+  2 PAGE Class: RG10; Piece: 4903; Folio: 92; Page: 15; GSU roll: 848010
+  2 _APID 1,7619::10325342
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::58398861
+  1 SOUR @S_964090844@
+  2 _APID 1,60901::611557800
+  1 SOUR @S349937376@
+  2 PAGE Library and Archives of the Nebraska State Historical Society; Lincoln, Nebraska
+  2 _APID 1,61335::1050057276
+  1 OBJE @O423@
+  2 _PRIM Y
+  2 _CROP
+  3 _LEFT 0
+  3 _TOP 10
+  3 _WDTH 1084
+  3 _HGHT 1084
+  3 _TYPE primary
+  1 OBJE @O373@
+  1 OBJE @O262@

@@ -1,0 +1,117 @@
+Name: Rev. JAMES Mankin Power
+Person ID: 162785004199
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162785004199/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Rev. JAMES Mankin Power
+
+BIRTH ABOUT 1813 • Madison County, Georgia
+
+DEATH BEFORE 6 DEC 1886 • Madison County, Georgia
+
+5th great-grandfatherAdd tags
+Hints22Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1813
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+About 1813 • Madison County, Georgia
+
+1828
+Age
+15
+
+Death of mother Susannah Moon M=159034908 (1790–1828)
+
+1828 • Madison County, Georgia, USA
+
+Possible marriage records
+Hints
+Close
+
+1838
+Age
+25
+
+Birth of daughter Elizabeth Anne "Betsy" Powers (1838–1890)
+
+15 February 1838 • Madison County, Georgia, United States of America
+
+1840
+Age
+27
+
+Death of father David W Power (1780–1840)
+
+28 Jun 1840 • Danielsville, Madison, GA
+
+1870
+Age
+57
+
+Death of wife Eliza R Moore * (DNA match) (1811–1870)
+
+Aft. 11 Jun 1870 • Franklin or Madison Georgia
+
+1886
+Age
+73
+
+Select fact
+Death
+
+Before 6 Dec 1886 • Madison County, Georgia
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+David W Power
+
+1780–1840
+
+Susannah Moon M=159034908
+
+1790–1828
+
+Spouse and children
+Eliza R Moore * (DNA match)
+
+1811–1870
+
+Elizabeth Anne "Betsy" Powers
+
+1838–1890
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Rev. JAMES Mankin /Power/
+  2 GIVN Rev. JAMES Mankin
+  2 SURN Power
+  1 SEX M
+  1 FAMC @F14@
+  1 FAMS @F19@
+  1 BIRT
+  2 DATE About 1813
+  2 PLAC Madison County, Georgia
+  1 DEAT
+  2 DATE Before 6 Dec 1886
+  2 PLAC Madison County, Georgia

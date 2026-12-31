@@ -1,0 +1,78 @@
+Name: Nathan Junius Bray
+Person ID: 27574790537
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574790537/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Nathan Junius Bray
+
+BIRTH 9 JUNE 1839 • Guilford, North Carolina, United States
+
+DEATH 11 JANUARY 1901 • Springfield, Baca County, Colorado, United States
+
+Add tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1839
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+9 June 1839 • Guilford, North Carolina, United States
+
+Possible marriage records
+Search
+Close
+
+1901
+Age
+61
+
+Select fact
+Death
+
+11 January 1901 • Springfield, Baca County, Colorado, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Nathan Junius /Bray/
+  2 GIVN Nathan Junius
+  2 SURN Bray
+  1 SEX M
+  1 BIRT
+  2 DATE 9 June 1839
+  2 PLAC Guilford, North Carolina, United States
+  1 DEAT
+  2 DATE 11 January 1901
+  2 PLAC Springfield, Baca County, Colorado, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 13931466666:1030:50943506

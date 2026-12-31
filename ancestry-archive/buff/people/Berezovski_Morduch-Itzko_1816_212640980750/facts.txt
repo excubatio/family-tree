@@ -1,0 +1,113 @@
+Name: Morduch Itzko Berezovski
+Person ID: 212640980750
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212640980750/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Morduch Itzko Berezovski
+
+BIRTH 1816 • Ostryna, Grodno, Belarus
+
+DEATH Unknown
+
+4th great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1816
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1816 • Ostryna, Grodno, Belarus
+
+1819
+Age
+3
+
+Birth of sister Golda Berezovski (1819–)
+
+1819 • Ostryna, Grodno, Belarus
+
+1824
+Age
+8
+
+Birth of half-brother Govsey Berezovski (1824–)
+
+1824 • Ostryna, Grodno, Belarus
+
+1826
+Age
+10
+
+Birth of half-sister Rivka Reyza Berezovski (1826–)
+
+1826 • Ostryna, Grodno, Belarus
+
+1828
+Age
+12
+
+Birth of half-brother Movsha Berezovski (1828–)
+
+1828 • Ostryna, Grodno, Belarus
+
+1837
+Age
+21
+
+Death of father Benjamin Berezovski (1784–1837)
+
+1837
+
+Possible marriage records
+Search
+Close
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Benjamin Berezovski
+
+1784–1837
+
+Rivka
+
+1783–
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Morduch Itzko /Berezovski/
+    GIVN: Morduch Itzko
+    SURN: Berezovski
+  SEX: M
+  FAMC: @F82@
+  BIRT: 
+    DATE: 1816
+    PLAC: Ostryna, Grodno, Belarus
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 242629490234:1030:201837478

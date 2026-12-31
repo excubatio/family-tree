@@ -1,0 +1,85 @@
+Name: Mary Gaffney
+Person ID: 162324160476
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162324160476/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Mary Gaffney
+
+BIRTH 1788 • Carlow, Ireland
+
+DEATH 1865 • Offerlane, Laois, Ireland
+
+4th great-grandmotherAdd tags
+Hints1Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1788
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1788 • Carlow, Ireland
+
+1805
+Age
+17
+
+Birth of daughter Mary Kelly (1805–1876)
+
+1805 • Ireland
+
+Possible marriage records
+Search
+Close
+
+1865
+Age
+77
+
+Select fact
+Death
+
+1865 • Offerlane, Laois, Ireland
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add mother
+Spouse and children
+Michael Kelly
+
+1786–1865
+
+Mary Kelly
+
+1805–1876
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Mary /Gaffney/
+  2 GIVN Mary
+  2 SURN Gaffney
+  1 SEX F
+  1 FAMS @F68@
+  1 BIRT
+  2 DATE 1788
+  2 PLAC Carlow, Ireland
+  1 DEAT
+  2 DATE 1865
+  2 PLAC Offerlane, Laois, Ireland

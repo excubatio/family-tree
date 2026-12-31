@@ -1,0 +1,290 @@
+Name: JOHN WYNN PATTEN
+Person ID: 162201434803
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162201434803/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+JOHN WYNN PATTEN
+
+BIRTH 1835 • Madison Co., GA
+
+DEATH 14 MAY 1864 • Resaca, Chattanooga, TN CSA in Civil War
+
+4th great-granduncleAdd tags
+Hints7Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1835
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1835 • Madison Co., GA
+
+Description
+2 sources
+
+1837
+Age
+2
+
+Birth of brother Hezekiah Daniel Patten (1837–1923)
+
+04 Mar 1837 • Madison Co., GA
+
+1839
+Age
+4
+
+Birth of brother HENRY R. PATTEN (1839–1864)
+
+1839 • Madison Co., GA
+
+1840
+Age
+5
+
+Birth of sister MARTHA F. PATTEN (1840–)
+
+1840 • Madison Co., GA
+
+1842
+Age
+7
+
+Death of mother Martha "Patsy" Wynn (1803–1842)
+
+5 Mar 1842 • Madison, Georgia, USA
+
+1850
+Age
+15
+
+Select fact
+Residence
+
+1850 • Subdivision 56, Madison, Georgia, USA
+
+Occupation: Farmer
+
+1 source
+
+1850
+Age
+15
+
+Birth of brother WILLIAM FREDERICK ALEXANDER PATTEN (1850–1886)
+
+14 Feb 1850 • Madison Co., GA
+
+Possible marriage records
+Hints
+Close
+
+1859
+Age
+24
+
+Birth of daughter Not Named Patton (1859–)
+
+abt 1859 • Georgia
+
+1860
+Age
+25
+
+Select fact
+Residence
+
+1860 • Danielsville, Madison, Georgia, USA
+
+Occupation: Tenant
+
+1 source
+
+1864
+Age
+29
+
+Select fact
+Death
+
+14 May 1864 • Resaca, Chattanooga, TN CSA in Civil War
+
+3 sources
+Select fact
+Burial
+
+Chattanooga, Hamilton County, Tennessee, United States of America
+
+2 sources
+Select fact
+Military
+
+Ohio
+
+Description
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1850 United States Federal Census
+
+Select source
+
+1860 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+U.S., Civil War Roll of Honor, 1861-1865
+
+Select source
+
+U.S., Find a Grave® Index, 1600s-Current
+
+Select source
+
+U.S., Registers of Deaths of Volunteers, 1861-1865
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+John Henry Patton
+
+1804–1864
+
+Martha "Patsy" Wynn
+
+1803–1842
+
+Siblings
+Spouse and children
+Lela F Patton
+
+1842–
+
+Not Named Patton
+
+1859–
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME JOHN WYNN /PATTEN/
+  2 GIVN JOHN WYNN
+  2 SURN PATTEN
+  2 SOUR @S419761570@
+  3 _APID 1,2123::438981
+  2 SOUR @S_964048327@
+  3 PAGE The National Archives in Washington D.C.; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M653; Residence Date: 1860; Home in 1860: Madison, Georgia; Roll: M653_130; Page: 215; Family History Library Film
+  4 CONC : 803130
+  3 _APID 1,7667::11435250
+  2 SOUR @S_964085763@
+  3 PAGE The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: Subdivision 56, Madison, Georgia; Roll: 76; Page: 175b
+  3 _APID 1,8054::18797291
+  2 SOUR @S418661043@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/2990768/john-b-patten
+  3 _APID 1,60525::179751
+  2 SOUR @S419761554@
+  3 PAGE Roll of Honor, Vol. XI
+  3 _APID 1,61388::38418
+  1 SEX M
+  2 SOUR @S_964048327@
+  3 PAGE The National Archives in Washington D.C.; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M653; Residence Date: 1860; Home in 1860: Madison, Georgia; Roll: M653_130; Page: 215; Family History Library Film
+  4 CONC : 803130
+  3 _APID 1,7667::11435250
+  2 SOUR @S_964085763@
+  3 PAGE The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: Subdivision 56, Madison, Georgia; Roll: 76; Page: 175b
+  3 _APID 1,8054::18797291
+  1 FAMC @F86@
+  1 FAMS @F95@
+  1 BIRT
+  2 DATE 1835
+  2 PLAC Madison Co., GA
+  2 SOUR @S_964048327@
+  3 PAGE The National Archives in Washington D.C.; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M653; Residence Date: 1860; Home in 1860: Madison, Georgia; Roll: M653_130; Page: 215; Family History Library Film
+  4 CONC : 803130
+  3 _APID 1,7667::11435250
+  2 SOUR @S_964085763@
+  3 PAGE The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: Subdivision 56, Madison, Georgia; Roll: 76; Page: 175b
+  3 _APID 1,8054::18797291
+  1 RESI
+  2 DATE 1850
+  2 PLAC Subdivision 56, Madison, Georgia, USA
+  2 SOUR @S_964085763@
+  3 PAGE The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: Subdivision 56, Madison, Georgia; Roll: 76; Page: 175b
+  3 _APID 1,8054::18797291
+  2 NOTE Occupation: Farmer
+  1 RESI
+  2 DATE 1860
+  2 PLAC Danielsville, Madison, Georgia, USA
+  2 SOUR @S_964048327@
+  3 PAGE The National Archives in Washington D.C.; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M653; Residence Date: 1860; Home in 1860: Madison, Georgia; Roll: M653_130; Page: 215; Family History Library Film
+  4 CONC : 803130
+  3 _APID 1,7667::11435250
+  2 NOTE Occupation: Tenant
+  1 _MILT
+  2 PLAC Ohio
+  2 SOUR @S419761570@
+  3 _APID 1,2123::438981
+  1 DEAT
+  2 DATE 14 May 1864
+  2 PLAC Resaca, Chattanooga, TN  CSA in Civil War
+  2 SOUR @S419761570@
+  3 _APID 1,2123::438981
+  2 SOUR @S418661043@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/2990768/john-b-patten
+  3 _APID 1,60525::179751
+  2 SOUR @S419761554@
+  3 PAGE Roll of Honor, Vol. XI
+  3 _APID 1,61388::38418
+  1 BURI
+  2 PLAC Chattanooga, Hamilton County, Tennessee, United States of America
+  2 SOUR @S418661043@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/2990768/john-b-patten
+  3 _APID 1,60525::179751
+  2 SOUR @S419761554@
+  3 PAGE Roll of Honor, Vol. XI
+  3 _APID 1,61388::38418
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 46036506803:1030:58437448
+  2 _APID 182303710888:1030:171660772
+  2 _APID 192549853631:1030:83320171
+  1 SOUR @S419761570@
+  2 _APID 1,2123::438981
+  1 SOUR @S_964048327@
+  2 PAGE The National Archives in Washington D.C.; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M653; Residence Date: 1860; Home in 1860: Madison, Georgia; Roll: M653_130; Page: 215; Family History Library Film
+  3 CONC : 803130
+  2 _APID 1,7667::11435250
+  1 SOUR @S_964085763@
+  2 PAGE The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: Subdivision 56, Madison, Georgia; Roll: 76; Page: 175b
+  2 _APID 1,8054::18797291
+  1 SOUR @S418661043@
+  2 DATA
+  3 WWW https://www.findagrave.com/memorial/2990768/john-b-patten
+  2 _APID 1,60525::179751
+  1 SOUR @S419761554@
+  2 PAGE Roll of Honor, Vol. XI
+  2 _APID 1,61388::38418

@@ -1,0 +1,159 @@
+Name: Susan Landers
+Person ID: 162609909980
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162609909980/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Susan Landers
+
+BIRTH SEPTEMBER 1882 • Madison Co., GA, Georgia, USA
+
+DEATH Unknown
+
+3rd cousin 3x removedAdd tags
+Hints5Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1882
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+September 1882 • Madison Co., GA, Georgia, USA
+
+Description
+2 sources
+
+1900
+Age
+18
+
+Select fact
+Residence
+
+1900 • Danielsville, Madison, Georgia, USA
+
+Marital Status: Single; Relation to Head of House: Daughter
+
+1 source
+
+1903
+Age
+20
+
+Select fact
+Marriage
+
+27 June 1903 • Madison Co., GA, Georgia, USA
+
+James David Patten Sr
+
+1878–1953
+
+1 source
+
+1913
+Age
+31
+
+Death of mother Emma Key (1860–1913)
+
+1913 • Madison, Georgia, USA
+
+1935
+Age
+53
+
+Death of father George M Landers (1852–1935)
+
+6 November 1935 • Comer, Madison, Georgia, USA (Occupation: Farmer)
+
+Possible death records
+Hints
+Close
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Geneanet Community Trees Index
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+George M Landers
+
+1852–1935
+
+Emma Key
+
+1860–1913
+
+Spouse
+James David Patten Sr
+
+1878–1953
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Susan /Landers/
+  2 GIVN Susan
+  2 SURN Landers
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Danielsville, Madison, Georgia; Roll: 210; Page: 13; Enumeration District: 0064
+  3 _APID 1,7602::54655196
+  2 SOUR @S401604776@
+  3 _APID 1,62476::5595178590
+  1 SEX F
+  2 SOUR @S401604776@
+  3 _APID 1,62476::5595178590
+  1 FAMC @F146@
+  1 FAMS @F21@
+  1 BIRT
+  2 DATE September 1882
+  2 PLAC Madison Co., GA, Georgia, USA
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Danielsville, Madison, Georgia; Roll: 210; Page: 13; Enumeration District: 0064
+  3 _APID 1,7602::54655196
+  2 SOUR @S401604776@
+  3 _APID 1,62476::5595178590
+  1 RESI
+  2 DATE 1900
+  2 PLAC Danielsville, Madison, Georgia, USA
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Danielsville, Madison, Georgia; Roll: 210; Page: 13; Enumeration District: 0064
+  3 _APID 1,7602::54655196
+  2 NOTE Marital Status: Single; Relation to Head of House: Daughter
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 20400091258:1030:39397419
+  2 _APID 42548499050:1030:87053036
+  2 _APID 202449957699:1030:162947628
+  2 _APID 352133883160:1030:163862549
+  2 _APID 420138817951:1030:67895244
+  1 SOUR @S_2081936676@
+  2 PAGE Year: 1900; Census Place: Danielsville, Madison, Georgia; Roll: 210; Page: 13; Enumeration District: 0064
+  2 _APID 1,7602::54655196
+  1 SOUR @S401604776@
+  2 _APID 1,62476::5595178590

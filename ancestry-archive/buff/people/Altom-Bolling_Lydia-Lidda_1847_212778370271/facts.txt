@@ -1,0 +1,94 @@
+Name: Lydia 'Lidda' (Altom) Bolling
+Person ID: 212778370271
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212778370271/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Lydia 'Lidda' (Altom) Bolling
+
+BIRTH 1847 • South Carolina, USA
+
+DEATH 4 JUL 1917 • Greenville, South Carolina, USA
+
+3rd great-grandmotherAdd tags
+Hints13Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1847
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1847 • South Carolina, USA
+
+Possible marriage records
+Hints
+Close
+
+1880
+Age
+33
+
+Birth of daughter Addie C Letha Bolan (1880–1950)
+
+19 April 1880 • South Carolina, USA
+
+1913
+Age
+66
+
+Death of husband Stephen C Bowling (1845–1913)
+
+30 Dec 1913 • Greenville County, South Carolina, USA
+
+1917
+Age
+70
+
+Select fact
+Death
+
+4 Jul 1917 • Greenville, South Carolina, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Spouse and children
+Stephen C Bowling
+
+1845–1913
+
+Addie C Letha Bolan
+
+1880–1950
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Lydia 'Lidda' /(Altom) Bolling/
+    GIVN: Lydia 'Lidda'
+    SURN: (Altom) Bolling
+  SEX: F
+  FAMS: @F57@
+  BIRT: 
+    DATE: 1847
+    PLAC: South Carolina, USA
+  DEAT: 
+    DATE: 4 Jul 1917
+    PLAC: Greenville, South Carolina, USA
+  OBJE: @O229@ ( Lydia Altom Boling)
+    _PRIM: Y

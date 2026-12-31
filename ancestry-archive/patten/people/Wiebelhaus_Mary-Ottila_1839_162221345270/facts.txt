@@ -1,0 +1,140 @@
+Name: Mary Ottila Wiebelhaus
+Person ID: 162221345270
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162221345270/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Mary Ottila Wiebelhaus
+
+BIRTH 22 DEC 1839 • Katholisch, Oedingen, Westfalen, Prussia
+
+DEATH Unknown
+
+3rd great-grandauntAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1839
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+22 Dec 1839 • Katholisch, Oedingen, Westfalen, Prussia
+
+Description
+1 source
+
+1838
+
+Select fact
+Baptism
+
+22 Dec 1838 • Katholisch, Oedingen, Westfalen, Prussia
+
+Description
+1 source
+Death of mother Maria Margretha Voss (1796–1845)
+
+1845-Jan-14 • Olpe, Nordrhein-Westfalen (North Rhine-Westphalia), Germany
+
+1845
+Age
+6
+
+Death of father Johannes Wibbelhaus (1799–1845)
+
+1845 • Nassau, Deggendorf, Bayern, Germany
+
+Possible marriage records
+Search
+Close
+
+1893
+Age
+53
+
+Death of brother Herman Wiebelhaus (1826–1893)
+
+13 Aug 1893 • Bow Valley, Cedar, Nebraska, United States
+
+1910
+Age
+70
+
+Death of brother Caspar Wiebelhaus (1831–1910)
+
+05 Jan 1910 • Detroit, Wayne, Michigan, USA
+
+Select fact
+Residence
+
+Oedingen, Westfalen, Preussen
+
+Description
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Germany, Select Births and Baptisms, 1558-1898
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Johannes Wibbelhaus
+
+1799–1845
+
+Maria Margretha Voss
+
+1796–1845
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Mary Ottila /Wiebelhaus/
+  2 GIVN Mary Ottila
+  2 SURN Wiebelhaus
+  2 SOUR @S_964091564@
+  3 _APID 1,9866::90283484
+  1 SEX F
+  1 FAMC @F37@
+  1 BIRT
+  2 DATE 22 Dec 1839
+  2 PLAC Katholisch, Oedingen, Westfalen, Prussia
+  2 SOUR @S_964091564@
+  3 _APID 1,9866::90283484
+  1 BAPM
+  2 DATE 22 Dec 1838
+  2 PLAC Katholisch, Oedingen, Westfalen, Prussia
+  2 SOUR @S_964091564@
+  3 _APID 1,9866::90283484
+  1 RESI
+  2 PLAC Oedingen, Westfalen, Preussen
+  2 SOUR @S_964091564@
+  3 _APID 1,9866::90283484
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 24053050954:1030:46972380
+  1 SOUR @S_964091564@
+  2 _APID 1,9866::90283484

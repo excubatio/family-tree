@@ -1,0 +1,165 @@
+Name: Maria Margretha Voss
+Person ID: 27574788041
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574788041/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Maria Margretha Voss
+
+BIRTH 1796-MARCH-22 • Fretter, Olpe, Nordrhein-Westfalen, Deutschland
+
+DEATH 1845-JAN-14 • Olpe, Nordrhein-Westfalen (North Rhine-Westphalia), Germany
+
+4th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1796
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1796-March-22 • Fretter, Olpe, Nordrhein-Westfalen, Deutschland
+
+Description
+1 source
+
+1825
+Age
+29
+
+Select fact
+Marriage
+
+25 Nov 1825 • Katholisch, Oedingen, Westfalen, Prussia
+
+Johannes Wibbelhaus
+
+1799–1845
+
+1 source
+
+1826
+Age
+29
+
+Birth of son Herman Wiebelhaus (1826–1893)
+
+6 Jan 1826 • Wiebelhausen, Kreis Olpe, Nordrhein-Westfalen, Deutschland
+
+1831
+Age
+35
+
+Birth of son Caspar Wiebelhaus (1831–1910)
+
+31 Mar 1831 • Suaureland, West Phalia, Germany
+
+1839
+Age
+43
+
+Birth of daughter Mary Ottila Wiebelhaus (1839–)
+
+22 Dec 1839 • Katholisch, Oedingen, Westfalen, Prussia
+
+1845
+Age
+48
+
+Select fact
+Death
+
+1845-Jan-14 • Olpe, Nordrhein-Westfalen (North Rhine-Westphalia), Germany
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Germany, Select Births and Baptisms, 1558-1898
+
+Select source
+
+Germany, Select Births and Baptisms, 1558-1898
+
+Select source
+
+Germany, Select Marriages, 1558-1929
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Johannes Matthias Voss
+
+1757–
+
+Maria Elisabeth Wulf
+
+1742–
+
+Spouse and children
+Johannes Wibbelhaus
+
+1799–1845
+
+Herman Wiebelhaus
+
+1826–1893
+
+Caspar Wiebelhaus
+
+1831–1910
+
+Mary Ottila Wiebelhaus
+
+1839–
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Maria Margretha /Voss/
+  2 GIVN Maria Margretha
+  2 SURN Voss
+  2 SOUR @S_964091564@
+  3 _APID 1,9866::62215556
+  3 _APID 1,9866::90283482
+  2 SOUR @S_964091720@
+  3 _APID 1,9870::16666285
+  1 SEX F
+  1 FAMC @F45@
+  1 FAMS @F37@
+  1 BIRT
+  2 DATE 1796-March-22
+  2 PLAC Fretter, Olpe, Nordrhein-Westfalen, Deutschland
+  2 SOUR @S_964091720@
+  3 _APID 1,9870::16666285
+  1 DEAT
+  2 DATE 1845-Jan-14
+  2 PLAC Olpe, Nordrhein-Westfalen (North Rhine-Westphalia), Germany
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 24053050949:1030:46972380
+  2 _APID 26082180252:1030:24218908
+  2 _APID 400183597941:1030:118391566
+  1 SOUR @S_964091564@
+  2 _APID 1,9866::62215556
+  2 _APID 1,9866::90283482
+  1 SOUR @S_964091720@
+  2 _APID 1,9870::16666285

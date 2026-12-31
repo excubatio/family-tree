@@ -1,0 +1,131 @@
+Name: Zadie Jane Moore
+Person ID: 162690689904
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162690689904/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Zadie Jane Moore
+
+BIRTH 1885 • Bowman, Elbert County, Georgia, United States of America
+
+DEATH 7 JUNE 1922 • Hart County, Georgia, United States of America
+
+1st cousin 5x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1885
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1885 • Bowman, Elbert County, Georgia, United States of America
+
+Description
+1 source
+
+1905
+Age
+20
+
+Death of sister Sarah Anne E. Duncan (1866–1905)
+
+22 April 1905 • Elbert County, Georgia, United States of America
+
+Possible marriage records
+Search
+Close
+
+1918
+Age
+33
+
+Death of mother Martha Henderson White (1842–1918)
+
+5 December 1918 • Elbert County, Georgia, United States of America
+
+1922
+Age
+37
+
+Select fact
+Death
+
+7 June 1922 • Hart County, Georgia, United States of America
+
+1 source
+Select fact
+Burial
+
+Bowman, Elbert County, Georgia, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Cpl. Archibald Lacy "Archie" White, CSA
+
+1840–1922
+
+Martha Henderson White
+
+1842–1918
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Zadie Jane /Moore/
+  2 GIVN Zadie Jane
+  2 SURN Moore
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/176617540/zadie-jane-moore
+  3 _APID 1,60525::140967118
+  1 SEX F
+  1 FAMC @F29@
+  1 BIRT
+  2 DATE 1885
+  2 PLAC Bowman, Elbert County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/176617540/zadie-jane-moore
+  3 _APID 1,60525::140967118
+  1 DEAT
+  2 DATE 7 June 1922
+  2 PLAC Hart County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/176617540/zadie-jane-moore
+  3 _APID 1,60525::140967118
+  1 BURI
+  2 PLAC Bowman, Elbert County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/176617540/zadie-jane-moore
+  3 _APID 1,60525::140967118
+  1 SOUR @S_964092360@
+  2 DATA
+  3 WWW https://www.findagrave.com/memorial/176617540/zadie-jane-moore
+  2 _APID 1,60525::140967118

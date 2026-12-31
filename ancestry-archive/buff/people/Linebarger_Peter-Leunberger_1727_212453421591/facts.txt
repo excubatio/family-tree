@@ -1,0 +1,86 @@
+Name: Peter (Leunberger) Linebarger***
+Person ID: 212453421591
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212453421591/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Peter (Leunberger) Linebarger***
+
+BIRTH ABT. 1727 • Ruderswil, Bern, Switzerland
+
+DEATH 1803 • Beautys Ford, Lincoln County, North Carolina, USA
+
+6th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1727
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Abt. 1727 • Ruderswil, Bern, Switzerland
+
+Possible marriage records
+Search
+Close
+
+1775
+Age
+48
+
+Birth of son Daniel Lineberger (1775–1828)
+
+1775 • Newton, Catawba, North Carolina, United States
+
+1803
+Age
+76
+
+Select fact
+Death
+
+1803 • Beautys Ford, Lincoln County, North Carolina, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Add spouse
+Daniel Lineberger
+
+1775–1828
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Peter (Leunberger) /Linebarger***/
+    GIVN: Peter (Leunberger)
+    SURN: Linebarger***
+  SEX: M
+  FAMS: @F95@
+  BIRT: 
+    DATE: Abt. 1727
+    PLAC: Ruderswil, Bern, Switzerland
+  DEAT: 
+    DATE: 1803
+    PLAC: Beautys Ford, Lincoln County, North Carolina, USA
+  OBJE: @O114@ (112756247_137200268304)
+    _PRIM: Y
+  OBJE: @O242@ (Page 5 Leuenberger)

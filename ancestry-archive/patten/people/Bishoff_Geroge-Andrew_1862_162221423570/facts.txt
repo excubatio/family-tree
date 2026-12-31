@@ -1,0 +1,240 @@
+Name: Geroge Andrew Bishoff
+Person ID: 162221423570
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162221423570/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Geroge Andrew Bishoff
+
+BIRTH ABT 1862 • Emmitsburg, Frederick, Maryland, USA
+
+DEATH Unknown
+
+2nd great-granduncleAdd tags
+Hints15Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1862
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+abt 1862 • Emmitsburg, Frederick, Maryland, USA
+
+Description
+2 sources
+
+1863
+Age
+1
+
+Birth of brother Joseph H Bishoff (1863–)
+
+abt 1863 • Emmitsburg, Frederick, Maryland, USA
+
+1865
+Age
+3
+
+Birth of sister Magdalena Bishoff (1865–)
+
+abt 1865 • Emmitsburg, Frederick, Maryland, USA
+
+1866
+Age
+4
+
+Birth of brother Francis J Bishoff (1866–)
+
+abt 1866 • Emmitsburg, Frederick, Maryland, USA
+
+1867
+Age
+5
+
+Birth of brother John Francis Bishoff (1867–1907)
+
+3 April 1867 • Emmitsburg, Frederick, Maryland, USA
+
+1868
+Age
+6
+
+Birth of sister Cecilia Barbara Bishoff (1868–)
+
+abt 1868 • Emmitsburg, Frederick, Maryland, USA
+
+1870
+Age
+8
+
+Select fact
+Residence
+
+1870 • Emmitsburg, Frederick, Maryland, USA
+
+Residence Post Office: Creagerstown
+
+1 source
+
+1870
+Age
+8
+
+Birth of sister Annie Matilda Bishoff (1870–)
+
+Abt 1870 • Emmitsburg, Frederick, Maryland, USA
+
+1871
+Age
+9
+
+Birth of sister Julia Catherine Bishoff (1871–)
+
+Abt 1871 • Emmitsburg, Frederick, Maryland, USA
+
+1880
+Age
+18
+
+Select fact
+Residence
+
+1880 • Emmittsburg, Frederick, Maryland, USA
+
+Marital Status: Single; Relation to Head: Son
+
+1 source
+Possible marriage records
+Hints
+Close
+
+1890
+Age
+28
+
+Death of father Johann Georg Bischof (1828–1890)
+
+10 Mar 1890 • San Antonio, Pasco, Florida, USA
+
+1907
+Age
+45
+
+Death of brother John Francis Bishoff (1867–1907)
+
+11 July 1907
+
+1914
+Age
+52
+
+Death of mother Annie Margaret F Trester (1837–1914)
+
+09 Dec 1914 • San Antonio, Pasco, Florida, USA
+
+1942
+Age
+80
+
+Death of brother Nicholas Peter Bishoff (1858–1942)
+
+18 Dec 1942 • Pueblo, Colorado, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1870 United States Federal Census
+
+Select source
+
+1880 United States Federal Census
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Johann Georg Bischof
+
+1828–1890
+
+Annie Margaret F Trester
+
+1837–1914
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Geroge Andrew /Bishoff/
+  2 GIVN Geroge Andrew
+  2 SURN Bishoff
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Emmittsburg, Frederick, Maryland; Roll: 510; Page: 233D; Enumeration District: 076
+  3 _APID 1,6742::49411360
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Emmitsburg, Frederick, Maryland; Roll: M593_586; Page: 286A; Family History Library Film: 552085
+  3 _APID 1,7163::23491483
+  1 SEX M
+  1 FAMC @F150@
+  1 BIRT
+  2 DATE abt 1862
+  2 PLAC Emmitsburg, Frederick, Maryland, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Emmittsburg, Frederick, Maryland; Roll: 510; Page: 233D; Enumeration District: 076
+  3 _APID 1,6742::49411360
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Emmitsburg, Frederick, Maryland; Roll: M593_586; Page: 286A; Family History Library Film: 552085
+  3 _APID 1,7163::23491483
+  1 RESI
+  2 DATE 1870
+  2 PLAC Emmitsburg, Frederick, Maryland, USA
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Emmitsburg, Frederick, Maryland; Roll: M593_586; Page: 286A; Family History Library Film: 552085
+  3 _APID 1,7163::23491483
+  2 NOTE Residence Post Office: Creagerstown
+  1 RESI
+  2 DATE 1880
+  2 PLAC Emmittsburg, Frederick, Maryland, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Emmittsburg, Frederick, Maryland; Roll: 510; Page: 233D; Enumeration District: 076
+  3 _APID 1,6742::49411360
+  2 NOTE Marital Status: Single; Relation to Head: Son
+  1 SOUR @S_2081925444@
+  2 PAGE Year: 1880; Census Place: Emmittsburg, Frederick, Maryland; Roll: 510; Page: 233D; Enumeration District: 076
+  2 _APID 1,6742::49411360
+  1 SOUR @S_964072434@
+  2 PAGE Year: 1870; Census Place: Emmitsburg, Frederick, Maryland; Roll: M593_586; Page: 286A; Family History Library Film: 552085
+  2 _APID 1,7163::23491483
+  1 OBJE @O229@
+  2 _PRIM Y
+  2 _CROP
+  3 _LEFT 0
+  3 _TOP 2
+  3 _WDTH 250
+  3 _HGHT 250
+  3 _TYPE primary
+  1 OBJE @O340@
+  1 OBJE @O30@
+  1 OBJE @O402@
+  1 OBJE @O74@
+  1 OBJE @O96@
+  1 OBJE @O12@
+  1 OBJE @O295@
+  1 OBJE @O372@
+  1 OBJE @O252@

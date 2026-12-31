@@ -1,0 +1,75 @@
+Name: Chaim Rosenberg
+Person ID: 212201945122
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212201945122/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Chaim Rosenberg
+
+BIRTH 1818 • Chanish, Poland
+
+DEATH 1925 • Sturgeon Falls, Nipissing, Ontario, Canada
+
+3rd great-grandfatherAdd tags
+Hints1Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1818
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1818 • Chanish, Poland
+
+Possible marriage records
+Search
+Close
+
+1925
+Age
+107
+
+Select fact
+Death
+
+1925 • Sturgeon Falls, Nipissing, Ontario, Canada
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Add spouse
+Morris Rosenberg
+
+–1925
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Chaim /Rosenberg/
+    GIVN: Chaim
+    SURN: Rosenberg
+  SEX: M
+  FAMS: @F91@
+  BIRT: 
+    DATE: 1818
+    PLAC: Chanish, Poland
+  DEAT: 
+    DATE: 1925
+    PLAC: Sturgeon Falls, Nipissing, Ontario, Canada

@@ -1,0 +1,409 @@
+Name: Chana Leah (Jennie) Stein
+Person ID: 212201937429
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212201937429/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Chana Leah (Jennie) Stein
+
+BIRTH 1870 • Russia
+
+DEATH Poland
+
+2nd great-grandmotherAdd tags
+Hints6Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1870
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1870 • Russia
+
+Description
+4 sources
+
+1891
+Age
+21
+
+Birth of son Harry Maistelman (1891–1955)
+
+abt 1891 • Russia
+
+1893
+Age
+23
+
+Select fact
+Marriage
+
+1893
+
+Abram Maistelman
+
+1869–1928
+
+1893
+Age
+23
+
+Birth of daughter Rese B Maistelman (1893–1971)
+
+abt 1893 • Russia
+
+1894
+Age
+24
+
+Select fact
+Arrival
+
+1894
+
+Description
+1 source
+
+1895
+Age
+25
+
+Birth of daughter Bessie Maistelman (1895–1989)
+
+18 Jan 1895 • Poland
+
+1896
+Age
+26
+
+Birth of son Meyer Stanley Maistelman (1896–1963)
+
+30 Dec 1896 • Opotow Poland
+
+1900
+Age
+30
+
+Birth of son David Maistelman (1900–)
+
+abt 1900 • Russia
+
+1902
+Age
+32
+
+Birth of son Louis Maistelman (1902–1931)
+
+abt 1902 • Russia
+
+1902
+Age
+32
+
+Select fact
+Arrival
+
+1902
+
+Description
+1 source
+
+1903
+Age
+33
+
+Birth of son Morris Maistelman (1903–1982)
+
+abt 1903 • Russia
+
+1910
+Age
+40
+
+Select fact
+Residence
+
+1910 • Albany Ward 4, Albany, New York, USA
+
+Marital Status: Married; Relation to Head of House: Wife
+
+1 source
+
+1915
+Age
+45
+
+Select fact
+Residence
+
+1 June 1915 • Albany Ward 4, Albany, New York, United States
+
+Relation to Head of House: Wife
+
+1 source
+
+1920
+Age
+50
+
+Select fact
+Residence
+
+1920 • Albany Ward 5, Albany, New York, USA
+
+Marital Status: Married; Relation to Head: Wife
+
+1 source
+
+1928
+Age
+58
+
+Death of husband Abram Maistelman (1869–1928)
+
+2 Sep 1928 • Albany, N.Y.
+
+1931
+Age
+61
+
+Death of son Louis Maistelman (1902–1931)
+
+1931
+
+1955
+Age
+85
+
+Death of son Harry Maistelman (1891–1955)
+
+21 Jan 1955 • Albany, Albany, New York, USA
+
+1963
+Age
+93
+
+Death of son Meyer Stanley Maistelman (1896–1963)
+
+18 Feb 1963 • Utica, Oneida, New York, USA
+
+1971
+Age
+101
+
+Death of daughter Rese B Maistelman (1893–1971)
+
+1971 • Albany, Albany, New York, USA
+
+1982
+Age
+112
+
+Death of son Morris Maistelman (1903–1982)
+
+14 Jun 1982 • Fort Lauderdale, Broward, Florida, USA
+
+1989
+Age
+119
+
+Death of daughter Bessie Maistelman (1895–1989)
+
+8 January 1989 • Glenville, Schenectady County, New York, United States of America
+
+Select fact
+Death
+
+Poland
+
+1 source
+Select fact
+Burial
+
+Guilderland, Albany County, New York, United States of America
+
+1 source
+Select fact
+Marriage
+
+Poland
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+1920 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+New York, State Census, 1915
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Spouse and children
+Abram Maistelman
+
+1869–1928
+
+Harry Maistelman
+
+1891–1955
+
+Rese B Maistelman
+
+1893–1971
+
+Bessie Maistelman
+
+1895–1989
+
+Meyer Stanley Maistelman
+
+1896–1963
+
+David Maistelman
+
+1900–
+
+Louis Maistelman
+
+1902–1931
+
+Morris Maistelman
+
+1903–1982
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Chana Leah (Jennie) /Stein/
+    GIVN: Chana Leah (Jennie)
+    SURN: Stein
+    SOUR: New York, State Census, 1915 @S598762158@
+      PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1915; Election District: 03; Assembly District: 02; City: Albany Ward 4; County: Albany; Page: 03
+      _APID: 1,2703::156920
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Albany Ward 4, Albany, New York; Roll: T624_920; Page: 10B; Enumeration District: 0019; FHL microfilm: 1374933
+      _APID: 1,7884::103594456
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/242066936/jennie-maistelman
+      _APID: 1,60525::213366033
+  NAME: Jennie /Marzelman/
+    GIVN: Jennie
+    SURN: Marzelman
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Albany Ward 5, Albany, New York; Roll: T625_1081; Page: 2A; Enumeration District: 27
+      _APID: 1,6061::61050909
+  SEX: F
+  FAMS: @F17@
+  BIRT: 
+    DATE: 1870
+    PLAC: Russia
+    SOUR: New York, State Census, 1915 @S598762158@
+      PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1915; Election District: 03; Assembly District: 02; City: Albany Ward 4; County: Albany; Page: 03
+      _APID: 1,2703::156920
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Albany Ward 5, Albany, New York; Roll: T625_1081; Page: 2A; Enumeration District: 27
+      _APID: 1,6061::61050909
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Albany Ward 4, Albany, New York; Roll: T624_920; Page: 10B; Enumeration District: 0019; FHL microfilm: 1374933
+      _APID: 1,7884::103594456
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/242066936/jennie-maistelman
+      _APID: 1,60525::213366033
+  MARR: 
+    PLAC: Poland
+  EVEN: 
+    TYPE: Arrival
+    DATE: 1894
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Albany Ward 4, Albany, New York; Roll: T624_920; Page: 10B; Enumeration District: 0019; FHL microfilm: 1374933
+      _APID: 1,7884::103594456
+  EVEN: 
+    TYPE: Arrival
+    DATE: 1902
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Albany Ward 5, Albany, New York; Roll: T625_1081; Page: 2A; Enumeration District: 27
+      _APID: 1,6061::61050909
+  RESI: 
+    DATE: 1910
+    PLAC: Albany Ward 4, Albany, New York, USA
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Albany Ward 4, Albany, New York; Roll: T624_920; Page: 10B; Enumeration District: 0019; FHL microfilm: 1374933
+      _APID: 1,7884::103594456
+    NOTE: Marital Status: Married; Relation to Head of House: Wife
+  RESI: 
+    DATE: 1 June 1915
+    PLAC: Albany Ward 4, Albany, New York, United States
+    SOUR: New York, State Census, 1915 @S598762158@
+      PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1915; Election District: 03; Assembly District: 02; City: Albany Ward 4; County: Albany; Page: 03
+      _APID: 1,2703::156920
+    NOTE: Relation to Head of House: Wife
+  RESI: 
+    DATE: 1920
+    PLAC: Albany Ward 5, Albany, New York, USA
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Albany Ward 5, Albany, New York; Roll: T625_1081; Page: 2A; Enumeration District: 27
+      _APID: 1,6061::61050909
+    NOTE: Marital Status: Married; Relation to Head: Wife
+  DEAT: 
+    PLAC: Poland
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/242066936/jennie-maistelman
+      _APID: 1,60525::213366033
+  BURI: 
+    PLAC: Guilderland, Albany County, New York, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/242066936/jennie-maistelman
+      _APID: 1,60525::213366033
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 6669930608:1030:47010686
+    _APID: 48450417168:1030:82097079
+    _APID: 48592786373:1030:89262933
+    _APID: 282651239481:1030:202501366
+    _APID: 330053402755:1030:90346013
+  SOUR: New York, State Census, 1915 @S598762158@
+    PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1915; Election District: 03; Assembly District: 02; City: Albany Ward 4; County: Albany; Page: 03
+    _APID: 1,2703::156920
+  SOUR: 1920 United States Federal Census @S598762338@
+    PAGE: Year: 1920; Census Place: Albany Ward 5, Albany, New York; Roll: T625_1081; Page: 2A; Enumeration District: 27
+    _APID: 1,6061::61050909
+  SOUR: 1910 United States Federal Census @S598763223@
+    PAGE: Year: 1910; Census Place: Albany Ward 4, Albany, New York; Roll: T624_920; Page: 10B; Enumeration District: 0019; FHL microfilm: 1374933
+    _APID: 1,7884::103594456
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    DATA: 
+      WWW: https://www.findagrave.com/memorial/242066936/jennie-maistelman
+    _APID: 1,60525::213366033

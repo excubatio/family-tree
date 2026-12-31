@@ -1,0 +1,98 @@
+Name: FRANCIS SCOTT
+Person ID: 27575131463
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27575131463/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+FRANCIS SCOTT
+
+BIRTH 1680 • Henrico, Virginia, USA
+
+DEATH Unknown
+
+9th great-grandfatherAdd tags
+Hints1Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1680
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1680 • Henrico, Virginia, USA
+
+Possible marriage records
+Search
+Close
+Death of father John SCOTT (1660–1707)
+
+Aug/28/1707 • Nansemond, Virginia, USA
+
+1710
+Age
+30
+
+Birth of son Abraham Scott (1710–1750)
+
+1710 • Bertie, (now Northhampton Co.) North Carolina, USA
+
+Death of mother Elizabeth HOLLOWELL (1666–1717)
+
+Sep/25/1717 • Isle of Wight, Isle of Wight, Virginia, United States
+
+1750
+Age
+70
+
+Death of son Abraham Scott (1710–1750)
+
+1750 • North Carolina, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+John SCOTT
+
+1660–1707
+
+Elizabeth HOLLOWELL
+
+1666–1717
+
+Spouse and children
+JOAN TOOK
+
+1655–
+
+Abraham Scott
+
+1710–1750
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME FRANCIS /SCOTT/
+  2 GIVN FRANCIS
+  2 SURN SCOTT
+  1 SEX M
+  1 FAMC @F36@
+  1 FAMS @F92@
+  1 BIRT
+  2 DATE 1680
+  2 PLAC Henrico, Virginia, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree

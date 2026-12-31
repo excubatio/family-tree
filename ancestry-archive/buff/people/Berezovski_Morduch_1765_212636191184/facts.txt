@@ -1,0 +1,123 @@
+Name: Morduch Berezovski
+Person ID: 212636191184
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212636191184/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Morduch Berezovski
+
+BIRTH 1765 • Ostryna, Grodno, Belarus
+
+DEATH Unknown
+
+6th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1765
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1765 • Ostryna, Grodno, Belarus
+
+1784
+Age
+19
+
+Birth of son Benjamin Berezovski (1784–1837)
+
+1784 • Ostryna, Grodno, Belarus
+
+Possible marriage records
+Search
+Close
+
+1800
+Age
+35
+
+Birth of son Itzko Berezovski (1800–)
+
+1800 • Ostryna, Grodno, Belarus
+
+1804
+Age
+39
+
+Birth of son Nochim Berezovski (1804–)
+
+1804 • Ostryna, Grodno, Belarus
+
+1807
+Age
+42
+
+Birth of son Sholom Leyzer Berezovski (1807–)
+
+1807 • Ostryna, Grodno, Belarus
+
+1837
+Age
+72
+
+Death of son Benjamin Berezovski (1784–1837)
+
+1837
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Add spouse
+Benjamin Berezovski
+
+1784–1837
+
+Itzko Berezovski
+
+1800–
+
+Nochim Berezovski
+
+1804–
+
+Sholom Leyzer Berezovski
+
+1807–
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Morduch /Berezovski/
+    GIVN: Morduch
+    SURN: Berezovski
+  SEX: M
+  FAMS: @F89@
+  BIRT: 
+    DATE: 1765
+    PLAC: Ostryna, Grodno, Belarus
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 242629490347:1030:201837478

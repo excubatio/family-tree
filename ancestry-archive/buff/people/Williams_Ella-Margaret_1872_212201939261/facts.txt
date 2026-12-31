@@ -1,0 +1,394 @@
+Name: Ella Margaret Williams
+Person ID: 212201939261
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212201939261/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Ella Margaret Williams
+
+BIRTH APR 1872 • Georgia, USA
+
+DEATH 16 DECEMBER 1948 • Gadsden, Etowah County, Alabama, United States of America
+
+2nd great-grandmotherAdd tags
+Hints4Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1872
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Apr 1872 • Georgia, USA
+
+Description
+6 sources
+
+1891
+Age
+18
+
+Select fact
+Marriage
+
+19 Apr 1891 • Calhoun, Alabama, USA
+
+Samuel Bumpus Estes
+
+1859–1941
+
+3 sources
+
+1895
+Age
+23
+
+Birth of daughter Tommie Estes (1895–1998)
+
+Oct 1895 • Alabama, USA
+
+1896
+Age
+24
+
+Birth of daughter Jessie Abigail Estes (1896–1990)
+
+5 Oct 1896 • Alabama, USA
+
+1900
+Age
+28
+
+Select fact
+Residence
+
+1900 • Piedmont, Calhoun, Alabama, USA
+
+Marital Status: Married; Relation to Head: Wife
+
+1 source
+
+1902
+Age
+29
+
+Birth of son Samuel Jacob B Estes Jr. (1902–1986)
+
+14 January 1902 • Piedmont, Calhoun County, Alabama, United States of America
+
+1910
+Age
+38
+
+Select fact
+Residence
+
+1910 • Piedmond, Calhoun, Alabama, USA
+
+Marital Status: Married; Relation to Head of House: Wife
+
+1 source
+
+1920
+Age
+48
+
+Select fact
+Residence
+
+1920 • Rome Ward 4, Floyd, Georgia, USA
+
+Marital Status: Married; Relation to Head: Wife
+
+1 source
+
+1930
+Age
+58
+
+Select fact
+Residence
+
+1930 • Rome, Floyd, Georgia, USA
+
+Marital Status: Married; Relation to Head: Wife
+
+1 source
+
+1935
+Age
+63
+
+Select fact
+Residence
+
+1935
+
+Description
+1 source
+
+1936
+Age
+64
+
+Select fact
+Residence
+
+1936 • Rome, Georgia, USA
+
+Description
+1 source
+
+1940
+Age
+68
+
+Select fact
+Residence
+
+1940 • Rome, Floyd, Georgia, USA
+
+Marital Status: Married; Relation to Head: Wife
+
+1 source
+
+1941
+Age
+68
+
+Death of husband Samuel Bumpus Estes (1859–1941)
+
+11 February 1941 • Rome, Floyd, Georgia, USA
+
+1948
+Age
+76
+
+Select fact
+Death
+
+16 December 1948 • Gadsden, Etowah County, Alabama, United States of America
+
+1 source
+Select fact
+Burial
+
+Paulding County, Georgia, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+1920 United States Federal Census
+
+Select source
+
+1930 United States Federal Census
+
+Select source
+
+1940 United States Federal Census
+
+Select source
+
+Alabama, County Marriage Records, 1805-1967
+
+Select source
+
+Alabama, Select Marriage Indexes, 1816-1942
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+U.S. City Directories, 1822-1995
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Select source
+
+U.S., Social Security Applications and Claims Index, 1936-2007
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Samuel Bumpus Estes
+
+1859–1941
+
+Tommie Estes
+
+1895–1998
+
+Jessie Abigail Estes
+
+1896–1990
+
+Samuel Jacob B Estes Jr.
+
+1902–1986
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Ella Margaret /Williams/
+    GIVN: Ella Margaret
+    SURN: Williams
+    SOUR: 1940 United States Federal Census @S598775716@
+      PAGE: Year: 1940; Census Place: Rome, Floyd, Georgia; Roll: m-t0627-00671; Page: 8B; Enumeration District: 57-9
+      _APID: 1,2442::50594629
+    SOUR: U.S. City Directories, 1822-1995 @S598762372@
+      _APID: 1,2469::571354225
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Rome Ward 4, Floyd, Georgia; Roll: T625_256; Page: 4A; Enumeration District: 80
+      _APID: 1,6061::7877011
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Rome, Floyd, Georgia; Page: 5A; Enumeration District: 0012; FHL microfilm: 2340091
+      _APID: 1,6224::2097754
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Piedmont, Calhoun, Alabama; Page: 2; Enumeration District: 0033; FHL microfilm: 1240005
+      _APID: 1,7602::78223756
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Piedmond, Calhoun, Alabama; Roll: T624_4; Page: 1B; Enumeration District: 0012; FHL microfilm: 1374017
+      _APID: 1,7884::176365981
+    SOUR: Alabama, Select Marriage Indexes, 1816-1942 @S600649169@
+      _APID: 1,60000::1674451
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::15283696
+    SOUR: U.S., Social Security Applications and Claims Index, 1936-2007 @S598762103@
+      _APID: 1,60901::775395772
+    SOUR: Alabama, County Marriage Records, 1805-1967 @S600649193@
+      _APID: 1,61365::901502374
+  SEX: F
+  FAMS: @F26@
+  BIRT: 
+    DATE: Apr 1872
+    PLAC: Georgia, USA
+    SOUR: 1940 United States Federal Census @S598775716@
+      PAGE: Year: 1940; Census Place: Rome, Floyd, Georgia; Roll: m-t0627-00671; Page: 8B; Enumeration District: 57-9
+      _APID: 1,2442::50594629
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Rome Ward 4, Floyd, Georgia; Roll: T625_256; Page: 4A; Enumeration District: 80
+      _APID: 1,6061::7877011
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Rome, Floyd, Georgia; Page: 5A; Enumeration District: 0012; FHL microfilm: 2340091
+      _APID: 1,6224::2097754
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Piedmont, Calhoun, Alabama; Page: 2; Enumeration District: 0033; FHL microfilm: 1240005
+      _APID: 1,7602::78223756
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Piedmond, Calhoun, Alabama; Roll: T624_4; Page: 1B; Enumeration District: 0012; FHL microfilm: 1374017
+      _APID: 1,7884::176365981
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::15283696
+  RESI: 
+    DATE: 1900
+    PLAC: Piedmont, Calhoun, Alabama, USA
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Piedmont, Calhoun, Alabama; Page: 2; Enumeration District: 0033; FHL microfilm: 1240005
+      _APID: 1,7602::78223756
+    NOTE: Marital Status: Married; Relation to Head: Wife
+  RESI: 
+    DATE: 1910
+    PLAC: Piedmond, Calhoun, Alabama, USA
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Piedmond, Calhoun, Alabama; Roll: T624_4; Page: 1B; Enumeration District: 0012; FHL microfilm: 1374017
+      _APID: 1,7884::176365981
+    NOTE: Marital Status: Married; Relation to Head of House: Wife
+  RESI: 
+    DATE: 1920
+    PLAC: Rome Ward 4, Floyd, Georgia, USA
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Rome Ward 4, Floyd, Georgia; Roll: T625_256; Page: 4A; Enumeration District: 80
+      _APID: 1,6061::7877011
+    NOTE: Marital Status: Married; Relation to Head: Wife
+  RESI: 
+    DATE: 1930
+    PLAC: Rome, Floyd, Georgia, USA
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Rome, Floyd, Georgia; Page: 5A; Enumeration District: 0012; FHL microfilm: 2340091
+      _APID: 1,6224::2097754
+    NOTE: Marital Status: Married; Relation to Head: Wife
+  RESI: 
+    DATE: 1935
+    SOUR: 1940 United States Federal Census @S598775716@
+      PAGE: Year: 1940; Census Place: Rome, Floyd, Georgia; Roll: m-t0627-00671; Page: 8B; Enumeration District: 57-9
+      _APID: 1,2442::50594629
+  RESI: 
+    DATE: 1936
+    PLAC: Rome, Georgia, USA
+    SOUR: U.S. City Directories, 1822-1995 @S598762372@
+      _APID: 1,2469::571354225
+  RESI: 
+    DATE: 1940
+    PLAC: Rome, Floyd, Georgia, USA
+    SOUR: 1940 United States Federal Census @S598775716@
+      PAGE: Year: 1940; Census Place: Rome, Floyd, Georgia; Roll: m-t0627-00671; Page: 8B; Enumeration District: 57-9
+      _APID: 1,2442::50594629
+    NOTE: Marital Status: Married; Relation to Head: Wife
+  DEAT: 
+    DATE: 16 December 1948
+    PLAC: Gadsden, Etowah County, Alabama, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::15283696
+  BURI: 
+    PLAC: Paulding County, Georgia, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::15283696
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 382094842097:1030:49054888
+  SOUR: 1940 United States Federal Census @S598775716@
+    PAGE: Year: 1940; Census Place: Rome, Floyd, Georgia; Roll: m-t0627-00671; Page: 8B; Enumeration District: 57-9
+    _APID: 1,2442::50594629
+  SOUR: U.S. City Directories, 1822-1995 @S598762372@
+    _APID: 1,2469::571354225
+  SOUR: 1920 United States Federal Census @S598762338@
+    PAGE: Year: 1920; Census Place: Rome Ward 4, Floyd, Georgia; Roll: T625_256; Page: 4A; Enumeration District: 80
+    _APID: 1,6061::7877011
+  SOUR: 1930 United States Federal Census @S598762654@
+    PAGE: Year: 1930; Census Place: Rome, Floyd, Georgia; Page: 5A; Enumeration District: 0012; FHL microfilm: 2340091
+    _APID: 1,6224::2097754
+  SOUR: 1900 United States Federal Census @S598775819@
+    PAGE: Year: 1900; Census Place: Piedmont, Calhoun, Alabama; Page: 2; Enumeration District: 0033; FHL microfilm: 1240005
+    _APID: 1,7602::78223756
+  SOUR: 1910 United States Federal Census @S598763223@
+    PAGE: Year: 1910; Census Place: Piedmond, Calhoun, Alabama; Roll: T624_4; Page: 1B; Enumeration District: 0012; FHL microfilm: 1374017
+    _APID: 1,7884::176365981
+  SOUR: Alabama, Select Marriage Indexes, 1816-1942 @S600649169@
+    _APID: 1,60000::1674451
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    _APID: 1,60525::15283696
+  SOUR: U.S., Social Security Applications and Claims Index, 1936-2007 @S598762103@
+    _APID: 1,60901::775395772
+  SOUR: Alabama, County Marriage Records, 1805-1967 @S600649193@
+    _APID: 1,61365::901502374

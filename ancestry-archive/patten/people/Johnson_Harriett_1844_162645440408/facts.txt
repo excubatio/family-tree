@@ -1,0 +1,120 @@
+Name: Harriett Johnson
+Person ID: 162645440408
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162645440408/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Harriett Johnson
+
+BIRTH ABT 1844 • Madison Co. GA.
+
+DEATH 22 JAN 1927 • Madison, Georgia, USA
+
+1st cousin 5x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1844
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+abt 1844 • Madison Co. GA.
+
+Description
+1 source
+Possible marriage records
+Search
+Close
+
+1868
+Age
+24
+
+Death of father Amos Carithers (1814–1868)
+
+25 Mar 1868 • Madison County, Georgia, United States
+
+1897
+Age
+53
+
+Death of mother Eleanor Elizabeth "Esther" Thompson (1817–1897)
+
+3 June 1897 • Madison County, Georgia, United States of America
+
+1918
+Age
+74
+
+Death of sister Nancy Arminter Carithers (1837–1918)
+
+05 Sep 1918 • Madison, Georgia, USA
+
+1927
+Age
+83
+
+Select fact
+Death
+
+22 Jan 1927 • Madison, Georgia, USA
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Georgia, Deaths Index, 1914-1927
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Amos Carithers
+
+1814–1868
+
+Eleanor Elizabeth "Esther" Thompson
+
+1817–1897
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Harriett /Johnson/
+  2 GIVN Harriett
+  2 SURN Johnson
+  2 SOUR @S_964048359@
+  3 _APID 1,2562::6548
+  1 SEX F
+  2 SOUR @S_964048359@
+  3 _APID 1,2562::6548
+  1 FAMC @F33@
+  1 BIRT
+  2 DATE abt 1844
+  2 PLAC Madison Co. GA.
+  2 SOUR @S_964048359@
+  3 _APID 1,2562::6548
+  1 DEAT
+  2 DATE 22 Jan 1927
+  2 PLAC Madison, Georgia, USA
+  2 SOUR @S_964048359@
+  3 _APID 1,2562::6548
+  1 SOUR @S_964048359@
+  2 _APID 1,2562::6548

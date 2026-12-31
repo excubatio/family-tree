@@ -1,0 +1,186 @@
+Name: Thomas Robert McTyer
+Person ID: 212220296736
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212220296736/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Thomas Robert McTyer
+
+BIRTH 12 AUG 1842 • Blenheim, South Carolina, USA
+
+DEATH 21 APR 1900 • Clayton, Alabama, USA
+
+2nd great-granduncleAdd tags
+Hints14Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1842
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+12 Aug 1842 • Blenheim, South Carolina, USA
+
+1845
+Age
+3
+
+Birth of brother Tom McTyer (1845–)
+
+Abt 1845 • Carolina
+
+1847
+Age
+5
+
+Birth of sister Margaret Ellerbe McTyer (1847–1927)
+
+abt 1847 • South Carolina
+
+1848
+Age
+6
+
+Birth of sister Sarah Elizabeth "Bessie" McTyer (1848–1928)
+
+abt 1848 • Bennettsville, South Carolina
+
+1849
+Age
+6
+
+Birth of brother John Fulmore McTyer (1849–1930)
+
+5 February 1849 • Blenheim, SC
+
+1850
+Age
+8
+
+Birth of sister Maggie McTyer (1850–)
+
+Abt 1850 • Carolina
+
+1852
+Age
+10
+
+Birth of sister Bessie McTyer (1852–)
+
+Abt 1852 • Carolina
+
+1854
+Age
+12
+
+Birth of brother Joseph Richardson McTyer (1854–1902)
+
+abt 1854 • South Carolina
+
+1855
+Age
+12
+
+Birth of brother Edward Franklin Henry McTyer (1855–1928)
+
+8 Mar 1855 • Belview Plantation near Eufaula, Alabama, USA
+
+1856
+Age
+14
+
+Birth of brother Faulk McTyer (1856–)
+
+abt 1856 • South Carolina
+
+1858
+Age
+16
+
+Birth of brother Robert McTyre (1858–1926)
+
+27 November 1858 • Alabama, USA
+
+1861
+Age
+18
+
+Birth of brother Sumter Burgess McTyer (1861–1922)
+
+20 July 1861 • Eufaula, Barbour, Alabama, USA
+
+1864
+Age
+21
+
+Death of brother Capt. William Andrew McTyer, CSA (1837–1864)
+
+15 May 1864 • near Eufaula, Alabama, USA
+
+Possible marriage records
+Hints
+Close
+
+1888
+Age
+46
+
+Death of father Robert Adair McTyer Sr (1802–1888)
+
+10 October 1888 • Eufaula, Alabama, USA
+
+1900
+Age
+57
+
+Select fact
+Death
+
+21 Apr 1900 • Clayton, Alabama, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Robert Adair McTyer Sr
+
+1802–1888
+
+Caroline Heizer Fulmore
+
+1820–1903
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Thomas Robert /McTyer/
+    GIVN: Thomas Robert
+    SURN: McTyer
+  SEX: M
+  FAMC: @F6@
+  BIRT: 
+    DATE: 12 Aug 1842
+    PLAC: Blenheim, South Carolina, USA
+  DEAT: 
+    DATE: 21 Apr 1900
+    PLAC: Clayton, Alabama, USA
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+  OBJE: @O79@ (thomas r mctyer)
+    _PRIM: Y

@@ -1,0 +1,192 @@
+Name: William Andrew McTyer Jr
+Person ID: 212220296718
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212220296718/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+William Andrew McTyer Jr
+
+BIRTH 05 MAR 1760 • Robeson, North Carolina, United States
+
+DEATH 1817 • Marlboro, South Carolina, United States
+
+4th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1760
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+05 Mar 1760 • Robeson, North Carolina, United States
+
+1767
+Age
+7
+
+Birth of sister Clarky McTyer (1767–1830)
+
+05 Mar 1767 • Ashpole Church, Robeson Co. NC
+
+1777
+Age
+16
+
+Select fact
+Military
+
+5 Feb 1777 • USA
+
+Description
+1 source
+
+1778
+Age
+18
+
+Death of father William Andrew McTyre (1745–1778)
+
+1778-09-21 • Robeson,,North Carolina,USA
+
+1794
+Age
+34
+
+Death of mother Sarah Anna Adair (1743–1794)
+
+04 Jul 1794 • Robeson Co., NC
+
+1800
+Age
+40
+
+Select fact
+Marriage
+
+1800 • , Marlboro, South Carolina, USA
+
+Elizabeth Whittington
+
+1780–1862
+
+1800
+Age
+40
+
+Birth of daughter Sarah Mctyer (1800–1880)
+
+1800 • South Carolina
+
+1802
+Age
+42
+
+Birth of son Robert Adair McTyer Sr (1802–1888)
+
+12 September 1802 • Blenheim, Marlboro County, South Carolina, United States of America
+
+1806
+Age
+45
+
+Birth of son William Mctyre (1806–1854)
+
+26 Feb 1806 • Marlboro County, South Carolina, USA
+
+1817
+Age
+57
+
+Select fact
+Death
+
+1817 • Marlboro, South Carolina, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+U.S., Compiled Revolutionary War Military Service Records, 1775-1783
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+William Andrew McTyre
+
+1745–1778
+
+Sarah Anna Adair
+
+1743–1794
+
+Siblings
+Spouse and children
+Elizabeth Whittington
+
+1780–1862
+
+Hezikiah Allison
+
+1760–1835
+
+Sarah Mctyer
+
+1800–1880
+
+Robert Adair McTyer Sr
+
+1802–1888
+
+William Mctyre
+
+1806–1854
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: William Andrew /McTyer/ Jr
+    GIVN: William Andrew
+    SURN: McTyer
+    NSFX: Jr
+    SOUR: U.S., Compiled Revolutionary War Military Service Records, 1775-1783 @S673696429@
+      PAGE: The National Archives in Washington, DC; Washington, DC, USA; Compiled Service Records of Soldiers Who Served in the American Army During the Revolutionary War; Record Group Title: War Department Collection of Revolutionary War Records; Record Group Number
+      _APID: 1,1309::617109
+  SEX: M
+  FAMC: @F52@
+  FAMS: @F55@
+  BIRT: 
+    DATE: 05 Mar 1760
+    PLAC: Robeson, North Carolina, United States
+  _MILT: 
+    DATE: 5 Feb 1777
+    PLAC: USA
+    SOUR: U.S., Compiled Revolutionary War Military Service Records, 1775-1783 @S673696429@
+      PAGE: The National Archives in Washington, DC; Washington, DC, USA; Compiled Service Records of Soldiers Who Served in the American Army During the Revolutionary War; Record Group Title: War Department Collection of Revolutionary War Records; Record Group Number
+      _APID: 1,1309::617109
+  DEAT: 
+    DATE: 1817
+    PLAC: Marlboro, South Carolina, United States
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 42405571222:1030:75927616
+  SOUR: U.S., Compiled Revolutionary War Military Service Records, 1775-1783 @S673696429@
+    PAGE: The National Archives in Washington, DC; Washington, DC, USA; Compiled Service Records of Soldiers Who Served in the American Army During the Revolutionary War; Record Group Title: War Department Collection of Revolutionary War Records; Record Group Number
+    _APID: 1,1309::617109

@@ -1,0 +1,86 @@
+Name: Margaret Collins
+Person ID: 212776897639
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212776897639/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Margaret Collins
+
+BIRTH 1725 • Plantation, Jefferson, Kentucky, USA
+
+DEATH 1753 • South Carolina, USA
+
+6th great-grandmotherAdd tags
+Hints3Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1725
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1725 • Plantation, Jefferson, Kentucky, USA
+
+1741
+Age
+16
+
+Birth of son Jonah Woodbery Sr (1741–1800)
+
+16 Jul 1741 • Socastee, Horry, South Carolina, United States
+
+Possible marriage records
+Search
+Close
+
+1753
+Age
+28
+
+Select fact
+Death
+
+1753 • South Carolina, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+John A Woodbery
+
+1717–1765
+
+Jonah Woodbery Sr
+
+1741–1800
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Margaret /Collins/
+    GIVN: Margaret
+    SURN: Collins
+  SEX: F
+  FAMS: @F15@
+  BIRT: 
+    DATE: 1725
+    PLAC: Plantation, Jefferson, Kentucky, USA
+  DEAT: 
+    DATE: 1753
+    PLAC: South Carolina, USA

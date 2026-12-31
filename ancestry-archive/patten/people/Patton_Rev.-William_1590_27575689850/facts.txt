@@ -1,0 +1,157 @@
+Name: Rev. William Patton
+Person ID: 27575689850
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27575689850/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Rev. William Patton
+
+BIRTH 1590 • Fifeshire, Scotland
+
+DEATH 31/1/1642 • Donegal, Ireland
+
+11th great-grandfatherAdd tags
+Hints20Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1590
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1590 • Fifeshire, Scotland
+
+1603
+Age
+13
+
+Death of mother Elizabeth Coillis (1565–1603)
+
+Oct 1603 • Fifeshire, Scotland
+
+1603
+Age
+13
+
+Death of father Gratian Patten (1565–1603)
+
+1603 • Fifeshire, Scotland
+
+1620
+Age
+30
+
+Select fact
+Marriage
+
+1620 • Scotland
+
+Margaret Johnstone
+
+1590–1659
+
+1626
+Age
+36
+
+Birth of son Henry Patton (1626–1689)
+
+31/1/1626 • Donegal, Ireland
+
+1642
+Age
+52
+
+Select fact
+Death
+
+31/1/1642 • Donegal, Ireland
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Web links
+Select source
+
+Bio
+
+http://freepages.genealogy.rootsweb.ancestry.com/~swva/The Descendants of William Patton.htm
+
+Select source
+
+Wiki Tree
+
+http://www.wikitree.com/wiki/Patton-292
+
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Gratian Patten
+
+1565–1603
+
+Elizabeth Coillis
+
+1565–1603
+
+Spouse and children
+Margaret Johnstone
+
+1590–1659
+
+Henry Patton
+
+1626–1689
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Rev. William /Patton/
+  2 GIVN Rev. William
+  2 SURN Patton
+  1 SEX M
+  1 FAMC @F55@
+  1 FAMS @F82@
+  1 BIRT
+  2 DATE 1590
+  2 PLAC Fifeshire, Scotland
+  1 _WLNK
+  2 TITL Bio
+  2 NOTE http://freepages.genealogy.rootsweb.ancestry.com/~swva/The%20Descendants%20of%20William%20Patton.htm
+  1 _WLNK
+  2 TITL Wiki Tree
+  2 NOTE http://www.wikitree.com/wiki/Patton-292
+  1 DEAT
+  2 DATE 31/1/1642
+  2 PLAC Donegal, Ireland
+  1 OBJE @O405@
+  2 _PRIM Y
+  1 OBJE @O227@
+  1 OBJE @O73@
+  1 OBJE @O67@
+  1 OBJE @O162@
+  1 OBJE @O26@
+  1 OBJE @O141@
+  1 OBJE @O457@
+  1 OBJE @O72@
+  1 OBJE @O163@
+  1 OBJE @O307@
+  1 OBJE @O482@
+  1 OBJE @O89@
+  1 OBJE @O181@
+  1 OBJE @O462@
+  1 OBJE @O438@
+  1 OBJE @O251@
+  1 OBJE @O408@
+  1 OBJE @O404@

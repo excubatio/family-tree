@@ -1,0 +1,389 @@
+Name: Rev. James Mankin White +
+Person ID: 162207005878
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162207005878/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Rev. James Mankin White +
+
+BIRTH 18 DECEMBER 1857 • Madison County, Georgia, United States of America
+
+DEATH 20 MAY 1920 • Madison, Georgia, USA
+
+3rd great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1857
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+18 December 1857 • Madison County, Georgia, United States of America
+
+Description
+6 sources
+
+1860
+Age
+3
+
+Select fact
+Residence
+
+1860 • Madison, Georgia, USA
+
+Residence Post Office: Danielsville
+
+1 source
+
+1863
+Age
+5
+
+Death of father 5th Sgt. Luke Hiram White, CSA (1834–1863)
+
+19 Nov 1863 • Point Lookout, St. Mary's County, Maryland, United States of America
+
+1870
+Age
+13
+
+Select fact
+Residence
+
+1870 • District 263, Franklin, Georgia, USA
+
+Residence Post Office: Carnesville
+
+1 source
+
+1876
+Age
+19
+
+Select fact
+Marriage
+
+1876 • Madison, Georgia, USA
+
+Matilda Frances Cannington
+
+1851–1917
+
+2 sources
+
+1883
+Age
+26
+
+Birth of daughter Gussie Belle White (1883–1980)
+
+18 Dec 1883 • Madison, Georgia, United States
+
+1890
+Age
+32
+
+Death of mother Elizabeth Anne "Betsy" Powers (1838–1890)
+
+3 June 1890 • Elbert County, Georgia, United States of America
+
+1900
+Age
+43
+
+Select fact
+Residence
+
+1900 • Danielsville, Madison, Georgia, USA
+
+Marital Status: Married; Relation to Head: Head
+
+1 source
+
+1917
+Age
+59
+
+Death of wife Matilda Frances Cannington (1851–1917)
+
+18 November 1917 • South Carolina, USA
+
+1920
+Age
+62
+
+Select fact
+Death
+
+20 May 1920 • Madison, Georgia, USA
+
+5 sources
+
+1920
+
+Select fact
+Probate
+
+17 Aug 1920 • Madison, Georgia, USA
+
+Description
+1 source
+
+1920
+
+Select fact
+Residence
+
+1920 • Comer, Madison, Georgia, USA
+
+Marital Status: Widowed; Relation to Head: Head
+
+1 source
+Select fact
+Burial
+
+Madison County, Georgia, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1860 United States Federal Census
+
+Select source
+
+1870 United States Federal Census
+
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+1920 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Georgia Deaths, 1919-98
+
+Select source
+
+Georgia, Deaths Index, 1914-1927
+
+Select source
+
+Georgia, Marriage Records From Select Counties, 1828-1978
+
+Select source
+
+Georgia, Wills and Probate Records, 1742-1992
+
+Select source
+
+South Carolina, Death Records, 1821-1965
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Select source
+
+U.S., Social Security Applications and Claims Index, 1936-2007
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+5th Sgt. Luke Hiram White, CSA
+
+1834–1863
+
+Elizabeth Anne "Betsy" Powers
+
+1838–1890
+
+Spouse and children
+Matilda Frances Cannington
+
+1851–1917
+
+Gussie Belle White
+
+1883–1980
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Rev. James Mankin /White +/
+  2 GIVN Rev. James Mankin
+  2 SURN White +
+  2 SOUR @S_964048359@
+  3 PAGE Georgia Department of Health and Vital Statistics; Atlanta, Georgia
+  3 _APID 1,2562::123063
+  2 SOUR @S_964089717@
+  3 PAGE Georgia Archives; Morrow, Georgia; County Marriage Records, 1828–1978
+  3 _APID 1,4766::894560
+  2 SOUR @S_964089701@
+  3 PAGE Georgia Health Department, Office of Vital Records; Georgia, USA; Indexes of Vital Records for Georgia: Deaths, 1919-1998; Certificate Number: 15455-B
+  3 _APID 1,5426::55687
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Comer, Madison, Georgia; Roll: T625_268; Page: 4B; Enumeration District: 83
+  3 _APID 1,6061::71066270
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: District 263, Franklin, Georgia; Roll: M593_150; Page: 66B; Family History Library Film: 545649
+  3 _APID 1,7163::4801429
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Danielsville, Madison, Georgia; Page: 11; Enumeration District: 0064; FHL microfilm: 1240210
+  3 _APID 1,7602::54654986
+  2 SOUR @S_964048327@
+  3 PAGE Year: 1860; Census Place: Madison, Georgia; Page: 179; Family History Library Film: 803130
+  3 _APID 1,7667::11432399
+  2 SOUR @S347882171@
+  3 PAGE Author: Georgia. Court of Ordinary (Madison County); Probate Place: Madison, Georgia
+  3 _APID 1,8635::823797
+  2 SOUR @S340086313@
+  3 PAGE South Carolina Department of Archives and History; Columbia, South Carolina; South Carolina Death Records; Year Range: 1925-1949; Death County or Certificate Range: Richland
+  3 _APID 1,8741::600689066
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::12189771
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::608903014
+  1 SEX M
+  2 SOUR @S_964089717@
+  3 PAGE Georgia Archives; Morrow, Georgia; County Marriage Records, 1828–1978
+  3 _APID 1,4766::894560
+  1 FAMC @F149@
+  1 FAMS @F74@
+  1 BIRT
+  2 DATE 18 December 1857
+  2 PLAC Madison County, Georgia, United States of America
+  2 SOUR @S_964048359@
+  3 PAGE Georgia Department of Health and Vital Statistics; Atlanta, Georgia
+  3 _APID 1,2562::123063
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Comer, Madison, Georgia; Roll: T625_268; Page: 4B; Enumeration District: 83
+  3 _APID 1,6061::71066270
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: District 263, Franklin, Georgia; Roll: M593_150; Page: 66B; Family History Library Film: 545649
+  3 _APID 1,7163::4801429
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Danielsville, Madison, Georgia; Page: 11; Enumeration District: 0064; FHL microfilm: 1240210
+  3 _APID 1,7602::54654986
+  2 SOUR @S_964048327@
+  3 PAGE Year: 1860; Census Place: Madison, Georgia; Page: 179; Family History Library Film: 803130
+  3 _APID 1,7667::11432399
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::12189771
+  1 RESI
+  2 DATE 1860
+  2 PLAC Madison, Georgia, USA
+  2 SOUR @S_964048327@
+  3 PAGE Year: 1860; Census Place: Madison, Georgia; Page: 179; Family History Library Film: 803130
+  3 _APID 1,7667::11432399
+  2 NOTE Residence Post Office: Danielsville
+  1 RESI
+  2 DATE 1870
+  2 PLAC District 263, Franklin, Georgia, USA
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: District 263, Franklin, Georgia; Roll: M593_150; Page: 66B; Family History Library Film: 545649
+  3 _APID 1,7163::4801429
+  2 NOTE Residence Post Office: Carnesville
+  1 RESI
+  2 DATE 1900
+  2 PLAC Danielsville, Madison, Georgia, USA
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Danielsville, Madison, Georgia; Page: 11; Enumeration District: 0064; FHL microfilm: 1240210
+  3 _APID 1,7602::54654986
+  2 NOTE Marital Status: Married; Relation to Head: Head
+  1 RESI
+  2 DATE 1920
+  2 PLAC Comer, Madison, Georgia, USA
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Comer, Madison, Georgia; Roll: T625_268; Page: 4B; Enumeration District: 83
+  3 _APID 1,6061::71066270
+  2 NOTE Marital Status: Widowed; Relation to Head: Head
+  1 DEAT
+  2 DATE 20 May 1920
+  2 PLAC Madison, Georgia, USA
+  2 SOUR @S_964048359@
+  3 PAGE Georgia Department of Health and Vital Statistics; Atlanta, Georgia
+  3 _APID 1,2562::123063
+  2 SOUR @S_964089701@
+  3 PAGE Georgia Health Department, Office of Vital Records; Georgia, USA; Indexes of Vital Records for Georgia: Deaths, 1919-1998; Certificate Number: 15455-B
+  3 _APID 1,5426::55687
+  2 SOUR @S347882171@
+  3 PAGE Author: Georgia. Court of Ordinary (Madison County); Probate Place: Madison, Georgia
+  3 _APID 1,8635::823797
+  2 SOUR @S340086313@
+  3 PAGE South Carolina Department of Archives and History; Columbia, South Carolina; South Carolina Death Records; Year Range: 1925-1949; Death County or Certificate Range: Richland
+  3 _APID 1,8741::600689066
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::12189771
+  1 BURI
+  2 PLAC Madison County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::12189771
+  1 PROB
+  2 DATE 17 Aug 1920
+  2 PLAC Madison, Georgia, USA
+  2 SOUR @S347882171@
+  3 PAGE Author: Georgia. Court of Ordinary (Madison County); Probate Place: Madison, Georgia
+  3 _APID 1,8635::823797
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 24893500784:1030:5056939
+  2 _APID 170198273493:1030:41367025
+  2 _APID 300011713720:1030:101613372
+  1 SOUR @S_964048359@
+  2 PAGE Georgia Department of Health and Vital Statistics; Atlanta, Georgia
+  2 _APID 1,2562::123063
+  1 SOUR @S_964089717@
+  2 PAGE Georgia Archives; Morrow, Georgia; County Marriage Records, 1828–1978
+  2 _APID 1,4766::894560
+  1 SOUR @S_964089701@
+  2 PAGE Georgia Health Department, Office of Vital Records; Georgia, USA; Indexes of Vital Records for Georgia: Deaths, 1919-1998; Certificate Number: 15455-B
+  2 _APID 1,5426::55687
+  1 SOUR @S_2082833031@
+  2 PAGE Year: 1920; Census Place: Comer, Madison, Georgia; Roll: T625_268; Page: 4B; Enumeration District: 83
+  2 _APID 1,6061::71066270
+  1 SOUR @S_964072434@
+  2 PAGE Year: 1870; Census Place: District 263, Franklin, Georgia; Roll: M593_150; Page: 66B; Family History Library Film: 545649
+  2 _APID 1,7163::4801429
+  1 SOUR @S_2081936676@
+  2 PAGE Year: 1900; Census Place: Danielsville, Madison, Georgia; Page: 11; Enumeration District: 0064; FHL microfilm: 1240210
+  2 _APID 1,7602::54654986
+  1 SOUR @S_964048327@
+  2 PAGE Year: 1860; Census Place: Madison, Georgia; Page: 179; Family History Library Film: 803130
+  2 _APID 1,7667::11432399
+  1 SOUR @S347882171@
+  2 PAGE Author: Georgia. Court of Ordinary (Madison County); Probate Place: Madison, Georgia
+  2 _APID 1,8635::823797
+  1 SOUR @S340086313@
+  2 PAGE South Carolina Department of Archives and History; Columbia, South Carolina; South Carolina Death Records; Year Range: 1925-1949; Death County or Certificate Range: Richland
+  2 _APID 1,8741::600689066
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::12189771
+  1 SOUR @S_964090844@
+  2 _APID 1,60901::608903014
+  1 OBJE @O460@
+  2 _PRIM Y
+  1 OBJE @O474@

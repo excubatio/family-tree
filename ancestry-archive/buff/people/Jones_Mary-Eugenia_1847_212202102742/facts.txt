@@ -1,0 +1,498 @@
+Name: Mary Eugenia Jones
+Person ID: 212202102742
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212202102742/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Mary Eugenia Jones
+
+BIRTH 04 OCTOBER 1847 • Quincy, Gadsden Co., Florida
+
+DEATH 18 JUNE 1918
+
+2nd great-grandmotherAdd tags
+Hints8Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1847
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+04 October 1847 • Quincy, Gadsden Co., Florida
+
+Description
+8 sources
+
+1850
+Age
+3
+
+Select fact
+Residence
+
+1850 • District 7, Gadsden, Florida, USA
+
+Description
+1 source
+
+1860
+Age
+13
+
+Select fact
+Residence
+
+1860 • Quincy, Gadsden, Florida, USA
+
+Residence Post Office: Quincy
+
+1 source
+
+1868
+Age
+20
+
+Select fact
+Marriage
+
+12 Mar 1868 • Gadsden, Florida, United States
+
+Edward Benson Woodbery
+
+1846–1892
+
+4 sources
+
+1868
+Age
+20
+
+Birth of son Samuel R Woodberry (1868–1949)
+
+Jul 1868 • Gadsden County, Florida
+
+1870
+Age
+22
+
+Birth of son Edward Banks Woodbery (1870–1937)
+
+Jun 1870 • Gadsden County, Florida
+
+1870
+Age
+23
+
+Select fact
+Residence
+
+1870 • Gadsden, Florida, USA
+
+Residence Post Office: Quincy
+
+1 source
+
+1870
+Age
+23
+
+Birth of son Robert L. Woodbury (1870–)
+
+abt 1870 • Gadsden County, Florida, USA
+
+1880
+Age
+33
+
+Select fact
+Residence
+
+1880 • Precinct 1, Gadsden, Florida, USA
+
+Marital Status: Married; Relation to Head: Wife
+
+1 source
+
+1882
+Age
+34
+
+Birth of son Thomas Dee Woodbery (1882–1953)
+
+30 Aug 1882 • Florida, USA
+
+1882
+Age
+35
+
+Birth of son Richard Collins Woodbery Sr (1882–1956)
+
+23 November 1882 • Quincy, Gadsden, Florida, USA
+
+1885
+Age
+38
+
+Select fact
+Residence
+
+1885 • Quincy, Gadsden, Florida
+
+Marital Status: Married; Relation to Head of House: Wife
+
+1 source
+
+1888
+Age
+40
+
+Birth of son Raymond Jones Woodberry (1888–1927)
+
+17 January 1888 • Quincy, Gadsden, Florida, United States
+
+1890
+Age
+42
+
+Death of father Robert Fitzgerald Jones (1820–1890)
+
+11 MAR 1890 • Quincy, Gadsden, Florida
+
+1892
+Age
+45
+
+Death of husband Edward Benson Woodbery (1846–1892)
+
+24 October 1892 • Thomas, Georgia
+
+1900
+Age
+53
+
+Select fact
+Residence
+
+1900 • Quincy, Gadsden, Florida, USA
+
+Marital Status: Widowed; Relation to Head: Mother
+
+1 source
+
+1910
+Age
+62
+
+Death of mother Rebecca Ann Zeigler (1828–1910)
+
+23 Feb 1910 • Quincy Gadsden County Florida USA
+
+1910
+Age
+63
+
+Select fact
+Residence
+
+1910 • Quincy, Gadsden, Florida, USA
+
+Marital Status: Widowed; Relation to Head of House: Head
+
+1 source
+
+1918
+Age
+70
+
+Select fact
+Death
+
+18 June 1918
+
+1 source
+Select fact
+Burial
+
+Quincy, Gadsden County, Florida, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1850 United States Federal Census
+
+Select source
+
+1860 United States Federal Census
+
+Select source
+
+1870 United States Federal Census
+
+Select source
+
+1880 United States Federal Census
+
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Florida, Marriage Indexes, 1822-1875 and 1927-2001
+
+Select source
+
+Florida, State Census, 1867-1945
+
+Select source
+
+Florida, U.S., Compiled Marriages, 1822-1850
+
+Select source
+
+Gadsden County, Florida, Compiled Marriages, 1851-1875
+
+Select source
+
+Georgia, Deaths Index, 1914-1940
+
+Select source
+
+Southern Christian Advocate Marriage Notices, 1867-1878
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Robert Fitzgerald Jones
+
+1820–1890
+
+Rebecca Ann Zeigler
+
+1828–1910
+
+Spouse and children
+Edward Benson Woodbery
+
+1846–1892
+
+Samuel R Woodberry
+
+1868–1949
+
+Edward Banks Woodbery
+
+1870–1937
+
+Robert L. Woodbury
+
+1870–
+
+Thomas Dee Woodbery
+
+1882–1953
+
+Richard Collins Woodbery Sr
+
+1882–1956
+
+Raymond Jones Woodberry
+
+1888–1927
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Mary Eugenia /Jones/
+    GIVN: Mary Eugenia
+    SURN: Jones
+    SOUR: Florida, State Census, 1867-1945 @S598775823@
+      _APID: 1,1506::141603
+    SOUR: Georgia, Deaths Index, 1914-1940 @S598775855@
+      PAGE: Georgia Department of Health and Vital Statistics; Atlanta, Georgia
+      _APID: 1,2562::75888771
+    SOUR: Southern Christian Advocate Marriage Notices, 1867-1878 @S673695803@
+      PAGE: Marriages Notices from the Southern Christian Advocate 1867-1878
+      _APID: 1,3319::90000523
+    SOUR: Florida, U.S., Compiled Marriages, 1822-1850 @S680754860@
+      _APID: 1,4019::90005626
+    SOUR: Gadsden County, Florida, Compiled Marriages, 1851-1875 @S598775836@
+      _APID: 1,5323::4529
+    SOUR: 1880 United States Federal Census @S598775828@
+      PAGE: Year: 1880; Census Place: Precinct 1, Gadsden, Florida; Roll: 127; Page: 162C; Enumeration District: 049
+      _APID: 1,6742::5874773
+    SOUR: 1870 United States Federal Census @S598775861@
+      PAGE: Year: 1870; Census Place: Gadsden, Florida; Roll: M593_129; Page: 814A; Family History Library Film: 545628
+      _APID: 1,7163::2328442
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Quincy, Gadsden, Florida; Page: 4; Enumeration District: 0032; FHL microfilm: 1240169
+      _APID: 1,7602::34014814
+    SOUR: 1860 United States Federal Census @S598775867@
+      PAGE: Year: 1860; Census Place: Quincy, Gadsden, Florida; Page: 514; Family History Library Film: 803106
+      _APID: 1,7667::7339175
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Quincy, Gadsden, Florida; Roll: T624_160; Page: 11B; Enumeration District: 0029; FHL microfilm: 1374173
+      _APID: 1,7884::2958214
+    SOUR: 1850 United States Federal Census @S598775873@
+      PAGE: Year: 1850; Census Place: District 7, Gadsden, Florida; Roll: 58; Page: 191B
+      _APID: 1,8054::18446704
+    SOUR: Florida, Marriage Indexes, 1822-1875 and 1927-2001 @S598775880@
+      _APID: 1,8784::11285
+  NAME: Mary Elisabeth /Woodbery/
+    GIVN: Mary Elisabeth
+    SURN: Woodbery
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::89886388
+  SEX: F
+  FAMC: @F8@
+  FAMS: @F81@
+  BIRT: 
+    DATE: 04 October 1847
+    PLAC: Quincy, Gadsden Co., Florida
+    SOUR: Florida, State Census, 1867-1945 @S598775823@
+      _APID: 1,1506::141603
+    SOUR: 1880 United States Federal Census @S598775828@
+      PAGE: Year: 1880; Census Place: Precinct 1, Gadsden, Florida; Roll: 127; Page: 162C; Enumeration District: 049
+      _APID: 1,6742::5874773
+    SOUR: 1870 United States Federal Census @S598775861@
+      PAGE: Year: 1870; Census Place: Gadsden, Florida; Roll: M593_129; Page: 814A; Family History Library Film: 545628
+      _APID: 1,7163::2328442
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Quincy, Gadsden, Florida; Page: 4; Enumeration District: 0032; FHL microfilm: 1240169
+      _APID: 1,7602::34014814
+    SOUR: 1860 United States Federal Census @S598775867@
+      PAGE: Year: 1860; Census Place: Quincy, Gadsden, Florida; Page: 514; Family History Library Film: 803106
+      _APID: 1,7667::7339175
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Quincy, Gadsden, Florida; Roll: T624_160; Page: 11B; Enumeration District: 0029; FHL microfilm: 1374173
+      _APID: 1,7884::2958214
+    SOUR: 1850 United States Federal Census @S598775873@
+      PAGE: Year: 1850; Census Place: District 7, Gadsden, Florida; Roll: 58; Page: 191B
+      _APID: 1,8054::18446704
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::89886388
+  RESI: 
+    DATE: 1850
+    PLAC: District 7, Gadsden, Florida, USA
+    SOUR: 1850 United States Federal Census @S598775873@
+      PAGE: Year: 1850; Census Place: District 7, Gadsden, Florida; Roll: 58; Page: 191B
+      _APID: 1,8054::18446704
+  RESI: 
+    DATE: 1860
+    PLAC: Quincy, Gadsden, Florida, USA
+    SOUR: 1860 United States Federal Census @S598775867@
+      PAGE: Year: 1860; Census Place: Quincy, Gadsden, Florida; Page: 514; Family History Library Film: 803106
+      _APID: 1,7667::7339175
+    NOTE: Residence Post Office: Quincy
+  RESI: 
+    DATE: 1870
+    PLAC: Gadsden, Florida, USA
+    SOUR: 1870 United States Federal Census @S598775861@
+      PAGE: Year: 1870; Census Place: Gadsden, Florida; Roll: M593_129; Page: 814A; Family History Library Film: 545628
+      _APID: 1,7163::2328442
+    NOTE: Residence Post Office: Quincy
+  RESI: 
+    DATE: 1880
+    PLAC: Precinct 1, Gadsden, Florida, USA
+    SOUR: 1880 United States Federal Census @S598775828@
+      PAGE: Year: 1880; Census Place: Precinct 1, Gadsden, Florida; Roll: 127; Page: 162C; Enumeration District: 049
+      _APID: 1,6742::5874773
+    NOTE: Marital Status: Married; Relation to Head: Wife
+  RESI: 
+    DATE: 1885
+    PLAC: Quincy, Gadsden, Florida
+    SOUR: Florida, State Census, 1867-1945 @S598775823@
+      _APID: 1,1506::141603
+    NOTE: Marital Status: Married; Relation to Head of House: Wife
+  RESI: 
+    DATE: 1900
+    PLAC: Quincy, Gadsden, Florida, USA
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Quincy, Gadsden, Florida; Page: 4; Enumeration District: 0032; FHL microfilm: 1240169
+      _APID: 1,7602::34014814
+    NOTE: Marital Status: Widowed; Relation to Head: Mother
+  RESI: 
+    DATE: 1910
+    PLAC: Quincy, Gadsden, Florida, USA
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Quincy, Gadsden, Florida; Roll: T624_160; Page: 11B; Enumeration District: 0029; FHL microfilm: 1374173
+      _APID: 1,7884::2958214
+    NOTE: Marital Status: Widowed; Relation to Head of House: Head
+  DEAT: 
+    DATE: 18 June 1918
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::89886388
+  BURI: 
+    PLAC: Quincy, Gadsden County, Florida, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::89886388
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 6015179718:1030:6220653
+    _APID: 18016110530:1030:22731763
+    _APID: 42425814723:1030:80692456
+    _APID: 250124844902:1030:82023
+    _APID: 272396293783:1030:12249571
+    _APID: 380081134933:1030:60022812
+  SOUR: Florida, State Census, 1867-1945 @S598775823@
+    _APID: 1,1506::141603
+  SOUR: Georgia, Deaths Index, 1914-1940 @S598775855@
+    PAGE: Georgia Department of Health and Vital Statistics; Atlanta, Georgia
+    _APID: 1,2562::75888771
+  SOUR: Southern Christian Advocate Marriage Notices, 1867-1878 @S673695803@
+    PAGE: Marriages Notices from the Southern Christian Advocate 1867-1878
+    _APID: 1,3319::90000523
+  SOUR: Florida, U.S., Compiled Marriages, 1822-1850 @S680754860@
+    _APID: 1,4019::90005626
+  SOUR: Gadsden County, Florida, Compiled Marriages, 1851-1875 @S598775836@
+    _APID: 1,5323::4529
+  SOUR: 1880 United States Federal Census @S598775828@
+    PAGE: Year: 1880; Census Place: Precinct 1, Gadsden, Florida; Roll: 127; Page: 162C; Enumeration District: 049
+    _APID: 1,6742::5874773
+  SOUR: 1870 United States Federal Census @S598775861@
+    PAGE: Year: 1870; Census Place: Gadsden, Florida; Roll: M593_129; Page: 814A; Family History Library Film: 545628
+    _APID: 1,7163::2328442
+  SOUR: 1900 United States Federal Census @S598775819@
+    PAGE: Year: 1900; Census Place: Quincy, Gadsden, Florida; Page: 4; Enumeration District: 0032; FHL microfilm: 1240169
+    _APID: 1,7602::34014814
+  SOUR: 1860 United States Federal Census @S598775867@
+    PAGE: Year: 1860; Census Place: Quincy, Gadsden, Florida; Page: 514; Family History Library Film: 803106
+    _APID: 1,7667::7339175
+  SOUR: 1910 United States Federal Census @S598763223@
+    PAGE: Year: 1910; Census Place: Quincy, Gadsden, Florida; Roll: T624_160; Page: 11B; Enumeration District: 0029; FHL microfilm: 1374173
+    _APID: 1,7884::2958214
+  SOUR: 1850 United States Federal Census @S598775873@
+    PAGE: Year: 1850; Census Place: District 7, Gadsden, Florida; Roll: 58; Page: 191B
+    _APID: 1,8054::18446704
+  SOUR: Florida, Marriage Indexes, 1822-1875 and 1927-2001 @S598775880@
+    _APID: 1,8784::11285
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    _APID: 1,60525::89886388

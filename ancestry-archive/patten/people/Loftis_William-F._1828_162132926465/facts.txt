@@ -1,0 +1,511 @@
+Name: William F. Loftis
+Person ID: 162132926465
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162132926465/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+William F. Loftis
+
+BIRTH 12 FEBRUARY 1828 • Georgia
+
+DEATH 17 JANUARY 1912 • Georgia, USA
+
+4th great-grandfatherAdd tags
+Hints4Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1828
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+12 February 1828 • Georgia
+
+Description
+7 sources
+
+1850
+Age
+22
+
+Select fact
+Marriage
+
+19 Dec 1850 • Elbert, Georgia, USA
+
+Elizabeth Satterwhite Hall
+
+1834–1913
+
+4 sources
+
+1850
+Age
+22
+
+Select fact
+Residence
+
+1850 • Elbert, Elbert, Georgia, USA
+
+Description
+1 source
+
+1853
+Age
+24
+
+Birth of daughter Emily Frances Loftis (1853–1928)
+
+11 Feb 1853 • Elbert, Georgia
+
+1858
+Age
+30
+
+Birth of child Sarah Ann Amanda Loftis (1858–1928)
+
+18 August 1858 • Georgia, United States of America
+
+1860
+Age
+32
+
+Select fact
+Residence
+
+1860 • Elbert Dist., Elbert County, GA
+
+Residence Post Office: Elberton
+
+2 sources
+
+1865
+Age
+37
+
+Birth of daughter Laura L. Loftis (1865–)
+
+Abt 1865 • Georgia
+
+1866
+Age
+38
+
+Birth of son George W Loftis (1866–1944)
+
+25 December 1866 • Madison County, Georgia, United States of America
+
+1869
+Age
+41
+
+Birth of daughter Mary E. Loftis (1869–)
+
+Abt 1869 • Georgia
+
+1870
+Age
+42
+
+Select fact
+Residence
+
+1870 • Elbert, Georgia, USA
+
+Residence Post Office: Elberton
+
+1 source
+
+1872
+Age
+44
+
+Birth of son James W. Loftis (1872–)
+
+Abt 1872 • Georgia
+
+1873
+Age
+45
+
+Birth of daughter Mollie Loftis (1873–)
+
+Nov 1873 • Georgia, USA
+
+1875
+Age
+47
+
+Birth of son Thomas E. Loftis (1875–)
+
+Sep 1875 • Georgia, USA
+
+1877
+Age
+49
+
+Birth of son John A. Loftis (1877–)
+
+Nov 1877 • Georgia, USA
+
+1880
+Age
+52
+
+Select fact
+Residence
+
+1880 • Brookline, Madison, Georgia, USA
+
+Marital Status: Married; Relation to Head: Self
+
+1 source
+
+1900
+Age
+72
+
+Select fact
+Residence
+
+1900 • Brookline, Madison, Georgia, USA
+
+Marital Status: Married; Relation to Head: Head
+
+1 source
+
+1910
+Age
+82
+
+Select fact
+Residence
+
+1910 • Danielsville, Madison, Georgia, USA
+
+Marital Status: Married; Relation to Head of House: Father
+
+1 source
+
+1912
+Age
+83
+
+Select fact
+Death
+
+17 January 1912 • Georgia, USA
+
+2 sources
+Select fact
+Burial
+
+Madison County, Georgia, United States of America
+
+1 source
+
+1912
+
+Select fact
+Probate
+
+4 Mar 1912 • Madison, Georgia, USA
+
+Description
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1850 United States Federal Census
+
+Select source
+
+1860 United States Federal Census
+
+Select source
+
+1870 United States Federal Census
+
+Select source
+
+1880 United States Federal Census
+
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Georgia Marriages to 1850
+
+Select source
+
+Georgia Marriages, 1699-1944
+
+Select source
+
+Georgia, Compiled Census and Census Substitutes Index, 1790-1890
+
+Select source
+
+Georgia, Deaths Index, 1914-1927
+
+Select source
+
+Georgia, Marriage Records From Select Counties, 1828-1978
+
+Select source
+
+Georgia, Wills and Probate Records, 1742-1992
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+SUGGESTED
+Hunt through the headlines—see if William's story awaits in Newspapers.com
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+William Loftis
+
+1800–
+
+Catherine King
+
+1800–
+
+Spouse and children
+Elizabeth Satterwhite Hall
+
+1834–1913
+
+Emily Frances Loftis
+
+1853–1928
+
+Sarah Ann Amanda Loftis
+
+1858–1928
+
+Laura L. Loftis
+
+1865–
+
+George W Loftis
+
+1866–1944
+
+Mary E. Loftis
+
+1869–
+
+James W. Loftis
+
+1872–
+
+Mollie Loftis
+
+1873–
+
+Thomas E. Loftis
+
+1875–
+
+John A. Loftis
+
+1877–
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME William F. /Loftis/
+  2 GIVN William F.
+  2 SURN Loftis
+  2 SOUR @S_964092069@
+  3 _APID 1,2085::103786
+  2 SOUR @S_964048359@
+  3 PAGE Georgia Department of Health and Vital Statistics; Atlanta, Georgia
+  3 _APID 1,2562::60726061
+  2 SOUR @S_964047804@
+  3 _APID 1,3542::3453785
+  2 SOUR @S_964089717@
+  3 _APID 1,4766::1183045
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Brookline, Madison, Georgia; Roll: 157; Page: 13B; Enumeration District: 071
+  3 _APID 1,6742::8800288
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Elbert, Georgia; Roll: M593_148; Page: 237B; Family History Library Film: 545647
+  3 _APID 1,7163::1014953
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Brookline, Madison, Georgia; Page: 7; Enumeration District: 0065; FHL microfilm: 1240210
+  3 _APID 1,7602::54656464
+  2 SOUR @S_964048327@
+  3 PAGE Year: 1860; Census Place: Elbert District, Elbert, Georgia; Page: 752; Family History Library Film: 803120
+  3 _APID 1,7667::11042844
+  2 SOUR @S_964089666@
+  3 _APID 1,7839::117860
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Danielsville, Madison, Georgia; Roll: T624_203; Page: 2A; Enumeration District: 0091; FHL microfilm: 1374216
+  3 _APID 1,7884::151953119
+  2 SOUR @S_964085763@
+  3 PAGE Year: 1850; Census Place: Elbert, Elbert, Georgia; Roll: 68; Page: 377B
+  3 _APID 1,8054::18623554
+  2 SOUR @S347882171@
+  3 PAGE Author: Georgia. Court of Ordinary (Madison County); Probate Place: Madison, Georgia
+  3 _APID 1,8635::823750
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::11078201
+  1 SEX M
+  1 FAMC @F105@
+  1 FAMS @F138@
+  1 BIRT
+  2 DATE 12 February 1828
+  2 PLAC Georgia
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Brookline, Madison, Georgia; Roll: 157; Page: 13B; Enumeration District: 071
+  3 _APID 1,6742::8800288
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Elbert, Georgia; Roll: M593_148; Page: 237B; Family History Library Film: 545647
+  3 _APID 1,7163::1014953
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Brookline, Madison, Georgia; Page: 7; Enumeration District: 0065; FHL microfilm: 1240210
+  3 _APID 1,7602::54656464
+  2 SOUR @S_964048327@
+  3 PAGE Year: 1860; Census Place: Elbert District, Elbert, Georgia; Page: 752; Family History Library Film: 803120
+  3 _APID 1,7667::11042844
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Danielsville, Madison, Georgia; Roll: T624_203; Page: 2A; Enumeration District: 0091; FHL microfilm: 1374216
+  3 _APID 1,7884::151953119
+  2 SOUR @S_964085763@
+  3 PAGE Year: 1850; Census Place: Elbert, Elbert, Georgia; Roll: 68; Page: 377B
+  3 _APID 1,8054::18623554
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::11078201
+  1 RESI
+  2 DATE 1850
+  2 PLAC Elbert, Elbert, Georgia, USA
+  2 SOUR @S_964085763@
+  3 PAGE Year: 1850; Census Place: Elbert, Elbert, Georgia; Roll: 68; Page: 377B
+  3 _APID 1,8054::18623554
+  1 RESI
+  2 DATE 1860
+  2 PLAC Elbert Dist., Elbert County, GA
+  2 SOUR @S_964047804@
+  3 _APID 1,3542::3453785
+  2 SOUR @S_964048327@
+  3 PAGE Year: 1860; Census Place: Elbert District, Elbert, Georgia; Page: 752; Family History Library Film: 803120
+  3 _APID 1,7667::11042844
+  2 NOTE Residence Post Office: Elberton
+  1 RESI
+  2 DATE 1870
+  2 PLAC Elbert, Georgia, USA
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Elbert, Georgia; Roll: M593_148; Page: 237B; Family History Library Film: 545647
+  3 _APID 1,7163::1014953
+  2 NOTE Residence Post Office: Elberton
+  1 RESI
+  2 DATE 1880
+  2 PLAC Brookline, Madison, Georgia, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Brookline, Madison, Georgia; Roll: 157; Page: 13B; Enumeration District: 071
+  3 _APID 1,6742::8800288
+  2 NOTE Marital Status: Married; Relation to Head: Self
+  1 RESI
+  2 DATE 1900
+  2 PLAC Brookline, Madison, Georgia, USA
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Brookline, Madison, Georgia; Page: 7; Enumeration District: 0065; FHL microfilm: 1240210
+  3 _APID 1,7602::54656464
+  2 NOTE Marital Status: Married; Relation to Head: Head
+  1 RESI
+  2 DATE 1910
+  2 PLAC Danielsville, Madison, Georgia, USA
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Danielsville, Madison, Georgia; Roll: T624_203; Page: 2A; Enumeration District: 0091; FHL microfilm: 1374216
+  3 _APID 1,7884::151953119
+  2 NOTE Marital Status: Married; Relation to Head of House: Father
+  1 DEAT
+  2 DATE 17 January 1912
+  2 PLAC Georgia, USA
+  2 SOUR @S347882171@
+  3 PAGE Author: Georgia. Court of Ordinary (Madison County); Probate Place: Madison, Georgia
+  3 _APID 1,8635::823750
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::11078201
+  1 BURI
+  2 PLAC Madison County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::11078201
+  1 PROB
+  2 DATE 4 Mar 1912
+  2 PLAC Madison, Georgia, USA
+  2 SOUR @S347882171@
+  3 PAGE Author: Georgia. Court of Ordinary (Madison County); Probate Place: Madison, Georgia
+  3 _APID 1,8635::823750
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 292122799058:1030:101293465
+  1 SOUR @S_964092069@
+  2 _APID 1,2085::103786
+  1 SOUR @S_964048359@
+  2 PAGE Georgia Department of Health and Vital Statistics; Atlanta, Georgia
+  2 _APID 1,2562::60726061
+  1 SOUR @S_964047804@
+  2 _APID 1,3542::3453785
+  1 SOUR @S_964089717@
+  2 _APID 1,4766::1183045
+  1 SOUR @S_2081925444@
+  2 PAGE Year: 1880; Census Place: Brookline, Madison, Georgia; Roll: 157; Page: 13B; Enumeration District: 071
+  2 _APID 1,6742::8800288
+  1 SOUR @S_964072434@
+  2 PAGE Year: 1870; Census Place: Elbert, Georgia; Roll: M593_148; Page: 237B; Family History Library Film: 545647
+  2 _APID 1,7163::1014953
+  1 SOUR @S_2081936676@
+  2 PAGE Year: 1900; Census Place: Brookline, Madison, Georgia; Page: 7; Enumeration District: 0065; FHL microfilm: 1240210
+  2 _APID 1,7602::54656464
+  1 SOUR @S_964048327@
+  2 PAGE Year: 1860; Census Place: Elbert District, Elbert, Georgia; Page: 752; Family History Library Film: 803120
+  2 _APID 1,7667::11042844
+  1 SOUR @S_964089666@
+  2 _APID 1,7839::117860
+  1 SOUR @S_2081925528@
+  2 PAGE Year: 1910; Census Place: Danielsville, Madison, Georgia; Roll: T624_203; Page: 2A; Enumeration District: 0091; FHL microfilm: 1374216
+  2 _APID 1,7884::151953119
+  1 SOUR @S_964085763@
+  2 PAGE Year: 1850; Census Place: Elbert, Elbert, Georgia; Roll: 68; Page: 377B
+  2 _APID 1,8054::18623554
+  1 SOUR @S347882171@
+  2 PAGE Author: Georgia. Court of Ordinary (Madison County); Probate Place: Madison, Georgia
+  2 _APID 1,8635::823750
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::11078201
+  1 OBJE @O60@
+  2 _PRIM Y
+  1 OBJE @O270@
+  1 OBJE @O177@
+  1 OBJE @O427@
+  1 OBJE @O481@

@@ -1,0 +1,444 @@
+Name: Abram Maistelman
+Person ID: 212201937372
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212201937372/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Abram Maistelman
+
+BIRTH 1869 • Russia
+
+DEATH 2 SEP 1928 • Albany, N.Y.
+
+2nd great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1869
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1869 • Russia
+
+Description
+4 sources
+
+1891
+Age
+22
+
+Birth of son Harry Maistelman (1891–1955)
+
+abt 1891 • Russia
+
+1893
+Age
+24
+
+Select fact
+Marriage
+
+1893
+
+Chana Leah (Jennie) Stein
+
+1870–
+
+1893
+Age
+24
+
+Select fact
+Marriage
+
+1893
+
+Jennie Scheine Berg
+
+1870–1924
+
+1893
+Age
+24
+
+Birth of daughter Rese B Maistelman (1893–1971)
+
+abt 1893 • Russia
+
+1895
+Age
+26
+
+Birth of daughter Bessie Maistelman (1895–1989)
+
+18 Jan 1895 • Poland
+
+1896
+Age
+27
+
+Birth of son Meyer Stanley Maistelman (1896–1963)
+
+30 Dec 1896 • Opotow Poland
+
+1900
+Age
+31
+
+Birth of son David Maistelman (1900–)
+
+abt 1900 • Russia
+
+1902
+Age
+33
+
+Birth of son Louis Maistelman (1902–1931)
+
+abt 1902 • Russia
+
+1903
+Age
+34
+
+Birth of son Morris Maistelman (1903–1982)
+
+abt 1903 • Russia
+
+1904
+Age
+35
+
+Select fact
+Arrival
+
+1904
+
+Description
+1 source
+
+1905
+Age
+36
+
+Select fact
+Arrival
+
+1905
+
+Description
+1 source
+
+1909
+Age
+40
+
+Select fact
+Marriage
+
+23 Dec 1909 • Albany, New York, USA
+
+1910
+Age
+41
+
+Select fact
+Residence
+
+1910 • Albany Ward 4, Albany, New York, USA
+
+Marital Status: Married; Relation to Head of House: Head
+
+1 source
+
+1915
+Age
+46
+
+Select fact
+Residence
+
+1 June 1915 • Albany Ward 4, Albany, New York, United States
+
+Relation to Head of House: Head
+
+2 sources
+
+1920
+Age
+51
+
+Select fact
+Residence
+
+1920 • Albany Ward 5, Albany, New York, USA
+
+Marital Status: Married; Relation to Head: Head
+
+1 source
+
+1924
+Age
+55
+
+Death of wife Jennie Scheine Berg (1870–1924)
+
+1924
+
+1926
+Age
+57
+
+Select fact
+Residence
+
+1926 • Albany, New York, USA
+
+Description
+2 sources
+
+1928
+Age
+59
+
+Select fact
+Death
+
+2 Sep 1928 • Albany, N.Y.
+
+2 sources
+Select fact
+Burial
+
+Guilderland, Albany County, New York, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+1920 United States Federal Census
+
+Select source
+
+Albany, New York State Census, 1915
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+New York, Death Index, 1852-1956
+
+Select source
+
+New York, State Census, 1915
+
+Select source
+
+U.S. City Directories, 1822-1995
+
+Select source
+
+U.S. City Directories, 1822-1995
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Chana Leah (Jennie) Stein
+
+1870–
+
+Harry Maistelman
+
+1891–1955
+
+Rese B Maistelman
+
+1893–1971
+
+Bessie Maistelman
+
+1895–1989
+
+Meyer Stanley Maistelman
+
+1896–1963
+
+David Maistelman
+
+1900–
+
+Louis Maistelman
+
+1902–1931
+
+Morris Maistelman
+
+1903–1982
+
+Spouse
+Jennie Scheine Berg
+
+1870–1924
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Abram /Maistelman/
+    GIVN: Abram
+    SURN: Maistelman
+    SOUR: U.S. City Directories, 1822-1995 @S598762372@
+      _APID: 1,2469::1207949005
+      _APID: 1,2469::1207967517
+    SOUR: New York, State Census, 1915 @S598762158@
+      PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1915; Election District: 03; Assembly District: 02; City: Albany Ward 4; County: Albany; Page: 03
+      _APID: 1,2703::156919
+    SOUR: Albany, New York State Census, 1915 @S600408816@
+      _APID: 1,3958::89421
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Albany Ward 4, Albany, New York; Roll: T624_920; Page: 10B; Enumeration District: 0019; FHL microfilm: 1374933
+      _APID: 1,7884::16948995
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/242066959/abraham-maistelman
+      _APID: 1,60525::213366056
+    SOUR: New York, Death Index, 1852-1956 @S598763295@
+      PAGE: New York Department of Health; Albany, NY; NY State Death Index
+      _APID: 1,61535::52010
+  NAME: Abraham /Marzelman/
+    GIVN: Abraham
+    SURN: Marzelman
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Albany Ward 5, Albany, New York; Roll: T625_1081; Page: 2A; Enumeration District: 27
+      _APID: 1,6061::61050908
+  SEX: M
+  FAMS: @F17@
+  FAMS: @F75@
+  BIRT: 
+    DATE: 1869
+    PLAC: Russia
+    SOUR: New York, State Census, 1915 @S598762158@
+      PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1915; Election District: 03; Assembly District: 02; City: Albany Ward 4; County: Albany; Page: 03
+      _APID: 1,2703::156919
+    SOUR: Albany, New York State Census, 1915 @S600408816@
+      _APID: 1,3958::89421
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Albany Ward 5, Albany, New York; Roll: T625_1081; Page: 2A; Enumeration District: 27
+      _APID: 1,6061::61050908
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Albany Ward 4, Albany, New York; Roll: T624_920; Page: 10B; Enumeration District: 0019; FHL microfilm: 1374933
+      _APID: 1,7884::16948995
+  MARR: 
+    DATE: 23 Dec 1909
+    PLAC: Albany, New York, USA
+  EVEN: 
+    TYPE: Arrival
+    DATE: 1904
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Albany Ward 4, Albany, New York; Roll: T624_920; Page: 10B; Enumeration District: 0019; FHL microfilm: 1374933
+      _APID: 1,7884::16948995
+  EVEN: 
+    TYPE: Arrival
+    DATE: 1905
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Albany Ward 5, Albany, New York; Roll: T625_1081; Page: 2A; Enumeration District: 27
+      _APID: 1,6061::61050908
+  RESI: 
+    DATE: 1910
+    PLAC: Albany Ward 4, Albany, New York, USA
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Albany Ward 4, Albany, New York; Roll: T624_920; Page: 10B; Enumeration District: 0019; FHL microfilm: 1374933
+      _APID: 1,7884::16948995
+    NOTE: Marital Status: Married; Relation to Head of House: Head
+  RESI: 
+    DATE: 1 June 1915
+    PLAC: Albany Ward 4, Albany, New York, United States
+    SOUR: New York, State Census, 1915 @S598762158@
+      PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1915; Election District: 03; Assembly District: 02; City: Albany Ward 4; County: Albany; Page: 03
+      _APID: 1,2703::156919
+    SOUR: Albany, New York State Census, 1915 @S600408816@
+      _APID: 1,3958::89421
+    NOTE: Relation to Head of House: Head
+  RESI: 
+    DATE: 1920
+    PLAC: Albany Ward 5, Albany, New York, USA
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Albany Ward 5, Albany, New York; Roll: T625_1081; Page: 2A; Enumeration District: 27
+      _APID: 1,6061::61050908
+    NOTE: Marital Status: Married; Relation to Head: Head
+  RESI: 
+    DATE: 1926
+    PLAC: Albany, New York, USA
+    SOUR: U.S. City Directories, 1822-1995 @S598762372@
+      _APID: 1,2469::1207949005
+      _APID: 1,2469::1207967517
+  DEAT: 
+    DATE: 2 Sep 1928
+    PLAC: Albany, N.Y.
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/242066959/abraham-maistelman
+      _APID: 1,60525::213366056
+    SOUR: New York, Death Index, 1852-1956 @S598763295@
+      PAGE: New York Department of Health; Albany, NY; NY State Death Index
+      _APID: 1,61535::52010
+  BURI: 
+    PLAC: Guilderland, Albany County, New York, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/242066959/abraham-maistelman
+      _APID: 1,60525::213366056
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 48450417918:1030:82097079
+    _APID: 48591042522:1030:89262933
+    _APID: 282651239177:1030:202501366
+    _APID: 330053401855:1030:90346013
+  SOUR: U.S. City Directories, 1822-1995 @S598762372@
+    _APID: 1,2469::1207949005
+    _APID: 1,2469::1207967517
+  SOUR: New York, State Census, 1915 @S598762158@
+    PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1915; Election District: 03; Assembly District: 02; City: Albany Ward 4; County: Albany; Page: 03
+    _APID: 1,2703::156919
+  SOUR: Albany, New York State Census, 1915 @S600408816@
+    _APID: 1,3958::89421
+  SOUR: 1920 United States Federal Census @S598762338@
+    PAGE: Year: 1920; Census Place: Albany Ward 5, Albany, New York; Roll: T625_1081; Page: 2A; Enumeration District: 27
+    _APID: 1,6061::61050908
+  SOUR: 1910 United States Federal Census @S598763223@
+    PAGE: Year: 1910; Census Place: Albany Ward 4, Albany, New York; Roll: T624_920; Page: 10B; Enumeration District: 0019; FHL microfilm: 1374933
+    _APID: 1,7884::16948995
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    DATA: 
+      WWW: https://www.findagrave.com/memorial/242066959/abraham-maistelman
+    _APID: 1,60525::213366056
+  SOUR: New York, Death Index, 1852-1956 @S598763295@
+    PAGE: New York Department of Health; Albany, NY; NY State Death Index
+    _APID: 1,61535::52010

@@ -1,0 +1,189 @@
+Name: Martha Henderson White
+Person ID: 162690689906
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162690689906/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Martha Henderson White
+
+BIRTH 1842
+
+DEATH 5 DECEMBER 1918 • Elbert County, Georgia, United States of America
+
+wife of 4th great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1842
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1842
+
+Description
+1 source
+Possible marriage records
+Search
+Close
+
+1866
+Age
+24
+
+Birth of daughter Sarah Anne E. Duncan (1866–1905)
+
+26 June 1866 • Elbert County, Georgia, United States of America
+
+1871
+Age
+29
+
+Birth of daughter Mary Thetta Seymour (1871–1962)
+
+12 August 1871 • Elbert County, Georgia, United States of America
+
+1875
+Age
+33
+
+Birth of daughter Ida Seymour (1875–1937)
+
+14 June 1875
+
+1877
+Age
+35
+
+Birth of son William Columbus White (1877–1962)
+
+16 July 1877 • Elbert County, Georgia, United States of America
+
+1879
+Age
+37
+
+Birth of daughter Esther Jane Webb (1879–1971)
+
+13 May 1879 • Elbert County, Georgia, United States of America
+
+1885
+Age
+43
+
+Birth of daughter Zadie Jane Moore (1885–1922)
+
+1885 • Bowman, Elbert County, Georgia, United States of America
+
+1905
+Age
+63
+
+Death of daughter Sarah Anne E. Duncan (1866–1905)
+
+22 April 1905 • Elbert County, Georgia, United States of America
+
+1918
+Age
+76
+
+Select fact
+Death
+
+5 December 1918 • Elbert County, Georgia, United States of America
+
+1 source
+Select fact
+Burial
+
+Bowman, Elbert County, Georgia, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Cpl. Archibald Lacy "Archie" White, CSA
+
+1840–1922
+
+Sarah Anne E. Duncan
+
+1866–1905
+
+Mary Thetta Seymour
+
+1871–1962
+
+Ida Seymour
+
+1875–1937
+
+William Columbus White
+
+1877–1962
+
+Esther Jane Webb
+
+1879–1971
+
+Zadie Jane Moore
+
+1885–1922
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Martha Henderson /White/
+  2 GIVN Martha Henderson
+  2 SURN White
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/30822383/martha-henderson-white
+  3 _APID 1,60525::89777951
+  1 SEX F
+  1 FAMS @F29@
+  1 BIRT
+  2 DATE 1842
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/30822383/martha-henderson-white
+  3 _APID 1,60525::89777951
+  1 DEAT
+  2 DATE 5 December 1918
+  2 PLAC Elbert County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/30822383/martha-henderson-white
+  3 _APID 1,60525::89777951
+  1 BURI
+  2 PLAC Bowman, Elbert County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/30822383/martha-henderson-white
+  3 _APID 1,60525::89777951
+  1 SOUR @S_964092360@
+  2 DATA
+  3 WWW https://www.findagrave.com/memorial/30822383/martha-henderson-white
+  2 _APID 1,60525::89777951

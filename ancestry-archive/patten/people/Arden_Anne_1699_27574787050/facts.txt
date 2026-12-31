@@ -1,0 +1,91 @@
+Name: Anne Arden
+Person ID: 27574787050
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574787050/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Anne Arden
+
+BIRTH 1699 • Prince George's, Maryland, United States
+
+DEATH MAR 1735 • Prince George's, Maryland, United States
+
+8th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1699
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1699 • Prince George's, Maryland, United States
+
+1720
+Age
+21
+
+Birth of son Arden Evans (1720–1784)
+
+15 Mar 1720 • Saint Barnabas Church, Queen Anne Parish, Prince Georges, Maryland
+
+Possible marriage records
+Search
+Close
+
+1735
+Age
+36
+
+Select fact
+Death
+
+Mar 1735 • Prince George's, Maryland, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+David Evans
+
+1690–1735
+
+Arden Evans
+
+1720–1784
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Anne /Arden/
+  2 GIVN Anne
+  2 SURN Arden
+  1 SEX F
+  1 FAMS @F47@
+  1 BIRT
+  2 DATE 1699
+  2 PLAC Prince George's, Maryland, United States
+  1 DEAT
+  2 DATE Mar 1735
+  2 PLAC Prince George's, Maryland, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  1 OBJE @O70@
+  2 _PRIM Y
+  1 OBJE @O302@

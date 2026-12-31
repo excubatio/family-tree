@@ -1,0 +1,105 @@
+Name: Not Named Patton
+Person ID: 162645437609
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162645437609/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Not Named Patton
+
+BIRTH ABT 1859 • Georgia
+
+DEATH Unknown
+
+1st cousin 5x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1859
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+abt 1859 • Georgia
+
+Description
+1 source
+
+1860
+Age
+1
+
+Select fact
+Residence
+
+1860 • Danielsville, Madison, Georgia, USA
+
+Description
+1 source
+
+1864
+Age
+5
+
+Death of father JOHN WYNN PATTEN (1835–1864)
+
+14 May 1864 • Resaca, Chattanooga, TN CSA in Civil War
+
+Possible marriage records
+Search
+Close
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1860 United States Federal Census
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+JOHN WYNN PATTEN
+
+1835–1864
+
+Lela F Patton
+
+1842–
+
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Not Named /Patton/
+  2 GIVN Not Named
+  2 SURN Patton
+  2 SOUR @S_964048327@
+  3 _APID 1,7667::11435254
+  1 SEX F
+  2 SOUR @S_964048327@
+  3 _APID 1,7667::11435254
+  1 FAMC @F95@
+  1 BIRT
+  2 DATE abt 1859
+  2 PLAC Georgia
+  2 SOUR @S_964048327@
+  3 _APID 1,7667::11435254
+  1 RESI
+  2 DATE 1860
+  2 PLAC Danielsville, Madison, Georgia, USA
+  2 SOUR @S_964048327@
+  3 _APID 1,7667::11435254
+  1 SOUR @S_964048327@
+  2 _APID 1,7667::11435254

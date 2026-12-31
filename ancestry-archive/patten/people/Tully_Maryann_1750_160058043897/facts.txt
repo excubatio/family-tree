@@ -1,0 +1,102 @@
+Name: Maryann Tully
+Person ID: 160058043897
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/160058043897/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Maryann Tully
+
+BIRTH 1750
+
+DEATH 1815 • Washington City, Maryland, United States
+
+6th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1750
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1750
+
+1770
+Age
+20
+
+Select fact
+Marriage
+
+1770
+
+Henry Lillie Redburn
+
+1735–1830
+
+1775
+Age
+25
+
+Birth of son William Redburn (1775–1850)
+
+1775 • Washington, Maryland, United States
+
+1815
+Age
+65
+
+Select fact
+Death
+
+1815 • Washington City, Maryland, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Henry Lillie Redburn
+
+1735–1830
+
+William Redburn
+
+1775–1850
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Maryann /Tully/
+  2 GIVN Maryann
+  2 SURN Tully
+  1 SEX F
+  1 FAMS @F147@
+  1 BIRT
+  2 DATE 1750
+  1 DEAT
+  2 DATE 1815
+  2 PLAC Washington City, Maryland, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 1264387296:1030:22575998

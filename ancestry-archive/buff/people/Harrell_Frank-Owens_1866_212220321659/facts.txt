@@ -1,0 +1,221 @@
+Name: Frank Owens Harrell
+Person ID: 212220321659
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212220321659/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Frank Owens Harrell
+
+BIRTH ABT 1866 • Bainbridge, GA
+
+DEATH 1935 • Massachusetts, United States of America
+
+2nd great-granduncleAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1866
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+abt 1866 • Bainbridge, GA
+
+Description
+4 sources
+
+1869
+Age
+3
+
+Birth of sister Evelyn Haynes Harrell (1869–1953)
+
+21 July 1869 • Georgia, USA
+
+1870
+Age
+4
+
+Select fact
+Residence
+
+1870 • Bainbridge, Decatur, Georgia, USA
+
+Residence Post Office: Bainbridge
+
+1 source
+
+1880
+Age
+14
+
+Select fact
+Residence
+
+1880 • Bainbridge, Decatur, Georgia, USA
+
+Marital Status: Single; Relation to Head: Son
+
+1 source
+Possible marriage records
+Hints
+Close
+
+1905
+Age
+39
+
+Death of father 2nd Lt. John Duke Harrell, CSA (1844–1905)
+
+10 Oct 1905 • Bainbridge, Decatur, Georgia, USA
+
+1927
+Age
+61
+
+Death of mother Annie E Owens (1845–1927)
+
+16 Oct 1927 • Bainbridge, Decatur, Georgia, USA
+
+1935
+Age
+69
+
+Select fact
+Death
+
+1935 • Massachusetts, United States of America
+
+1 source
+Select fact
+Burial
+
+Wellesley, Norfolk County, Massachusetts, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1870 United States Federal Census
+
+Select source
+
+1880 United States Federal Census
+
+Select source
+
+Massachusetts, Marriage Records, 1840-1915
+
+Select source
+
+Newspapers.com Obituary Index, 1800s-current
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+2nd Lt. John Duke Harrell, CSA
+
+1844–1905
+
+Annie E Owens
+
+1845–1927
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Frank Owens /Harrell/
+    GIVN: Frank Owens
+    SURN: Harrell
+    SOUR: Massachusetts, Marriage Records, 1840-1915 @S600528143@
+      PAGE: New England Historic Genealogical Society; Boston, Massachusetts; Massachusetts Vital Records, 1911–1915
+      _APID: 1,2511::892499
+    SOUR: 1880 United States Federal Census @S598775828@
+      PAGE: Year: 1880; Census Place: Bainbridge, Decatur, Georgia; Roll: 143; Page: 118B; Enumeration District: 015
+      _APID: 1,6742::8452480
+    SOUR: 1870 United States Federal Census @S598775861@
+      PAGE: Year: 1870; Census Place: Bainbridge, Decatur, Georgia; Roll: M593_146; Page: 5A; Family History Library Film: 545645
+      _APID: 1,7163::14090418
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::71143098
+    SOUR: Newspapers.com Obituary Index, 1800s-current @S598775754@
+      PAGE: The Atlanta Journal; Publication Date: 20 Oct 1905; Publication Place: Atlanta, Georgia, USA; URL: https://www.newspapers.com/image/969534989/?article=c4b66894-f240-442d-a480-54c469c01d45&focus=0.017292192,0.34457263,0.17031482,0.59088045&xid=3355
+      DATA: 
+        WWW: https://www.newspapers.com/image/969534989/?article=c4b66894-f240-442d-a480-54c469c01d45&focus=0.017292192,0.34457263,0.17031482,0.59088045&xid=3355
+      _APID: 1,61843::1218404329
+  SEX: M
+  FAMC: @F11@
+  BIRT: 
+    DATE: abt 1866
+    PLAC: Bainbridge, GA
+    SOUR: Massachusetts, Marriage Records, 1840-1915 @S600528143@
+      PAGE: New England Historic Genealogical Society; Boston, Massachusetts; Massachusetts Vital Records, 1911–1915
+      _APID: 1,2511::892499
+    SOUR: 1880 United States Federal Census @S598775828@
+      PAGE: Year: 1880; Census Place: Bainbridge, Decatur, Georgia; Roll: 143; Page: 118B; Enumeration District: 015
+      _APID: 1,6742::8452480
+    SOUR: 1870 United States Federal Census @S598775861@
+      PAGE: Year: 1870; Census Place: Bainbridge, Decatur, Georgia; Roll: M593_146; Page: 5A; Family History Library Film: 545645
+      _APID: 1,7163::14090418
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::71143098
+  RESI: 
+    DATE: 1870
+    PLAC: Bainbridge, Decatur, Georgia, USA
+    SOUR: 1870 United States Federal Census @S598775861@
+      PAGE: Year: 1870; Census Place: Bainbridge, Decatur, Georgia; Roll: M593_146; Page: 5A; Family History Library Film: 545645
+      _APID: 1,7163::14090418
+    NOTE: Residence Post Office: Bainbridge
+  RESI: 
+    DATE: 1880
+    PLAC: Bainbridge, Decatur, Georgia, USA
+    SOUR: 1880 United States Federal Census @S598775828@
+      PAGE: Year: 1880; Census Place: Bainbridge, Decatur, Georgia; Roll: 143; Page: 118B; Enumeration District: 015
+      _APID: 1,6742::8452480
+    NOTE: Marital Status: Single; Relation to Head: Son
+  DEAT: 
+    DATE: 1935
+    PLAC: Massachusetts, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::71143098
+  BURI: 
+    PLAC: Wellesley, Norfolk County, Massachusetts, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::71143098
+  SOUR: Massachusetts, Marriage Records, 1840-1915 @S600528143@
+    PAGE: New England Historic Genealogical Society; Boston, Massachusetts; Massachusetts Vital Records, 1911–1915
+    _APID: 1,2511::892499
+  SOUR: 1880 United States Federal Census @S598775828@
+    PAGE: Year: 1880; Census Place: Bainbridge, Decatur, Georgia; Roll: 143; Page: 118B; Enumeration District: 015
+    _APID: 1,6742::8452480
+  SOUR: 1870 United States Federal Census @S598775861@
+    PAGE: Year: 1870; Census Place: Bainbridge, Decatur, Georgia; Roll: M593_146; Page: 5A; Family History Library Film: 545645
+    _APID: 1,7163::14090418
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    _APID: 1,60525::71143098
+  SOUR: Newspapers.com Obituary Index, 1800s-current @S598775754@
+    PAGE: The Atlanta Journal; Publication Date: 20 Oct 1905; Publication Place: Atlanta, Georgia, USA; URL: https://www.newspapers.com/image/969534989/?article=c4b66894-f240-442d-a480-54c469c01d45&focus=0.017292192,0.34457263,0.17031482,0.59088045&xid=3355
+    DATA: 
+      WWW: https://www.newspapers.com/image/969534989/?article=c4b66894-f240-442d-a480-54c469c01d45&focus=0.017292192,0.34457263,0.17031482,0.59088045&xid=3355
+    _APID: 1,61843::1218404329

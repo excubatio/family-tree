@@ -1,0 +1,183 @@
+Name: Anna Boff
+Person ID: 212640980635
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212640980635/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Anna Boff
+
+BIRTH JUL 1889 • Utica, Oneida, New York
+
+DEATH 1925 • Saranac Lake, New York
+
+1st cousin 3x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1889
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Jul 1889 • Utica, Oneida, New York
+
+1891
+Age
+1
+
+Birth of brother Meyer Boff (1891–1980)
+
+4 April 1891 • Utica, Oneida County, New York, United States of America
+
+1897
+Age
+8
+
+Birth of sister Esther Boff (1897–1981)
+
+06 Oct 1897 • Utica New York
+
+1901
+Age
+12
+
+Birth of sister Harriet Boff (1901–1971)
+
+1901 • Utica, Oneida, New York
+
+1905
+Age
+16
+
+Birth of brother Joseph Buff (1905–1982)
+
+1905 • Utica, Oneida, New York
+
+1910
+Age
+21
+
+Select fact
+Marriage
+
+9 Nov 1910 • Oneida, New York, USA
+
+David Copeland
+
+1882–1949
+
+1912
+Age
+23
+
+Birth of daughter Ruth Copeland (1912–2006)
+
+1912 • Utica, Oneida, New York
+
+1915
+Age
+26
+
+Birth of daughter Harriet Copeland (1915–2008)
+
+1915 • Utica, Oneida, New York
+
+1919
+Age
+30
+
+Birth of daughter Esther Copeland (1919–2016)
+
+1919 • Utica, Oneida, New York
+
+1923
+Age
+33
+
+Death of mother Ruth Lena Boff (1855–1923)
+
+26 June 1923 • Utica, Oneida County, New York, United States of America
+
+1925
+Age
+36
+
+Select fact
+Death
+
+1925 • Saranac Lake, New York
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+William "Movsha Vulf" Boff
+
+1862–1938
+
+Ruth Lena Boff
+
+1855–1923
+
+Siblings
+Spouse and children
+David Copeland
+
+1882–1949
+
+Ruth Copeland
+
+1912–2006
+
+Harriet Copeland
+
+1915–2008
+
+Esther Copeland
+
+1919–2016
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Anna /Boff/
+    GIVN: Anna
+    SURN: Boff
+  SEX: F
+  FAMC: @F14@
+  FAMS: @F74@
+  BIRT: 
+    DATE: Jul 1889
+    PLAC: Utica, Oneida, New York
+  DEAT: 
+    DATE: 1925
+    PLAC: Saranac Lake, New York
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 242628951365:1030:201837478
+  OBJE: @O121@ (Anna Boff (D of William))
+    _PRIM: Y
+    _CROP: 
+      _LEFT: 107
+      _TOP: 29
+      _WDTH: 375
+      _HGHT: 375
+      _TYPE: primary

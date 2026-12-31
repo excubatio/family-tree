@@ -1,0 +1,113 @@
+Name: Catarina Bohn
+Person ID: 162207393219
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162207393219/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Catarina Bohn
+
+BIRTH 17 OCT 1722 • Hambrücken, Baden-Württemberg, Deutschland
+
+DEATH 13 JAN 1768 • Hambrücken, Baden-Württemberg, Deutschland
+
+6th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1722
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+17 OCT 1722 • Hambrücken, Baden-Württemberg, Deutschland
+
+1750
+Age
+27
+
+Select fact
+Marriage
+
+27 JAN 1750 • Hambrücken, Baden-Württemberg, Deutschland
+
+Joannis Adami Bischof
+
+1713–1763
+
+1754
+Age
+32
+
+Birth of son Joannis Bischof (1754–1806)
+
+22 NOV 1754 • Hambrücken, Karlsruhe, Baden-Württemberg, Deutschland
+
+1763
+Age
+40
+
+Death of husband Joannis Adami Bischof (1713–1763)
+
+20 MAY 1763 • Hambrücken, Baden-Württemberg, Deutschland
+
+1768
+Age
+45
+
+Select fact
+Death
+
+13 JAN 1768 • Hambrücken, Baden-Württemberg, Deutschland
+
+Y
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Joannis Adami Bischof
+
+1713–1763
+
+Joannis Bischof
+
+1754–1806
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Catarina /Bohn/
+  2 GIVN Catarina
+  2 SURN Bohn
+  1 SEX F
+  1 FAMS @F142@
+  1 BIRT
+  2 DATE 17 OCT 1722
+  2 PLAC Hambrücken, Baden-Württemberg, Deutschland
+  1 DEAT Y
+  2 DATE 13 JAN 1768
+  2 PLAC Hambrücken, Baden-Württemberg, Deutschland
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 210173602596:1030:119208873

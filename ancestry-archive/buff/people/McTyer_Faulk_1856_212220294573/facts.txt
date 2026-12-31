@@ -1,0 +1,216 @@
+Name: Faulk McTyer
+Person ID: 212220294573
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212220294573/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Faulk McTyer
+
+BIRTH ABT 1856 • South Carolina
+
+DEATH Unknown
+
+2nd great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1856
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+abt 1856 • South Carolina
+
+Description
+1 source
+
+1858
+Age
+2
+
+Birth of brother Robert McTyre (1858–1926)
+
+27 November 1858 • Alabama, USA
+
+1861
+Age
+5
+
+Birth of brother Sumter Burgess McTyer (1861–1922)
+
+20 July 1861 • Eufaula, Barbour, Alabama, USA
+
+1864
+Age
+8
+
+Death of brother Capt. William Andrew McTyer, CSA (1837–1864)
+
+15 May 1864 • near Eufaula, Alabama, USA
+
+1870
+Age
+14
+
+Select fact
+Residence
+
+1870 • Eufaula, Barbour, Alabama, USA
+
+Residence Post Office: Eufaula
+
+1 source
+Possible marriage records
+Search
+Close
+
+1888
+Age
+32
+
+Death of father Robert Adair McTyer Sr (1802–1888)
+
+10 October 1888 • Eufaula, Alabama, USA
+
+1900
+Age
+44
+
+Death of brother Thomas Robert McTyer (1842–1900)
+
+21 Apr 1900 • Clayton, Alabama, USA
+
+1902
+Age
+46
+
+Death of brother Joseph Richardson McTyer (1854–1902)
+
+23 Jan 1902 • Eufaula, AL
+
+1903
+Age
+47
+
+Death of mother Caroline Heizer Fulmore (1820–1903)
+
+12 April 1903 • Eufaula, Barbour, Alabama, USA
+
+1904
+Age
+48
+
+Death of sister Mary Ann Eliza McTyer (1840–1904)
+
+6 Feb 1904 • Vancouver, British Columbia, Canada
+
+1922
+Age
+66
+
+Death of brother Sumter Burgess McTyer (1861–1922)
+
+22 Sep 1922 • Birmingham, Alabama, USA
+
+1926
+Age
+70
+
+Death of brother Robert McTyre (1858–1926)
+
+26 December 1926 • Orlando, Orange, Florida, USA
+
+1927
+Age
+71
+
+Death of sister Margaret Ellerbe McTyer (1847–1927)
+
+4 Dec 1927 • Eufaula, Alabama, USA
+
+1928
+Age
+72
+
+Death of brother Edward Franklin Henry McTyer (1855–1928)
+
+15 Jul 1928 • Fort Worth, Texas, USA
+
+1928
+Age
+72
+
+Death of sister Sarah Elizabeth "Bessie" McTyer (1848–1928)
+
+22 Dec 1928 • Edison, Calhoun, Georgia, USA
+
+1930
+Age
+74
+
+Death of brother John Fulmore McTyer (1849–1930)
+
+30 October 1930 • Dothan, Houston, Alabama, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1870 United States Federal Census
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Robert Adair McTyer Sr
+
+1802–1888
+
+Caroline Heizer Fulmore
+
+1820–1903
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Faulk /McTyer/
+    GIVN: Faulk
+    SURN: McTyer
+    SOUR: 1870 United States Federal Census @S598775861@
+      PAGE: Year: 1870; Census Place: Eufaula, Barbour, Alabama; Roll: M593_2; Page: 336B; Family History Library Film: 545501
+      _APID: 1,7163::12965254
+  SEX: M
+  FAMC: @F6@
+  BIRT: 
+    DATE: abt 1856
+    PLAC: South Carolina
+    SOUR: 1870 United States Federal Census @S598775861@
+      PAGE: Year: 1870; Census Place: Eufaula, Barbour, Alabama; Roll: M593_2; Page: 336B; Family History Library Film: 545501
+      _APID: 1,7163::12965254
+  RESI: 
+    DATE: 1870
+    PLAC: Eufaula, Barbour, Alabama, USA
+    SOUR: 1870 United States Federal Census @S598775861@
+      PAGE: Year: 1870; Census Place: Eufaula, Barbour, Alabama; Roll: M593_2; Page: 336B; Family History Library Film: 545501
+      _APID: 1,7163::12965254
+    NOTE: Residence Post Office: Eufaula
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+  SOUR: 1870 United States Federal Census @S598775861@
+    PAGE: Year: 1870; Census Place: Eufaula, Barbour, Alabama; Roll: M593_2; Page: 336B; Family History Library Film: 545501
+    _APID: 1,7163::12965254

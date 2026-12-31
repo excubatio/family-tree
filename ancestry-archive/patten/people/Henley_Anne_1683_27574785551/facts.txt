@@ -1,0 +1,134 @@
+Name: Anne Henley
+Person ID: 27574785551
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574785551/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Anne Henley
+
+BIRTH 1683 • Hanover, Virginia, United States
+
+DEATH 1764 • Granville, North Carolina, United States
+
+8th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1683
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1683 • Hanover, Virginia, United States
+
+1710
+Age
+27
+
+Select fact
+Marriage
+
+Dec 1710 • New Kent, New Kent, Virginia, United States
+
+Richard Bullock
+
+1690–1764
+
+1738
+Age
+55
+
+Death of father Leonard Henley (1674–1738)
+
+1738 • Virginia New, Kent, England
+
+1738
+Age
+55
+
+Birth of son Nathaniel Benjamin Bullock (1738–1794)
+
+1738 • Oxford, Granville, North Carolina, USA
+
+1764
+Age
+81
+
+Select fact
+Death
+
+1764 • Granville, North Carolina, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Leonard Henley
+
+1674–1738
+
+Elizabeth Richardson
+
+1684–1776
+
+Spouse and children
+Richard Bullock
+
+1690–1764
+
+Nathaniel Benjamin Bullock
+
+1738–1794
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Anne /Henley/
+  2 GIVN Anne
+  2 SURN Henley
+  1 SEX F
+  1 FAMC @F5@
+  1 FAMS @F139@
+  1 BIRT
+  2 DATE 1683
+  2 PLAC Hanover, Virginia, United States
+  1 DEAT
+  2 DATE 1764
+  2 PLAC Granville, North Carolina, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID -953261534:1030:6353042
+  2 _APID -64818359:1030:9545720
+  2 _APID -35401447:1030:12513750
+  2 _APID 123901934:1030:10889390
+  2 _APID 191244996:1030:9758196
+  2 _APID 263560943:1030:379280
+  2 _APID 830749820:1030:19536174
+  2 _APID 1108033837:1030:12166410
+  2 _APID 12018154764:1030:25675042
+  2 _APID 12964962719:1030:47963152
+  2 _APID 18954775712:1030:36570979
+  2 _APID 19215518027:1030:31751627
+  2 _APID 19583449561:1030:39620731
+  2 _APID 20274389108:1030:22168992
+  2 _APID 26129941576:1030:53528092
+  2 _APID 26430416138:1030:24732982
+  2 _APID 28880811057:1030:19574431

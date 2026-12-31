@@ -1,0 +1,94 @@
+Name: Mariah Louisa Turman
+Person ID: 162785004253
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162785004253/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Mariah Louisa Turman
+
+BIRTH 10 JUL 1808 • Elbert County, Georgia, USA
+
+DEATH 19 FEB 1881 • Elbert County, Georgia, USA
+
+5th great-grandmotherAdd tags
+Hints13Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1808
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+10 Jul 1808 • Elbert County, Georgia, USA
+
+Possible marriage records
+Hints
+Close
+
+1834
+Age
+25
+
+Birth of daughter Elizabeth Satterwhite Hall (1834–1913)
+
+28 February 1834 • Georgia, USA
+
+1838
+Age
+29
+
+Death of husband John Pryor HALL (1797–1838)
+
+Apr 1838 • Elberton, Elbert, Georgia
+
+1881
+Age
+72
+
+Select fact
+Death
+
+19 Feb 1881 • Elbert County, Georgia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Spouse and children
+John Pryor HALL
+
+1797–1838
+
+Elizabeth Satterwhite Hall
+
+1834–1913
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Mariah Louisa /Turman/
+  2 GIVN Mariah Louisa
+  2 SURN Turman
+  1 SEX F
+  1 FAMS @F27@
+  1 BIRT
+  2 DATE 10 Jul 1808
+  2 PLAC Elbert County, Georgia, USA
+  1 DEAT
+  2 DATE 19 Feb 1881
+  2 PLAC Elbert County, Georgia, USA
+  1 OBJE @O272@
+  2 _PRIM Y

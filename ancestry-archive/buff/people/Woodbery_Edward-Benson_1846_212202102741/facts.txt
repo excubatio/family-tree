@@ -1,0 +1,440 @@
+Name: Edward Benson Woodbery
+Person ID: 212202102741
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212202102741/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Edward Benson Woodbery
+
+BIRTH 10 FEB 1846 • Florida
+
+DEATH 24 OCTOBER 1892 • Thomas, Georgia
+
+2nd great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1846
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+10 FEB 1846 • Florida
+
+Description
+5 sources
+
+1848
+Age
+2
+
+Death of mother Polly Anna WILLIAMS (1819–1848)
+
+30 Aug 1848 • Attapulgus, Decatur, Georgia, United States
+
+1851
+Age
+5
+
+Birth of brother Edwin Welford Woodberry (1851–1878)
+
+29 MAY 1851 • Jefferson Co., FL
+
+1852
+Age
+6
+
+Birth of brother Aaron Smith Woodbery (1852–1921)
+
+4 June 1852 • Florida
+
+1854
+Age
+8
+
+Birth of brother Hunter Pope Woodbery (1854–1937)
+
+1854
+
+1868
+Age
+22
+
+Select fact
+Marriage
+
+12 Mar 1868 • Gadsden, Florida, United States
+
+Mary Eugenia Jones
+
+1847–1918
+
+2 sources
+
+1868
+Age
+22
+
+Select fact
+Marriage
+
+12 Mar 1868 • Gadsden, Florida
+
+1868
+Age
+22
+
+Birth of son Samuel R Woodberry (1868–1949)
+
+Jul 1868 • Gadsden County, Florida
+
+1870
+Age
+24
+
+Birth of son Edward Banks Woodbery (1870–1937)
+
+Jun 1870 • Gadsden County, Florida
+
+1870
+Age
+24
+
+Select fact
+Residence
+
+1870 • Gadsden, Florida, USA
+
+Residence Post Office: Quincy
+
+1 source
+
+1870
+Age
+24
+
+Birth of son Robert L. Woodbury (1870–)
+
+abt 1870 • Gadsden County, Florida, USA
+
+1878
+Age
+32
+
+Death of brother Edwin Welford Woodberry (1851–1878)
+
+24 May 1878 • Tallahassee, FL
+
+1880
+Age
+34
+
+Select fact
+Residence
+
+1880 • Precinct 1, Gadsden, Florida, USA
+
+Marital Status: Married; Relation to Head: Self
+
+1 source
+
+1882
+Age
+36
+
+Birth of son Thomas Dee Woodbery (1882–1953)
+
+30 Aug 1882 • Florida, USA
+
+1882
+Age
+36
+
+Birth of son Richard Collins Woodbery Sr (1882–1956)
+
+23 November 1882 • Quincy, Gadsden, Florida, USA
+
+1885
+Age
+39
+
+Select fact
+Residence
+
+1885 • Quincy, Gadsden, Florida
+
+Marital Status: Married; Relation to Head of House: Head
+
+2 sources
+
+1888
+Age
+41
+
+Birth of son Raymond Jones Woodberry (1888–1927)
+
+17 January 1888 • Quincy, Gadsden, Florida, United States
+
+1888
+Age
+42
+
+Death of mother Eleanor Matilda Welford/Smith (1821–1888)
+
+1888 • Mount Pleasant, Gadsden County, Florida, United States of America
+
+1892
+Age
+46
+
+Select fact
+Death
+
+24 October 1892 • Thomas, Georgia
+
+1 source
+Select fact
+Burial
+
+Quincy, Gadsden County, Florida, United States of America
+
+1 source
+Select fact
+Residence
+
+Quincy, Florida
+
+Description
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1870 United States Federal Census
+
+Select source
+
+1880 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Florida, Marriage Indexes, 1822-1875 and 1927-2001
+
+Select source
+
+Florida, State Census, 1867-1945
+
+Select source
+
+Florida, State Census, 1885
+
+Select source
+
+Florida, U.S., Compiled Marriages, 1822-1850
+
+Select source
+
+Gadsden County, Florida, Compiled Marriages, 1851-1875
+
+Select source
+
+Georgia, Deaths Index, 1914-1940
+
+Select source
+
+Southern Christian Advocate Marriage Notices, 1867-1878
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Biological parents
+Samuel Collins Woodbery
+
+1813–1894
+
+Eleanor Matilda Welford/Smith
+
+1821–1888
+
+Additional parent relationships
+Siblings
+Spouse and children
+Mary Eugenia Jones
+
+1847–1918
+
+Samuel R Woodberry
+
+1868–1949
+
+Edward Banks Woodbery
+
+1870–1937
+
+Robert L. Woodbury
+
+1870–
+
+Thomas Dee Woodbery
+
+1882–1953
+
+Richard Collins Woodbery Sr
+
+1882–1956
+
+Raymond Jones Woodberry
+
+1888–1927
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Edward Benson /Woodbery/
+    GIVN: Edward Benson
+    SURN: Woodbery
+    SOUR: Florida, State Census, 1867-1945 @S598775823@
+      _APID: 1,1506::141602
+    SOUR: Georgia, Deaths Index, 1914-1940 @S598775855@
+      PAGE: Georgia Department of Health and Vital Statistics; Atlanta, Georgia
+      _APID: 1,2562::60888771
+    SOUR: Southern Christian Advocate Marriage Notices, 1867-1878 @S673695803@
+      PAGE: Marriages Notices from the Southern Christian Advocate 1867-1878
+      _APID: 1,3319::523
+    SOUR: Florida, U.S., Compiled Marriages, 1822-1850 @S680754860@
+      _APID: 1,4019::5626
+    SOUR: Gadsden County, Florida, Compiled Marriages, 1851-1875 @S598775836@
+      _APID: 1,5323::2229
+    SOUR: 1880 United States Federal Census @S598775828@
+      PAGE: Year: 1880; Census Place: Precinct 1, Gadsden, Florida; Roll: 127; Page: 162C; Enumeration District: 049
+      _APID: 1,6742::5015569
+    SOUR: 1870 United States Federal Census @S598775861@
+      PAGE: Year: 1870; Census Place: Gadsden, Florida; Roll: M593_129; Page: 814A; Family History Library Film: 545628
+      _APID: 1,7163::13846770
+    SOUR: Florida, State Census, 1885 @S598775697@
+      _APID: 1,7605::141602
+    SOUR: Florida, Marriage Indexes, 1822-1875 and 1927-2001 @S598775880@
+      _APID: 1,8784::5626
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::57530468
+  NAME: E B /Woodbery/
+    GIVN: E B
+    SURN: Woodbery
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::57530468
+  SEX: M
+  FAMC: @F79@
+  FAMC: @F83@
+  FAMS: @F81@
+  BIRT: 
+    DATE: 10 FEB 1846
+    PLAC: Florida
+    SOUR: Florida, State Census, 1867-1945 @S598775823@
+      _APID: 1,1506::141602
+    SOUR: 1880 United States Federal Census @S598775828@
+      PAGE: Year: 1880; Census Place: Precinct 1, Gadsden, Florida; Roll: 127; Page: 162C; Enumeration District: 049
+      _APID: 1,6742::5015569
+    SOUR: 1870 United States Federal Census @S598775861@
+      PAGE: Year: 1870; Census Place: Gadsden, Florida; Roll: M593_129; Page: 814A; Family History Library Film: 545628
+      _APID: 1,7163::13846770
+    SOUR: Florida, State Census, 1885 @S598775697@
+      _APID: 1,7605::141602
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::57530468
+  MARR: 
+    DATE: 12 Mar 1868
+    PLAC: Gadsden, Florida
+  RESI: 
+    DATE: 1870
+    PLAC: Gadsden, Florida, USA
+    SOUR: 1870 United States Federal Census @S598775861@
+      PAGE: Year: 1870; Census Place: Gadsden, Florida; Roll: M593_129; Page: 814A; Family History Library Film: 545628
+      _APID: 1,7163::13846770
+    NOTE: Residence Post Office: Quincy
+  RESI: 
+    DATE: 1880
+    PLAC: Precinct 1, Gadsden, Florida, USA
+    SOUR: 1880 United States Federal Census @S598775828@
+      PAGE: Year: 1880; Census Place: Precinct 1, Gadsden, Florida; Roll: 127; Page: 162C; Enumeration District: 049
+      _APID: 1,6742::5015569
+    NOTE: Marital Status: Married; Relation to Head: Self
+  RESI: 
+    DATE: 1885
+    PLAC: Quincy, Gadsden, Florida
+    SOUR: Florida, State Census, 1867-1945 @S598775823@
+      _APID: 1,1506::141602
+    SOUR: Florida, State Census, 1885 @S598775697@
+      _APID: 1,7605::141602
+    NOTE: Marital Status: Married; Relation to Head of House: Head
+  RESI: 
+    PLAC: Quincy, Florida
+    SOUR: Southern Christian Advocate Marriage Notices, 1867-1878 @S673695803@
+      PAGE: Marriages Notices from the Southern Christian Advocate 1867-1878
+      _APID: 1,3319::523
+  DEAT: 
+    DATE: 24 October 1892
+    PLAC: Thomas, Georgia
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::57530468
+  BURI: 
+    PLAC: Quincy, Gadsden County, Florida, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::57530468
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 6015179587:1030:6220653
+    _APID: 18016112967:1030:22731763
+    _APID: 34051690147:1030:60022812
+    _APID: 42426144107:1030:80692456
+    _APID: 272396293782:1030:12249571
+  SOUR: Florida, State Census, 1867-1945 @S598775823@
+    _APID: 1,1506::141602
+  SOUR: Georgia, Deaths Index, 1914-1940 @S598775855@
+    PAGE: Georgia Department of Health and Vital Statistics; Atlanta, Georgia
+    _APID: 1,2562::60888771
+  SOUR: Southern Christian Advocate Marriage Notices, 1867-1878 @S673695803@
+    PAGE: Marriages Notices from the Southern Christian Advocate 1867-1878
+    _APID: 1,3319::523
+  SOUR: Florida, U.S., Compiled Marriages, 1822-1850 @S680754860@
+    _APID: 1,4019::5626
+  SOUR: Gadsden County, Florida, Compiled Marriages, 1851-1875 @S598775836@
+    _APID: 1,5323::2229
+  SOUR: 1880 United States Federal Census @S598775828@
+    PAGE: Year: 1880; Census Place: Precinct 1, Gadsden, Florida; Roll: 127; Page: 162C; Enumeration District: 049
+    _APID: 1,6742::5015569
+  SOUR: 1870 United States Federal Census @S598775861@
+    PAGE: Year: 1870; Census Place: Gadsden, Florida; Roll: M593_129; Page: 814A; Family History Library Film: 545628
+    _APID: 1,7163::13846770
+  SOUR: Florida, State Census, 1885 @S598775697@
+    _APID: 1,7605::141602
+  SOUR: Florida, Marriage Indexes, 1822-1875 and 1927-2001 @S598775880@
+    _APID: 1,8784::5626
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    _APID: 1,60525::57530468
+  OBJE: @O261@ ( Edward B. Woodbery)
+    _PRIM: Y
+  OBJE: @O71@ (E. B. Woodbery mentioned as successful tobacco farmer, Feb 1, 1892)
+  OBJE: @O199@ (Probate Court appraisal by E.B. Woodbery)
+  OBJE: @O252@ (Land Transaction in Gadsden County 1890)
+  OBJE: @O50@ (Sale of property to Elisha P. Dismukes)
+  OBJE: @O65@ (E. B. Woodbery mentioned in 1888 article in Bainbridge Democrat newspaper)

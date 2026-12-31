@@ -1,0 +1,108 @@
+Name: ADALINE BROACH
+Person ID: 27574801612
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574801612/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+ADALINE BROACH
+
+BIRTH 19 APR 1814 • Georgia
+
+DEATH 14 FEB 1883
+
+wife of 5th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1814
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+19 Apr 1814 • Georgia
+
+1843
+Age
+29
+
+Select fact
+Marriage
+
+03 Dec 1843 • Madison Co., GA
+
+John Henry Patton
+
+1804–1864
+
+1 source
+
+1864
+Age
+50
+
+Death of husband John Henry Patton (1804–1864)
+
+25 May 1864 • Madison Co., GA
+
+1883
+Age
+68
+
+Select fact
+Death
+
+14 Feb 1883
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Georgia, Marriage Records From Select Counties, 1828-1978
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse
+John Henry Patton
+
+1804–1864
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME ADALINE /BROACH/
+  2 GIVN ADALINE
+  2 SURN BROACH
+  2 SOUR @S_964089717@
+  3 _APID 1,4766::20892386
+  1 SEX F
+  1 FAMS @F85@
+  1 BIRT
+  2 DATE 19 Apr 1814
+  2 PLAC Georgia
+  1 DEAT
+  2 DATE 14 Feb 1883
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 46036506766:1030:58437448
+  1 SOUR @S_964089717@
+  2 _APID 1,4766::20892386

@@ -1,0 +1,194 @@
+Name: Margaret Patton
+Person ID: 162691328110
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162691328110/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Margaret Patton
+
+BIRTH 1749 • Rowan, North Carolina, United States
+
+DEATH 27 APR 1814 • Buncombe, North Carolina, United States
+
+6th great-grandauntAdd tags
+Hints2Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1749
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1749 • Rowan, North Carolina, United States
+
+Description
+1 source
+
+1752
+Age
+3
+
+Birth of sibling William Patton (1752–1828)
+
+1752 • Lancaster County, Pennsylvania, United States of America
+
+1753
+Age
+4
+
+Birth of sister Mary Martha Patton (1753–1800)
+
+4 Apr 1753 • Rowan, Bladen, North Carolina, United States
+
+1761
+Age
+12
+
+Birth of brother Samuel Patton Sr (1761–1810)
+
+1761 • Rowan County, North Carolina, United States of America
+
+Possible marriage records
+Hints
+Close
+
+1772
+Age
+23
+
+Death of father Capt. Robert Patton (1715–1772)
+
+6 May 1772 • Hiwassee Reservoir, Cherokee, North Carolina, United States
+
+1795
+Age
+46
+
+Death of brother Francis Patton (1746–1795)
+
+1795 • Morgantown, Alamance, North Carolina, United States
+
+1800
+Age
+51
+
+Death of sister Mary Martha Patton (1753–1800)
+
+1800 • Burke County, , North Carolina Buried at Drucilla Presbyterian Cemetery, Dysartsville, N
+
+1803
+Age
+54
+
+Death of mother Charity Isabella Leyestisky 'Lightsky' (Cherokee-"Appearing Day") (1724–1803)
+
+29 May 1803 • Newtown, Madison County, Georgia, United States of America
+
+1810
+Age
+61
+
+Death of brother Samuel Patton Sr (1761–1810)
+
+10 July 1810 • Elbert Co, GA, Georgia, USA
+
+1813
+Age
+64
+
+Death of brother Robert Patton (1748–1813)
+
+11 Mar 1813 • Dysartville, McDowell, North Carolina, United States
+
+1814
+Age
+65
+
+Select fact
+Death
+
+27 Apr 1814 • Buncombe, North Carolina, United States
+
+1 source
+Select fact
+Burial
+
+Asheville, Buncombe County, North Carolina, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Capt. Robert Patton
+
+1715–1772
+
+Charity Isabella Leyestisky 'Lightsky' (Cherokee-"Appearing Day")
+
+1724–1803
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Margaret /Patton/
+  2 GIVN Margaret
+  2 SURN Patton
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/31858385/margaret-moore
+  3 _APID 1,60525::86161807
+  1 SEX F
+  1 FAMC @F99@
+  1 BIRT
+  2 DATE 1749
+  2 PLAC Rowan, North Carolina, United States
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/31858385/margaret-moore
+  3 _APID 1,60525::86161807
+  1 DEAT
+  2 DATE 27 Apr 1814
+  2 PLAC Buncombe, North Carolina, United States
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/31858385/margaret-moore
+  3 _APID 1,60525::86161807
+  1 BURI
+  2 PLAC Asheville, Buncombe County, North Carolina, United States of America
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/31858385/margaret-moore
+  3 _APID 1,60525::86161807
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 112141201272:1030:90494741
+  1 SOUR @S_964092360@
+  2 DATA
+  3 WWW https://www.findagrave.com/memorial/31858385/margaret-moore
+  2 _APID 1,60525::86161807

@@ -1,0 +1,230 @@
+Name: Stephen Donlin
+Person ID: 162221408706
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162221408706/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Stephen Donlin
+
+BIRTH ABT 1860 • Pennsylvania
+
+DEATH 1933
+
+2nd great-granduncleAdd tags
+Hints4Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1860
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+abt 1860 • Pennsylvania
+
+Description
+4 sources
+
+1863
+Age
+3
+
+Birth of sister Bridget Donlin (1863–)
+
+abt 1863 • Pennsylvania
+
+1867
+Age
+7
+
+Birth of brother John Donlin (1867–)
+
+abt 1867 • Pennsylvania
+
+1868
+Age
+8
+
+Birth of sister Mary Donlin (1868–1948)
+
+abt 1868 • Pennsylvania
+
+1869
+Age
+9
+
+Birth of brother Thomas Donlin (1869–1954)
+
+6 May 1869 • Barnesville, Schuylkill, Pennsylvania, United States
+
+1870
+Age
+10
+
+Select fact
+Residence
+
+1870 • Rush, Schuylkill, Pennsylvania, USA
+
+Residence Post Office: Barnesville
+
+1 source
+
+1880
+Age
+20
+
+Select fact
+Residence
+
+1880 • Paddock and Steel Creek, Holt, Nebraska, USA
+
+Marital Status: Single; Relation to Head: Son
+
+1 source
+Possible marriage records
+Search
+Close
+
+1904
+Age
+44
+
+Death of mother Margaret Mary Reynolds (1830–1904)
+
+14 March 1904 • Nebraska
+
+1924
+Age
+64
+
+Death of father John Donlin (1828–1924)
+
+5 December 1924 • Nebraska
+
+1933
+Age
+73
+
+Select fact
+Death
+
+1933
+
+1 source
+Select fact
+Burial
+
+O'Neill, Holt County, Nebraska, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1870 United States Federal Census
+
+Select source
+
+1880 United States Federal Census
+
+Select source
+
+Nebraska, Marriage Records, 1855-1908
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+John Donlin
+
+1828–1924
+
+Margaret Mary Reynolds
+
+1830–1904
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Stephen /Donlin/
+  2 GIVN Stephen
+  2 SURN Donlin
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Paddock and Steel Creek, Holt, Nebraska; Roll: 750; Page: 477D; Enumeration District: 147
+  3 _APID 1,6742::24590376
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Rush, Schuylkill, Pennsylvania; Roll: M593_1448; Page: 415A; Family History Library Film: 552947
+  3 _APID 1,7163::6457929
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::68689309
+  2 SOUR @S349937376@
+  3 PAGE Library and Archives of the Nebraska State Historical Society; Lincoln, Nebraska
+  3 _APID 1,61335::179112
+  1 SEX M
+  1 FAMC @F109@
+  1 BIRT
+  2 DATE abt 1860
+  2 PLAC Pennsylvania
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Paddock and Steel Creek, Holt, Nebraska; Roll: 750; Page: 477D; Enumeration District: 147
+  3 _APID 1,6742::24590376
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Rush, Schuylkill, Pennsylvania; Roll: M593_1448; Page: 415A; Family History Library Film: 552947
+  3 _APID 1,7163::6457929
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::68689309
+  2 SOUR @S349937376@
+  3 PAGE Library and Archives of the Nebraska State Historical Society; Lincoln, Nebraska
+  3 _APID 1,61335::179112
+  1 RESI
+  2 DATE 1870
+  2 PLAC Rush, Schuylkill, Pennsylvania, USA
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Rush, Schuylkill, Pennsylvania; Roll: M593_1448; Page: 415A; Family History Library Film: 552947
+  3 _APID 1,7163::6457929
+  2 NOTE Residence Post Office: Barnesville
+  1 RESI
+  2 DATE 1880
+  2 PLAC Paddock and Steel Creek, Holt, Nebraska, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Paddock and Steel Creek, Holt, Nebraska; Roll: 750; Page: 477D; Enumeration District: 147
+  3 _APID 1,6742::24590376
+  2 NOTE Marital Status: Single; Relation to Head: Son
+  1 DEAT
+  2 DATE 1933
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::68689309
+  1 BURI
+  2 PLAC O'Neill, Holt County, Nebraska, United States of America
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::68689309
+  1 SOUR @S_2081925444@
+  2 PAGE Year: 1880; Census Place: Paddock and Steel Creek, Holt, Nebraska; Roll: 750; Page: 477D; Enumeration District: 147
+  2 _APID 1,6742::24590376
+  1 SOUR @S_964072434@
+  2 PAGE Year: 1870; Census Place: Rush, Schuylkill, Pennsylvania; Roll: M593_1448; Page: 415A; Family History Library Film: 552947
+  2 _APID 1,7163::6457929
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::68689309
+  1 SOUR @S349937376@
+  2 PAGE Library and Archives of the Nebraska State Historical Society; Lincoln, Nebraska
+  2 _APID 1,61335::179112

@@ -1,0 +1,106 @@
+Name: John A Woodbery
+Person ID: 212776897621
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212776897621/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+John A Woodbery
+
+BIRTH 08 SEP 1717 • Mullins, Marion Co., South Carolina, USA
+
+DEATH 1765 • Mullins, Marion, South Carolina, USA
+
+6th great-grandfatherAdd tags
+Hints7Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1717
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+08 SEP 1717 • Mullins, Marion Co., South Carolina, USA
+
+Possible marriage records
+Search
+Close
+
+1741
+Age
+23
+
+Birth of son Jonah Woodbery Sr (1741–1800)
+
+16 Jul 1741 • Socastee, Horry, South Carolina, United States
+
+1744
+Age
+27
+
+Death of father Peter Woodberry (1682–1744)
+
+1744 • Colleton District, South Carolina
+
+1753
+Age
+36
+
+Death of wife Margaret Collins (1725–1753)
+
+1753 • South Carolina, USA
+
+1765
+Age
+48
+
+Select fact
+Death
+
+1765 • Mullins, Marion, South Carolina, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Peter Woodberry
+
+1682–1744
+
+Add mother
+Spouse and children
+Margaret Collins
+
+1725–1753
+
+Jonah Woodbery Sr
+
+1741–1800
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: John A /Woodbery/
+    GIVN: John A
+    SURN: Woodbery
+  SEX: M
+  FAMC: @F85@
+  FAMS: @F15@
+  BIRT: 
+    DATE: 08 SEP 1717
+    PLAC: Mullins, Marion Co., South Carolina, USA
+  DEAT: 
+    DATE: 1765
+    PLAC: Mullins, Marion, South Carolina, USA

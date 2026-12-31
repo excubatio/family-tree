@@ -1,0 +1,374 @@
+Name: Col. William Washington Harrell, CSA
+Person ID: 212220322408
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212220322408/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Col. William Washington Harrell, CSA
+
+BIRTH 17 OCTOBER 1822 • Bainbridge, Decatur County, Georgia, United States of America
+
+DEATH 13 JANUARY 1913 • Climax, Decatur County, Georgia, United States of America
+
+4th great-grandfatherAdd tags
+Hints3Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1822
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+17 October 1822 • Bainbridge, Decatur County, Georgia, United States of America
+
+Description
+3 sources
+
+1843
+Age
+20
+
+Select fact
+Marriage
+
+29 Jun 1843 • Decatur, Georgia
+
+1 source
+
+1844
+Age
+21
+
+Birth of son 2nd Lt. John Duke Harrell, CSA (1844–1905)
+
+9 April 1844 • Decatur, Georgia, USA
+
+1846
+Age
+23
+
+Birth of daughter Martha Isabella Bruton (1846–1874)
+
+28 January 1846
+
+1847
+Age
+25
+
+Birth of son William J P Harrell (1847–)
+
+abt 1847
+
+1850
+Age
+28
+
+Select fact
+Residence
+
+1850 • District 22, Decatur, Georgia, USA
+
+Occupation: Farmer
+
+1 source
+
+1852
+Age
+29
+
+Birth of son Charles Harrell (1852–1895)
+
+16 June 1852 • Bainbridge, Decatur County, Georgia, United States of America
+
+1857
+Age
+35
+
+Death of mother Sarah "Sally" Brock (1803–1857)
+
+23 Oct 1857 • Decatur County, Georgia (Buried near old Harrell's Mill)
+
+1860
+Age
+38
+
+Select fact
+Residence
+
+1860 • Bainbridge, Bainbridge, Decatur, Georgia, USA
+
+Occupation: Farmer
+
+1 source
+
+1866
+Age
+43
+
+Birth of daughter Annie Clifford Wilson (1866–1916)
+
+27 April 1866 • Bainbridge, Decatur County, Georgia, United States of America
+
+1866
+Age
+44
+
+Select fact
+Residence
+
+1866 • Georgia, USA
+
+Description
+1 source
+
+1874
+Age
+51
+
+Death of daughter Martha Isabella Bruton (1846–1874)
+
+11 August 1874
+
+1876
+Age
+53
+
+Death of father John Honeywell Harrell (Sr .) (Reverend) (1802–1876)
+
+09 May 1876 • Buried near old Harrells Mill, Decatur County, Georgia
+
+1882
+Age
+59
+
+Death of wife Ann Beatrice Streeter Bird (1826–1882)
+
+30 July 1882 • Bainbridge, Decatur County, Georgia, United States of America
+
+1895
+Age
+72
+
+Death of son Charles Harrell (1852–1895)
+
+29 July 1895 • Bainbridge, Decatur County, Georgia, United States of America
+
+1905
+Age
+82
+
+Death of son 2nd Lt. John Duke Harrell, CSA (1844–1905)
+
+10 Oct 1905 • Bainbridge, Decatur, Georgia, USA
+
+1913
+Age
+90
+
+Select fact
+Death
+
+13 January 1913 • Climax, Decatur County, Georgia, United States of America
+
+1 source
+Select fact
+Burial
+
+Bainbridge, Decatur County, Georgia, United States of America
+
+1 source
+Select fact
+Residence
+
+Decatur County, Georgia
+
+Description
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1850 United States Federal Census
+
+Select source
+
+1860 United States Federal Census
+
+Select source
+
+Georgia Marriages, 1699-1944
+
+Select source
+
+U.S., Civil War Soldier Records and Profiles, 1861-1865
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Select source
+
+U.S., IRS Tax Assessment Lists, 1862-1918
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+John Honeywell Harrell (Sr .) (Reverend)
+
+1802–1876
+
+Sarah "Sally" Brock
+
+1803–1857
+
+Spouse and children
+Ann Beatrice Streeter Bird
+
+1826–1882
+
+2nd Lt. John Duke Harrell, CSA
+
+1844–1905
+
+Martha Isabella Bruton
+
+1846–1874
+
+William J P Harrell
+
+1847–
+
+Charles Harrell
+
+1852–1895
+
+Annie Clifford Wilson
+
+1866–1916
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Col. William Washington /Harrell, CSA/
+    GIVN: Col. William Washington
+    SURN: Harrell, CSA
+    SOUR: U.S., IRS Tax Assessment Lists, 1862-1918 @S673696129@
+      PAGE: The National Archives and Records Administration; Washington, D.C.; Internal Revenue Assessment Lists for Georgia, 1865-1866; Series: M762; Roll: 4; Description: District 2; Monthly and Special Lists; Aug. 1865-Dec. 1866; Record Group: 58, Records of the I
+      _APID: 1,1264::2921943
+    SOUR: U.S., Civil War Soldier Records and Profiles, 1861-1865 @S670282613@
+      PAGE: Historical Data Systems, Inc.; Duxbury, MA 02331; American Civil War Research Database
+      _APID: 1,1555::10666
+    SOUR: 1860 United States Federal Census @S598775867@
+      PAGE: The National Archives in Washington D.C.; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M653; Residence Date: 1860; Home in 1860: Bainbridge, Decatur, Georgia; Roll: M653_119; Page: 101; Family History Library F
+      _APID: 1,7667::10993368
+    SOUR: Georgia Marriages, 1699-1944 @S673696097@
+      _APID: 1,7839::83258
+    SOUR: 1850 United States Federal Census @S598775873@
+      PAGE: The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: District 22, Decatur, Georgia; Roll: 67; Page: 57a
+      _APID: 1,8054::18597214
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/73141259/william-washington-harrell
+      _APID: 1,60525::41472759
+  SEX: M
+  FAMC: @F59@
+  FAMS: @F4@
+  BIRT: 
+    DATE: 17 October 1822
+    PLAC: Bainbridge, Decatur County, Georgia, United States of America
+    SOUR: 1860 United States Federal Census @S598775867@
+      PAGE: The National Archives in Washington D.C.; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M653; Residence Date: 1860; Home in 1860: Bainbridge, Decatur, Georgia; Roll: M653_119; Page: 101; Family History Library F
+      _APID: 1,7667::10993368
+    SOUR: 1850 United States Federal Census @S598775873@
+      PAGE: The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: District 22, Decatur, Georgia; Roll: 67; Page: 57a
+      _APID: 1,8054::18597214
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/73141259/william-washington-harrell
+      _APID: 1,60525::41472759
+  MARR: 
+    DATE: 29 Jun 1843
+    PLAC: Decatur, Georgia
+    SOUR: Georgia Marriages, 1699-1944 @S673696097@
+      _APID: 1,7839::83258
+  RESI: 
+    DATE: 1850
+    PLAC: District 22, Decatur, Georgia, USA
+    SOUR: 1850 United States Federal Census @S598775873@
+      PAGE: The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: District 22, Decatur, Georgia; Roll: 67; Page: 57a
+      _APID: 1,8054::18597214
+    NOTE: Occupation: Farmer
+  RESI: 
+    DATE: 1860
+    PLAC: Bainbridge, Bainbridge, Decatur, Georgia, USA
+    SOUR: 1860 United States Federal Census @S598775867@
+      PAGE: The National Archives in Washington D.C.; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M653; Residence Date: 1860; Home in 1860: Bainbridge, Decatur, Georgia; Roll: M653_119; Page: 101; Family History Library F
+      _APID: 1,7667::10993368
+    NOTE: Occupation: Farmer
+  RESI: 
+    DATE: 1866
+    PLAC: Georgia, USA
+    SOUR: U.S., IRS Tax Assessment Lists, 1862-1918 @S673696129@
+      PAGE: The National Archives and Records Administration; Washington, D.C.; Internal Revenue Assessment Lists for Georgia, 1865-1866; Series: M762; Roll: 4; Description: District 2; Monthly and Special Lists; Aug. 1865-Dec. 1866; Record Group: 58, Records of the I
+      _APID: 1,1264::2921943
+  RESI: 
+    PLAC: Decatur County, Georgia
+    SOUR: U.S., Civil War Soldier Records and Profiles, 1861-1865 @S670282613@
+      PAGE: Historical Data Systems, Inc.; Duxbury, MA 02331; American Civil War Research Database
+      _APID: 1,1555::10666
+  DEAT: 
+    DATE: 13 January 1913
+    PLAC: Climax, Decatur County, Georgia, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/73141259/william-washington-harrell
+      _APID: 1,60525::41472759
+  BURI: 
+    PLAC: Bainbridge, Decatur County, Georgia, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/73141259/william-washington-harrell
+      _APID: 1,60525::41472759
+  SOUR: U.S., IRS Tax Assessment Lists, 1862-1918 @S673696129@
+    PAGE: The National Archives and Records Administration; Washington, D.C.; Internal Revenue Assessment Lists for Georgia, 1865-1866; Series: M762; Roll: 4; Description: District 2; Monthly and Special Lists; Aug. 1865-Dec. 1866; Record Group: 58, Records of the I
+    _APID: 1,1264::2921943
+  SOUR: U.S., Civil War Soldier Records and Profiles, 1861-1865 @S670282613@
+    PAGE: Historical Data Systems, Inc.; Duxbury, MA 02331; American Civil War Research Database
+    _APID: 1,1555::10666
+  SOUR: 1860 United States Federal Census @S598775867@
+    PAGE: The National Archives in Washington D.C.; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M653; Residence Date: 1860; Home in 1860: Bainbridge, Decatur, Georgia; Roll: M653_119; Page: 101; Family History Library F
+    _APID: 1,7667::10993368
+  SOUR: Georgia Marriages, 1699-1944 @S673696097@
+    _APID: 1,7839::83258
+  SOUR: 1850 United States Federal Census @S598775873@
+    PAGE: The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: District 22, Decatur, Georgia; Roll: 67; Page: 57a
+    _APID: 1,8054::18597214
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    DATA: 
+      WWW: https://www.findagrave.com/memorial/73141259/william-washington-harrell
+    _APID: 1,60525::41472759
+  OBJE: @O138@ (William Washington Harrell)
+    _PRIM: Y
+  OBJE: @O100@ (W W Harrell Admin 1863 1)
+  OBJE: @O134@ (WW Harrell Estate 1913)
+  OBJE: @O54@ (Notes from &quot;Memoirs of Georgia&quot; pages 588-589:)
+  OBJE: @O72@ (William Washington Harrell Muster)
+  OBJE: @O170@ (The Atlanta Constitution 14 Jan 1913)
+  OBJE: @O105@ (W W Harrell - Decatur House)
+  OBJE: @O221@ (Harrel-Bird Marriage Certificate)
+  OBJE: @O93@ (William W Harrell Obituary 1913)
+  OBJE: @O2@ (Harrell - Bird Marriage License)
+  OBJE: @O66@ (The William W. Harrell Family Bible)

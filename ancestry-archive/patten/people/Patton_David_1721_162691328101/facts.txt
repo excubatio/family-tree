@@ -1,0 +1,206 @@
+Name: David Patton
+Person ID: 162691328101
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162691328101/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+David Patton
+
+BIRTH 1721 • Londonderry, Northern Ireland
+
+DEATH SEPTEMBER, 1784 • Paxtan Township, Dauphin County, Pennsylvania, USA
+
+7th great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1721
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1721 • Londonderry, Northern Ireland
+
+1725
+Age
+4
+
+Birth of brother Captain Henry Patton (1725–)
+
+abt 1725 • Virginia
+
+1727
+Age
+6
+
+Birth of half-sister Elizabeth Patton (1727–1818)
+
+1727 • Chester County, Pennsylvania, USA
+
+1730
+Age
+9
+
+Death of mother Mary Byrne (1692–1730)
+
+09 Jan 1730 • Marlboro, Chester County, Pennsylvania, USA
+
+1730
+Age
+9
+
+Birth of brother James Peyton/Patton (1730–1803)
+
+1730 • Londonderry, County Londonderry, Ireland
+
+1730
+Age
+9
+
+Birth of brother Matthew Patton (1730–1772)
+
+ABT 1730 • Londonderry, County Londonderry, Ireland
+
+1731
+Age
+10
+
+Birth of half-brother Hugh Patton (1731–1795)
+
+1731 • Chester County, Pennsylvania, USA
+
+1742
+Age
+21
+
+Death of father William Patton (1691–1742)
+
+5 Sep 1742 • West Marlborough Township, Chester County, Pennsylvania, United States
+
+Possible marriage records
+Search
+Close
+
+1753
+Age
+32
+
+Death of sister Jane Patton (1711–1753)
+
+1753 • Rowan County, North Carolina, United States
+
+1755
+Age
+34
+
+Death of brother James PATTON (1713–1755)
+
+08 JUL 1755 • Virginia, USA
+
+1760
+Age
+39
+
+Death of sister Mary Elizabeth Patton (1710–1760)
+
+10 Aug 1760 • Rowan County, North Carolina USA
+
+1770
+Age
+49
+
+Death of brother John Logan PATTON (1718–1770)
+
+1770 • Rowan County, North Carolina, United States
+
+1771
+Age
+50
+
+Death of sister Prudence Hathaway Patton (1706–1771)
+
+1771 • Fayette City, Fayette, Pennsylvania, United States
+
+1772
+Age
+51
+
+Death of brother Capt. Robert Patton (1715–1772)
+
+6 May 1772 • Hiwassee Reservoir, Cherokee, North Carolina, United States
+
+1772
+Age
+51
+
+Death of brother Matthew Patton (1730–1772)
+
+1772 • , Rowan, North Carolina, USA
+
+1780
+Age
+59
+
+Death of brother William Patton (1716–1780)
+
+1780 • Guilford County, North Carolina, USA
+
+1784
+Age
+63
+
+Select fact
+Death
+
+September, 1784 • Paxtan Township, Dauphin County, Pennsylvania, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+William Patton
+
+1691–1742
+
+Mary Byrne
+
+1692–1730
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME David /Patton/
+  2 GIVN David
+  2 SURN Patton
+  1 SEX M
+  1 FAMC @F72@
+  1 BIRT
+  2 DATE 1721
+  2 PLAC Londonderry, Northern Ireland
+  1 DEAT
+  2 DATE September, 1784
+  2 PLAC Paxtan Township,  Dauphin County, Pennsylvania, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 112175947481:1030:90494741

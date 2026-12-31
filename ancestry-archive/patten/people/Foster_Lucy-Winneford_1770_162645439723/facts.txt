@@ -1,0 +1,101 @@
+Name: Lucy Winneford Foster
+Person ID: 162645439723
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162645439723/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Lucy Winneford Foster
+
+BIRTH 1770 • Oglethorpe, Georgia, United States
+
+DEATH APR 1860 • Oglethorpe, Georgia, USA
+
+great-grandmother of husband of 2nd cousin 4x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1770
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1770 • Oglethorpe, Georgia, United States
+
+1785
+Age
+15
+
+Select fact
+Marriage
+
+3 Oct 1785 • Rowan, North Carolina
+
+1795
+Age
+25
+
+Birth of daughter Cynthia "Centhy" Jones (1795–1850)
+
+1795 • Oglethorpe County, Georgia, USA
+
+1850
+Age
+80
+
+Death of daughter Cynthia "Centhy" Jones (1795–1850)
+
+1850 • Madison County, Georgia, USA
+
+1860
+Age
+90
+
+Select fact
+Death
+
+Apr 1860 • Oglethorpe, Georgia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Add spouse
+Cynthia "Centhy" Jones
+
+1795–1850
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Lucy Winneford  /Foster/
+  2 GIVN Lucy Winneford 
+  2 SURN Foster
+  1 SEX F
+  1 FAMS @F161@
+  1 BIRT
+  2 DATE 1770
+  2 PLAC Oglethorpe, Georgia, United States
+  1 MARR
+  2 DATE 3 Oct 1785
+  2 PLAC Rowan, North Carolina
+  1 DEAT
+  2 DATE Apr 1860
+  2 PLAC Oglethorpe, Georgia, USA
+  1 OBJE @O59@
+  2 _PRIM Y

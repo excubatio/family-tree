@@ -1,0 +1,190 @@
+Name: Virginia Blount Estes
+Person ID: 212221824377
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212221824377/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Virginia Blount Estes
+
+BIRTH 13 JULY 1849 • Granville, North Carolina, USA
+
+DEATH 24 APR 1932 • Crossville, DeKalb, Alabama, USA
+
+2nd great-grandauntAdd tags
+Hints14Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1849
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+13 July 1849 • Granville, North Carolina, USA
+
+1851
+Age
+2
+
+Birth of sister Emily C. Estes (1851–1940)
+
+Abt 1851 • Alabama
+
+1853
+Age
+3
+
+Birth of brother Sanders Eaton Estes (1853–1860)
+
+06 Jul 1853 • ,Cherokee County,Alabama,United States (?)
+
+1854
+Age
+5
+
+Birth of brother Thomas Estes (1854–1886)
+
+abt 1854 • Alabama
+
+1857
+Age
+8
+
+Birth of brother Irey Wythe Estes (1857–1937)
+
+Abt 1857 • Alabama
+
+1859
+Age
+9
+
+Birth of brother Samuel Bumpus Estes (1859–1941)
+
+7 February 1859 • Centre, Cherokee County, Alabama, USA
+
+1860
+Age
+11
+
+Death of brother Sanders Eaton Estes (1853–1860)
+
+Bef 1860 • Alabama
+
+1862
+Age
+12
+
+Birth of sister Mary Alice Estes (1862–1920)
+
+3 Apr 1862 • , , Alabama, USA
+
+1864
+Age
+14
+
+Birth of sister Joanna Florence Estes (1864–1911)
+
+28 May 1864 • , , Alabama, USA
+
+Possible marriage records
+Hints
+Close
+
+1886
+Age
+37
+
+Death of brother Thomas Estes (1854–1886)
+
+23 Nov 1886
+
+1889
+Age
+40
+
+Death of mother Harriet Martha Holmes (1825–1889)
+
+29 Oct 1889 • ,Cherokee County,Alabama,United States (?)
+
+1893
+Age
+43
+
+Death of father James Arthur Estes (1821–1893)
+
+4 January 1893 • Cherokee County,Alabama,United States (?)
+
+1911
+Age
+61
+
+Death of sister Joanna Florence Estes (1864–1911)
+
+27 Jun 1911 • , , Alabama, USA
+
+1920
+Age
+70
+
+Death of sister Mary Alice Estes (1862–1920)
+
+16 Apr 1920 • , , Alabama, USA
+
+1932
+Age
+82
+
+Select fact
+Death
+
+24 Apr 1932 • Crossville, DeKalb, Alabama, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+James Arthur Estes
+
+1821–1893
+
+Harriet Martha Holmes
+
+1825–1889
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Virginia Blount /Estes/
+    GIVN: Virginia Blount
+    SURN: Estes
+  SEX: F
+  FAMC: @F72@
+  BIRT: 
+    DATE: 13 July 1849
+    PLAC: Granville, North Carolina, USA
+  DEAT: 
+    DATE: 24 Apr 1932
+    PLAC: Crossville, DeKalb, Alabama, USA
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 382071065073:1030:49054888

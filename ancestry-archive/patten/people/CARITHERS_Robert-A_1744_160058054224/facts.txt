@@ -1,0 +1,97 @@
+Name: Robert A CARITHERS
+Person ID: 160058054224
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/160058054224/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Robert A CARITHERS
+
+BIRTH 30 MAR 1744 • Lancaster, Pennsylvania, USA
+
+DEATH 04 OCT 1832 • Madison, Georgia, USA
+
+6th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1744
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+30 Mar 1744 • Lancaster, Pennsylvania, USA
+
+1782
+Age
+38
+
+Select fact
+Marriage
+
+18 Apr 1782 • Abbeville, South Carolina, USA
+
+Mary LUCKIE
+
+1758–1842
+
+1784
+Age
+40
+
+Birth of son James Walton CARITHERS (1784–1842)
+
+25 Oct 1784 • Union, South Carolina, USA
+
+1832
+Age
+88
+
+Select fact
+Death
+
+04 Oct 1832 • Madison, Georgia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Mary LUCKIE
+
+1758–1842
+
+James Walton CARITHERS
+
+1784–1842
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Robert A /CARITHERS/
+  2 GIVN Robert A
+  2 SURN CARITHERS
+  1 SEX M
+  1 FAMS @F26@
+  1 BIRT
+  2 DATE 30 Mar 1744
+  2 PLAC Lancaster, Pennsylvania, USA
+  1 DEAT
+  2 DATE 04 Oct 1832
+  2 PLAC Madison, Georgia, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree

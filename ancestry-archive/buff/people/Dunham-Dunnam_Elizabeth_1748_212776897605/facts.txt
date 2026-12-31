@@ -1,0 +1,94 @@
+Name: Elizabeth Dunham\Dunnam
+Person ID: 212776897605
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212776897605/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Elizabeth Dunham/Dunnam
+
+BIRTH 1748 • Marion County, South Carolina
+
+DEATH 1831 • Marion County, South Carolina
+
+5th great-grandmotherAdd tags
+Hints10Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1748
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1748 • Marion County, South Carolina
+
+Possible marriage records
+Search
+Close
+
+1785
+Age
+37
+
+Birth of son Collin Woodbery Jr. (1785–1856)
+
+1785 • Georgetown, South Carolina
+
+1800
+Age
+52
+
+Death of husband Jonah Woodbery Sr (1741–1800)
+
+1800 • Brittons Neck, Marion, South Carolina, United States
+
+1831
+Age
+83
+
+Select fact
+Death
+
+1831 • Marion County, South Carolina
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Spouse and children
+Jonah Woodbery Sr
+
+1741–1800
+
+Collin Woodbery Jr.
+
+1785–1856
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Elizabeth /Dunham\Dunnam/
+    GIVN: Elizabeth
+    SURN: Dunham\Dunnam
+  SEX: F
+  FAMS: @F5@
+  BIRT: 
+    DATE: 1748
+    PLAC: Marion County, South Carolina
+  DEAT: 
+    DATE: 1831
+    PLAC: Marion County, South Carolina
+  OBJE: @O140@ (Elizabeth Dunham Will page 2)
+    _PRIM: Y

@@ -1,0 +1,116 @@
+Name: Maria Elisabeth Reuter
+Person ID: 27575131418
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27575131418/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Maria Elisabeth Reuter
+
+BIRTH 1715 • Virginia, United States
+
+DEATH 1750 • North Carolina, United States
+
+8th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1715
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1715 • Virginia, United States
+
+1730
+Age
+15
+
+Select fact
+Marriage
+
+bef. 1730 • Northampton, North Carolina, United States
+
+Abraham Scott
+
+1710–1750
+
+1730
+Age
+15
+
+Birth of daughter Martha Scott (1730–1758)
+
+1730 • Craven, North Carolina
+
+1742
+Age
+27
+
+Select fact
+Marriage
+
+1742 • Northampton, North Carolina, United States
+
+Abraham Scott
+
+1710–1750
+
+1750
+Age
+35
+
+Select fact
+Death
+
+1750 • North Carolina, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Abraham Scott
+
+1710–1750
+
+Martha Scott
+
+1730–1758
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Maria Elisabeth /Reuter/
+  2 GIVN Maria Elisabeth
+  2 SURN Reuter
+  1 SEX F
+  1 FAMS @F51@
+  1 BIRT
+  2 DATE 1715
+  2 PLAC Virginia, United States
+  1 DEAT
+  2 DATE 1750
+  2 PLAC North Carolina, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 959292834:1030:18489365

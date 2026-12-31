@@ -1,0 +1,93 @@
+Name: Elizabeth Wynn Eberhart
+Person ID: 162785004054
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162785004054/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Elizabeth Wynn Eberhart
+
+BIRTH 1779 • Burke, North Carolina, United States
+
+DEATH 1830 • Madison, Georgia, United States
+
+5th great-grandmotherAdd tags
+Hints9Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1779
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1779 • Burke, North Carolina, United States
+
+Possible marriage records
+Hints
+Close
+
+1827
+Age
+48
+
+Birth of daughter Sarah Susannah Wood (1827–1920)
+
+abt 1827 • Georgia
+
+1828
+Age
+49
+
+Death of husband Samuel Richard Woods III (1774–1828)
+
+July 1 1828 • Madison County, Georgia, USA
+
+1830
+Age
+51
+
+Select fact
+Death
+
+1830 • Madison, Georgia, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add mother
+Spouse and children
+Samuel Richard Woods III
+
+1774–1828
+
+Sarah Susannah Wood
+
+1827–1920
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Elizabeth Wynn /Eberhart/
+  2 GIVN Elizabeth Wynn
+  2 SURN Eberhart
+  1 SEX F
+  1 FAMS @F58@
+  1 BIRT
+  2 DATE 1779
+  2 PLAC Burke, North Carolina, United States
+  1 DEAT
+  2 DATE 1830
+  2 PLAC Madison, Georgia, United States

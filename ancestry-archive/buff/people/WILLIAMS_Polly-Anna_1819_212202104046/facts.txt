@@ -1,0 +1,151 @@
+Name: Polly Anna WILLIAMS
+Person ID: 212202104046
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212202104046/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Polly Anna WILLIAMS
+
+BIRTH 10 MAY 1819 • Wilmington, Brunswick, North Carolina, United States
+
+DEATH 30 AUG 1848 • Attapulgus, Decatur, Georgia, United States
+
+3rd great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1819
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+10 May 1819 • Wilmington, Brunswick, North Carolina, United States
+
+1773
+
+Select fact
+Marriage
+
+1773-1865 • South Carolina
+
+1836
+Age
+17
+
+Select fact
+Marriage
+
+abt 1836
+
+Samuel Collins Woodbery
+
+1813–1894
+
+1840
+Age
+21
+
+Birth of son Samuel Woodbery (1840–)
+
+ABT 1840 • Florida
+
+1844
+Age
+24
+
+Birth of daughter Margaret "Maggie" Florida Woodberry (1844–1915)
+
+16 Mar 1844 • Quincy, Gadsden, Florida, United States
+
+1846
+Age
+26
+
+Birth of son Edward Benson Woodbery (1846–1892)
+
+10 FEB 1846 • Florida
+
+1846
+Age
+27
+
+Birth of son Benjamin Woodberry (1846–)
+
+ABT 1846
+
+1848
+Age
+29
+
+Select fact
+Death
+
+30 Aug 1848 • Attapulgus, Decatur, Georgia, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Samuel Collins Woodbery
+
+1813–1894
+
+Samuel Woodbery
+
+1840–
+
+Margaret "Maggie" Florida Woodberry
+
+1844–1915
+
+Edward Benson Woodbery
+
+1846–1892
+
+Benjamin Woodberry
+
+1846–
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Polly Anna /WILLIAMS/
+    GIVN: Polly Anna
+    SURN: WILLIAMS
+  SEX: F
+  FAMS: @F83@
+  BIRT: 
+    DATE: 10 May 1819
+    PLAC: Wilmington, Brunswick, North Carolina, United States
+  MARR: 
+    DATE: 1773-1865
+    PLAC: South Carolina
+  DEAT: 
+    DATE: 30 Aug 1848
+    PLAC: Attapulgus, Decatur, Georgia, United States
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 34051690134:1030:60022812
+    _APID: 192096485926:1030:22731763
+    _APID: 272396309904:1030:12249571

@@ -1,0 +1,160 @@
+Name: William Loftis
+Person ID: 162223105124
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162223105124/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+William Loftis
+
+BIRTH ABT 1800 • Virginia
+
+DEATH Unknown
+
+5th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1800
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+abt 1800 • Virginia
+
+Description
+1 source
+
+1824
+Age
+24
+
+Select fact
+Marriage
+
+10 Feb 1824 • Elbert, Georgia
+
+Catherine King
+
+1800–
+
+1 source
+
+1828
+Age
+28
+
+Birth of son William F. Loftis (1828–1912)
+
+12 February 1828 • Georgia
+
+1870
+Age
+70
+
+Select fact
+Residence
+
+1870 • Centerville, Elbert, Georgia, USA
+
+Residence Post Office: Elberton
+
+1 source
+
+1912
+Age
+112
+
+Death of son William F. Loftis (1828–1912)
+
+17 January 1912 • Georgia, USA
+
+Select fact
+Military
+
+Georgia
+
+Description
+1 source
+Possible death records
+Search
+Close
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1870 United States Federal Census
+
+Select source
+
+Georgia Marriages to 1850
+
+Select source
+
+U.S. Civil War Soldiers, 1861-1865
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Catherine King
+
+1800–
+
+William F. Loftis
+
+1828–1912
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME William /Loftis/
+  2 GIVN William
+  2 SURN Loftis
+  2 SOUR @S_964091279@
+  3 _APID 1,1138::1721767
+  2 SOUR @S_964092069@
+  3 _APID 1,2085::102413
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Centerville, Elbert, Georgia; Roll: M593_148; Page: 197A; Family History Library Film: 545647
+  3 _APID 1,7163::3125113
+  1 SEX M
+  1 FAMS @F105@
+  1 BIRT
+  2 DATE abt 1800
+  2 PLAC Virginia
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Centerville, Elbert, Georgia; Roll: M593_148; Page: 197A; Family History Library Film: 545647
+  3 _APID 1,7163::3125113
+  1 RESI
+  2 DATE 1870
+  2 PLAC Centerville, Elbert, Georgia, USA
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Centerville, Elbert, Georgia; Roll: M593_148; Page: 197A; Family History Library Film: 545647
+  3 _APID 1,7163::3125113
+  2 NOTE Residence Post Office: Elberton
+  1 _MILT
+  2 PLAC Georgia
+  2 SOUR @S_964091279@
+  3 _APID 1,1138::1721767
+  1 SOUR @S_964091279@
+  2 _APID 1,1138::1721767
+  1 SOUR @S_964092069@
+  2 _APID 1,2085::102413
+  1 SOUR @S_964072434@
+  2 PAGE Year: 1870; Census Place: Centerville, Elbert, Georgia; Roll: M593_148; Page: 197A; Family History Library Film: 545647
+  2 _APID 1,7163::3125113

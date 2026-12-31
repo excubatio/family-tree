@@ -1,0 +1,118 @@
+Name: Margaret Donlin
+Person ID: 162221408450
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162221408450/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Margaret Donlin
+
+BIRTH 13 OCT 1905 • Ft Randall G, South Dakota
+
+DEATH 14 APR 1992
+
+great-grandauntAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1905
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+13 Oct 1905 • Ft Randall G, South Dakota
+
+Description
+1 source
+
+1909
+Age
+3
+
+Death of mother Catherine Cassidy (1871–1909)
+
+6 March 1909 • Charles Mix County, Nebraska, United States
+
+Possible marriage records
+Hints
+Close
+
+1954
+Age
+48
+
+Death of father Thomas Donlin (1869–1954)
+
+10 Oct 1954 • U S Hwy 281, Boyd, Nebraska, United States
+
+1978
+Age
+72
+
+Death of brother Thomas F Donlin (1902–1978)
+
+Aug 1978 • Bristow, Boyd, Nebraska, United States of America
+
+1992
+Age
+86
+
+Select fact
+Death
+
+14 Apr 1992
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+U.S., Social Security Applications and Claims Index, 1936-2007
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Thomas Donlin
+
+1869–1954
+
+Catherine Cassidy
+
+1871–1909
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Margaret /Donlin/
+  2 GIVN Margaret
+  2 SURN Donlin
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::35018223
+  1 SEX F
+  1 FAMC @F46@
+  1 BIRT
+  2 DATE 13 Oct 1905
+  2 PLAC Ft Randall G, South Dakota
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::35018223
+  1 DEAT
+  2 DATE 14 Apr 1992
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::35018223
+  1 SOUR @S_964090844@
+  2 _APID 1,60901::35018223

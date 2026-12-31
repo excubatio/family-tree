@@ -1,0 +1,274 @@
+Name: Hannah (Annie) Buff
+Person ID: 212548114708
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212548114708/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Hannah (Annie) Buff
+
+BIRTH 1862 • Russia
+
+DEATH Unknown
+
+wife of 2nd great-granduncleAdd tags
+Hints5Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1862
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1862 • Russia
+
+Description
+3 sources
+
+1886
+Age
+24
+
+Birth of son Abraham Buff (1886–)
+
+1886 • Russia
+
+1887
+Age
+25
+
+Select fact
+Arrival
+
+1887
+
+Description
+1 source
+
+1888
+Age
+26
+
+Select fact
+Arrival
+
+1888
+
+Description
+1 source
+
+1891
+Age
+29
+
+Birth of daughter Flora Buff (1891–)
+
+1891 • New York
+
+1892
+Age
+30
+
+Birth of daughter Bessie Buff (1892–)
+
+1892 • New York
+
+1896
+Age
+34
+
+Birth of daughter Eva Buff (1896–)
+
+1896 • New York
+
+1910
+Age
+48
+
+Select fact
+Residence
+
+1910 • Rochester Ward 7, Monroe, New York, USA
+
+Description
+1 source
+
+1920
+Age
+58
+
+Select fact
+Residence
+
+1920 • Rochester Ward 7, Monroe, New York, USA
+
+Description
+1 source
+
+1925
+Age
+63
+
+Select fact
+Residence
+
+1925 • Rochester Ward 07, Monroe
+
+Relation to Head: Wife
+
+1 source
+
+1926
+Age
+64
+
+Death of husband Isaac Israel "Srol Itzko" Buff (1868–1926)
+
+8 Apr 1926 • Rochester, New York, USA
+
+1927
+Age
+65
+
+Select fact
+Residence
+
+1927 • Rochester, New York, USA
+
+Description
+1 source
+Possible death records
+Hints
+Close
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+1920 United States Federal Census
+
+Select source
+
+New York, County Marriage Records, 1847-1849, 1907-1936
+
+Select source
+
+New York, State Census, 1925
+
+Select source
+
+U.S. City Directories, 1822-1995
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Isaac Israel "Srol Itzko" Buff
+
+1868–1926
+
+Abraham Buff
+
+1886–
+
+Flora Buff
+
+1891–
+
+Bessie Buff
+
+1892–
+
+Eva Buff
+
+1896–
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Hannah (Annie) /Buff/
+    GIVN: Hannah (Annie)
+    SURN: Buff
+    SOUR: U.S. City Directories, 1822-1995 @S598762372@
+      _APID: 1,2469::1210585637
+    SOUR: New York, State Census, 1925 @S598762277@
+      PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1925; Election District: 03; Assembly District: 03; City: Rochester Ward 07; County: Monroe; Page: 37
+      _APID: 1,2704::15076229
+    SOUR: 1920 United States Federal Census @S598762338@
+      _APID: 1,6061::90944205
+    SOUR: 1910 United States Federal Census @S598763223@
+      _APID: 1,7884::110045032
+    SOUR: New York, County Marriage Records, 1847-1849, 1907-1936 @S598763308@
+      _APID: 1,61377::1500850717
+  SEX: F
+  FAMS: @F32@
+  BIRT: 
+    DATE: 1862
+    PLAC: Russia
+    SOUR: New York, State Census, 1925 @S598762277@
+      PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1925; Election District: 03; Assembly District: 03; City: Rochester Ward 07; County: Monroe; Page: 37
+      _APID: 1,2704::15076229
+    SOUR: 1920 United States Federal Census @S598762338@
+      _APID: 1,6061::90944205
+    SOUR: 1910 United States Federal Census @S598763223@
+      _APID: 1,7884::110045032
+  EVEN: 
+    TYPE: Arrival
+    DATE: 1887
+    SOUR: 1910 United States Federal Census @S598763223@
+      _APID: 1,7884::110045032
+  EVEN: 
+    TYPE: Arrival
+    DATE: 1888
+    SOUR: 1920 United States Federal Census @S598762338@
+      _APID: 1,6061::90944205
+  RESI: 
+    DATE: 1910
+    PLAC: Rochester Ward 7, Monroe, New York, USA
+    SOUR: 1910 United States Federal Census @S598763223@
+      _APID: 1,7884::110045032
+  RESI: 
+    DATE: 1920
+    PLAC: Rochester Ward 7, Monroe, New York, USA
+    SOUR: 1920 United States Federal Census @S598762338@
+      _APID: 1,6061::90944205
+  RESI: 
+    DATE: 1925
+    PLAC: Rochester Ward 07, Monroe
+    SOUR: New York, State Census, 1925 @S598762277@
+      PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1925; Election District: 03; Assembly District: 03; City: Rochester Ward 07; County: Monroe; Page: 37
+      _APID: 1,2704::15076229
+    NOTE: Relation to Head: Wife
+  RESI: 
+    DATE: 1927
+    PLAC: Rochester, New York, USA
+    SOUR: U.S. City Directories, 1822-1995 @S598762372@
+      _APID: 1,2469::1210585637
+  SOUR: U.S. City Directories, 1822-1995 @S598762372@
+    _APID: 1,2469::1210585637
+  SOUR: New York, State Census, 1925 @S598762277@
+    PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1925; Election District: 03; Assembly District: 03; City: Rochester Ward 07; County: Monroe; Page: 37
+    _APID: 1,2704::15076229
+  SOUR: 1920 United States Federal Census @S598762338@
+    _APID: 1,6061::90944205
+  SOUR: 1910 United States Federal Census @S598763223@
+    _APID: 1,7884::110045032
+  SOUR: New York, County Marriage Records, 1847-1849, 1907-1936 @S598763308@
+    _APID: 1,61377::1500850717

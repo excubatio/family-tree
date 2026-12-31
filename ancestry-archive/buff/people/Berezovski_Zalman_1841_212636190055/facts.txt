@@ -1,0 +1,105 @@
+Name: Zalman Berezovski
+Person ID: 212636190055
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212636190055/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Zalman Berezovski
+
+BIRTH 1841 • Ostryna, Grodno, Belarus
+
+DEATH 1854
+
+3rd great-granduncleAdd tags
+Hints2Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1841
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1841 • Ostryna, Grodno, Belarus
+
+1846
+Age
+5
+
+Birth of sister Toyba Berezovski (1846–)
+
+1846 • Ostryna, Grodno, Belarus
+
+1847
+Age
+6
+
+Birth of brother Morris Benjamin "Max" Buff (1847–1927)
+
+1847 • Ostryna, Lida, Grodno, Belarus
+
+1851
+Age
+10
+
+Birth of sister Dvora Rivka Berezovski (1851–)
+
+1851 • Ostryna, Grodno, Belarus
+
+1854
+Age
+13
+
+Select fact
+Death
+
+1854
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Yuda Leib Berezovski
+
+1808–
+
+Sora
+
+1809–
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Zalman /Berezovski/
+    GIVN: Zalman
+    SURN: Berezovski
+  SEX: M
+  FAMC: @F39@
+  BIRT: 
+    DATE: 1841
+    PLAC: Ostryna, Grodno, Belarus
+  DEAT: 
+    DATE: 1854
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 242629368934:1030:201837478

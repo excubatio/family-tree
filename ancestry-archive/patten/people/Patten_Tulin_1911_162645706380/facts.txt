@@ -1,0 +1,147 @@
+Name: Tulin Patten
+Person ID: 162645706380
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162645706380/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Tulin Patten
+
+BIRTH 1911 • Georgia, USA
+
+DEATH Unknown
+
+great-granduncleAdd tags
+Hints2Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1911
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1911 • Georgia, USA
+
+1912
+Age
+1
+
+Birth of brother Carice Newton "Pat" Patten (1912–1982)
+
+24 JUL 1912 • Madison Co, GA
+
+1916
+Age
+5
+
+Birth of brother Alan Daniel [Sr] Patten (1916–1963)
+
+15 FEB 1916 • Madison Co, GA
+
+1918
+Age
+7
+
+Birth of brother Leroy Dalton Patten (1918–1997)
+
+28 FEB 1918 • Madison Co, GA
+
+Possible marriage records
+Search
+Close
+
+1953
+Age
+42
+
+Death of father James David Patten Sr (1878–1953)
+
+6 Jan 1953 • Clarke, Georgia, USA
+
+1963
+Age
+52
+
+Death of brother Alan Daniel [Sr] Patten (1916–1963)
+
+18 JUN 1963 • Greenville, SC
+
+1977
+Age
+66
+
+Death of mother Amanda Evie Lelia Carithers (1886–1977)
+
+23 MAR 1977 • Oakmont Nursing Home, Greenville, Greenville Co, SC
+
+1982
+Age
+71
+
+Death of brother Carice Newton "Pat" Patten (1912–1982)
+
+14 MAY 1982 • Greenville, SC
+
+1989
+Age
+78
+
+Death of brother James Quillan Patten (1910–1989)
+
+5 May 1989 • Raleigh, Wake, North Carolina, United States
+
+1997
+Age
+86
+
+Death of brother Leroy Dalton Patten (1918–1997)
+
+23 SEP 1997 • Raleigh, NC
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+James David Patten Sr
+
+1878–1953
+
+Amanda Evie Lelia Carithers
+
+1886–1977
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Tulin /Patten/
+  2 GIVN Tulin
+  2 SURN Patten
+  1 SEX M
+  1 FAMC @F20@
+  1 BIRT
+  2 DATE 1911
+  2 PLAC Georgia, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 352133883159:1030:163862549
+  2 _APID 420138821723:1030:67895244

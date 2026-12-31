@@ -1,0 +1,80 @@
+Name: Johanna Wiebelhaus
+Person ID: 162221344428
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162221344428/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Johanna Wiebelhaus
+
+BIRTH 15 JAN 1892
+
+DEATH 25 JAN 1893
+
+2nd great-grandauntAdd tags
+Hints7Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1892
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+15 Jan 1892
+
+1893
+Age
+1
+
+Select fact
+Death
+
+25 Jan 1893
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Herman Wiebelhaus
+
+1826–1893
+
+Ann Marie Pietz
+
+1843–1922
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Johanna /Wiebelhaus/
+  2 GIVN Johanna
+  2 SURN Wiebelhaus
+  1 SEX F
+  1 FAMC @F9@
+  1 BIRT
+  2 DATE 15 Jan 1892
+  1 DEAT
+  2 DATE 25 Jan 1893
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 192042330549:1030:69858823

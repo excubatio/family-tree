@@ -1,0 +1,103 @@
+Name: Elizabeth Coillis
+Person ID: 27575696684
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27575696684/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Elizabeth Coillis
+
+BIRTH 1565 • Holborn, Middlesex, England
+
+DEATH OCT 1603 • Fifeshire, Scotland
+
+12th great-grandmotherAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1565
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1565 • Holborn, Middlesex, England
+
+1590
+Age
+25
+
+Birth of son Rev. William Patton (1590–1642)
+
+1590 • Fifeshire, Scotland
+
+1598
+Age
+33
+
+Select fact
+Marriage
+
+29 Aug 1598 • St Martin Ludgate, London, England
+
+Gratian Patten
+
+1565–1603
+
+1603
+Age
+38
+
+Select fact
+Death
+
+Oct 1603 • Fifeshire, Scotland
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Spouse and children
+Gratian Patten
+
+1565–1603
+
+Rev. William Patton
+
+1590–1642
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Elizabeth /Coillis/
+  2 GIVN Elizabeth
+  2 SURN Coillis
+  1 SEX F
+  1 FAMS @F55@
+  1 BIRT
+  2 DATE 1565
+  2 PLAC Holborn, Middlesex, England
+  1 DEAT
+  2 DATE Oct 1603
+  2 PLAC Fifeshire, Scotland
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 18028723820:1030:20238107
+  1 OBJE @O437@
+  2 _PRIM Y

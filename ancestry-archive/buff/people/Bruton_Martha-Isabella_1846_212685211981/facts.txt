@@ -1,0 +1,196 @@
+Name: Martha Isabella Bruton
+Person ID: 212685211981
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212685211981/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Martha Isabella Bruton
+
+BIRTH 28 JANUARY 1846
+
+DEATH 11 AUGUST 1874
+
+3rd great-grandauntAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1846
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+28 January 1846
+
+Description
+2 sources
+
+1847
+Age
+1
+
+Birth of brother William J P Harrell (1847–)
+
+abt 1847
+
+1850
+Age
+4
+
+Select fact
+Residence
+
+1850 • District 22, Decatur, Georgia, USA
+
+Description
+1 source
+
+1852
+Age
+6
+
+Birth of brother Charles Harrell (1852–1895)
+
+16 June 1852 • Bainbridge, Decatur County, Georgia, United States of America
+
+1860
+Age
+14
+
+Select fact
+Residence
+
+1860 • Bainbridge, Bainbridge, Decatur, Georgia, USA
+
+Description
+1 source
+
+1866
+Age
+20
+
+Birth of sister Annie Clifford Wilson (1866–1916)
+
+27 April 1866 • Bainbridge, Decatur County, Georgia, United States of America
+
+Possible marriage records
+Search
+Close
+
+1874
+Age
+28
+
+Select fact
+Death
+
+11 August 1874
+
+1 source
+Select fact
+Burial
+
+Bainbridge, Decatur County, Georgia, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1850 United States Federal Census
+
+Select source
+
+1860 United States Federal Census
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Col. William Washington Harrell, CSA
+
+1822–1913
+
+Ann Beatrice Streeter Bird
+
+1826–1882
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Martha Isabella /Bruton/
+    GIVN: Martha Isabella
+    SURN: Bruton
+    SOUR: 1860 United States Federal Census @S598775867@
+      PAGE: The National Archives in Washington D.C.; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M653; Residence Date: 1860; Home in 1860: Bainbridge, Decatur, Georgia; Roll: M653_119; Page: 101; Family History Library F
+      _APID: 1,7667::10993371
+    SOUR: 1850 United States Federal Census @S598775873@
+      PAGE: The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: District 22, Decatur, Georgia; Roll: 67; Page: 57a
+      _APID: 1,8054::18597217
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/99008641/martha-isabella-bruton
+      _APID: 1,60525::57335089
+  SEX: F
+  FAMC: @F4@
+  BIRT: 
+    DATE: 28 January 1846
+    SOUR: 1850 United States Federal Census @S598775873@
+      PAGE: The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: District 22, Decatur, Georgia; Roll: 67; Page: 57a
+      _APID: 1,8054::18597217
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/99008641/martha-isabella-bruton
+      _APID: 1,60525::57335089
+  RESI: 
+    DATE: 1850
+    PLAC: District 22, Decatur, Georgia, USA
+    SOUR: 1850 United States Federal Census @S598775873@
+      PAGE: The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: District 22, Decatur, Georgia; Roll: 67; Page: 57a
+      _APID: 1,8054::18597217
+  RESI: 
+    DATE: 1860
+    PLAC: Bainbridge, Bainbridge, Decatur, Georgia, USA
+    SOUR: 1860 United States Federal Census @S598775867@
+      PAGE: The National Archives in Washington D.C.; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M653; Residence Date: 1860; Home in 1860: Bainbridge, Decatur, Georgia; Roll: M653_119; Page: 101; Family History Library F
+      _APID: 1,7667::10993371
+  DEAT: 
+    DATE: 11 August 1874
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/99008641/martha-isabella-bruton
+      _APID: 1,60525::57335089
+  BURI: 
+    PLAC: Bainbridge, Decatur County, Georgia, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/99008641/martha-isabella-bruton
+      _APID: 1,60525::57335089
+  SOUR: 1860 United States Federal Census @S598775867@
+    PAGE: The National Archives in Washington D.C.; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M653; Residence Date: 1860; Home in 1860: Bainbridge, Decatur, Georgia; Roll: M653_119; Page: 101; Family History Library F
+    _APID: 1,7667::10993371
+  SOUR: 1850 United States Federal Census @S598775873@
+    PAGE: The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: District 22, Decatur, Georgia; Roll: 67; Page: 57a
+    _APID: 1,8054::18597217
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    DATA: 
+      WWW: https://www.findagrave.com/memorial/99008641/martha-isabella-bruton
+    _APID: 1,60525::57335089

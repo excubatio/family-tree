@@ -1,0 +1,227 @@
+Name: CSA, Pvt. Steven Joshua White
+Person ID: 162207024441
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162207024441/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Pvt. Steven Joshua White, CSA
+
+BIRTH 5 OCTOBER 1825 • Elbert County, Georgia, United States of America
+
+DEATH 23 MAY 1862 • Savannah, Chatham County, Georgia
+
+4th great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1825
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+5 October 1825 • Elbert County, Georgia, United States of America
+
+Description
+1 source
+
+1834
+Age
+9
+
+Birth of brother 5th Sgt. Luke Hiram White, CSA (1834–1863)
+
+1834 • Madison County, Georgia, United States of America
+
+1835
+Age
+9
+
+Birth of brother Pvt. Nelson A. White, CSA (1835–1863)
+
+22 Apr 1835 • Elbert District, Georgia, United States
+
+1840
+Age
+14
+
+Birth of brother Cpl. Archibald Lacy "Archie" White, CSA (1840–1922)
+
+28 August 1840 • Elbert County, Georgia, United States of America
+
+Possible marriage records
+Search
+Close
+
+1855
+Age
+29
+
+Birth of son John Martin White Sr (1855–1938)
+
+10 March 1855 • Elbert County, Georgia, United States of America
+
+1860
+Age
+35
+
+Select fact
+Residence
+
+1860 • Elbert District, Elbert, Georgia, USA
+
+Description
+1 source
+
+1860
+Age
+35
+
+Death of mother Ann "Anna" Burden (1804–1860)
+
+Aft 1860 • Elbert District, Georgia, United States
+
+1862
+Age
+36
+
+Select fact
+Death
+
+23 May 1862 • Savannah, Chatham County, Georgia
+
+1 source
+Select fact
+Burial
+
+Bowman, Elbert County, Georgia, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1860 U.S. Federal Census - Slave Schedules
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Martin V. White
+
+1802–1889
+
+Ann "Anna" Burden
+
+1804–1860
+
+Siblings
+Spouse and children
+Elizabeth Frances White Jones
+
+1836–1908
+
+John Martin White Sr
+
+1855–1938
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Pvt. Steven Joshua /White, CSA/
+  2 GIVN Pvt. Steven Joshua
+  2 SURN White, CSA
+  2 SOUR @S423166700@
+  3 PAGE The National Archives in Washington, DC; Washington, DC, USA; Eighth Census of the United States 1860; Series Number: M653; Record Group: Records of the Bureau of the Census; Record Group Number: 29
+  3 _APID 1,7668::92616887
+  1 NAME Steven Joshua /White/
+  2 GIVN Steven Joshua
+  2 SURN White
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/95778944/steven-joshua-white
+  3 _APID 1,60525::59337458
+  1 NAME Steven Joshua /White/
+  2 GIVN Steven Joshua
+  2 SURN White
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/95778944/steven-joshua-white
+  3 _APID 1,60525::59337458
+  1 SEX M
+  1 FAMC @F119@
+  1 FAMS @F120@
+  1 BIRT
+  2 DATE 5 October 1825
+  2 PLAC Elbert County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/95778944/steven-joshua-white
+  3 _APID 1,60525::59337458
+  1 RESI
+  2 DATE 1860
+  2 PLAC Elbert District, Elbert, Georgia, USA
+  2 SOUR @S423166700@
+  3 PAGE The National Archives in Washington, DC; Washington, DC, USA; Eighth Census of the United States 1860; Series Number: M653; Record Group: Records of the Bureau of the Census; Record Group Number: 29
+  3 _APID 1,7668::92616887
+  1 DEAT
+  2 DATE 23 May 1862
+  2 PLAC Savannah, Chatham County, Georgia
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/95778944/steven-joshua-white
+  3 _APID 1,60525::59337458
+  1 BURI
+  2 PLAC Bowman, Elbert County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/95778944/steven-joshua-white
+  3 _APID 1,60525::59337458
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 6026605502:1030:5056939
+  2 _APID 232055995148:1030:100451823
+  2 _APID 272089742047:1030:104609177
+  2 _APID 300011662675:1030:101613372
+  2 _APID 412194912201:1030:106029099
+  1 SOUR @S423166700@
+  2 PAGE The National Archives in Washington, DC; Washington, DC, USA; Eighth Census of the United States 1860; Series Number: M653; Record Group: Records of the Bureau of the Census; Record Group Number: 29
+  2 _APID 1,7668::92616887
+  1 SOUR @S_964092360@
+  2 DATA
+  3 WWW https://www.findagrave.com/memorial/95778944/steven-joshua-white
+  2 _APID 1,60525::59337458
+  1 OBJE @O422@
+  2 _PRIM Y
+  1 OBJE @O94@
+  1 OBJE @O117@
+  1 OBJE @O7@
+  1 OBJE @O201@
+  1 OBJE @O311@
+  1 OBJE @O10@
+  1 OBJE @O244@
+  1 OBJE @O52@
+  1 OBJE @O475@
+  1 OBJE @O273@
+  1 OBJE @O186@
+  1 OBJE @O156@
+  1 OBJE @O362@

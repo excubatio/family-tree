@@ -1,0 +1,193 @@
+Name: Belinda Gail Patten
+Person ID: 1843672941
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/1843672941/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Belinda Gail Patten
+
+BIRTH 18 DEC 1959 • Buffalo, N
+
+DEATH 30 MAY 1982 • Ft. Lauderdale, Broward County, Florida, USA
+
+auntAdd tags
+Hints2Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1959
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+18 Dec 1959 • Buffalo, N
+
+Description
+1 source
+
+1977
+Age
+18
+
+Select fact
+Residence
+
+1977 • Middletown, New Jersey, USA
+
+Description
+1 source
+Possible marriage records
+Search
+Close
+
+1982
+Age
+22
+
+Select fact
+Death
+
+30 May 1982 • Ft. Lauderdale, Broward County, Florida, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Beta: Newspapers.com Obituary Index, 1940-1955
+
+Select source
+
+Florida Death Index, 1877-1998
+
+Select source
+
+U.S., Obituary Collection, 1930-Current
+
+Select source
+
+U.S., School Yearbooks, 1900-1999
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+James Lerondo Patten
+
+1931–1987
+
+Catherine Hildegarde Donlin
+
+1932–2021
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Belinda Gail /Patten/
+  2 GIVN Belinda Gail
+  2 SURN Patten
+  2 SOUR @S349934187@
+  3 PAGE U.S., School Yearbooks, 1900-1999 Record
+  3 _APID 1,1265::1407920170
+  2 SOUR @S_2081917046@
+  3 DATA
+  4 TEXT Birth date:  18 Dec 1959
+  5 CONT Birth place:  
+  5 CONT Death date:  30 May 1982
+  5 CONT Death place:  Broward, Florida, United States
+  4 WWW http://search.ancestry.com/cgi-bin/sse.dll?db=floridadeath&h=3076755&ti=0&indiv=try&gss=pt
+  3 _APID 1,7338::3076755
+  2 SOUR @S416890798@
+  3 PAGE Publication Place: Somerville, USA; URL: https://www.legacy.com/obituaries/mycentraljersey/obituary.aspx?n=catherine-donlin-patten&pid=198359454
+  3 DATA
+  4 WWW https://www.legacy.com/obituaries/mycentraljersey/obituary.aspx?n=catherine-donlin-patten&pid=198359454
+  3 _APID 1,7545::286039782
+  2 SOUR @S340086946@
+  3 PAGE Asbury Park Press; Publication Date: 5/ May/ 1987; Publication Place: Asbury Park, New Jersey, United States of America; URL: https://www.newspapers.com/image/144125000/?article=ca2919e4-8162-4e09-9644-24b0d0fe7cb7&focus=0.018462898,0.23437077,0.18
+  4 CONC 23606,0.
+  3 _APID 1,61843::258529456
+  1 NAME Belinda G /Patten/
+  2 GIVN Belinda G
+  2 SURN Patten
+  1 SEX F
+  1 FAMC @F48@
+  1 BIRT
+  2 DATE 18 Dec 1959
+  2 PLAC Buffalo, N
+  2 SOUR @S_2081917046@
+  3 DATA
+  4 TEXT Birth date:  18 Dec 1959
+  5 CONT Birth place:  
+  5 CONT Death date:  30 May 1982
+  5 CONT Death place:  Broward, Florida, United States
+  4 WWW http://search.ancestry.com/cgi-bin/sse.dll?db=floridadeath&h=3076755&ti=0&indiv=try&gss=pt
+  3 _APID 1,7338::3076755
+  1 RESI
+  2 DATE 1977
+  2 PLAC Middletown, New Jersey, USA
+  2 SOUR @S349934187@
+  3 PAGE U.S., School Yearbooks, 1900-1999 Record
+  3 _APID 1,1265::1407920170
+  1 DEAT
+  2 DATE 30 May 1982
+  2 PLAC Ft. Lauderdale, Broward County, Florida, USA
+  1 DEAT
+  2 DATE 30 May 1982
+  2 PLAC Broward, Florida, United States
+  2 SOUR @S_2081917046@
+  3 DATA
+  4 TEXT Birth date:  18 Dec 1959
+  5 CONT Birth place:  
+  5 CONT Death date:  30 May 1982
+  5 CONT Death place:  Broward, Florida, United States
+  4 WWW http://search.ancestry.com/cgi-bin/sse.dll?db=floridadeath&h=3076755&ti=0&indiv=try&gss=pt
+  3 _APID 1,7338::3076755
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 270170032893:1030:101290913
+  2 _APID 322196200406:1030:14838030
+  1 SOUR @S349934187@
+  2 PAGE U.S., School Yearbooks, 1900-1999 Record
+  2 _APID 1,1265::1407920170
+  1 SOUR @S_2081917046@
+  2 DATA
+  3 TEXT Birth date:  18 Dec 1959
+  4 CONT Birth place:  
+  4 CONT Death date:  30 May 1982
+  4 CONT Death place:  Broward, Florida, United States
+  3 WWW http://search.ancestry.com/cgi-bin/sse.dll?db=floridadeath&h=3076755&ti=0&indiv=try&gss=pt
+  2 _APID 1,7338::3076755
+  1 SOUR @S416890798@
+  2 PAGE Publication Place: Somerville, USA; URL: https://www.legacy.com/obituaries/mycentraljersey/obituary.aspx?n=catherine-donlin-patten&pid=198359454
+  2 DATA
+  3 WWW https://www.legacy.com/obituaries/mycentraljersey/obituary.aspx?n=catherine-donlin-patten&pid=198359454
+  2 _APID 1,7545::286039782
+  1 SOUR @S340086946@
+  2 PAGE Asbury Park Press; Publication Date: 5/ May/ 1987; Publication Place: Asbury Park, New Jersey, United States of America; URL: https://www.newspapers.com/image/144125000/?article=ca2919e4-8162-4e09-9644-24b0d0fe7cb7&focus=0.018462898,0.23437077,0.18
+  3 CONC 23606,0.
+  2 _APID 1,61843::258529456
+  1 OBJE @O54@
+  2 _PRIM Y
+  2 _CROP
+  3 _LEFT 126
+  3 _TOP 176
+  3 _WDTH 506
+  3 _HGHT 705
+  3 _TYPE primary

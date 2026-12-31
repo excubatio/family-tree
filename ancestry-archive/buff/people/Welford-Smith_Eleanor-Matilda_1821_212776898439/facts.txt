@@ -1,0 +1,270 @@
+Name: Eleanor Matilda Welford\Smith
+Person ID: 212776898439
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212776898439/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Eleanor Matilda Welford/Smith
+
+BIRTH 1821 • Beaufort County, South Carolina, United States of America
+
+DEATH 1888 • Mount Pleasant, Gadsden County, Florida, United States of America
+
+3rd great-grandmotherAdd tags
+Hints10Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1821
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1821 • Beaufort County, South Carolina, United States of America
+
+Description
+2 sources
+
+1840
+Age
+19
+
+Birth of son Samuel Woodbery (1840–)
+
+ABT 1840 • Florida
+
+1843
+Age
+22
+
+Birth of daughter Florida Smith (1843–1895)
+
+1843 • Florida, United States of America
+
+1844
+Age
+23
+
+Birth of daughter Margaret "Maggie" Florida Woodberry (1844–1915)
+
+16 Mar 1844 • Quincy, Gadsden, Florida, United States
+
+1846
+Age
+25
+
+Birth of son Edward Benson Woodbery (1846–1892)
+
+10 FEB 1846 • Florida
+
+1850
+Age
+29
+
+Select fact
+Marriage
+
+22 Jan 1850 • Leon, FL, USA
+
+Samuel Collins Woodbery
+
+1813–1894
+
+3 sources
+
+1850
+Age
+29
+
+Select fact
+Residence
+
+1850 • Division 11, Madison, Florida, USA
+
+Description
+1 source
+
+1851
+Age
+30
+
+Birth of son Edwin Welford Woodberry (1851–1878)
+
+29 MAY 1851 • Jefferson Co., FL
+
+1852
+Age
+31
+
+Birth of son Aaron Smith Woodbery (1852–1921)
+
+4 June 1852 • Florida
+
+1854
+Age
+33
+
+Birth of son Hunter Pope Woodbery (1854–1937)
+
+1854
+
+1878
+Age
+57
+
+Death of son Edwin Welford Woodberry (1851–1878)
+
+24 May 1878 • Tallahassee, FL
+
+1888
+Age
+67
+
+Select fact
+Death
+
+1888 • Mount Pleasant, Gadsden County, Florida, United States of America
+
+1 source
+Select fact
+Burial
+
+Tallahassee, Leon County, Florida, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1850 United States Federal Census
+
+Select source
+
+Florida, Marriage Indexes, 1822-1875 and 1927-2001
+
+Select source
+
+Florida, U.S., Compiled Marriages, 1822-1850
+
+Select source
+
+Florida, U.S., County Marriage Records, 1823-1982
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Spouse and children
+Samuel Collins Woodbery
+
+1813–1894
+
+Samuel Woodbery
+
+1840–
+
+Florida Smith
+
+1843–1895
+
+Margaret "Maggie" Florida Woodberry
+
+1844–1915
+
+Edward Benson Woodbery
+
+1846–1892
+
+Edwin Welford Woodberry
+
+1851–1878
+
+Aaron Smith Woodbery
+
+1852–1921
+
+Hunter Pope Woodbery
+
+1854–1937
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Eleanor Matilda /Welford\Smith/
+    GIVN: Eleanor Matilda
+    SURN: Welford\Smith
+    SOUR: Florida, U.S., Compiled Marriages, 1822-1850 @S680754860@
+      _APID: 1,4019::90002667
+    SOUR: 1850 United States Federal Census @S598775873@
+      PAGE: The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: Division 11, Madison, Florida; Roll: 59; Page: 116a
+      _APID: 1,8054::19394354
+    SOUR: Florida, Marriage Indexes, 1822-1875 and 1927-2001 @S598775880@
+      _APID: 1,8784::8326
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/133243458/matilda-e-woodbery
+      _APID: 1,60525::109027803
+    SOUR: Florida, U.S., County Marriage Records, 1823-1982 @S673692318@
+      PAGE: State Archive, Tallahassee and Clerk of Courts; Various Counties; County Marriages, 1803-1963
+      _APID: 1,61369::901650427
+  SEX: F
+  FAMS: @F79@
+  BIRT: 
+    DATE: 1821
+    PLAC: Beaufort County, South Carolina, United States of America
+    SOUR: 1850 United States Federal Census @S598775873@
+      PAGE: The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: Division 11, Madison, Florida; Roll: 59; Page: 116a
+      _APID: 1,8054::19394354
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/133243458/matilda-e-woodbery
+      _APID: 1,60525::109027803
+  RESI: 
+    DATE: 1850
+    PLAC: Division 11, Madison, Florida, USA
+    SOUR: 1850 United States Federal Census @S598775873@
+      PAGE: The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: Division 11, Madison, Florida; Roll: 59; Page: 116a
+      _APID: 1,8054::19394354
+  DEAT: 
+    DATE: 1888
+    PLAC: Mount Pleasant, Gadsden County, Florida, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/133243458/matilda-e-woodbery
+      _APID: 1,60525::109027803
+  BURI: 
+    PLAC: Tallahassee, Leon County, Florida, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/133243458/matilda-e-woodbery
+      _APID: 1,60525::109027803
+  SOUR: Florida, U.S., Compiled Marriages, 1822-1850 @S680754860@
+    _APID: 1,4019::90002667
+  SOUR: 1850 United States Federal Census @S598775873@
+    PAGE: The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: Division 11, Madison, Florida; Roll: 59; Page: 116a
+    _APID: 1,8054::19394354
+  SOUR: Florida, Marriage Indexes, 1822-1875 and 1927-2001 @S598775880@
+    _APID: 1,8784::8326
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    DATA: 
+      WWW: https://www.findagrave.com/memorial/133243458/matilda-e-woodbery
+    _APID: 1,60525::109027803
+  SOUR: Florida, U.S., County Marriage Records, 1823-1982 @S673692318@
+    PAGE: State Archive, Tallahassee and Clerk of Courts; Various Counties; County Marriages, 1803-1963
+    _APID: 1,61369::901650427

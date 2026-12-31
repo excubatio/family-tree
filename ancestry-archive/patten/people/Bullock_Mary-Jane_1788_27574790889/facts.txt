@@ -1,0 +1,130 @@
+Name: Mary Jane Bullock
+Person ID: 27574790889
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574790889/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Mary Jane Bullock
+
+BIRTH 1788 • Guilford, North Carolina, USA
+
+DEATH 17 MAR 1867 • Pettis, Missouri, USA
+
+5th great-grandmotherAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1788
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1788 • Guilford, North Carolina, USA
+
+1810
+Age
+22
+
+Select fact
+Marriage
+
+ABT 1810 • North Carolina, USA
+
+Abel Gardner
+
+1788–1873
+
+1812
+Age
+24
+
+Death of father Francis Bullock (1767–1812)
+
+1812 • Russellville, Franklin, Alabama, United States
+
+1813
+Age
+25
+
+Birth of daughter Aseneth Gardner-Beeson (1813–1873)
+
+10 March 1813 • North Carolina, USA
+
+1844
+Age
+56
+
+Death of mother Rachel Vestal (1769–1844)
+
+29 Feb 1844 • Russellville, Franklin, Alabama, United States
+
+1867
+Age
+79
+
+Select fact
+Death
+
+17 MAR 1867 • Pettis, Missouri, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Francis Bullock
+
+1767–1812
+
+Rachel Vestal
+
+1769–1844
+
+Spouse and children
+Abel Gardner
+
+1788–1873
+
+Aseneth Gardner-Beeson
+
+1813–1873
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Mary Jane /Bullock/
+  2 GIVN Mary Jane
+  2 SURN Bullock
+  1 SEX F
+  1 FAMC @F54@
+  1 FAMS @F133@
+  1 BIRT
+  2 DATE 1788
+  2 PLAC Guilford, North Carolina, USA
+  1 DEAT
+  2 DATE 17 MAR 1867
+  2 PLAC Pettis, Missouri, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 1232534558:1030:6525812
+  2 _APID 1820817330:1030:26319329
+  1 OBJE @O327@
+  2 _PRIM Y
+  1 OBJE @O113@

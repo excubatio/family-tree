@@ -1,0 +1,83 @@
+Name: Mary White
+Person ID: 162785004108
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162785004108/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Mary White
+
+BIRTH 1778 • Virgina, United States
+
+DEATH JUN 1850 • Henrico, Virginia, USA
+
+6th great-grandmotherAdd tags
+Hints1Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1778
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1778 • Virgina, United States
+
+1796
+Age
+18
+
+Birth of daughter Sarah "Sally" New (1796–1860)
+
+1796 • Albemarle County, Virginia, USA
+
+Possible marriage records
+Search
+Close
+
+1850
+Age
+72
+
+Select fact
+Death
+
+Jun 1850 • Henrico, Virginia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Add spouse
+Sarah "Sally" New
+
+1796–1860
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Mary /White/
+  2 GIVN Mary
+  2 SURN White
+  1 SEX F
+  1 FAMS @F167@
+  1 BIRT
+  2 DATE 1778
+  2 PLAC Virgina, United States
+  1 DEAT
+  2 DATE Jun 1850
+  2 PLAC Henrico, Virginia, USA

@@ -1,0 +1,280 @@
+Name: Catherine Cassidy
+Person ID: 1836737530
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/1836737530/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Catherine Cassidy
+
+BIRTH JUL 1871 • England
+
+DEATH 6 MARCH 1909 • Charles Mix County, Nebraska, United States
+
+2nd great-grandmotherAdd tags
+Hints10Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1871
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Jul 1871 • England
+
+Description
+2 sources
+
+1871
+
+Select fact
+Arrival
+
+1871
+
+Description
+1 source
+
+1877
+Age
+5
+
+Birth of brother Andrew T Cassidy (1877–)
+
+4 Mar 1877 • Scranton, Pennsylvania
+
+1880
+Age
+9
+
+Select fact
+Residence
+
+1880 • Yankton, Yankton, Dakota Territory, USA
+
+Marital Status: Single; Relation to Head of House: Daughter
+
+1 source
+
+1893
+Age
+22
+
+Select fact
+Marriage
+
+30 Nov 1893 • Sidney, Cheyenne, Nebraska, United States
+
+Thomas Donlin
+
+1869–1954
+
+2 sources
+
+1900
+Age
+29
+
+Select fact
+Residence
+
+1900 • Township 95, Gregory, South Dakota, USA
+
+Marital Status: Married; Relation to Head of House: Wife
+
+1 source
+
+1902
+Age
+30
+
+Birth of son Thomas F Donlin (1902–1978)
+
+18 April 1902 • Nebraska, USA
+
+1905
+Age
+33
+
+Death of mother Ann Foley (1842–1905)
+
+22 May 1905 • Gross, Boyd, Nebraska, United States
+
+1905
+Age
+34
+
+Birth of daughter Margaret Donlin (1905–1992)
+
+13 Oct 1905 • Ft Randall G, South Dakota
+
+1909
+Age
+37
+
+Select fact
+Death
+
+6 March 1909 • Charles Mix County, Nebraska, United States
+
+1 source
+Select fact
+Burial
+
+Spencer, Boyd County, Nebraska, USA
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1880 United States Federal Census
+
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Nebraska, Marriage Records, 1855-1908
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Select source
+
+U.S., Social Security Applications and Claims Index, 1936-2007
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+James Cassidy
+
+1840–1921
+
+Ann Foley
+
+1842–1905
+
+Siblings
+Spouse and children
+Thomas Donlin
+
+1869–1954
+
+Thomas F Donlin
+
+1902–1978
+
+Margaret Donlin
+
+1905–1992
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Catherine /Cassidy/
+  2 GIVN Catherine
+  2 SURN Cassidy
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Yankton, Yankton, Dakota Territory; Roll: 115; Family History Film: 1254115; Page: 478C; Enumeration District: 106; Image: 0162
+  3 _APID 1,6742::48918176
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Township 95, Gregory, South Dakota; Roll: 1550; Page: 22A; Enumeration District: 0041; FHL microfilm: 1241550
+  3 _APID 1,7602::59756405
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::58401027
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::785018223
+  2 SOUR @S349937376@
+  3 PAGE Library and Archives of the Nebraska State Historical Society; Lincoln, Nebraska
+  3 _APID 1,61335::900009486
+  1 SEX F
+  1 FAMC @F28@
+  1 FAMS @F46@
+  1 BIRT
+  2 DATE Jul 1871
+  2 PLAC England
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Yankton, Yankton, Dakota Territory; Roll: 115; Family History Film: 1254115; Page: 478C; Enumeration District: 106; Image: 0162
+  3 _APID 1,6742::48918176
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Township 95, Gregory, South Dakota; Roll: 1550; Page: 22A; Enumeration District: 0041; FHL microfilm: 1241550
+  3 _APID 1,7602::59756405
+  1 BIRT
+  2 DATE July 1873
+  2 PLAC England
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::58401027
+  1 EVEN
+  2 TYPE Arrival
+  2 DATE 1871
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Township 95, Gregory, South Dakota; Roll: 1550; Page: 22A; Enumeration District: 0041; FHL microfilm: 1241550
+  3 _APID 1,7602::59756405
+  1 RESI
+  2 DATE 1880
+  2 PLAC Yankton, Yankton, Dakota Territory, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Yankton, Yankton, Dakota Territory; Roll: 115; Family History Film: 1254115; Page: 478C; Enumeration District: 106; Image: 0162
+  3 _APID 1,6742::48918176
+  2 NOTE Marital Status: Single; Relation to Head of House: Daughter
+  1 RESI
+  2 DATE 1900
+  2 PLAC Township 95, Gregory, South Dakota, USA
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Township 95, Gregory, South Dakota; Roll: 1550; Page: 22A; Enumeration District: 0041; FHL microfilm: 1241550
+  3 _APID 1,7602::59756405
+  2 NOTE Marital Status: Married; Relation to Head of House: Wife
+  1 DEAT
+  2 DATE 6 March 1909
+  2 PLAC Charles Mix County, Nebraska, United States
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::58401027
+  1 BURI
+  2 PLAC Spencer, Boyd County, Nebraska, USA
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::58401027
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Trees
+  2 _APID -176106658:1030:1561726
+  2 _APID 1494123955:1030:24241934
+  2 _APID -176106658:1030:1561726
+  2 _APID 1494123955:1030:24241934
+  1 SOUR @S_2081925444@
+  2 PAGE Year: 1880; Census Place: Yankton, Yankton, Dakota Territory; Roll: 115; Family History Film: 1254115; Page: 478C; Enumeration District: 106; Image: 0162
+  2 _APID 1,6742::48918176
+  1 SOUR @S_2081936676@
+  2 PAGE Year: 1900; Census Place: Township 95, Gregory, South Dakota; Roll: 1550; Page: 22A; Enumeration District: 0041; FHL microfilm: 1241550
+  2 _APID 1,7602::59756405
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::58401027
+  1 SOUR @S_964090844@
+  2 _APID 1,60901::785018223
+  1 SOUR @S349937376@
+  2 PAGE Library and Archives of the Nebraska State Historical Society; Lincoln, Nebraska
+  2 _APID 1,61335::900009486
+  1 OBJE @O195@
+  2 _PRIM Y
+  1 OBJE @O354@

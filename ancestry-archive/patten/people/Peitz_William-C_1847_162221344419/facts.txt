@@ -1,0 +1,144 @@
+Name: William C Peitz
+Person ID: 162221344419
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162221344419/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+William C Peitz
+
+BIRTH 25 APR 1847 • Prussia
+
+DEATH 23 OCT 1899 • Detroit, Wayne, Michigan, USA
+
+3rd great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1847
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+25 Apr 1847 • Prussia
+
+1849
+Age
+2
+
+Birth of brother Casper Peitz (1849–1919)
+
+09 Nov. 1849 • Henninghausen, Hochsauerlandkreis, Nordrhein-Westfalen, Deutschland
+
+1853
+Age
+6
+
+Birth of brother Joseph Peitz (1853–1904)
+
+14 Aug 1853 • Germany
+
+1861
+Age
+14
+
+Birth of brother Ferdinand Peitz (1861–1915)
+
+28 Aug. 1861 • Germany
+
+1863
+Age
+16
+
+Birth of sister Josephine Peitz (1863–)
+
+1863
+
+Possible marriage records
+Search
+Close
+
+1874
+Age
+27
+
+Death of father Johannes Ferdinand Peitz "Oberste" (1814–1874)
+
+12 October 1874 • 6th Ward Detroit, Wayne, Michigan, USA
+
+1886
+Age
+39
+
+Death of mother Maria Theresa Roehrig (1822–1886)
+
+24 May 1886 • Bow Valley, Cedar, Nebraska, USA
+
+1899
+Age
+52
+
+Select fact
+Death
+
+23 Oct 1899 • Detroit, Wayne, Michigan, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Johannes Ferdinand Peitz "Oberste"
+
+1814–1874
+
+Maria Theresa Roehrig
+
+1822–1886
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME William C /Peitz/
+  2 GIVN William C
+  2 SURN Peitz
+  1 SEX M
+  1 FAMC @F64@
+  1 BIRT
+  2 DATE 25 Apr 1847
+  2 PLAC Prussia
+  1 DEAT
+  2 DATE 23 Oct 1899
+  2 PLAC Detroit, Wayne, Michigan, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 192042330531:1030:69858823
+  1 OBJE @O366@
+  2 _PRIM Y
+  2 _CROP
+  3 _LEFT 0
+  3 _TOP 52
+  3 _WDTH 700
+  3 _HGHT 700
+  3 _TYPE primary
+  1 OBJE @O43@
+  1 OBJE @O11@

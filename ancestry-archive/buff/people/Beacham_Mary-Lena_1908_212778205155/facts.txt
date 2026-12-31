@@ -1,0 +1,147 @@
+Name: Mary Lena Beacham
+Person ID: 212778205155
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212778205155/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Mary Lena Beacham
+
+BIRTH 8 NOVEMBER 1908 • Alexis, Gaston County, North Carolina, United States of America
+
+DEATH 2 JANUARY 2006 • Venice, Sarasota County, Florida, United States of America
+
+1st cousin 3x removedAdd tags
+Hints12Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1908
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+8 November 1908 • Alexis, Gaston County, North Carolina, United States of America
+
+Description
+1 source
+
+1915
+Age
+6
+
+Birth of sister Maude Esther Fallon (1915–1990)
+
+5 September 1915 • Marshallberg, Carteret County, North Carolina, United States of America
+
+Possible marriage records
+Hints
+Close
+
+1958
+Age
+49
+
+Death of father Coleman Avery Lineberger (1885–1958)
+
+1 May 1958
+
+1968
+Age
+59
+
+Death of mother Lula Lineberger (1887–1968)
+
+15 April 1968
+
+1990
+Age
+81
+
+Death of sister Maude Esther Fallon (1915–1990)
+
+12 July 1990 • Sarasota County, Florida, United States of America
+
+2006
+Age
+97
+
+Select fact
+Death
+
+2 January 2006 • Venice, Sarasota County, Florida, United States of America
+
+1 source
+Select fact
+Burial
+
+Venice, Sarasota County, Florida, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Coleman Avery Lineberger
+
+1885–1958
+
+Lula Lineberger
+
+1887–1968
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Mary Lena /Beacham/
+    GIVN: Mary Lena
+    SURN: Beacham
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/101676976/mary-lena-beacham
+      _APID: 1,60525::62446300
+  SEX: F
+  FAMC: @F33@
+  BIRT: 
+    DATE: 8 November 1908
+    PLAC: Alexis, Gaston County, North Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/101676976/mary-lena-beacham
+      _APID: 1,60525::62446300
+  DEAT: 
+    DATE: 2 January 2006
+    PLAC: Venice, Sarasota County, Florida, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/101676976/mary-lena-beacham
+      _APID: 1,60525::62446300
+  BURI: 
+    PLAC: Venice, Sarasota County, Florida, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/101676976/mary-lena-beacham
+      _APID: 1,60525::62446300
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    DATA: 
+      WWW: https://www.findagrave.com/memorial/101676976/mary-lena-beacham
+    _APID: 1,60525::62446300

@@ -1,0 +1,166 @@
+Name: Annie Bernice Abernathy
+Person ID: 212778392104
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212778392104/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Annie Bernice Abernathy
+
+BIRTH 29 SEPTEMBER 1897
+
+DEATH 1 JANUARY 1942 • Charlotte, Mecklen, North Carolina, USA
+
+great-grandauntAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1897
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+29 September 1897
+
+Description
+1 source
+
+1898
+Age
+1
+
+Birth of half-sister Burnice Abernethy (1898–)
+
+1898 • North Carolina
+
+1899
+Age
+1
+
+Birth of brother Ernest Abernethy (1899–1906)
+
+Mar 1899 • North Carolina, USA
+
+1900
+Age
+3
+
+Birth of sister Virginia Lillian Jennie (Lineberger) Abernathy (1900–1947)
+
+21 December 1900 • Greenville, Greenville, South Carolina, USA
+
+1902
+Age
+4
+
+Death of father Elijah Hill Abernethy (1865–1902)
+
+11 May 1902
+
+1903
+Age
+5
+
+Birth of sister Ruby Hill Abernathy (1903–1955)
+
+6 Jan 1903 • Lincoln, North Carolina, United States
+
+1906
+Age
+8
+
+Death of brother Ernest Abernethy (1899–1906)
+
+16 August 1906
+
+1919
+Age
+22
+
+Death of brother Lawrence Coleman Abernathy (1896–1919)
+
+13 Oct 1919 • Dallas, Gaston, North Carolina
+
+Possible marriage records
+Hints
+Close
+
+1942
+Age
+44
+
+Death of sibling Annie Bernice Litaker (1893–1942)
+
+1 January 1942 • Asheville, Buncombe County, North Carolina, United States of America
+
+1942
+Age
+44
+
+Select fact
+Death
+
+1 January 1942 • Charlotte, Mecklen, North Carolina, USA
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Geneanet Community Trees Index
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Elijah Hill Abernethy
+
+1865–1902
+
+Mary Ida Lineberger
+
+1869–1946
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Annie Bernice /Abernathy/
+    GIVN: Annie Bernice
+    SURN: Abernathy
+    SOUR: Geneanet Community Trees Index @S680867783@
+      DATA: 
+        WWW: https://gw.geneanet.org/pattycate2022?n=abernathy&oc=2&p=annie+bernice
+      _APID: 1,62476::7258321220
+  SEX: F
+  FAMC: @F40@
+  BIRT: 
+    DATE: 29 September 1897
+    SOUR: Geneanet Community Trees Index @S680867783@
+      DATA: 
+        WWW: https://gw.geneanet.org/pattycate2022?n=abernathy&oc=2&p=annie+bernice
+      _APID: 1,62476::7258321220
+  DEAT: 
+    DATE: 1 January 1942
+    PLAC: Charlotte, Mecklen, North Carolina, USA
+    SOUR: Geneanet Community Trees Index @S680867783@
+      DATA: 
+        WWW: https://gw.geneanet.org/pattycate2022?n=abernathy&oc=2&p=annie+bernice
+      _APID: 1,62476::7258321220
+  SOUR: Geneanet Community Trees Index @S680867783@
+    DATA: 
+      WWW: https://gw.geneanet.org/pattycate2022?n=abernathy&oc=2&p=annie+bernice
+    _APID: 1,62476::7258321220

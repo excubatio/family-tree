@@ -1,0 +1,127 @@
+Name: Mary Penn Mewbourne/White
+Person ID: 162207033404
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162207033404/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Mary Penn Mewbourne/White
+
+BIRTH 1764 • North Carolina, USA
+
+DEATH 30 JUL 1851 • Elberton, Elbert, Georgia, USA
+
+6th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1764
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1764 • North Carolina, USA
+
+1784
+Age
+20
+
+Select fact
+Marriage
+
+1784 • Edgecombe, Edgecombe, North Carolina, USA
+
+Luke Alan White
+
+1760–1837
+
+1802
+Age
+38
+
+Birth of son Martin V. White (1802–1889)
+
+27 Mar 1802 • Elberton, Elbert, Georgia, United States
+
+1823
+Age
+59
+
+Select fact
+Marriage
+
+27 Feb 1823 • Elbert, Georgia, United States
+
+Luke Alan White
+
+1760–1837
+
+1837
+Age
+73
+
+Death of husband Luke Alan White (1760–1837)
+
+1837 • Elbert, Georgia, USA
+
+1851
+Age
+87
+
+Select fact
+Death
+
+30 Jul 1851 • Elberton, Elbert, Georgia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Luke Alan White
+
+1760–1837
+
+Martin V. White
+
+1802–1889
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Mary Penn  /Mewbourne\White/
+  2 GIVN Mary Penn 
+  2 SURN Mewbourne\White
+  1 SEX F
+  1 FAMS @F34@
+  1 BIRT
+  2 DATE 1764
+  2 PLAC North Carolina, USA
+  1 DEAT
+  2 DATE 30 Jul 1851
+  2 PLAC Elberton, Elbert, Georgia, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 232055995126:1030:100451823
+  2 _APID 272089742016:1030:104609177
+  2 _APID 312189530604:1030:152779293
+  2 _APID 412194912179:1030:106029099

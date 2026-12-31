@@ -1,0 +1,103 @@
+Name: George Allen
+Person ID: 27574829300
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574829300/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+George Allen
+
+BIRTH 1730 • , , , Ireland
+
+DEATH 1786 • , Warren, North Carolina, USA
+
+7th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1730
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1730 • , , , Ireland
+
+1757
+Age
+27
+
+Select fact
+Marriage
+
+1757 • , , North Carolina, USA
+
+Elizabeth Anderson
+
+1735–1800
+
+1760
+Age
+30
+
+Birth of son George Allen (1760–1806)
+
+1760 • North Carolina, United States
+
+1786
+Age
+56
+
+Select fact
+Death
+
+1786 • , Warren, North Carolina, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Elizabeth Anderson
+
+1735–1800
+
+George Allen
+
+1760–1806
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME George /Allen/
+  2 GIVN George
+  2 SURN Allen
+  1 SEX M
+  1 FAMS @F129@
+  1 BIRT
+  2 DATE 1730
+  2 PLAC , , , Ireland
+  1 DEAT
+  2 DATE 1786
+  2 PLAC , Warren, North Carolina, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID -595089932:1030:8122920

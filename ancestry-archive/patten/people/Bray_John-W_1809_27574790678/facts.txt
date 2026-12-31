@@ -1,0 +1,390 @@
+Name: John W Bray
+Person ID: 27574790678
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574790678/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+John W Bray
+
+BIRTH 18 MAY 1809 • Surry County, North Carolina, USA
+
+DEATH 9 FEBRUARY 1863 • Appanoose County, Washington Township, Iowa, USA
+
+4th great-grandfatherAdd tags
+Hints1Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1809
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+18 May 1809 • Surry County, North Carolina, USA
+
+Description
+6 sources
+
+1830
+Age
+21
+
+Select fact
+Residence
+
+1830 • Guilford, North Carolina, USA
+
+Description
+1 source
+
+1838
+Age
+29
+
+Select fact
+Marriage
+
+11 Aug 1838 • Guilford, North Carolina, United States
+
+Aseneth Gardner-Beeson
+
+1813–1873
+
+2 sources
+
+1839
+Age
+30
+
+Birth of son Pvt. Nathan Junius Bray, USA (1839–1901)
+
+09 JUN 1839 • Guilford, North Carolina, United States
+
+1840
+Age
+31
+
+Select fact
+Residence
+
+1840 • Guilford, North Carolina, United States
+
+Description
+1 source
+
+1850
+Age
+41
+
+Death of father Hanon David Bray (1779–1850)
+
+18 Jul 1850 • Eldora, Surry, North Carolina, United States
+
+1850
+Age
+41
+
+Select fact
+Residence
+
+1850 • Southern Division, Guilford, North Carolina, USA
+
+Description
+1 source
+
+1856
+Age
+47
+
+Select fact
+Residence
+
+1856 • Center, Appanoose, Iowa, USA
+
+Description
+1 source
+
+1860
+Age
+51
+
+Select fact
+Residence
+
+1860 • Washington, Appanoose, Iowa, USA
+
+Description
+1 source
+
+1863
+Age
+53
+
+Select fact
+Death
+
+9 February 1863 • Appanoose County, Washington Township, Iowa, USA
+
+3 sources
+Select fact
+Burial
+
+Moravia, Appanoose County, Iowa, USA
+
+2 sources
+Select fact
+Military
+
+Iowa
+
+Select fact
+Probate
+
+Appanoose, Iowa, USA
+
+Description
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1830 United States Federal Census
+
+Select source
+
+1840 United States Federal Census
+
+Select source
+
+1850 United States Federal Census
+
+Select source
+
+1860 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Geneanet Community Trees Index
+
+Select source
+
+Iowa, State Census Collection, 1836-1925
+
+Select source
+
+Iowa, U.S., Wills and Probate Records, 1758-1997
+
+Select source
+
+North Carolina, Marriage Index, 1741-2004
+
+Select source
+
+North Carolina, Marriage Records, 1741-2011
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Select source
+
+Web: Iowa, Find A Grave Index, 1800-2012
+
+Search on Ancestry
+Add source
+Web links
+Select source
+
+Grave Site
+
+http://www.findagrave.com/cgi-bin/fg.cgi?page=gr&GRid=55438048&ref=acom
+
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Hanon David Bray
+
+1779–1850
+
+Nancy Bray
+
+1780–
+
+Spouse and children
+Aseneth Gardner-Beeson
+
+1813–1873
+
+Pvt. Nathan Junius Bray, USA
+
+1839–1901
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME John W /Bray/
+  2 GIVN John W
+  2 SURN Bray
+  2 SOUR @S_964048589@
+  3 _APID 1,1084::4736583
+  2 SOUR @S_964048327@
+  3 PAGE Year: 1860; Census Place: Washington, Appanoose, Iowa; Roll: M653_311; Page: 601; Image: 215; Family History Library Film: 803311
+  3 _APID 1,7667::2231693
+  2 SOUR @S_964085763@
+  3 PAGE Year: 1850; Census Place: Southern Division, Guilford, North Carolina; Roll: M432_632; Page: 324B; Image: 229
+  3 _APID 1,8054::12766020
+  2 SOUR @S_964048259@
+  3 PAGE Year: 1840; Census Place: Guilford, North Carolina; Roll: 361; Page: 238; Image: 486; Family History Library Film: 0018094
+  3 _APID 1,8057::3310591
+  2 SOUR @S_964048230@
+  3 PAGE 1830; Census Place: Guilford, North Carolina; Series: M19; Roll: 121; Page: 193; Family History Library Film: 0018087
+  3 _APID 1,8058::203643
+  2 SOUR @S_964092166@
+  3 PAGE Data Source: County Court Records - FHL # 0536823-0536828
+  3 _APID 1,8909::2695802
+  2 SOUR @S423167696@
+  3 PAGE Appanoose County, Iowa, Probate Records; Author: Appanoose County (Iowa). Clerk of the District Court
+  3 _APID 1,9064::415247
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::11140594
+  2 SOUR @S306588341@
+  3 _APID 1,60548::315491
+  2 SOUR @S401604776@
+  3 DATA
+  4 WWW https://gw.geneanet.org/flohunt?n=bray&oc=&p=john
+  3 _APID 1,62476::5517178155
+  2 SOUR @S_964048225@
+  3 _APID 1,70511::641413
+  1 SEX M
+  1 FAMC @F128@
+  1 FAMS @F134@
+  1 BIRT
+  2 DATE 18 May 1809
+  2 PLAC Surry County, North Carolina, USA
+  2 SOUR @S_964048589@
+  3 _APID 1,1084::4736583
+  2 SOUR @S_964048327@
+  3 PAGE Year: 1860; Census Place: Washington, Appanoose, Iowa; Roll: M653_311; Page: 601; Image: 215; Family History Library Film: 803311
+  3 _APID 1,7667::2231693
+  2 SOUR @S_964085763@
+  3 PAGE Year: 1850; Census Place: Southern Division, Guilford, North Carolina; Roll: M432_632; Page: 324B; Image: 229
+  3 _APID 1,8054::12766020
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::11140594
+  2 SOUR @S401604776@
+  3 DATA
+  4 WWW https://gw.geneanet.org/flohunt?n=bray&oc=&p=john
+  3 _APID 1,62476::5517178155
+  2 SOUR @S_964048225@
+  3 _APID 1,70511::641413
+  1 RESI
+  2 DATE 1830
+  2 PLAC Guilford, North Carolina, USA
+  2 SOUR @S_964048230@
+  3 PAGE 1830; Census Place: Guilford, North Carolina; Series: M19; Roll: 121; Page: 193; Family History Library Film: 0018087
+  3 _APID 1,8058::203643
+  1 RESI
+  2 DATE 1840
+  2 PLAC Guilford, North Carolina, United States
+  2 SOUR @S_964048259@
+  3 PAGE Year: 1840; Census Place: Guilford, North Carolina; Roll: 361; Page: 238; Image: 486; Family History Library Film: 0018094
+  3 _APID 1,8057::3310591
+  1 RESI
+  2 DATE 1850
+  2 PLAC Southern Division, Guilford, North Carolina, USA
+  2 SOUR @S_964085763@
+  3 PAGE Year: 1850; Census Place: Southern Division, Guilford, North Carolina; Roll: M432_632; Page: 324B; Image: 229
+  3 _APID 1,8054::12766020
+  1 RESI
+  2 DATE 1856
+  2 PLAC Center, Appanoose, Iowa, USA
+  2 SOUR @S_964048589@
+  3 _APID 1,1084::4736583
+  1 RESI
+  2 DATE 1860
+  2 PLAC Washington, Appanoose, Iowa, USA
+  2 SOUR @S_964048327@
+  3 PAGE Year: 1860; Census Place: Washington, Appanoose, Iowa; Roll: M653_311; Page: 601; Image: 215; Family History Library Film: 803311
+  3 _APID 1,7667::2231693
+  1 _MILT
+  2 PLAC Iowa
+  1 _WLNK
+  2 TITL Grave Site
+  2 NOTE http://www.findagrave.com/cgi-bin/fg.cgi?page=gr&GRid=55438048&ref=acom
+  1 DEAT
+  2 DATE 9 February 1863
+  2 PLAC Appanoose County, Washington Township, Iowa, USA
+  2 SOUR @S423167696@
+  3 PAGE Appanoose County, Iowa, Probate Records; Author: Appanoose County (Iowa). Clerk of the District Court
+  3 _APID 1,9064::415247
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::11140594
+  2 SOUR @S_964048225@
+  3 _APID 1,70511::641413
+  1 BURI
+  2 PLAC Moravia, Appanoose County, Iowa, USA
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::11140594
+  2 SOUR @S_964048225@
+  3 _APID 1,70511::641413
+  1 PROB
+  2 PLAC Appanoose, Iowa, USA
+  2 SOUR @S423167696@
+  3 PAGE Appanoose County, Iowa, Probate Records; Author: Appanoose County (Iowa). Clerk of the District Court
+  3 _APID 1,9064::415247
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 1232382892:1030:6525812
+  2 _APID 2016105919:1030:26541412
+  2 _APID 12567479916:1030:26201151
+  2 _APID 13190015806:1030:51312185
+  1 SOUR @S_964048589@
+  2 _APID 1,1084::4736583
+  1 SOUR @S_964048327@
+  2 PAGE Year: 1860; Census Place: Washington, Appanoose, Iowa; Roll: M653_311; Page: 601; Image: 215; Family History Library Film: 803311
+  2 _APID 1,7667::2231693
+  1 SOUR @S_964085763@
+  2 PAGE Year: 1850; Census Place: Southern Division, Guilford, North Carolina; Roll: M432_632; Page: 324B; Image: 229
+  2 _APID 1,8054::12766020
+  1 SOUR @S_964048259@
+  2 PAGE Year: 1840; Census Place: Guilford, North Carolina; Roll: 361; Page: 238; Image: 486; Family History Library Film: 0018094
+  2 _APID 1,8057::3310591
+  1 SOUR @S_964048230@
+  2 PAGE 1830; Census Place: Guilford, North Carolina; Series: M19; Roll: 121; Page: 193; Family History Library Film: 0018087
+  2 _APID 1,8058::203643
+  1 SOUR @S_964092166@
+  2 PAGE Data Source: County Court Records - FHL # 0536823-0536828
+  2 _APID 1,8909::2695802
+  1 SOUR @S423167696@
+  2 PAGE Appanoose County, Iowa, Probate Records; Author: Appanoose County (Iowa). Clerk of the District Court
+  2 _APID 1,9064::415247
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::11140594
+  1 SOUR @S306588341@
+  2 _APID 1,60548::315491
+  1 SOUR @S401604776@
+  2 DATA
+  3 WWW https://gw.geneanet.org/flohunt?n=bray&oc=&p=john
+  2 _APID 1,62476::5517178155
+  1 SOUR @S_964048225@
+  2 _APID 1,70511::641413
+  1 OBJE @O293@
+  2 _PRIM Y
+  1 OBJE @O359@
+  1 OBJE @O221@
+  1 OBJE @O25@
+  1 OBJE @O266@

@@ -1,0 +1,173 @@
+Name: Edward Banks Woodbery
+Person ID: 212219754004
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212219754004/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Edward Banks Woodbery
+
+BIRTH JUN 1870 • Gadsden County, Florida
+
+DEATH 28 JANUARY 1937 • Thomasville, Thomas, Georgia, USA
+
+great-granduncleAdd tags
+Hints13Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1870
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Jun 1870 • Gadsden County, Florida
+
+Description
+1 source
+
+1882
+Age
+12
+
+Birth of brother Thomas Dee Woodbery (1882–1953)
+
+30 Aug 1882 • Florida, USA
+
+1882
+Age
+12
+
+Birth of brother Richard Collins Woodbery Sr (1882–1956)
+
+23 November 1882 • Quincy, Gadsden, Florida, USA
+
+1888
+Age
+17
+
+Birth of brother Raymond Jones Woodberry (1888–1927)
+
+17 January 1888 • Quincy, Gadsden, Florida, United States
+
+1892
+Age
+22
+
+Death of father Edward Benson Woodbery (1846–1892)
+
+24 October 1892 • Thomas, Georgia
+
+Possible marriage records
+Hints
+Close
+
+1900
+Age
+30
+
+Select fact
+Residence
+
+1900 • Quincy, Gadsden, Florida, USA
+
+Marital Status: Married; Relation to Head: Head
+
+1 source
+
+1918
+Age
+47
+
+Death of mother Mary Eugenia Jones (1847–1918)
+
+18 June 1918
+
+1927
+Age
+56
+
+Death of brother Raymond Jones Woodberry (1888–1927)
+
+3 February 1927 • Orange, Florida, United States
+
+1937
+Age
+66
+
+Select fact
+Death
+
+28 January 1937 • Thomasville, Thomas, Georgia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Edward Benson Woodbery
+
+1846–1892
+
+Mary Eugenia Jones
+
+1847–1918
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Edward Banks /Woodbery/
+    GIVN: Edward Banks
+    SURN: Woodbery
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Quincy, Gadsden, Florida; Page: 4; Enumeration District: 0032; FHL microfilm: 1240169
+      _APID: 1,7602::34014812
+  SEX: M
+  FAMC: @F81@
+  BIRT: 
+    DATE: Jun 1870
+    PLAC: Gadsden County, Florida
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Quincy, Gadsden, Florida; Page: 4; Enumeration District: 0032; FHL microfilm: 1240169
+      _APID: 1,7602::34014812
+  RESI: 
+    DATE: 1900
+    PLAC: Quincy, Gadsden, Florida, USA
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Quincy, Gadsden, Florida; Page: 4; Enumeration District: 0032; FHL microfilm: 1240169
+      _APID: 1,7602::34014812
+    NOTE: Marital Status: Married; Relation to Head: Head
+  DEAT: 
+    DATE: 28 January 1937
+    PLAC: Thomasville, Thomas, Georgia, USA
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 1291341020:1030:22731763
+    _APID: 6021337400:1030:6220653
+    _APID: 42426144285:1030:80692456
+    _APID: 272396293786:1030:12249571
+  SOUR: 1900 United States Federal Census @S598775819@
+    PAGE: Year: 1900; Census Place: Quincy, Gadsden, Florida; Page: 4; Enumeration District: 0032; FHL microfilm: 1240169
+    _APID: 1,7602::34014812

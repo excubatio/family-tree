@@ -1,0 +1,157 @@
+Name: Amanda Evelina "Pinkie" CARITHERS
+Person ID: 162690691006
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162690691006/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Amanda Evelina "Pinkie" CARITHERS
+
+BIRTH 2 APR 1846 • Madison County, Georgia USA
+
+DEATH 11 MAR 1887 • Jackson County, Georgia, USA
+
+3rd great-grandauntAdd tags
+Hints10Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1846
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+2 Apr 1846 • Madison County, Georgia USA
+
+1848
+Age
+2
+
+Birth of sister Elizabeth O. CARITHERS (1848–1878)
+
+1848 • Madison County, Georgia USA
+
+1849
+Age
+3
+
+Birth of brother Walton "Walt" Monroe Carithers (1849–1924)
+
+26 Jun 1849 • Madison Co.
+
+1852
+Age
+6
+
+Birth of brother William T. CARITHERS (1852–)
+
+Dec 1852 • Madison County, Georgia USA
+
+1854
+Age
+8
+
+Birth of brother George CARITHERS (1854–)
+
+1854 • Madison County, Georgia USA
+
+1854
+Age
+8
+
+Birth of brother Cornelius CARITHERS (1854–)
+
+1854 • Madison County, Georgia USA
+
+1854
+Age
+8
+
+Birth of sister Amy Carithers (1854–)
+
+abt 1854 • Georgia, USA
+
+1859
+Age
+13
+
+Birth of brother Cornelius CARITHERS (1859–)
+
+1859 • Madison County, Georgia USA
+
+Possible marriage records
+Hints
+Close
+
+1878
+Age
+32
+
+Death of sister Elizabeth O. CARITHERS (1848–1878)
+
+1878 • , Madison, Georgia, USA
+
+1887
+Age
+40
+
+Select fact
+Death
+
+11 Mar 1887 • Jackson County, Georgia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+James Walton Carithers
+
+1815–
+
+Mary Frances Thompson
+
+1827–1897
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Amanda Evelina "Pinkie" /CARITHERS/
+  2 GIVN Amanda Evelina "Pinkie"
+  2 SURN CARITHERS
+  1 SEX F
+  1 FAMC @F117@
+  1 BIRT
+  2 DATE 2 Apr 1846
+  2 PLAC Madison County, Georgia USA
+  1 DEAT
+  2 DATE 11 Mar 1887
+  2 PLAC Jackson County, Georgia, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID -2065210456:1030:232563
+  2 _APID -1178096902:1030:3926812
+  2 _APID -1023208814:1030:7870580
+  2 _APID 1218453818:1030:11289027
+  2 _APID 24435876606:1030:7613889
+  2 _APID 102142851136:1030:85551650
+  2 _APID 270145208770:1030:101290913
+  2 _APID 352168933138:1030:164821927

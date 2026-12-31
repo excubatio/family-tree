@@ -1,0 +1,210 @@
+Name: Benjamin J. Captian Clement
+Person ID: 162645439860
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162645439860/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Benjamin J. Clement Captian
+
+BIRTH 02 JAN 1700 • King William City, King & Queen, Virginia Colony, United States
+
+DEATH 18 APRIL 1780 • Clement Hill - Hurt, Pittsylvania, Virginia, United States
+
+2nd great-grandfather of husband of 1st cousin 5x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1700
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+02 Jan 1700 • King William City, King & Queen, Virginia Colony, United States
+
+1722
+Age
+22
+
+Select fact
+Marriage
+
+ABT 1722 • of,Virginia
+
+1725
+Age
+25
+
+Select fact
+Marriage
+
+28 July 1725 • King and Queen County, Virginia
+
+1730
+Age
+30
+
+Birth of daughter Mary "Polly" "Letty" Clements (m. Wade) ((Age 60)) (1730–1790)
+
+1730 • Manakintown, Henry County, Virginia Colony, Virginia, USA
+
+1731
+Age
+31
+
+Death of mother Ann Catherine Taylor (1684–1731)
+
+5 October 1731 • St George Parish, Spotsylvania, Virginia, USA
+
+1731
+Age
+31
+
+Select fact
+Marriage
+
+ABT 1731 • King and Queen, Virginia
+
+1738
+Age
+38
+
+Select fact
+Marriage
+
+23 Nov 1738 • Amelia, Virginia, United States
+
+1753
+Age
+53
+
+Select fact
+Marriage
+
+1753 • , , Maryland, USA
+
+1758
+Age
+58
+
+Select fact
+Marriage
+
+8 Apr 1758 • Amelia, Virginia, United States
+
+1760
+Age
+60
+
+Death of father Honorable Judge William Jeremiah Clements (John), Judge Courts of Amelia (1680–1760)
+
+28 February 1760 • Amelia County, Virginia, USA
+
+1780
+Age
+80
+
+Select fact
+Marriage
+
+MAR 1780 • Lunenburg, Virginia, USA
+
+1780
+Age
+80
+
+Select fact
+Marriage
+
+March 1780
+
+1780
+Age
+80
+
+Select fact
+Death
+
+18 April 1780 • Clement Hill - Hurt, Pittsylvania, Virginia, United States
+
+Select fact
+Marriage
+
+Lunenburg, Virginia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Honorable Judge William Jeremiah Clements (John), Judge Courts of Amelia
+
+1680–1760
+
+Ann Catherine Taylor
+
+1684–1731
+
+Spouse and children
+Susannah Hill
+
+1710–1782
+
+Mary "Polly" "Letty" Clements (m. Wade) ((Age 60))
+
+1730–1790
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Benjamin J. /Clement/ Captian
+  2 GIVN Benjamin J.
+  2 SURN Clement
+  2 NSFX Captian
+  1 SEX M
+  1 FAMC @F141@
+  1 FAMS @F118@
+  1 BIRT
+  2 DATE 02 Jan 1700
+  2 PLAC King William City, King & Queen, Virginia Colony, United States
+  1 MARR
+  2 DATE ABT 1722
+  2 PLAC of,Virginia
+  1 MARR
+  2 DATE 28 July 1725
+  2 PLAC King and Queen County, Virginia
+  1 MARR
+  2 DATE ABT 1731
+  2 PLAC King and Queen, Virginia
+  1 MARR
+  2 DATE 23 Nov 1738
+  2 PLAC Amelia, Virginia, United States
+  1 MARR
+  2 DATE 1753
+  2 PLAC , , Maryland, USA
+  1 MARR
+  2 DATE 8 Apr 1758
+  2 PLAC Amelia, Virginia, United States
+  1 MARR
+  2 DATE MAR 1780
+  2 PLAC Lunenburg, Virginia, USA
+  1 MARR
+  2 DATE March 1780
+  1 MARR
+  2 PLAC Lunenburg, Virginia, USA
+  1 DEAT
+  2 DATE 18 April 1780
+  2 PLAC Clement Hill - Hurt, Pittsylvania, Virginia, United States
+  1 OBJE @O364@
+  2 _PRIM Y

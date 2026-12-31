@@ -1,0 +1,170 @@
+Name: George M Landers
+Person ID: 162644979617
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162644979617/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+George M Landers
+
+BIRTH 22 SEPTEMBER 1852 OR 13 SEPTEMBER 1860 • Comer, Madison, Georgia, USA
+
+DEATH 6 NOVEMBER 1935 • Comer, Madison, Georgia, USA (Occupation: Farmer)
+
+husband of 2nd cousin 4x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1852
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+22 September 1852 or 13 September 1860 • Comer, Madison, Georgia, USA
+
+Description
+1 source
+
+1864
+Age
+11
+
+Death of father James M Landers (1818–1864)
+
+8/24/1864 • Andersonville, Sumter, Georgia, USA
+
+1876
+Age
+24
+
+Select fact
+Marriage
+
+21 Dec 1876 • Madison, Georgia, USA
+
+Emma Key
+
+1860–1913
+
+1882
+Age
+30
+
+Birth of daughter Susan Landers (1882–)
+
+September 1882 • Madison Co., GA, Georgia, USA
+
+1897
+Age
+44
+
+Death of mother Catherine Cheatham (1823–1897)
+
+Jan 20 1897 • Madison County, Georgia, USA
+
+1900
+Age
+48
+
+Select fact
+Residence
+
+1900 • Danielsville, Madison, Georgia, USA
+
+Occupation: Farmer; Marital Status: Married; Relation to Head of House: Head
+
+1 source
+
+1913
+Age
+61
+
+Death of wife Emma Key (1860–1913)
+
+1913 • Madison, Georgia, USA
+
+1935
+Age
+83
+
+Select fact
+Death
+
+6 November 1935 • Comer, Madison, Georgia, USA (Occupation: Farmer)
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+James M Landers
+
+1818–1864
+
+Catherine Cheatham
+
+1823–1897
+
+Spouse and children
+Emma Key
+
+1860–1913
+
+Susan Landers
+
+1882–
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME George M /Landers/
+  2 GIVN George M
+  2 SURN Landers
+  2 SOUR
+  3 _APID 1,7602::54655192
+  1 SEX M
+  1 FAMC @F42@
+  1 FAMS @F146@
+  1 BIRT
+  2 DATE 22 September 1852 or 13 September 1860
+  2 PLAC Comer, Madison, Georgia, USA
+  2 SOUR
+  3 _APID 1,7602::54655192
+  1 RESI
+  2 DATE 1900
+  2 PLAC Danielsville, Madison, Georgia, USA
+  2 SOUR
+  3 _APID 1,7602::54655192
+  2 NOTE Occupation: Farmer; Marital Status: Married; Relation to Head of House: Head
+  1 DEAT
+  2 DATE 6 November 1935
+  2 PLAC Comer, Madison, Georgia, USA (Occupation: Farmer)
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 19825012303:1030:39397419
+  2 _APID 42548499047:1030:87053036
+  2 _APID 202463001461:1030:162947628
+  1 SOUR
+  2 _APID 1,7602::54655192
+  1 OBJE @O487@
+  2 _PRIM Y

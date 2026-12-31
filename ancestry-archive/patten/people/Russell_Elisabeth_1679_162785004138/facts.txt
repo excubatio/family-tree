@@ -1,0 +1,102 @@
+Name: Elisabeth Russell
+Person ID: 162785004138
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162785004138/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Elisabeth Russell
+
+BIRTH 1 OCT 1679 • Bath, Beaufort, North Carolina, United States
+
+DEATH 1790 • Rutherford, North Carolina, United States
+
+9th great-grandmotherAdd tags
+Hints2Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1679
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1 Oct 1679 • Bath, Beaufort, North Carolina, United States
+
+1695
+Age
+16
+
+Birth of daughter Jemima West (1695–1756)
+
+1695 • Old Bath Co Area, Chowan, Craven, NC, North Carolina, USA
+
+Possible marriage records
+Search
+Close
+
+1744
+Age
+65
+
+Death of husband Thomas Russell (1682–1744)
+
+1744 • Craven, North Carolina, USA
+
+1756
+Age
+77
+
+Death of daughter Jemima West (1695–1756)
+
+1756 • Craven, North Carolina, United States
+
+1790
+Age
+111
+
+Select fact
+Death
+
+1790 • Rutherford, North Carolina, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Thomas Russell
+
+1682–1744
+
+Jemima West
+
+1695–1756
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Elisabeth /Russell/
+  2 GIVN Elisabeth
+  2 SURN Russell
+  1 SEX F
+  1 FAMS @F100@
+  1 BIRT
+  2 DATE 1 Oct 1679
+  2 PLAC Bath, Beaufort, North Carolina, United States
+  1 DEAT
+  2 DATE 1790
+  2 PLAC Rutherford, North Carolina, United States

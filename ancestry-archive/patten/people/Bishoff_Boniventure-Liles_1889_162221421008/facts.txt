@@ -1,0 +1,490 @@
+Name: Boniventure Liles Bishoff
+Person ID: 162221421008
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162221421008/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Boniventure Liles Bishoff
+
+BIRTH 3 OCT 1889 • St Leo, Pasco, Florida, USA
+
+DEATH 16 MARCH 1948 • Pueblo County, Colorado, United States of America
+
+great-granduncleAdd tags
+Hints3Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1889
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+3 Oct 1889 • St Leo, Pasco, Florida, USA
+
+Description
+11 sources
+
+1898
+Age
+8
+
+Birth of brother Francis James Bishoff Sr. (1898–1966)
+
+25 Jun 1898 • Tampa, Hillsborough County, Florida, USA
+
+1900
+Age
+11
+
+Select fact
+Residence
+
+1900 • Tampa, Hillsborough, Florida, USA
+
+Marital Status: Single; Relation to Head: Son
+
+1 source
+
+1901
+Age
+11
+
+Birth of brother Norbert Bishoff (1901–)
+
+17 Mar 1901 • Tampa, Hillsborough County, Florida, USA
+
+1910
+Age
+21
+
+Select fact
+Residence
+
+1910 • Pueblo Ward 8, Pueblo, Colorado, USA
+
+Marital Status: Single; Relation to Head of House: Son
+
+2 sources
+
+1910
+Age
+21
+
+Select fact
+Residence
+
+1910 • Pueblo Ward 8, Pueblo, Colorado, USA
+
+Marital Status: Single; Relation to Head of House: Son
+
+Possible marriage records
+Search
+Close
+
+1919
+Age
+29
+
+Death of mother Harriet Mary Cantwell (1866–1919)
+
+28 Feb 1919 • Pueblo County, Colorado, USA
+
+1920
+Age
+31
+
+Select fact
+Residence
+
+1920 • Pueblo, Pueblo, Colorado, USA
+
+Marital Status: Married; Relation to Head: Head
+
+1 source
+
+1927
+Age
+38
+
+Select fact
+Residence
+
+1927 • Pueblo, Colorado, USA
+
+Description
+1 source
+
+1930
+Age
+41
+
+Select fact
+Residence
+
+1930 • Precinct 117, Pueblo, Colorado, USA
+
+Marital Status: Married; Relation to Head: Head
+
+1 source
+
+1935
+Age
+46
+
+Select fact
+Residence
+
+1935 • Sp, Pueblo, Colorado
+
+Description
+1 source
+
+1940
+Age
+51
+
+Select fact
+Residence
+
+1940 • Precinct 124, Pueblo, Colorado, USA
+
+Marital Status: Married; Relation to Head: Head
+
+1 source
+
+1942
+Age
+53
+
+Death of father Nicholas Peter Bishoff (1858–1942)
+
+18 Dec 1942 • Pueblo, Colorado, USA
+
+1948
+Age
+58
+
+Select fact
+Death
+
+16 March 1948 • Pueblo County, Colorado, United States of America
+
+2 sources
+Select fact
+Burial
+
+Pueblo, Pueblo County, Colorado, United States of America
+
+2 sources
+Select fact
+Residence
+
+Pueblo, Pueblo, Colorado, USA
+
+Military Marital Status: Single
+
+1 source
+Select fact
+Residence
+
+Provo
+
+Description
+1 source
+Select fact
+Residence
+
+Pueblo, Colorado, USA
+
+Relation to Head: Head
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+1920 United States Federal Census
+
+Select source
+
+1930 United States Federal Census
+
+Select source
+
+1940 United States Federal Census
+
+Select source
+
+Beta: Newspapers.com Obituary Index, 1940-1955
+
+Select source
+
+Colorado, County Marriages and State Indexes, 1862-2006
+
+Select source
+
+U.S. City Directories, 1821-1989
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Select source
+
+U.S., Social Security Applications and Claims Index, 1936-2007
+
+Select source
+
+U.S., World War I Draft Registration Cards, 1917-1918
+
+Select source
+
+U.S., World War II Draft Registration Cards, 1942
+
+Select source
+
+Web: Western States Marriage Index, 1809-2016
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Nicholas Peter Bishoff
+
+1858–1942
+
+Harriet Mary Cantwell
+
+1866–1919
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Boniventure Liles /Bishoff/
+  2 GIVN Boniventure Liles
+  2 SURN Bishoff
+  2 SOUR @S308595341@
+  3 PAGE The National Archives at St. Louis; St. Louis, Missouri; World War II Draft Cards (Fourth Registration) for the State of Colorado; Record Group Title: Records of the Selective Service System; Record Group Number: 147; Box or Roll Number: 012
+  3 _APID 1,1002::17489223
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: Pueblo, Colorado; Roll: m-t0627-00477; Page: 7B; Enumeration District: 51-98
+  3 _APID 1,2442::41893025
+  2 SOUR @S_964091527@
+  3 _APID 1,2469::900327561
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Pueblo, Pueblo, Colorado; Roll: T625_170; Page: 3B; Enumeration District: 213
+  3 _APID 1,6061::19503388
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: Precinct 117, Pueblo, Colorado; Page: 15B; Enumeration District: 0085; FHL microfilm: 2339985
+  3 _APID 1,6224::121836663
+  2 SOUR @S_964090821@
+  3 PAGE Registration State: Colorado; Registration County: Pueblo; Roll: 1561788; Draft Board: 2
+  3 _APID 1,6482::28465339
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Tampa, Hillsborough, Florida; Page: 1; Enumeration District: 0067; FHL microfilm: 1240170
+  3 _APID 1,7602::8023131
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Pueblo Ward 8, Pueblo, Colorado; Roll: T624_124; Page: 2B; Enumeration District: 0179; FHL microfilm: 1374137
+  3 _APID 1,7884::187379420
+  3 _APID 1,7884::187379421
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::16046125
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::618426699
+  2 SOUR @S306590262@
+  3 _APID 1,61366::33523
+  2 SOUR @S340086946@
+  3 PAGE The Daily Herald; Publication Date: 24/ Mar/ 1948; Publication Place: Provo, Utah, USA; URL: https://www.newspapers.com/image/281157450/?article=ec542709-7f8f-4b1c-87e4-ea3a31a40745&focus=0.38621596,0.32150835,0.5078249,0.39959985&xid=2378
+  3 _APID 1,61843::7085754
+  2 SOUR @S350041212@
+  3 _APID 1,70016::473084
+  1 NAME Boney /Bishoff/
+  2 GIVN Boney
+  2 SURN Bishoff
+  1 SEX M
+  1 FAMC @F101@
+  1 BIRT
+  2 DATE 3 Oct 1889
+  2 PLAC St Leo, Pasco, Florida, USA
+  2 SOUR @S308595341@
+  3 PAGE The National Archives at St. Louis; St. Louis, Missouri; World War II Draft Cards (Fourth Registration) for the State of Colorado; Record Group Title: Records of the Selective Service System; Record Group Number: 147; Box or Roll Number: 012
+  3 _APID 1,1002::17489223
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: Pueblo, Colorado; Roll: m-t0627-00477; Page: 7B; Enumeration District: 51-98
+  3 _APID 1,2442::41893025
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Pueblo, Pueblo, Colorado; Roll: T625_170; Page: 3B; Enumeration District: 213
+  3 _APID 1,6061::19503388
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: Precinct 117, Pueblo, Colorado; Page: 15B; Enumeration District: 0085; FHL microfilm: 2339985
+  3 _APID 1,6224::121836663
+  2 SOUR @S_964090821@
+  3 PAGE Registration State: Colorado; Registration County: Pueblo; Roll: 1561788; Draft Board: 2
+  3 _APID 1,6482::28465339
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Tampa, Hillsborough, Florida; Page: 1; Enumeration District: 0067; FHL microfilm: 1240170
+  3 _APID 1,7602::8023131
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Pueblo Ward 8, Pueblo, Colorado; Roll: T624_124; Page: 2B; Enumeration District: 0179; FHL microfilm: 1374137
+  3 _APID 1,7884::187379420
+  3 _APID 1,7884::187379421
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::16046125
+  2 SOUR @S306590262@
+  3 _APID 1,61366::33523
+  2 SOUR @S340086946@
+  3 PAGE The Daily Herald; Publication Date: 24/ Mar/ 1948; Publication Place: Provo, Utah, USA; URL: https://www.newspapers.com/image/281157450/?article=ec542709-7f8f-4b1c-87e4-ea3a31a40745&focus=0.38621596,0.32150835,0.5078249,0.39959985&xid=2378
+  3 _APID 1,61843::7085754
+  1 BIRT
+  2 DATE abt 1890
+  2 PLAC Florida
+  1 RESI
+  2 DATE 1900
+  2 PLAC Tampa, Hillsborough, Florida, USA
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Tampa, Hillsborough, Florida; Page: 1; Enumeration District: 0067; FHL microfilm: 1240170
+  3 _APID 1,7602::8023131
+  2 NOTE Marital Status: Single; Relation to Head: Son
+  1 RESI
+  2 DATE 1910
+  2 PLAC Pueblo Ward 8, Pueblo, Colorado, USA
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Pueblo Ward 8, Pueblo, Colorado; Roll: T624_124; Page: 2B; Enumeration District: 0179; FHL microfilm: 1374137
+  3 _APID 1,7884::187379420
+  3 _APID 1,7884::187379421
+  2 NOTE Marital Status: Single; Relation to Head of House: Son
+  1 RESI
+  2 DATE 1920
+  2 PLAC Pueblo, Pueblo, Colorado, USA
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Pueblo, Pueblo, Colorado; Roll: T625_170; Page: 3B; Enumeration District: 213
+  3 _APID 1,6061::19503388
+  2 NOTE Marital Status: Married; Relation to Head: Head
+  1 RESI
+  2 DATE 1927
+  2 PLAC Pueblo, Colorado, USA
+  2 SOUR @S_964091527@
+  3 _APID 1,2469::900327561
+  1 RESI
+  2 DATE 1930
+  2 PLAC Precinct 117, Pueblo, Colorado, USA
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: Precinct 117, Pueblo, Colorado; Page: 15B; Enumeration District: 0085; FHL microfilm: 2339985
+  3 _APID 1,6224::121836663
+  2 NOTE Marital Status: Married; Relation to Head: Head
+  1 RESI
+  2 DATE 1935
+  2 PLAC Sp, Pueblo, Colorado
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: Pueblo, Colorado; Roll: m-t0627-00477; Page: 7B; Enumeration District: 51-98
+  3 _APID 1,2442::41893025
+  1 RESI
+  2 DATE 1940
+  2 PLAC Precinct 124, Pueblo, Colorado, USA
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: Pueblo, Colorado; Roll: m-t0627-00477; Page: 7B; Enumeration District: 51-98
+  3 _APID 1,2442::41893025
+  2 NOTE Marital Status: Married; Relation to Head: Head
+  1 RESI
+  2 PLAC Provo
+  2 SOUR @S340086946@
+  3 PAGE The Daily Herald; Publication Date: 24/ Mar/ 1948; Publication Place: Provo, Utah, USA; URL: https://www.newspapers.com/image/281157450/?article=ec542709-7f8f-4b1c-87e4-ea3a31a40745&focus=0.38621596,0.32150835,0.5078249,0.39959985&xid=2378
+  3 _APID 1,61843::7085754
+  1 RESI
+  2 PLAC Pueblo, Colorado, USA
+  2 SOUR @S308595341@
+  3 PAGE The National Archives at St. Louis; St. Louis, Missouri; World War II Draft Cards (Fourth Registration) for the State of Colorado; Record Group Title: Records of the Selective Service System; Record Group Number: 147; Box or Roll Number: 012
+  3 _APID 1,1002::17489223
+  2 NOTE Relation to Head: Head
+  1 RESI
+  2 PLAC Pueblo, Pueblo, Colorado, USA
+  2 SOUR @S_964090821@
+  3 PAGE Registration State: Colorado; Registration County: Pueblo; Roll: 1561788; Draft Board: 2
+  3 _APID 1,6482::28465339
+  2 NOTE Military Marital Status: Single
+  1 DEAT
+  2 DATE 16 March 1948
+  2 PLAC Pueblo County, Colorado, United States of America
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::16046125
+  2 SOUR @S340086946@
+  3 PAGE The Daily Herald; Publication Date: 24/ Mar/ 1948; Publication Place: Provo, Utah, USA; URL: https://www.newspapers.com/image/281157450/?article=ec542709-7f8f-4b1c-87e4-ea3a31a40745&focus=0.38621596,0.32150835,0.5078249,0.39959985&xid=2378
+  3 _APID 1,61843::7085754
+  1 BURI
+  2 PLAC Pueblo, Pueblo County, Colorado, United States of America
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::16046125
+  2 SOUR @S340086946@
+  3 PAGE The Daily Herald; Publication Date: 24/ Mar/ 1948; Publication Place: Provo, Utah, USA; URL: https://www.newspapers.com/image/281157450/?article=ec542709-7f8f-4b1c-87e4-ea3a31a40745&focus=0.38621596,0.32150835,0.5078249,0.39959985&xid=2378
+  3 _APID 1,61843::7085754
+  1 SOUR @S308595341@
+  2 PAGE The National Archives at St. Louis; St. Louis, Missouri; World War II Draft Cards (Fourth Registration) for the State of Colorado; Record Group Title: Records of the Selective Service System; Record Group Number: 147; Box or Roll Number: 012
+  2 _APID 1,1002::17489223
+  1 SOUR @S_964090994@
+  2 PAGE Year: 1940; Census Place: Pueblo, Colorado; Roll: m-t0627-00477; Page: 7B; Enumeration District: 51-98
+  2 _APID 1,2442::41893025
+  1 SOUR @S_964091527@
+  2 _APID 1,2469::900327561
+  1 SOUR @S_2082833031@
+  2 PAGE Year: 1920; Census Place: Pueblo, Pueblo, Colorado; Roll: T625_170; Page: 3B; Enumeration District: 213
+  2 _APID 1,6061::19503388
+  1 SOUR @S_2081921299@
+  2 PAGE Year: 1930; Census Place: Precinct 117, Pueblo, Colorado; Page: 15B; Enumeration District: 0085; FHL microfilm: 2339985
+  2 _APID 1,6224::121836663
+  1 SOUR @S_964090821@
+  2 PAGE Registration State: Colorado; Registration County: Pueblo; Roll: 1561788; Draft Board: 2
+  2 _APID 1,6482::28465339
+  1 SOUR @S_2081936676@
+  2 PAGE Year: 1900; Census Place: Tampa, Hillsborough, Florida; Page: 1; Enumeration District: 0067; FHL microfilm: 1240170
+  2 _APID 1,7602::8023131
+  1 SOUR @S_2081925528@
+  2 PAGE Year: 1910; Census Place: Pueblo Ward 8, Pueblo, Colorado; Roll: T624_124; Page: 2B; Enumeration District: 0179; FHL microfilm: 1374137
+  2 _APID 1,7884::187379420
+  2 _APID 1,7884::187379421
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::16046125
+  1 SOUR @S_964090844@
+  2 _APID 1,60901::618426699
+  1 SOUR @S306590262@
+  2 _APID 1,61366::33523
+  1 SOUR @S340086946@
+  2 PAGE The Daily Herald; Publication Date: 24/ Mar/ 1948; Publication Place: Provo, Utah, USA; URL: https://www.newspapers.com/image/281157450/?article=ec542709-7f8f-4b1c-87e4-ea3a31a40745&focus=0.38621596,0.32150835,0.5078249,0.39959985&xid=2378
+  2 _APID 1,61843::7085754
+  1 SOUR @S350041212@
+  2 _APID 1,70016::473084
+  1 OBJE @O253@
+  2 _PRIM Y
+  2 _CROP
+  3 _LEFT 247
+  3 _TOP 258
+  3 _WDTH 512
+  3 _HGHT 512
+  3 _TYPE primary
+  1 OBJE @O111@

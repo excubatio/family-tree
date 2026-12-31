@@ -1,0 +1,186 @@
+Name: Aleksander (Allie) Buff
+Person ID: 212548113128
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212548113128/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Aleksander (Allie) Buff
+
+BIRTH MAY 1882 • Poland, Russia
+
+DEATH Unknown
+
+1st cousin 3x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1882
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+May 1882 • Poland, Russia
+
+Description
+1 source
+
+1885
+Age
+3
+
+Birth of brother Harry (Hany) Buff (1885–1938)
+
+abt 1885 • Russia
+
+1888
+Age
+5
+
+Birth of brother Charles (Ketcap) Buff (1888–1980)
+
+6 May 1888 • Ostryna, Grodno, Belarus
+
+1898
+Age
+16
+
+Select fact
+Arrival
+
+1898
+
+Description
+1 source
+
+1900
+Age
+18
+
+Select fact
+Residence
+
+1900 • Utica Ward 2, Oneida, New York, USA
+
+Description
+1 source
+Possible marriage records
+Search
+Close
+
+1928
+Age
+46
+
+Death of father Louis "Eliezer Chaim" Buff (1862–1928)
+
+1928 • Schenectady, Schenectady County, New York
+
+1935
+Age
+52
+
+Death of mother Dora (Tannie) Zashin Buff (1856–1935)
+
+13 April 1935 • Schenectady, Schenectady County, New York, United States of America
+
+1938
+Age
+56
+
+Death of brother Harry (Hany) Buff (1885–1938)
+
+13 OCT 1938 • Schenectady, New York, USA
+
+1944
+Age
+62
+
+Death of sister Sarah H Buff Gerzov (1881–1944)
+
+25 Jun 1944 • Schenectady, New York, USA
+
+1970
+Age
+88
+
+Death of sister Mary (Mollie) Buff (1880–1970)
+
+1970 • Schenectady, New York
+
+1980
+Age
+98
+
+Death of brother Charles (Ketcap) Buff (1888–1980)
+
+11 Jun 1980 • Miami Beach, Miami-Dade, Florida, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Louis "Eliezer Chaim" Buff
+
+1862–1928
+
+Dora (Tannie) Zashin Buff
+
+1856–1935
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Aleksander (Allie) /Buff/
+    GIVN: Aleksander (Allie)
+    SURN: Buff
+    SOUR: 1900 United States Federal Census @S598775819@
+      _APID: 1,7602::49791141
+  SEX: M
+  FAMC: @F3@
+  BIRT: 
+    DATE: May 1882
+    PLAC: Poland, Russia
+    SOUR: 1900 United States Federal Census @S598775819@
+      _APID: 1,7602::49791141
+  EVEN: 
+    TYPE: Arrival
+    DATE: 1898
+    SOUR: 1900 United States Federal Census @S598775819@
+      _APID: 1,7602::49791141
+  RESI: 
+    DATE: 1900
+    PLAC: Utica Ward 2, Oneida, New York, USA
+    SOUR: 1900 United States Federal Census @S598775819@
+      _APID: 1,7602::49791141
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 40533455815:1030:85716845
+    _APID: 130165658465:1030:115875029
+    _APID: 142503899987:1030:187582696
+  SOUR: 1900 United States Federal Census @S598775819@
+    _APID: 1,7602::49791141

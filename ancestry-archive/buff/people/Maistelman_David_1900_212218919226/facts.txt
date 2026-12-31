@@ -1,0 +1,200 @@
+Name: David Maistelman
+Person ID: 212218919226
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212218919226/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+David Maistelman
+
+BIRTH ABT 1900 • Russia
+
+DEATH Unknown
+
+great-granduncleAdd tags
+Hints3Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1900
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+abt 1900 • Russia
+
+Description
+1 source
+
+1902
+Age
+2
+
+Birth of brother Louis Maistelman (1902–1931)
+
+abt 1902 • Russia
+
+1903
+Age
+3
+
+Birth of brother Morris Maistelman (1903–1982)
+
+abt 1903 • Russia
+
+1910
+Age
+10
+
+Select fact
+Arrival
+
+1910
+
+Description
+1 source
+
+1920
+Age
+20
+
+Select fact
+Residence
+
+1920 • Albany Ward 5, Albany, New York, USA
+
+Marital Status: Single; Relation to Head: Son
+
+1 source
+Possible marriage records
+Search
+Close
+
+1928
+Age
+28
+
+Death of father Abram Maistelman (1869–1928)
+
+2 Sep 1928 • Albany, N.Y.
+
+1931
+Age
+31
+
+Death of brother Louis Maistelman (1902–1931)
+
+1931
+
+1955
+Age
+55
+
+Death of brother Harry Maistelman (1891–1955)
+
+21 Jan 1955 • Albany, Albany, New York, USA
+
+1963
+Age
+63
+
+Death of brother Meyer Stanley Maistelman (1896–1963)
+
+18 Feb 1963 • Utica, Oneida, New York, USA
+
+1971
+Age
+71
+
+Death of sister Rese B Maistelman (1893–1971)
+
+1971 • Albany, Albany, New York, USA
+
+1982
+Age
+82
+
+Death of brother Morris Maistelman (1903–1982)
+
+14 Jun 1982 • Fort Lauderdale, Broward, Florida, USA
+
+1989
+Age
+89
+
+Death of sister Bessie Maistelman (1895–1989)
+
+8 January 1989 • Glenville, Schenectady County, New York, United States of America
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1920 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Abram Maistelman
+
+1869–1928
+
+Chana Leah (Jennie) Stein
+
+1870–
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: David /Maistelman/
+    GIVN: David
+    SURN: Maistelman
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Albany Ward 5, Albany, New York; Roll: T625_1081; Page: 2A; Enumeration District: 27
+      _APID: 1,6061::61050912
+  SEX: M
+  FAMC: @F17@
+  BIRT: 
+    DATE: abt 1900
+    PLAC: Russia
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Albany Ward 5, Albany, New York; Roll: T625_1081; Page: 2A; Enumeration District: 27
+      _APID: 1,6061::61050912
+  EVEN: 
+    TYPE: Arrival
+    DATE: 1910
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Albany Ward 5, Albany, New York; Roll: T625_1081; Page: 2A; Enumeration District: 27
+      _APID: 1,6061::61050912
+  RESI: 
+    DATE: 1920
+    PLAC: Albany Ward 5, Albany, New York, USA
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Albany Ward 5, Albany, New York; Roll: T625_1081; Page: 2A; Enumeration District: 27
+      _APID: 1,6061::61050912
+    NOTE: Marital Status: Single; Relation to Head: Son
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 282651239381:1030:202501366
+    _APID: 432110306417:1030:82097079
+  SOUR: 1920 United States Federal Census @S598762338@
+    PAGE: Year: 1920; Census Place: Albany Ward 5, Albany, New York; Roll: T625_1081; Page: 2A; Enumeration District: 27
+    _APID: 1,6061::61050912

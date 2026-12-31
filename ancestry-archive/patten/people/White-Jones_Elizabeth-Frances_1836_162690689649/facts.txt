@@ -1,0 +1,131 @@
+Name: Elizabeth Frances White Jones
+Person ID: 162690689649
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162690689649/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Elizabeth Frances White Jones
+
+BIRTH 5 AUGUST 1836 • Elbert County, Georgia, United States of America
+
+DEATH 20 JANUARY 1908 • Elbert County, Georgia, United States of America
+
+wife of 4th great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1836
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+5 August 1836 • Elbert County, Georgia, United States of America
+
+Description
+1 source
+
+1855
+Age
+18
+
+Birth of son John Martin White Sr (1855–1938)
+
+10 March 1855 • Elbert County, Georgia, United States of America
+
+Possible marriage records
+Search
+Close
+
+1862
+Age
+25
+
+Death of husband Pvt. Steven Joshua White, CSA (1825–1862)
+
+23 May 1862 • Savannah, Chatham County, Georgia
+
+1908
+Age
+71
+
+Select fact
+Death
+
+20 January 1908 • Elbert County, Georgia, United States of America
+
+1 source
+Select fact
+Burial
+
+Bowman, Elbert County, Georgia, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Pvt. Steven Joshua White, CSA
+
+1825–1862
+
+John Martin White Sr
+
+1855–1938
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Elizabeth Frances /White Jones/
+  2 GIVN Elizabeth Frances
+  2 SURN White Jones
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/95260156/elizabeth-frances-white_jones
+  3 _APID 1,60525::48229497
+  1 SEX F
+  1 FAMS @F120@
+  1 BIRT
+  2 DATE 5 August 1836
+  2 PLAC Elbert County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/95260156/elizabeth-frances-white_jones
+  3 _APID 1,60525::48229497
+  1 DEAT
+  2 DATE 20 January 1908
+  2 PLAC Elbert County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/95260156/elizabeth-frances-white_jones
+  3 _APID 1,60525::48229497
+  1 BURI
+  2 PLAC Bowman, Elbert County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/95260156/elizabeth-frances-white_jones
+  3 _APID 1,60525::48229497
+  1 SOUR @S_964092360@
+  2 DATA
+  3 WWW https://www.findagrave.com/memorial/95260156/elizabeth-frances-white_jones
+  2 _APID 1,60525::48229497

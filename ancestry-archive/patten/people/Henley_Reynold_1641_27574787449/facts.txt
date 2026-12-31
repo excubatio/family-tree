@@ -1,0 +1,127 @@
+Name: Reynold Henley
+Person ID: 27574787449
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574787449/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Reynold Henley
+
+BIRTH 1641 • USA, Lower, Virginia, United States
+
+DEATH 1694 • ,,Virginia,USA
+
+10th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1641
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1641 • USA, Lower, Virginia, United States
+
+1658
+Age
+17
+
+Death of father Thomas Henley (1600–1658)
+
+1658 • USA, Virginia, United States
+
+1660
+Age
+19
+
+Select fact
+Marriage
+
+1660 • ,,Virginia,USA
+
+Susan Turner
+
+1635–
+
+1660
+Age
+19
+
+Death of mother Elizabeth Reynolds (1617–1660)
+
+1660 • Middlesex, Virginia, United States
+
+1674
+Age
+33
+
+Birth of son Leonard Henley (1674–1738)
+
+1674 • USA,James City,Virginia,USA
+
+1694
+Age
+53
+
+Select fact
+Death
+
+1694 • ,,Virginia,USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Thomas Henley
+
+1600–1658
+
+Elizabeth Reynolds
+
+1617–1660
+
+Spouse and children
+Susan Turner
+
+1635–
+
+Leonard Henley
+
+1674–1738
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Reynold /Henley/
+  2 GIVN Reynold
+  2 SURN Henley
+  1 SEX M
+  1 FAMC @F17@
+  1 FAMS @F98@
+  1 BIRT
+  2 DATE 1641
+  2 PLAC USA, Lower, Virginia, United States
+  1 DEAT
+  2 DATE 1694
+  2 PLAC ,,Virginia,USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 1563618681:1030:24721572
+  2 _APID 13651718767:1030:53747468

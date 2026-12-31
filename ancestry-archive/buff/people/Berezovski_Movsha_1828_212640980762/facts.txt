@@ -1,0 +1,81 @@
+Name: Movsha Berezovski
+Person ID: 212640980762
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212640980762/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Movsha Berezovski
+
+BIRTH 1828 • Ostryna, Grodno, Belarus
+
+DEATH Unknown
+
+4th great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1828
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1828 • Ostryna, Grodno, Belarus
+
+1837
+Age
+9
+
+Death of father Benjamin Berezovski (1784–1837)
+
+1837
+
+Possible marriage records
+Search
+Close
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Benjamin Berezovski
+
+1784–1837
+
+Rasya Berezovski
+
+1789–
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Movsha /Berezovski/
+    GIVN: Movsha
+    SURN: Berezovski
+  SEX: M
+  FAMC: @F37@
+  BIRT: 
+    DATE: 1828
+    PLAC: Ostryna, Grodno, Belarus
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 242629490358:1030:201837478

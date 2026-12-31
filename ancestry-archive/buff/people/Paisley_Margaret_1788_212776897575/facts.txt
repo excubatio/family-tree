@@ -1,0 +1,84 @@
+Name: Margaret Paisley
+Person ID: 212776897575
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212776897575/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Margaret Paisley
+
+BIRTH 1788 • Williamsburg, South Carolina
+
+DEATH 19 NOV 1841 • Gadsden, Florida
+
+4th great-grandmotherAdd tags
+Hints4Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1788
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1788 • Williamsburg, South Carolina
+
+Possible marriage records
+Hints
+Close
+
+1813
+Age
+25
+
+Birth of son Samuel Collins Woodbery (1813–1894)
+
+12 Nov 1813 • Marion, Marion, South Carolina, United States
+
+1841
+Age
+53
+
+Select fact
+Death
+
+19 Nov 1841 • Gadsden, Florida
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Spouse and children
+Collin Woodbery Jr.
+
+1785–1856
+
+Samuel Collins Woodbery
+
+1813–1894
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Margaret /Paisley/
+    GIVN: Margaret
+    SURN: Paisley
+  SEX: F
+  FAMS: @F31@
+  BIRT: 
+    DATE: 1788
+    PLAC: Williamsburg, South Carolina
+  DEAT: 
+    DATE: 19 Nov 1841
+    PLAC: Gadsden, Florida

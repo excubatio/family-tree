@@ -1,0 +1,110 @@
+Name: Joanna Florence Estes
+Person ID: 212221824384
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212221824384/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Joanna Florence Estes
+
+BIRTH 28 MAY 1864 • , , Alabama, USA
+
+DEATH 27 JUN 1911 • , , Alabama, USA
+
+2nd great-grandauntAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1864
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+28 May 1864 • , , Alabama, USA
+
+1886
+Age
+22
+
+Death of brother Thomas Estes (1854–1886)
+
+23 Nov 1886
+
+Possible marriage records
+Search
+Close
+
+1889
+Age
+25
+
+Death of mother Harriet Martha Holmes (1825–1889)
+
+29 Oct 1889 • ,Cherokee County,Alabama,United States (?)
+
+1893
+Age
+28
+
+Death of father James Arthur Estes (1821–1893)
+
+4 January 1893 • Cherokee County,Alabama,United States (?)
+
+1911
+Age
+47
+
+Select fact
+Death
+
+27 Jun 1911 • , , Alabama, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+James Arthur Estes
+
+1821–1893
+
+Harriet Martha Holmes
+
+1825–1889
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Joanna Florence /Estes/
+    GIVN: Joanna Florence
+    SURN: Estes
+  SEX: F
+  FAMC: @F72@
+  BIRT: 
+    DATE: 28 May 1864
+    PLAC: , , Alabama, USA
+  DEAT: 
+    DATE: 27 Jun 1911
+    PLAC: , , Alabama, USA
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 382094844460:1030:49054888

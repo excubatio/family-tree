@@ -1,0 +1,143 @@
+Name: Annie Matilda Bishoff
+Person ID: 162221424712
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162221424712/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Annie Matilda Bishoff
+
+BIRTH ABT 1870 • Emmitsburg, Frederick, Maryland, USA
+
+DEATH Unknown
+
+2nd great-grandauntAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1870
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Abt 1870 • Emmitsburg, Frederick, Maryland, USA
+
+Description
+1 source
+
+1871
+Age
+1
+
+Birth of sister Julia Catherine Bishoff (1871–)
+
+Abt 1871 • Emmitsburg, Frederick, Maryland, USA
+
+1880
+Age
+10
+
+Select fact
+Residence
+
+1880 • Emmittsburg, Frederick, Maryland, USA
+
+Marital Status: Single; Relation to Head: Daughter
+
+1 source
+
+1890
+Age
+20
+
+Death of father Johann Georg Bischof (1828–1890)
+
+10 Mar 1890 • San Antonio, Pasco, Florida, USA
+
+Possible marriage records
+Hints
+Close
+
+1907
+Age
+37
+
+Death of brother John Francis Bishoff (1867–1907)
+
+11 July 1907
+
+1914
+Age
+44
+
+Death of mother Annie Margaret F Trester (1837–1914)
+
+09 Dec 1914 • San Antonio, Pasco, Florida, USA
+
+1942
+Age
+72
+
+Death of brother Nicholas Peter Bishoff (1858–1942)
+
+18 Dec 1942 • Pueblo, Colorado, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1880 United States Federal Census
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Johann Georg Bischof
+
+1828–1890
+
+Annie Margaret F Trester
+
+1837–1914
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Annie Matilda /Bishoff/
+  2 GIVN Annie Matilda
+  2 SURN Bishoff
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Emmittsburg, Frederick, Maryland; Roll: 510; Page: 233D; Enumeration District: 076
+  3 _APID 1,6742::49411478
+  1 SEX F
+  1 FAMC @F150@
+  1 BIRT
+  2 DATE Abt 1870
+  2 PLAC Emmitsburg, Frederick, Maryland, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Emmittsburg, Frederick, Maryland; Roll: 510; Page: 233D; Enumeration District: 076
+  3 _APID 1,6742::49411478
+  1 RESI
+  2 DATE 1880
+  2 PLAC Emmittsburg, Frederick, Maryland, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Emmittsburg, Frederick, Maryland; Roll: 510; Page: 233D; Enumeration District: 076
+  3 _APID 1,6742::49411478
+  2 NOTE Marital Status: Single; Relation to Head: Daughter
+  1 SOUR @S_2081925444@
+  2 PAGE Year: 1880; Census Place: Emmittsburg, Frederick, Maryland; Roll: 510; Page: 233D; Enumeration District: 076
+  2 _APID 1,6742::49411478

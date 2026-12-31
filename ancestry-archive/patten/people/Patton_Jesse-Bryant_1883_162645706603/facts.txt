@@ -1,0 +1,160 @@
+Name: Jesse Bryant Patton
+Person ID: 162645706603
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162645706603/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Jesse Bryant Patton
+
+BIRTH 23 MAY 1883 • Georgia
+
+DEATH 13 JAN 1959 • Greenville, South Carolina
+
+2nd great-granduncleAdd tags
+Hints13Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1883
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+23 May 1883 • Georgia
+
+1886
+Age
+2
+
+Birth of sister Lou Emma Patton (1886–1911)
+
+02 Mar 1886 • Madison, Georgia
+
+1889
+Age
+6
+
+Birth of brother Cleveland Patten (1889–1894)
+
+27 September 1889 • Madison, Georgia
+
+1892
+Age
+8
+
+Birth of brother Henry Grady Patton (1892–1925)
+
+25 Jan 1892 • Madison County, Georgia
+
+1894
+Age
+11
+
+Death of brother Cleveland Patten (1889–1894)
+
+18 August 1894 • Madison, Georgia
+
+Possible marriage records
+Search
+Close
+
+1911
+Age
+28
+
+Death of sister Lou Emma Patton (1886–1911)
+
+29 Jun 1911 • Madison, Georgia
+
+1925
+Age
+42
+
+Death of brother Otha Thomas Bud Patten (1880–1925)
+
+26 Aug 1925 • Madison, Georgia, United States
+
+1925
+Age
+42
+
+Death of brother Henry Grady Patton (1892–1925)
+
+27 Oct 1925 • High Point, Davidson, North Carolina
+
+1928
+Age
+44
+
+Death of mother Emily Frances Loftis (1853–1928)
+
+10 May 1928 • ,Madison,Georgia,USA
+
+1940
+Age
+57
+
+Death of father David Newton Patten (1851–1940)
+
+25 Oct 1940 • BULLOCKS MILL MADISON CO GA
+
+1953
+Age
+69
+
+Death of brother James David Patten Sr (1878–1953)
+
+6 Jan 1953 • Clarke, Georgia, USA
+
+1959
+Age
+75
+
+Select fact
+Death
+
+13 Jan 1959 • Greenville, South Carolina
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+David Newton Patten
+
+1851–1940
+
+Emily Frances Loftis
+
+1853–1928
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Jesse Bryant /Patton/
+  2 GIVN Jesse Bryant
+  2 SURN Patton
+  1 SEX M
+  1 FAMC @F50@
+  1 BIRT
+  2 DATE 23 May 1883
+  2 PLAC Georgia
+  1 DEAT
+  2 DATE 13 Jan 1959
+  2 PLAC Greenville, South Carolina
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree

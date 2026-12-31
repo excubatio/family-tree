@@ -1,0 +1,310 @@
+Name: Maria Theresa Roehrig
+Person ID: 27574788366
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574788366/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Maria Theresa Roehrig
+
+BIRTH 28 AUGUST 1822 • Prussia
+
+DEATH 24 MAY 1886 • Bow Valley, Cedar, Nebraska, USA
+
+4th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1822
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+28 August 1822 • Prussia
+
+Description
+3 sources
+
+1843
+Age
+20
+
+Select fact
+Marriage
+
+16 Jun 1843 • Katholisch, Kobbenrode, Westfalen, Prussia
+
+Johannes Ferdinand Peitz "Oberste"
+
+1814–1874
+
+1843
+Age
+20
+
+Birth of daughter Ann Marie Pietz (1843–1922)
+
+26 Jul 1843 • Nordrhein, , Nordrhein-Westfalen, Germany
+
+1847
+Age
+24
+
+Birth of son William C Peitz (1847–1899)
+
+25 Apr 1847 • Prussia
+
+1849
+Age
+27
+
+Birth of son Casper Peitz (1849–1919)
+
+09 Nov. 1849 • Henninghausen, Hochsauerlandkreis, Nordrhein-Westfalen, Deutschland
+
+1853
+Age
+30
+
+Birth of son Joseph Peitz (1853–1904)
+
+14 Aug 1853 • Germany
+
+1861
+Age
+39
+
+Birth of son Ferdinand Peitz (1861–1915)
+
+28 Aug. 1861 • Germany
+
+1863
+Age
+41
+
+Birth of daughter Josephine Peitz (1863–)
+
+1863
+
+1874
+Age
+52
+
+Death of husband Johannes Ferdinand Peitz "Oberste" (1814–1874)
+
+12 October 1874 • 6th Ward Detroit, Wayne, Michigan, USA
+
+1876
+Age
+54
+
+Select fact
+Residence
+
+1876 • Detroit, Michigan, USA
+
+Description
+1 source
+
+1880
+Age
+58
+
+Select fact
+Residence
+
+1880 • Detroit, Wayne, Michigan, USA
+
+Marital Status: Widowed; Relation to Head of House: Self
+
+1 source
+
+1886
+Age
+63
+
+Select fact
+Death
+
+24 May 1886 • Bow Valley, Cedar, Nebraska, USA
+
+2 sources
+Select fact
+Burial
+
+Detroit, Wayne County, Michigan, USA
+
+2 sources
+Select fact
+Marriage
+
+Prussia
+
+Johannes Ferdinand Peitz "Oberste"
+
+1814–1874
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1880 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Germany, Select Births and Baptisms, 1558-1898
+
+Select source
+
+Germany, Select Marriages, 1558-1929
+
+Select source
+
+U.S. City Directories, 1821-1989
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Select source
+
+Web: Michigan, Find A Grave Index, 1805-2012
+
+Search on Ancestry
+Add source
+Web links
+Select source
+
+Find a Grave
+
+http://www.findagrave.com/cgi-bin/fg.cgi?page=gr&GSln=PEI&GSpartial=1&GSbyrel=all&GSst=24&GScntry=4&GSsr=161&GRid=64127837&
+
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Johannes Ferdinand Peitz "Oberste"
+
+1814–1874
+
+Ann Marie Pietz
+
+1843–1922
+
+William C Peitz
+
+1847–1899
+
+Casper Peitz
+
+1849–1919
+
+Joseph Peitz
+
+1853–1904
+
+Ferdinand Peitz
+
+1861–1915
+
+Josephine Peitz
+
+1863–
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Maria Theresa /Roehrig/
+  2 GIVN Maria Theresa
+  2 SURN Roehrig
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Detroit, Wayne, Michigan; Roll: 613; Family History Film: 1254613; Page: 383A; Enumeration District: 307; Image: 0776
+  3 _APID 1,6742::47539784
+  2 SOUR @S_964091720@
+  3 _APID 1,9870::13629475
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::24036771
+  2 SOUR @S_963975012@
+  3 _APID 1,70581::854759
+  1 NAME Theresia /Boerig/
+  2 GIVN Theresia
+  2 SURN Boerig
+  2 SOUR @S_964091564@
+  3 _APID 1,9866::90300389
+  1 NAME Theresa /Peitz/
+  2 GIVN Theresa
+  2 SURN Peitz
+  2 SOUR @S_964091527@
+  3 _APID 1,2469::414789409
+  1 SEX F
+  1 FAMS @F64@
+  1 BIRT
+  2 DATE 28 August 1822
+  2 PLAC Prussia
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Detroit, Wayne, Michigan; Roll: 613; Family History Film: 1254613; Page: 383A; Enumeration District: 307; Image: 0776
+  3 _APID 1,6742::47539784
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::24036771
+  2 SOUR @S_963975012@
+  3 _APID 1,70581::854759
+  1 RESI
+  2 DATE 1876
+  2 PLAC Detroit, Michigan, USA
+  2 SOUR @S_964091527@
+  3 _APID 1,2469::414789409
+  1 RESI
+  2 DATE 1880
+  2 PLAC Detroit, Wayne, Michigan, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Detroit, Wayne, Michigan; Roll: 613; Family History Film: 1254613; Page: 383A; Enumeration District: 307; Image: 0776
+  3 _APID 1,6742::47539784
+  2 NOTE Marital Status: Widowed; Relation to Head of House: Self
+  1 _WLNK
+  2 TITL Find a Grave
+  2 NOTE http://www.findagrave.com/cgi-bin/fg.cgi?page=gr&GSln=PEI&GSpartial=1&GSbyrel=all&GSst=24&GScntry=4&GSsr=161&GRid=64127837&
+  1 DEAT
+  2 DATE 24 May 1886
+  2 PLAC Bow Valley, Cedar, Nebraska, USA
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::24036771
+  2 SOUR @S_963975012@
+  3 _APID 1,70581::854759
+  1 BURI
+  2 PLAC Detroit, Wayne County, Michigan, USA
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::24036771
+  2 SOUR @S_963975012@
+  3 _APID 1,70581::854759
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 192042330529:1030:69858823
+  1 SOUR @S_964091527@
+  2 _APID 1,2469::414789409
+  1 SOUR @S_2081925444@
+  2 PAGE Year: 1880; Census Place: Detroit, Wayne, Michigan; Roll: 613; Family History Film: 1254613; Page: 383A; Enumeration District: 307; Image: 0776
+  2 _APID 1,6742::47539784
+  1 SOUR @S_964091564@
+  2 _APID 1,9866::90300389
+  1 SOUR @S_964091720@
+  2 _APID 1,9870::13629475
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::24036771
+  1 SOUR @S_963975012@
+  2 _APID 1,70581::854759

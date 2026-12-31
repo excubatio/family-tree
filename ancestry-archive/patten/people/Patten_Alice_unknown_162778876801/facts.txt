@@ -1,0 +1,88 @@
+Name: Alice Patten
+Person ID: 162778876801
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162778876801/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Alice Patten
+
+BIRTH Unknown
+
+DEATH 1557
+
+13th great-grandauntAdd tags
+Hints2Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+Possible birth records
+Hints
+Close
+
+1532
+Age
+1532
+
+Death of father Richard Patten III (1507–1532)
+
+1532
+
+1533
+Age
+1533
+
+Birth of brother William Patten (The Historian) (1533–1571)
+
+1533 • Stoke Newington, Middlesex, England
+
+1536
+Age
+1536
+
+Death of mother Grace Baskerville (1511–1536)
+
+1536 • Magdal, Goa, India
+
+1557
+Age
+1557
+
+Select fact
+Death
+
+1557
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Richard Patten III
+
+1507–1532
+
+Grace Baskerville
+
+1511–1536
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Alice /Patten/
+  2 GIVN Alice
+  2 SURN Patten
+  1 SEX F
+  1 FAMC @F43@
+  1 DEAT
+  2 DATE 1557

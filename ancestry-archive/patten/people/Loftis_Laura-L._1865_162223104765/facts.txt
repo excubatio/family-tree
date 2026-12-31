@@ -1,0 +1,190 @@
+Name: Laura L. Loftis
+Person ID: 162223104765
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162223104765/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Laura L. Loftis
+
+BIRTH ABT 1865 • Georgia
+
+DEATH Unknown
+
+3rd great-grandauntAdd tags
+Hints8Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1865
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Abt 1865 • Georgia
+
+Description
+1 source
+
+1866
+Age
+1
+
+Birth of brother George W Loftis (1866–1944)
+
+25 December 1866 • Madison County, Georgia, United States of America
+
+1869
+Age
+4
+
+Birth of sister Mary E. Loftis (1869–)
+
+Abt 1869 • Georgia
+
+1872
+Age
+7
+
+Birth of brother James W. Loftis (1872–)
+
+Abt 1872 • Georgia
+
+1873
+Age
+8
+
+Birth of sister Mollie Loftis (1873–)
+
+Nov 1873 • Georgia, USA
+
+1875
+Age
+10
+
+Birth of brother Thomas E. Loftis (1875–)
+
+Sep 1875 • Georgia, USA
+
+1877
+Age
+12
+
+Birth of brother John A. Loftis (1877–)
+
+Nov 1877 • Georgia, USA
+
+1880
+Age
+15
+
+Select fact
+Residence
+
+1880 • Brookline, Madison, Georgia, USA
+
+Marital Status: Na; Relation to Head: Daughter
+
+1 source
+Possible marriage records
+Search
+Close
+
+1912
+Age
+47
+
+Death of father William F. Loftis (1828–1912)
+
+17 January 1912 • Georgia, USA
+
+1913
+Age
+48
+
+Death of mother Elizabeth Satterwhite Hall (1834–1913)
+
+14 July 1913
+
+1928
+Age
+63
+
+Death of sibling Sarah Ann Amanda Loftis (1858–1928)
+
+12 January 1928 • Carlton, Madison County, Georgia, United States of America
+
+1928
+Age
+63
+
+Death of sister Emily Frances Loftis (1853–1928)
+
+10 May 1928 • ,Madison,Georgia,USA
+
+1944
+Age
+79
+
+Death of brother George W Loftis (1866–1944)
+
+8 September 1944 • Anderson, Anderson County, South Carolina, United States of America
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1880 United States Federal Census
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+William F. Loftis
+
+1828–1912
+
+Elizabeth Satterwhite Hall
+
+1834–1913
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Laura L. /Loftis/
+  2 GIVN Laura L.
+  2 SURN Loftis
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Brookline, Madison, Georgia; Roll: 157; Page: 13B; Enumeration District: 071
+  3 _APID 1,6742::40935890
+  1 SEX F
+  1 FAMC @F138@
+  1 BIRT
+  2 DATE Abt 1865
+  2 PLAC Georgia
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Brookline, Madison, Georgia; Roll: 157; Page: 13B; Enumeration District: 071
+  3 _APID 1,6742::40935890
+  1 RESI
+  2 DATE 1880
+  2 PLAC Brookline, Madison, Georgia, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Brookline, Madison, Georgia; Roll: 157; Page: 13B; Enumeration District: 071
+  3 _APID 1,6742::40935890
+  2 NOTE Marital Status: Na; Relation to Head: Daughter
+  1 SOUR @S_2081925444@
+  2 PAGE Year: 1880; Census Place: Brookline, Madison, Georgia; Roll: 157; Page: 13B; Enumeration District: 071
+  2 _APID 1,6742::40935890

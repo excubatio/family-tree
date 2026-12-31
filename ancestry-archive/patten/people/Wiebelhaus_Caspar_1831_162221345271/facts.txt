@@ -1,0 +1,117 @@
+Name: Caspar Wiebelhaus
+Person ID: 162221345271
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162221345271/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Caspar Wiebelhaus
+
+BIRTH 31 MAR 1831 • Suaureland, West Phalia, Germany
+
+DEATH 05 JAN 1910 • Detroit, Wayne, Michigan, USA
+
+3rd great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1831
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+31 Mar 1831 • Suaureland, West Phalia, Germany
+
+1839
+Age
+8
+
+Birth of sister Mary Ottila Wiebelhaus (1839–)
+
+22 Dec 1839 • Katholisch, Oedingen, Westfalen, Prussia
+
+Death of mother Maria Margretha Voss (1796–1845)
+
+1845-Jan-14 • Olpe, Nordrhein-Westfalen (North Rhine-Westphalia), Germany
+
+1845
+Age
+14
+
+Death of father Johannes Wibbelhaus (1799–1845)
+
+1845 • Nassau, Deggendorf, Bayern, Germany
+
+Possible marriage records
+Search
+Close
+
+1893
+Age
+62
+
+Death of brother Herman Wiebelhaus (1826–1893)
+
+13 Aug 1893 • Bow Valley, Cedar, Nebraska, United States
+
+1910
+Age
+78
+
+Select fact
+Death
+
+05 Jan 1910 • Detroit, Wayne, Michigan, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Johannes Wibbelhaus
+
+1799–1845
+
+Maria Margretha Voss
+
+1796–1845
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Caspar /Wiebelhaus/
+  2 GIVN Caspar
+  2 SURN Wiebelhaus
+  1 SEX M
+  1 FAMC @F37@
+  1 BIRT
+  2 DATE 31 Mar 1831
+  2 PLAC Suaureland, West Phalia, Germany
+  1 DEAT
+  2 DATE 05 Jan 1910
+  2 PLAC Detroit, Wayne, Michigan, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 24053050952:1030:46972380
+  2 _APID 400183597638:1030:118391566
+  1 OBJE @O415@
+  2 _PRIM Y

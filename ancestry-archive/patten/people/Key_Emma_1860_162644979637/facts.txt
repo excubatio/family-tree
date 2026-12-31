@@ -1,0 +1,156 @@
+Name: Emma Key
+Person ID: 162644979637
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162644979637/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Emma Key
+
+BIRTH 1860 • Madison, Georgia, USA
+
+DEATH 1913 • Madison, Georgia, USA
+
+2nd cousin 4x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1860
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1860 • Madison, Georgia, USA
+
+Description
+1 source
+
+1863
+Age
+3
+
+Death of father Joseph Judson Key (1837–1863)
+
+29 Nov 1863 • Knoxville, Knox, Tennessee, USA
+
+1876
+Age
+16
+
+Select fact
+Marriage
+
+21 Dec 1876 • Madison, Georgia, USA
+
+George M Landers
+
+1852–1935
+
+1 source
+
+1882
+Age
+22
+
+Birth of daughter Susan Landers (1882–)
+
+September 1882 • Madison Co., GA, Georgia, USA
+
+1900
+Age
+40
+
+Select fact
+Residence
+
+1900 • Danielsville, Madison, Georgia, USA
+
+Marital Status: Married; Relation to Head of House: Wife
+
+1 source
+
+1913
+Age
+53
+
+Select fact
+Death
+
+1913 • Madison, Georgia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Joseph Judson Key
+
+1837–1863
+
+Nancy Arminter Carithers
+
+1837–1918
+
+Spouse and children
+George M Landers
+
+1852–1935
+
+Susan Landers
+
+1882–
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Emma /Key/
+  2 GIVN Emma
+  2 SURN Key
+  2 SOUR
+  3 _APID 1,7602::54655193
+  1 SEX F
+  1 FAMC @F121@
+  1 FAMS @F146@
+  1 BIRT
+  2 DATE 1860
+  2 PLAC Madison, Georgia, USA
+  2 SOUR
+  3 _APID 1,7602::54655193
+  1 RESI
+  2 DATE 1900
+  2 PLAC Danielsville, Madison, Georgia, USA
+  2 SOUR
+  3 _APID 1,7602::54655193
+  2 NOTE Marital Status: Married; Relation to Head of House: Wife
+  1 DEAT
+  2 DATE 1913
+  2 PLAC Madison, Georgia, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 20400136205:1030:39397419
+  2 _APID 42548498993:1030:87053036
+  2 _APID 202449762329:1030:162947628
+  1 SOUR
+  2 _APID 1,7602::54655193
+  1 OBJE @O65@
+  2 _PRIM Y

@@ -1,0 +1,162 @@
+Name: Bessie Buff
+Person ID: 212548114707
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212548114707/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Bessie Buff
+
+BIRTH 1892 • New York
+
+DEATH Unknown
+
+1st cousin 3x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1892
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1892 • New York
+
+Description
+2 sources
+
+1896
+Age
+4
+
+Birth of sister Eva Buff (1896–)
+
+1896 • New York
+
+1905
+Age
+13
+
+Select fact
+Residence
+
+1905 • Rochester Ward 07, Monroe, New York, USA
+
+Description
+1 source
+
+1910
+Age
+18
+
+Select fact
+Residence
+
+1910 • Rochester Ward 7, Monroe, New York, USA
+
+Description
+1 source
+Possible marriage records
+Search
+Close
+
+1920
+Age
+28
+
+Select fact
+Residence
+
+1920 • Rochester Ward 7, Monroe, New York, USA
+
+Description
+1 source
+
+1926
+Age
+34
+
+Death of father Isaac Israel "Srol Itzko" Buff (1868–1926)
+
+8 Apr 1926 • Rochester, New York, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+1920 United States Federal Census
+
+Select source
+
+New York, U.S., State Census, 1905
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Isaac Israel "Srol Itzko" Buff
+
+1868–1926
+
+Hannah (Annie) Buff
+
+1862–
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Bessie /Buff/
+    GIVN: Bessie
+    SURN: Buff
+    SOUR: 1920 United States Federal Census @S598762338@
+      _APID: 1,6061::90944208
+    SOUR: 1910 United States Federal Census @S598763223@
+      _APID: 1,7884::110045034
+  SEX: F
+  FAMC: @F32@
+  BIRT: 
+    DATE: 1892
+    PLAC: New York
+    SOUR: 1920 United States Federal Census @S598762338@
+      _APID: 1,6061::90944208
+    SOUR: 1910 United States Federal Census @S598763223@
+      _APID: 1,7884::110045034
+  RESI: 
+    DATE: 1905
+    PLAC: Rochester Ward 07, Monroe, New York, USA
+    SOUR: New York, U.S., State Census, 1905 @S661350251@
+      _APID: 1,7364::5475991
+  RESI: 
+    DATE: 1910
+    PLAC: Rochester Ward 7, Monroe, New York, USA
+    SOUR: 1910 United States Federal Census @S598763223@
+      _APID: 1,7884::110045034
+  RESI: 
+    DATE: 1920
+    PLAC: Rochester Ward 7, Monroe, New York, USA
+    SOUR: 1920 United States Federal Census @S598762338@
+      _APID: 1,6061::90944208
+  SOUR: 1920 United States Federal Census @S598762338@
+    _APID: 1,6061::90944208
+  SOUR: New York, U.S., State Census, 1905 @S661350251@
+    _APID: 1,7364::5475991
+  SOUR: 1910 United States Federal Census @S598763223@
+    _APID: 1,7884::110045034

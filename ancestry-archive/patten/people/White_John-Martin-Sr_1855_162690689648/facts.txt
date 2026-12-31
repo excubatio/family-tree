@@ -1,0 +1,131 @@
+Name: John Martin Sr White
+Person ID: 162690689648
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162690689648/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+John Martin White Sr
+
+BIRTH 10 MARCH 1855 • Elbert County, Georgia, United States of America
+
+DEATH 5 JANUARY 1938 • Elbert County, Georgia, United States of America
+
+1st cousin 5x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1855
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+10 March 1855 • Elbert County, Georgia, United States of America
+
+Description
+1 source
+
+1862
+Age
+7
+
+Death of father Pvt. Steven Joshua White, CSA (1825–1862)
+
+23 May 1862 • Savannah, Chatham County, Georgia
+
+Possible marriage records
+Search
+Close
+
+1908
+Age
+52
+
+Death of mother Elizabeth Frances White Jones (1836–1908)
+
+20 January 1908 • Elbert County, Georgia, United States of America
+
+1938
+Age
+82
+
+Select fact
+Death
+
+5 January 1938 • Elbert County, Georgia, United States of America
+
+1 source
+Select fact
+Burial
+
+Bowman, Elbert County, Georgia, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Pvt. Steven Joshua White, CSA
+
+1825–1862
+
+Elizabeth Frances White Jones
+
+1836–1908
+
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME John Martin /White/ Sr
+  2 GIVN John Martin
+  2 SURN White
+  2 NSFX Sr
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/95777665/john-martin-white
+  3 _APID 1,60525::59336298
+  1 SEX M
+  1 FAMC @F120@
+  1 BIRT
+  2 DATE 10 March 1855
+  2 PLAC Elbert County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/95777665/john-martin-white
+  3 _APID 1,60525::59336298
+  1 DEAT
+  2 DATE 5 January 1938
+  2 PLAC Elbert County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/95777665/john-martin-white
+  3 _APID 1,60525::59336298
+  1 BURI
+  2 PLAC Bowman, Elbert County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/95777665/john-martin-white
+  3 _APID 1,60525::59336298
+  1 SOUR @S_964092360@
+  2 DATA
+  3 WWW https://www.findagrave.com/memorial/95777665/john-martin-white
+  2 _APID 1,60525::59336298

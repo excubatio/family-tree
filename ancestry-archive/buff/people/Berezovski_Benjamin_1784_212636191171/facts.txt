@@ -1,0 +1,232 @@
+Name: Benjamin Berezovski
+Person ID: 212636191171
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212636191171/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Benjamin Berezovski
+
+BIRTH 1784 • Ostryna, Grodno, Belarus
+
+DEATH 1837
+
+5th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1784
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1784 • Ostryna, Grodno, Belarus
+
+1800
+Age
+16
+
+Birth of half-brother Itzko Berezovski (1800–)
+
+1800 • Ostryna, Grodno, Belarus
+
+1801
+Age
+17
+
+Birth of son Nochim Berezovski (1801–1812)
+
+1801 • Ostryna, Grodno, Belarus
+
+1804
+Age
+20
+
+Birth of half-brother Nochim Berezovski (1804–)
+
+1804 • Ostryna, Grodno, Belarus
+
+Possible marriage records
+Search
+Close
+
+1807
+Age
+23
+
+Birth of half-brother Sholom Leyzer Berezovski (1807–)
+
+1807 • Ostryna, Grodno, Belarus
+
+1808
+Age
+24
+
+Birth of son Yuda Leib Berezovski (1808–)
+
+1808 • Ostryna, Grodno, Belarus
+
+1811
+Age
+27
+
+Birth of daughter Zislya Berezovski (1811–)
+
+1811 • Ostryna, Grodno, Belarus
+
+1812
+Age
+28
+
+Death of son Nochim Berezovski (1801–1812)
+
+1812 • Ostryna, Grodno, Belarus
+
+1813
+Age
+29
+
+Birth of daughter Chana Berezovski (1813–)
+
+1813 • Ostryna, Grodno, Belarus
+
+1816
+Age
+32
+
+Birth of son Morduch Itzko Berezovski (1816–)
+
+1816 • Ostryna, Grodno, Belarus
+
+1819
+Age
+35
+
+Birth of daughter Golda Berezovski (1819–)
+
+1819 • Ostryna, Grodno, Belarus
+
+1824
+Age
+40
+
+Birth of son Govsey Berezovski (1824–)
+
+1824 • Ostryna, Grodno, Belarus
+
+1826
+Age
+42
+
+Birth of daughter Rivka Reyza Berezovski (1826–)
+
+1826 • Ostryna, Grodno, Belarus
+
+1828
+Age
+44
+
+Birth of son Movsha Berezovski (1828–)
+
+1828 • Ostryna, Grodno, Belarus
+
+1837
+Age
+53
+
+Select fact
+Death
+
+1837
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Morduch Berezovski
+
+1765–
+
+Add mother
+Siblings
+Spouse and children
+Rasya Berezovski
+
+1789–
+
+Govsey Berezovski
+
+1824–
+
+Rivka Reyza Berezovski
+
+1826–
+
+Movsha Berezovski
+
+1828–
+
+Spouse and children
+Rivka
+
+1783–
+
+Nochim Berezovski
+
+1801–1812
+
+Yuda Leib Berezovski
+
+1808–
+
+Zislya Berezovski
+
+1811–
+
+Chana Berezovski
+
+1813–
+
+Morduch Itzko Berezovski
+
+1816–
+
+Golda Berezovski
+
+1819–
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Benjamin /Berezovski/
+    GIVN: Benjamin
+    SURN: Berezovski
+  SEX: M
+  FAMC: @F89@
+  FAMS: @F82@
+  FAMS: @F37@
+  BIRT: 
+    DATE: 1784
+    PLAC: Ostryna, Grodno, Belarus
+  DEAT: 
+    DATE: 1837
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 242629490229:1030:201837478

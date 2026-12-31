@@ -1,0 +1,233 @@
+Name: Johannes Ferdinand "Oberste" Peitz
+Person ID: 27574788365
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574788365/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Johannes Ferdinand Peitz "Oberste"
+
+BIRTH 17 MARCH 1814 • Henninghausen, Hochsauerlandkreis, Nordrhein-Westfalen, Germany
+
+DEATH 12 OCTOBER 1874 • 6th Ward Detroit, Wayne, Michigan, USA
+
+4th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1814
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+17 March 1814 • Henninghausen, Hochsauerlandkreis, Nordrhein-Westfalen, Germany
+
+Description
+1 source
+
+1843
+Age
+29
+
+Select fact
+Marriage
+
+16 Jun 1843 • Katholisch, Kobbenrode, Westfalen, Prussia
+
+Maria Theresa Roehrig
+
+1822–1886
+
+1843
+Age
+29
+
+Birth of daughter Ann Marie Pietz (1843–1922)
+
+26 Jul 1843 • Nordrhein, , Nordrhein-Westfalen, Germany
+
+1847
+Age
+33
+
+Birth of son William C Peitz (1847–1899)
+
+25 Apr 1847 • Prussia
+
+1849
+Age
+35
+
+Birth of son Casper Peitz (1849–1919)
+
+09 Nov. 1849 • Henninghausen, Hochsauerlandkreis, Nordrhein-Westfalen, Deutschland
+
+1853
+Age
+39
+
+Birth of son Joseph Peitz (1853–1904)
+
+14 Aug 1853 • Germany
+
+1861
+Age
+47
+
+Birth of son Ferdinand Peitz (1861–1915)
+
+28 Aug. 1861 • Germany
+
+1863
+Age
+49
+
+Birth of daughter Josephine Peitz (1863–)
+
+1863
+
+1874
+Age
+60
+
+Select fact
+Death
+
+12 October 1874 • 6th Ward Detroit, Wayne, Michigan, USA
+
+1 source
+Select fact
+Burial
+
+Detroit, Wayne County, Michigan, USA
+
+1 source
+Select fact
+Marriage
+
+Prussia
+
+Maria Theresa Roehrig
+
+1822–1886
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Germany, Select Births and Baptisms, 1558-1898
+
+Select source
+
+Germany, Select Marriages, 1558-1929
+
+Select source
+
+U.S. City Directories, 1821-1989
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Web links
+Select source
+
+Find a Grave
+
+http://www.findagrave.com/cgi-bin/fg.cgi?page=gr&GRid=64127812
+
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Maria Theresa Roehrig
+
+1822–1886
+
+Ann Marie Pietz
+
+1843–1922
+
+William C Peitz
+
+1847–1899
+
+Casper Peitz
+
+1849–1919
+
+Joseph Peitz
+
+1853–1904
+
+Ferdinand Peitz
+
+1861–1915
+
+Josephine Peitz
+
+1863–
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Johannes Ferdinand /Peitz/ "Oberste"
+  2 GIVN Johannes Ferdinand
+  2 SURN Peitz
+  2 NSFX "Oberste"
+  2 SOUR @S_964091527@
+  3 _APID 1,2469::414789410
+  2 SOUR @S_964091564@
+  3 _APID 1,9866::90300390
+  2 SOUR @S_964091720@
+  3 _APID 1,9870::13629476
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::24036748
+  1 SEX M
+  1 FAMS @F64@
+  1 BIRT
+  2 DATE 17 March 1814
+  2 PLAC Henninghausen, Hochsauerlandkreis, Nordrhein-Westfalen, Germany
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::24036748
+  1 _WLNK
+  2 TITL Find a Grave
+  2 NOTE http://www.findagrave.com/cgi-bin/fg.cgi?page=gr&GRid=64127812
+  1 DEAT
+  2 DATE 12 October 1874
+  2 PLAC 6th Ward Detroit, Wayne, Michigan, USA
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::24036748
+  1 BURI
+  2 PLAC Detroit, Wayne County, Michigan, USA
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::24036748
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 192042330527:1030:69858823
+  1 SOUR @S_964091527@
+  2 _APID 1,2469::414789410
+  1 SOUR @S_964091564@
+  2 _APID 1,9866::90300390
+  1 SOUR @S_964091720@
+  2 _APID 1,9870::13629476
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::24036748

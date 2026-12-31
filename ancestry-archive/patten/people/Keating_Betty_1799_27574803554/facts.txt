@@ -1,0 +1,77 @@
+Name: Betty Keating
+Person ID: 27574803554
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574803554/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Betty Keating
+
+BIRTH 1799
+
+DEATH 1815
+
+4th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1799
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1799
+
+1815
+Age
+16
+
+Select fact
+Death
+
+1815
+
+Possible marriage records
+Search
+Close
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+John Cassidy
+
+1815–1869
+
+James Cassidy
+
+1840–1921
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Betty /Keating/
+  2 GIVN Betty
+  2 SURN Keating
+  1 SEX F
+  1 FAMS @F148@
+  1 BIRT
+  2 DATE 1799
+  1 DEAT
+  2 DATE 1815
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree

@@ -1,0 +1,129 @@
+Name: Sarah Lynn
+Person ID: 27575688799
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27575688799/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Sarah Lynn
+
+BIRTH 1668 • Dundee, Dundee City, Scotland
+
+DEATH 1757 • Kilmacrenan, County Donegal, Ireland
+
+9th great-grandmotherAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1668
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1668 • Dundee, Dundee City, Scotland
+
+Description
+1 source
+Possible marriage records
+Hints
+Close
+
+1691
+Age
+23
+
+Birth of son William Patton (1691–1742)
+
+1691 • Limavady, Londonderry, Northern Ireland
+
+1742
+Age
+74
+
+Death of son William Patton (1691–1742)
+
+5 Sep 1742 • West Marlborough Township, Chester County, Pennsylvania, United States
+
+1743
+Age
+75
+
+Death of husband Henry Patton Jr (1663–1743)
+
+1743 • Kilmacrenan, County Donegal, Ireland
+
+1757
+Age
+89
+
+Select fact
+Death
+
+1757 • Kilmacrenan, County Donegal, Ireland
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Global, Find A Grave Index for Burials at Sea and other Select Burial Locations, 1300s-Current
+
+Search on Ancestry
+Add source
+Web links
+Select source
+
+Find a Grave
+
+http://www.findagrave.com/cgi-bin/fg.cgi?page=gr&GRid=61673901
+
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Spouse and children
+Henry Patton Jr
+
+1663–1743
+
+William Patton
+
+1691–1742
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Sarah /Lynn/
+  2 GIVN Sarah
+  2 SURN Lynn
+  2 SOUR @S_963981410@
+  3 _APID 1,60541::540825
+  1 SEX F
+  1 FAMS @F145@
+  1 BIRT
+  2 DATE 1668
+  2 PLAC Dundee, Dundee City, Scotland
+  2 SOUR @S_963981410@
+  3 _APID 1,60541::540825
+  1 _WLNK
+  2 TITL Find a Grave
+  2 NOTE http://www.findagrave.com/cgi-bin/fg.cgi?page=gr&GRid=61673901
+  1 DEAT
+  2 DATE 1757
+  2 PLAC Kilmacrenan, County Donegal, Ireland
+  2 SOUR @S_963981410@
+  3 _APID 1,60541::540825
+  1 SOUR @S_963981410@
+  2 _APID 1,60541::540825
+  1 OBJE @O443@
+  2 _PRIM Y
+  1 OBJE @O479@

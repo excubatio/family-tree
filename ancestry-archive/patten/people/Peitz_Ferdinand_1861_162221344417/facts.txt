@@ -1,0 +1,126 @@
+Name: Ferdinand Peitz
+Person ID: 162221344417
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162221344417/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Ferdinand Peitz
+
+BIRTH 28 AUG. 1861 • Germany
+
+DEATH 16 DEC 1915 • Detroit, Wayne, Michigan, USA
+
+3rd great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1861
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+28 Aug. 1861 • Germany
+
+1863
+Age
+2
+
+Birth of sister Josephine Peitz (1863–)
+
+1863
+
+1874
+Age
+13
+
+Death of father Johannes Ferdinand Peitz "Oberste" (1814–1874)
+
+12 October 1874 • 6th Ward Detroit, Wayne, Michigan, USA
+
+Possible marriage records
+Search
+Close
+
+1886
+Age
+24
+
+Death of mother Maria Theresa Roehrig (1822–1886)
+
+24 May 1886 • Bow Valley, Cedar, Nebraska, USA
+
+1899
+Age
+38
+
+Death of brother William C Peitz (1847–1899)
+
+23 Oct 1899 • Detroit, Wayne, Michigan, USA
+
+1904
+Age
+43
+
+Death of brother Joseph Peitz (1853–1904)
+
+31 Dec 1904 • Detroit, Wayne, Michigan, USA
+
+1915
+Age
+54
+
+Select fact
+Death
+
+16 Dec 1915 • Detroit, Wayne, Michigan, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Johannes Ferdinand Peitz "Oberste"
+
+1814–1874
+
+Maria Theresa Roehrig
+
+1822–1886
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Ferdinand /Peitz/
+  2 GIVN Ferdinand
+  2 SURN Peitz
+  1 SEX M
+  1 FAMC @F64@
+  1 BIRT
+  2 DATE 28 Aug. 1861
+  2 PLAC Germany
+  1 DEAT
+  2 DATE 16 Dec 1915
+  2 PLAC Detroit, Wayne, Michigan, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 192042330530:1030:69858823

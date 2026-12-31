@@ -1,0 +1,139 @@
+Name: Edwin Welford Woodberry
+Person ID: 212685211316
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212685211316/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Edwin Welford Woodberry
+
+BIRTH 29 MAY 1851 • Jefferson Co., FL
+
+DEATH 24 MAY 1878 • Tallahassee, FL
+
+2nd great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1851
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+29 MAY 1851 • Jefferson Co., FL
+
+Description
+1 source
+
+1852
+Age
+1
+
+Birth of brother Aaron Smith Woodbery (1852–1921)
+
+4 June 1852 • Florida
+
+1854
+Age
+3
+
+Birth of brother Hunter Pope Woodbery (1854–1937)
+
+1854
+
+Possible marriage records
+Search
+Close
+
+1878
+Age
+26
+
+Select fact
+Death
+
+24 May 1878 • Tallahassee, FL
+
+1 source
+Select fact
+Burial
+
+Tallahassee, Leon County, Florida, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Samuel Collins Woodbery
+
+1813–1894
+
+Eleanor Matilda Welford/Smith
+
+1821–1888
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Edwin Welford /Woodberry/
+    GIVN: Edwin Welford
+    SURN: Woodberry
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/138404638/edwin-welford-woodbery
+      _APID: 1,60525::113725521
+  SEX: M
+  FAMC: @F79@
+  BIRT: 
+    DATE: 29 MAY 1851
+    PLAC: Jefferson Co., FL
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/138404638/edwin-welford-woodbery
+      _APID: 1,60525::113725521
+  DEAT: 
+    DATE: 24 May 1878
+    PLAC: Tallahassee, FL
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/138404638/edwin-welford-woodbery
+      _APID: 1,60525::113725521
+  BURI: 
+    PLAC: Tallahassee, Leon County, Florida, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/138404638/edwin-welford-woodbery
+      _APID: 1,60525::113725521
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 192096487250:1030:22731763
+    _APID: 272396309899:1030:12249571
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    DATA: 
+      WWW: https://www.findagrave.com/memorial/138404638/edwin-welford-woodbery
+    _APID: 1,60525::113725521

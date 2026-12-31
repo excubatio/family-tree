@@ -1,0 +1,90 @@
+Name: Bishop William Waynflete Patten
+Person ID: 162778876588
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162778876588/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Bishop William Waynflete Patten
+
+BIRTH 1398 • Wainfleet, Lincolnshire, England
+
+DEATH 11 AUG 1486 • Bishop's Waltham, Hampshire, England
+
+15th great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1398
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1398 • Wainfleet, Lincolnshire, England
+
+Possible marriage records
+Search
+Close
+
+1486
+Age
+88
+
+Select fact
+Death
+
+11 Aug 1486 • Bishop's Waltham, Hampshire, England
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Web links
+Select source
+
+William Waynflete's Wikipedia
+
+https://en.wikipedia.org/wiki/William_Waynflete
+
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Richard Patten
+Add mother
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Bishop William Waynflete /Patten/
+  2 GIVN Bishop William Waynflete
+  2 SURN Patten
+  1 SEX M
+  1 FAMC @F163@
+  1 BIRT
+  2 DATE 1398
+  2 PLAC Wainfleet, Lincolnshire, England
+  1 _WLNK
+  2 TITL William Waynflete's Wikipedia
+  2 NOTE https://en.wikipedia.org/wiki/William_Waynflete
+  1 DEAT
+  2 DATE 11 Aug 1486
+  2 PLAC Bishop's Waltham, Hampshire, England
+  1 OBJE @O234@
+  2 _PRIM Y
+  2 _CROP
+  3 _LEFT 3
+  3 _TOP 0
+  3 _WDTH 378
+  3 _HGHT 378
+  3 _TYPE primary

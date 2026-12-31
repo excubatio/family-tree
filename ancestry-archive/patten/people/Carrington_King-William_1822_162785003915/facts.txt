@@ -1,0 +1,118 @@
+Name: King William Carrington
+Person ID: 162785003915
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162785003915/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+King William Carrington
+
+BIRTH JAN 1822 • Madison, Morgan, Georgia, USA
+
+DEATH 30 JAN 1902
+
+4th great-grandfatherAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1822
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Jan 1822 • Madison, Morgan, Georgia, USA
+
+1840
+Age
+18
+
+Death of father Osborn Carrington (1786–1840)
+
+Bef. 1840 • Madison Co., GA
+
+Possible marriage records
+Hints
+Close
+
+1845
+Age
+23
+
+Death of mother Mary "Polly" Thompson (1790–1845)
+
+1845 • Madison, Georgia
+
+1851
+Age
+29
+
+Birth of daughter Matilda Frances Cannington (1851–1917)
+
+28 June 1851 • Georgia
+
+1885
+Age
+63
+
+Death of wife Sarah C Porterfield (1827–1885)
+
+1885 • Madison Co., Georgia, USA
+
+1902
+Age
+79
+
+Select fact
+Death
+
+30 Jan 1902
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Osborn Carrington
+
+1786–1840
+
+Mary "Polly" Thompson
+
+1790–1845
+
+Spouse and children
+Sarah C Porterfield
+
+1827–1885
+
+Matilda Frances Cannington
+
+1851–1917
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME King William /Carrington/
+  2 GIVN King William
+  2 SURN Carrington
+  1 SEX M
+  1 FAMC @F107@
+  1 FAMS @F108@
+  1 BIRT
+  2 DATE Jan 1822
+  2 PLAC Madison, Morgan, Georgia, USA
+  1 DEAT
+  2 DATE 30 Jan 1902
+  1 OBJE @O308@
+  2 _PRIM Y

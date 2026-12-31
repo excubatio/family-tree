@@ -1,0 +1,82 @@
+Name: Mildred Lehrer
+Person ID: 212548104766
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212548104766/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Mildred Lehrer
+
+BIRTH 1923 • Rochester, Monroe, New York, USA
+
+DEATH 1981
+
+wife of 1st cousin 2x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1923
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1923 • Rochester, Monroe, New York, USA
+
+Possible marriage records
+Search
+Close
+
+1981
+Age
+58
+
+Select fact
+Death
+
+1981
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse
+Joseph David Buff
+
+1923–1998
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Mildred /Lehrer/
+    GIVN: Mildred
+    SURN: Lehrer
+  SEX: F
+  FAMS: @F80@
+  BIRT: 
+    DATE: 1923
+    PLAC: Rochester, Monroe, New York, USA
+  DEAT: 
+    DATE: 1981
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 77012420319:1030:90366893
+    _APID: 290010170640:1030:101512833

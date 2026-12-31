@@ -1,0 +1,150 @@
+Name: Casper Peitz
+Person ID: 162221344422
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162221344422/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Casper Peitz
+
+BIRTH 09 NOV. 1849 • Henninghausen, Hochsauerlandkreis, Nordrhein-Westfalen, Deutschland
+
+DEATH 23 NOV 1919 • Detroit, Wayne, Michigan, USA
+
+3rd great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1849
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+09 Nov. 1849 • Henninghausen, Hochsauerlandkreis, Nordrhein-Westfalen, Deutschland
+
+1853
+Age
+3
+
+Birth of brother Joseph Peitz (1853–1904)
+
+14 Aug 1853 • Germany
+
+1861
+Age
+11
+
+Birth of brother Ferdinand Peitz (1861–1915)
+
+28 Aug. 1861 • Germany
+
+1863
+Age
+14
+
+Birth of sister Josephine Peitz (1863–)
+
+1863
+
+Possible marriage records
+Search
+Close
+
+1874
+Age
+24
+
+Death of father Johannes Ferdinand Peitz "Oberste" (1814–1874)
+
+12 October 1874 • 6th Ward Detroit, Wayne, Michigan, USA
+
+1886
+Age
+36
+
+Death of mother Maria Theresa Roehrig (1822–1886)
+
+24 May 1886 • Bow Valley, Cedar, Nebraska, USA
+
+1899
+Age
+49
+
+Death of brother William C Peitz (1847–1899)
+
+23 Oct 1899 • Detroit, Wayne, Michigan, USA
+
+1904
+Age
+55
+
+Death of brother Joseph Peitz (1853–1904)
+
+31 Dec 1904 • Detroit, Wayne, Michigan, USA
+
+1915
+Age
+66
+
+Death of brother Ferdinand Peitz (1861–1915)
+
+16 Dec 1915 • Detroit, Wayne, Michigan, USA
+
+1919
+Age
+70
+
+Select fact
+Death
+
+23 Nov 1919 • Detroit, Wayne, Michigan, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Johannes Ferdinand Peitz "Oberste"
+
+1814–1874
+
+Maria Theresa Roehrig
+
+1822–1886
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Casper /Peitz/
+  2 GIVN Casper
+  2 SURN Peitz
+  1 SEX M
+  1 FAMC @F64@
+  1 BIRT
+  2 DATE 09 Nov. 1849
+  2 PLAC Henninghausen, Hochsauerlandkreis, Nordrhein-Westfalen, Deutschland
+  1 DEAT
+  2 DATE 23 Nov 1919
+  2 PLAC Detroit, Wayne, Michigan, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 192042331656:1030:69858823

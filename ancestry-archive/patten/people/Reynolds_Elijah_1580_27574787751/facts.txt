@@ -1,0 +1,97 @@
+Name: Elijah Reynolds
+Person ID: 27574787751
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574787751/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Elijah Reynolds
+
+BIRTH 1580 • England
+
+DEATH Virginia, United States
+
+12th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1580
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1580 • England
+
+Possible marriage records
+Search
+Close
+
+1617
+Age
+37
+
+Birth of daughter Elizabeth Reynolds (1617–1660)
+
+1617 • England
+
+1660
+Age
+80
+
+Death of daughter Elizabeth Reynolds (1617–1660)
+
+1660 • Middlesex, Virginia, United States
+
+Select fact
+Death
+
+Virginia, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Mary Elizabeth Reynolds
+
+1590–
+
+Elizabeth Reynolds
+
+1617–1660
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Elijah /Reynolds/
+  2 GIVN Elijah
+  2 SURN Reynolds
+  1 SEX M
+  1 FAMS @F116@
+  1 BIRT
+  2 DATE 1580
+  2 PLAC England
+  1 DEAT
+  2 PLAC Virginia, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 12581659468:1030:24121874

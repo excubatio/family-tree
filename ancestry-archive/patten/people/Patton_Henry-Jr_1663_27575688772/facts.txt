@@ -1,0 +1,153 @@
+Name: Henry Jr Patton
+Person ID: 27575688772
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27575688772/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Henry Patton Jr
+
+BIRTH 1663 • Scotland
+
+DEATH 1743 • Kilmacrenan, County Donegal, Ireland
+
+9th great-grandfatherAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1663
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1663 • Scotland
+
+Description
+1 source
+Possible marriage records
+Hints
+Close
+
+1689
+Age
+26
+
+Death of father Henry Patton (1626–1689)
+
+1689 • Donegal, Ireland
+
+1691
+Age
+28
+
+Birth of son William Patton (1691–1742)
+
+1691 • Limavady, Londonderry, Northern Ireland
+
+1710
+Age
+47
+
+Death of mother Jane Guthrie Spears (1620–1710)
+
+24 July 1710 • St.Dunstan, Stepney, Middlesex, London, England, United Kingdom
+
+1742
+Age
+79
+
+Death of son William Patton (1691–1742)
+
+5 Sep 1742 • West Marlborough Township, Chester County, Pennsylvania, United States
+
+1743
+Age
+80
+
+Select fact
+Death
+
+1743 • Kilmacrenan, County Donegal, Ireland
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Global, Find A Grave Index for Burials at Sea and other Select Burial Locations, 1300s-Current
+
+Search on Ancestry
+Add source
+Web links
+Select source
+
+Find a Grave
+
+http://www.findagrave.com/cgi-bin/fg.cgi?page=gr&GRid=61673899
+
+Select source
+
+Bio
+
+http://freepages.genealogy.rootsweb.ancestry.com/~swva/The Descendants of William Patton3.htm
+
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Henry Patton
+
+1626–1689
+
+Jane Guthrie Spears
+
+1620–1710
+
+Spouse and children
+Sarah Lynn
+
+1668–1757
+
+William Patton
+
+1691–1742
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Henry /Patton/ Jr
+  2 GIVN Henry
+  2 SURN Patton
+  2 NSFX Jr
+  2 SOUR @S_963981410@
+  3 _APID 1,60541::540824
+  1 SEX M
+  1 FAMC @F39@
+  1 FAMS @F145@
+  1 BIRT
+  2 DATE 1663
+  2 PLAC Scotland
+  2 SOUR @S_963981410@
+  3 _APID 1,60541::540824
+  1 _WLNK
+  2 TITL Bio
+  2 NOTE http://freepages.genealogy.rootsweb.ancestry.com/~swva/The%20Descendants%20of%20William%20Patton3.htm
+  1 _WLNK
+  2 TITL Find a Grave
+  2 NOTE http://www.findagrave.com/cgi-bin/fg.cgi?page=gr&GRid=61673899
+  1 DEAT
+  2 DATE 1743
+  2 PLAC Kilmacrenan, County Donegal, Ireland
+  2 SOUR @S_963981410@
+  3 _APID 1,60541::540824
+  1 SOUR @S_963981410@
+  2 _APID 1,60541::540824

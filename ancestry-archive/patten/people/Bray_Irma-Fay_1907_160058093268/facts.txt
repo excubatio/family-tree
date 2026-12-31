@@ -1,0 +1,334 @@
+Name: Irma Fay Bray
+Person ID: 160058093268
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/160058093268/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Irma Fay Bray
+
+BIRTH 16 JUNE 1907 • Colorado
+
+DEATH 9 AUGUST 2002 • Valdese NC
+
+great-grandauntAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1907
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+16 June 1907 • Colorado
+
+Description
+8 sources
+
+1910
+Age
+3
+
+Select fact
+Residence
+
+1910 • Kinsley, Edwards, Kansas, USA
+
+Marital Status: Single; Relation to Head of House: Daughter
+
+1 source
+
+1918
+Age
+11
+
+Death of mother Artie Meatrice King (1880–1918)
+
+28 Dec 1918 • Missouri
+
+1920
+Age
+13
+
+Select fact
+Residence
+
+1920 • Fowler, Otero, Colorado, USA
+
+Marital Status: Single; Relation to Head of House: Daughter
+
+1 source
+Possible marriage records
+Search
+Close
+
+1935
+Age
+28
+
+Select fact
+Residence
+
+1935 • Rural, Union, New Jersey
+
+Description
+1 source
+
+1940
+Age
+32
+
+Select fact
+Residence
+
+1 Apr 1940 • Raritan, Monmouth, New Jersey, USA
+
+Marital Status: Married; Relation to Head of House: Wife
+
+1 source
+
+1965
+Age
+58
+
+Death of father Dr William Henry Bray (1879–1965)
+
+14 Nov 1965 • Fowler, Otero, Colorado, USA
+
+1985
+Age
+78
+
+Death of sister Hazel Ruth Bray (1904–1985)
+
+10 Nov 1985 • Port Monmouth, Monmouth, New Jersey, United States of America
+
+1988
+Age
+81
+
+Death of brother Henry Eldon Bray (1901–1988)
+
+28 November 1988 • Napa
+
+2002
+Age
+95
+
+Select fact
+Death
+
+9 August 2002 • Valdese NC
+
+5 sources
+Select fact
+Burial
+
+Rutherford College, Burke County, North Carolina, USA
+
+1 source
+Select fact
+Residence
+
+Other, Burke, North Carolina
+
+Marital Status: Widowed
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+1920 United States Federal Census
+
+Select source
+
+1940 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+North Carolina, Death Indexes, 1908-2004
+
+Select source
+
+Social Security Death Index
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Select source
+
+U.S., Social Security Applications and Claims Index, 1936-2007
+
+Select source
+
+Web: Obituary Daily Times Index, 1995-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Dr William Henry Bray
+
+1879–1965
+
+Artie Meatrice King
+
+1880–1918
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Irma Fay /Bray/
+  2 GIVN Irma Fay
+  2 SURN Bray
+  2 SOUR @S_2081920136@
+  3 PAGE Ancestry Family Tree
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: Raritan, Monmouth, New Jersey; Roll: T627_2369; Page: 7A; Enumeration District: 13-143
+  3 _APID 1,2442::134903215
+  2 SOUR @S_2081920567@
+  3 PAGE Number: 149-38-0348; Issue State: New Jersey; Issue Date: 1963
+  3 _APID 1,3693::41937815
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Fowler, Otero, Colorado; Roll: T625_169; Page: 5B; Enumeration District: 175; Image: 483
+  3 _APID 1,6061::19455038
+  2 SOUR @S_2081925528@
+  3 PAGE 1910 United States Federal Census Record
+  3 _APID 1,7884::132812907
+  2 SOUR @S_964089785@
+  3 _APID 1,8908::12928447
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::7757877
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::25056786
+  2 SOUR @S306595124@
+  3 _APID 1,70050::17785946
+  1 SEX F
+  2 SOUR @S_2081925528@
+  3 PAGE 1910 United States Federal Census Record
+  3 _APID 1,7884::132812907
+  1 FAMC @F125@
+  1 BIRT
+  2 DATE 16 June 1907
+  2 PLAC Colorado
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: Raritan, Monmouth, New Jersey; Roll: T627_2369; Page: 7A; Enumeration District: 13-143
+  3 _APID 1,2442::134903215
+  2 SOUR @S_2081920567@
+  3 PAGE Number: 149-38-0348; Issue State: New Jersey; Issue Date: 1963
+  3 _APID 1,3693::41937815
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Fowler, Otero, Colorado; Roll: T625_169; Page: 5B; Enumeration District: 175; Image: 483
+  3 _APID 1,6061::19455038
+  2 SOUR @S_2081925528@
+  3 PAGE 1910 United States Federal Census Record
+  3 _APID 1,7884::132812907
+  2 SOUR @S_964089785@
+  3 _APID 1,8908::12928447
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::7757877
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::25056786
+  2 SOUR @S306595124@
+  3 _APID 1,70050::17785946
+  1 RESI
+  2 DATE 1910
+  2 PLAC Kinsley, Edwards, Kansas, USA
+  2 SOUR @S_2081925528@
+  3 PAGE 1910 United States Federal Census Record
+  3 _APID 1,7884::132812907
+  2 NOTE Marital Status: Single; Relation to Head of House: Daughter
+  1 RESI
+  2 DATE 1920
+  2 PLAC Fowler, Otero, Colorado, USA
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Fowler, Otero, Colorado; Roll: T625_169; Page: 5B; Enumeration District: 175; Image: 483
+  3 _APID 1,6061::19455038
+  2 NOTE Marital Status: Single; Relation to Head of House: Daughter
+  1 RESI
+  2 DATE 1935
+  2 PLAC Rural, Union, New Jersey
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: Raritan, Monmouth, New Jersey; Roll: T627_2369; Page: 7A; Enumeration District: 13-143
+  3 _APID 1,2442::134903215
+  1 RESI
+  2 DATE 1 Apr 1940
+  2 PLAC Raritan, Monmouth, New Jersey, USA
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: Raritan, Monmouth, New Jersey; Roll: T627_2369; Page: 7A; Enumeration District: 13-143
+  3 _APID 1,2442::134903215
+  2 NOTE Marital Status: Married; Relation to Head of House: Wife
+  1 RESI
+  2 PLAC Other, Burke, North Carolina
+  2 SOUR @S_964089785@
+  3 _APID 1,8908::12928447
+  2 NOTE Marital Status: Widowed
+  1 DEAT
+  2 DATE 9 August 2002
+  2 PLAC Valdese NC
+  2 SOUR @S_2081920567@
+  3 PAGE Number: 149-38-0348; Issue State: New Jersey; Issue Date: 1963
+  3 _APID 1,3693::41937815
+  2 SOUR @S_964089785@
+  3 _APID 1,8908::12928447
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::7757877
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::25056786
+  2 SOUR @S306595124@
+  3 _APID 1,70050::17785946
+  1 BURI
+  2 PLAC Rutherford College, Burke County, North Carolina, USA
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::7757877
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 6918152403:1030:1039886
+  2 _APID 29354863689:1030:38055035
+  2 _APID 430096474924:1030:112271977
+  1 SOUR @S_964090994@
+  2 PAGE Year: 1940; Census Place: Raritan, Monmouth, New Jersey; Roll: T627_2369; Page: 7A; Enumeration District: 13-143
+  2 _APID 1,2442::134903215
+  1 SOUR @S_2081920567@
+  2 PAGE Number: 149-38-0348; Issue State: New Jersey; Issue Date: 1963
+  2 _APID 1,3693::41937815
+  1 SOUR @S_2082833031@
+  2 PAGE Year: 1920; Census Place: Fowler, Otero, Colorado; Roll: T625_169; Page: 5B; Enumeration District: 175; Image: 483
+  2 _APID 1,6061::19455038
+  1 SOUR @S_2081925528@
+  2 PAGE 1910 United States Federal Census Record
+  2 _APID 1,7884::132812907
+  1 SOUR @S_964089785@
+  2 _APID 1,8908::12928447
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::7757877
+  1 SOUR @S_964090844@
+  2 _APID 1,60901::25056786
+  1 SOUR @S306595124@
+  2 _APID 1,70050::17785946
+  1 OBJE @O112@
+  1 OBJE @O46@

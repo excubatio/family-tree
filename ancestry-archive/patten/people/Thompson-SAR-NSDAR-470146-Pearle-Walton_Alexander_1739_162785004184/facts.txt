@@ -1,0 +1,84 @@
+Name: Alexander Thompson SAR NSDAR # 470146 (Pearle Walton)
+Person ID: 162785004184
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162785004184/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Alexander Thompson SAR NSDAR # 470146 (Pearle Walton)
+
+BIRTH 18 DEC 1739 • Philadelphia, Delaware, Pennsylvania, United States
+
+DEATH NOV 1815 • Madison, Georgia, United States
+
+7th great-grandfatherAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1739
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+18 Dec 1739 • Philadelphia, Delaware, Pennsylvania, United States
+
+Possible marriage records
+Hints
+Close
+
+1763
+Age
+24
+
+Birth of son James Hardy Thompson SAR (1763–1851)
+
+18 Dec 1763 • , Burke, North Carolina, USA
+
+1815
+Age
+75
+
+Select fact
+Death
+
+Nov 1815 • Madison, Georgia, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Spouse and children
+Add spouse
+James Hardy Thompson SAR
+
+1763–1851
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Alexander /Thompson SAR NSDAR # 470146 (Pearle Walton)/
+  2 GIVN Alexander
+  2 SURN Thompson SAR NSDAR # 470146 (Pearle Walton)
+  1 SEX M
+  1 FAMS @F164@
+  1 BIRT
+  2 DATE 18 Dec 1739
+  2 PLAC Philadelphia, Delaware, Pennsylvania, United States
+  1 DEAT
+  2 DATE Nov 1815
+  2 PLAC Madison, Georgia, United States
+  1 OBJE @O115@
+  2 _PRIM Y

@@ -1,0 +1,83 @@
+Name: Peter Woodberry
+Person ID: 212776897655
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212776897655/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Peter Woodberry
+
+BIRTH 03 AUG 1682 • Beverly, Essex, Massachusetts, USA
+
+DEATH 1744 • Colleton District, South Carolina
+
+7th great-grandfatherAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1682
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+03 Aug 1682 • Beverly, Essex, Massachusetts, USA
+
+Possible marriage records
+Hints
+Close
+
+1717
+Age
+35
+
+Birth of son John A Woodbery (1717–1765)
+
+08 SEP 1717 • Mullins, Marion Co., South Carolina, USA
+
+1744
+Age
+62
+
+Select fact
+Death
+
+1744 • Colleton District, South Carolina
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Add spouse
+John A Woodbery
+
+1717–1765
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Peter /Woodberry/
+    GIVN: Peter
+    SURN: Woodberry
+  SEX: M
+  FAMS: @F85@
+  BIRT: 
+    DATE: 03 Aug 1682
+    PLAC: Beverly, Essex, Massachusetts, USA
+  DEAT: 
+    DATE: 1744
+    PLAC: Colleton District, South Carolina

@@ -1,0 +1,111 @@
+Name: David Porterfield
+Person ID: 162785003965
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162785003965/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+David Porterfield
+
+BIRTH 1760 • Drumore, Lancaster, Pennsylvania, United States
+
+DEATH 1835 • Madison, Georgia, United States
+
+6th great-grandfatherAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1760
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1760 • Drumore, Lancaster, Pennsylvania, United States
+
+Possible marriage records
+Hints
+Close
+
+1790
+Age
+30
+
+Birth of son David Porterfield (1790–1860)
+
+1790 • Madison,GA
+
+1800
+Age
+40
+
+Death of father James N Porterfield (1732–1800)
+
+1800 • Wilkes County, Georgia, USA
+
+1800
+Age
+40
+
+Death of mother Catherine Maxwell Porterfield (1727–1800)
+
+1800 • Savannah, Chatham, Georgia, United States
+
+1835
+Age
+75
+
+Select fact
+Death
+
+1835 • Madison, Georgia, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+James N Porterfield
+
+1732–1800
+
+Catherine Maxwell Porterfield
+
+1727–1800
+
+Spouse and children
+Sarah Nunn
+
+1763–1850
+
+David Porterfield
+
+1790–1860
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME David /Porterfield/
+  2 GIVN David
+  2 SURN Porterfield
+  1 SEX M
+  1 FAMC @F83@
+  1 FAMS @F112@
+  1 BIRT
+  2 DATE 1760
+  2 PLAC Drumore, Lancaster, Pennsylvania, United States
+  1 DEAT
+  2 DATE 1835
+  2 PLAC Madison, Georgia, United States
+  1 OBJE @O63@
+  2 _PRIM Y

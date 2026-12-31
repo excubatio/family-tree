@@ -1,0 +1,158 @@
+Name: Leonard Henley
+Person ID: 27574785947
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574785947/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Leonard Henley
+
+BIRTH 1674 • USA,James City,Virginia,USA
+
+DEATH 1738 • Virginia New, Kent, England
+
+9th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1674
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1674 • USA,James City,Virginia,USA
+
+1683
+Age
+9
+
+Birth of daughter Anne Henley (1683–1764)
+
+1683 • Hanover, Virginia, United States
+
+1693
+Age
+19
+
+Select fact
+Marriage
+
+1693 • Virginia, United States
+
+Lucy Richardson
+
+1677–1776
+
+1694
+Age
+20
+
+Death of father Reynold Henley (1641–1694)
+
+1694 • ,,Virginia,USA
+
+1700
+Age
+26
+
+Select fact
+Marriage
+
+1700 • New Kent,,Virginia,USA
+
+Elizabeth Richardson
+
+1684–1776
+
+1738
+Age
+64
+
+Select fact
+Death
+
+1738 • Virginia New, Kent, England
+
+1756
+
+Select fact
+Marriage
+
+1756 • New Kent, Virginia, USA
+
+Elizabeth Richardson
+
+1684–1776
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Reynold Henley
+
+1641–1694
+
+Susan Turner
+
+1635–
+
+Spouse
+Lucy Richardson
+
+1677–1776
+
+Spouse and children
+Elizabeth Richardson
+
+1684–1776
+
+Anne Henley
+
+1683–1764
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Leonard /Henley/
+  2 GIVN Leonard
+  2 SURN Henley
+  1 SEX M
+  1 FAMC @F98@
+  1 FAMS @F6@
+  1 FAMS @F5@
+  1 BIRT
+  2 DATE 1674
+  2 PLAC USA,James City,Virginia,USA
+  1 DEAT
+  2 DATE 1738
+  2 PLAC Virginia New, Kent, England
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID -953251573:1030:6353042
+  2 _APID 123968225:1030:10889390
+  2 _APID 191255694:1030:9758196
+  2 _APID 12018176206:1030:25675042
+  2 _APID 13651316060:1030:53747468
+  2 _APID 18954775713:1030:36570979
+  2 _APID 19856459926:1030:31751627
+  2 _APID 24201497260:1030:379280
+  2 _APID 26130106180:1030:53528092
+  2 _APID 28133819625:1030:22168992
+  2 _APID 28881004839:1030:19574431

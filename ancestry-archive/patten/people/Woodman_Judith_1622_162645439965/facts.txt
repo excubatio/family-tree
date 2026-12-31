@@ -1,0 +1,122 @@
+Name: Judith Woodman
+Person ID: 162645439965
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162645439965/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Judith Woodman
+
+BIRTH 1622 • Surry, Surry, Virginia, USA
+
+DEATH 1 JULY 1679 • Surry County, Virginia, USA
+
+4th great-grandmother of husband of 1st cousin 5x removedAdd tags
+Hints9Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1622
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1622 • Surry, Surry, Virginia, USA
+
+1657
+Age
+35
+
+Select fact
+Marriage
+
+1657 • New England, USA
+
+1658
+Age
+36
+
+Select fact
+Marriage
+
+1658 • Surry, Surry, Virginia, United States
+
+1664
+Age
+42
+
+Select fact
+Marriage
+
+1664 • Surry, Surry, Virginia, USA
+
+1664
+Age
+42
+
+Select fact
+Marriage
+
+1664 • Surry, Surry, Virginia, United States
+
+1679
+Age
+57
+
+Select fact
+Death
+
+1 July 1679 • Surry County, Virginia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Captain John Jeremiah Clements
+
+1631–1710
+
+Honorable Judge William Jeremiah Clements (John), Judge Courts of Amelia
+
+1680–1760
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Judith /Woodman/
+  2 GIVN Judith
+  2 SURN Woodman
+  1 SEX F
+  1 FAMS @F137@
+  1 BIRT
+  2 DATE 1622
+  2 PLAC Surry, Surry, Virginia, USA
+  1 MARR
+  2 DATE 1657
+  2 PLAC New England, USA
+  1 MARR
+  2 DATE 1658
+  2 PLAC Surry, Surry, Virginia, United States
+  1 MARR
+  2 DATE 1664
+  2 PLAC Surry, Surry, Virginia, USA
+  1 MARR
+  2 DATE 1664
+  2 PLAC Surry, Surry, Virginia, United States
+  1 DEAT
+  2 DATE 1 July 1679
+  2 PLAC Surry County, Virginia, USA

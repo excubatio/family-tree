@@ -1,0 +1,91 @@
+Name: Eleanor Nellie Wheelas
+Person ID: 27575130824
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27575130824/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Eleanor Nellie Wheelas
+
+BIRTH 18 NOV 1776 • Surry, North Carolina, USA
+
+DEATH 1843 • Surry, North Carolina, United States
+
+wife of 5th great-grandfatherAdd tags
+Hints14Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1776
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+18 NOV 1776 • Surry, North Carolina, USA
+
+1803
+Age
+26
+
+Select fact
+Marriage
+
+27 Sep 1803 • Surry, North Carolina, United States
+
+Hanon David Bray
+
+1779–1850
+
+1843
+Age
+67
+
+Select fact
+Death
+
+1843 • Surry, North Carolina, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Spouse
+Hanon David Bray
+
+1779–1850
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Eleanor Nellie /Wheelas/
+  2 GIVN Eleanor Nellie
+  2 SURN Wheelas
+  1 SEX F
+  1 FAMS @F123@
+  1 BIRT
+  2 DATE 18 NOV 1776
+  2 PLAC Surry, North Carolina, USA
+  1 DEAT
+  2 DATE 1843
+  2 PLAC Surry, North Carolina, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 1820817603:1030:26319329
+  2 _APID 2016085752:1030:26541412

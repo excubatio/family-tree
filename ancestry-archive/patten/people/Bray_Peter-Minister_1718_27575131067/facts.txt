@@ -1,0 +1,325 @@
+Name: Peter Minister Bray
+Person ID: 27575131067
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27575131067/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Peter Minister Bray
+
+BIRTH 1718 • England
+
+DEATH 1810 • Surry Co, North Carolina
+
+7th great-grandfatherAdd tags
+Hints10Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1718
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1718 • England
+
+Description
+2 sources
+
+1742
+Age
+24
+
+Select fact
+Marriage
+
+1742 • Northampton, North Carolina, United States
+
+Martha Scott
+
+1730–1758
+
+1743
+Age
+25
+
+Birth of son David Bray (1743–1836)
+
+1743 • Brunswick, Virginia, United States
+
+1747
+Age
+29
+
+Select fact
+Marriage
+
+1747 • Brunswick, Virginia, United States
+
+Martha Scott
+
+1730–1758
+
+1758
+Age
+40
+
+Death of mother Mary Wilson (1700–1758)
+
+1758 • , , , England
+
+1758
+Age
+40
+
+Death of wife Martha Scott (1730–1758)
+
+1758 • Surry County, North Carolina USA
+
+1780
+Age
+62
+
+Select fact
+Residence
+
+1780 • Rowan County, North Carolina, United States
+
+Description
+1 source
+
+1783
+Age
+65
+
+Select fact
+Residence
+
+1783 • Early Tax List, Duplin County, NC
+
+Description
+2 sources
+
+1784
+Age
+66
+
+Select fact
+Residence
+
+1784 • Early Tax List, Sampson County, NC
+
+Description
+1 source
+
+1790
+Age
+72
+
+Select fact
+Residence
+
+1790 • Sampson, North Carolina, United States
+
+Description
+2 sources
+
+1810
+Age
+92
+
+Select fact
+Death
+
+1810 • Surry Co, North Carolina
+
+1 source
+Select fact
+Burial
+
+Newark, Independence County, Arkansas, USA
+
+1 source
+Select fact
+Marriage
+
+of VA
+
+Martha Scott
+
+1730–1758
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1790 United States Federal Census
+
+Select source
+
+1790 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+North Carolina, Compiled Census and Census Substitutes Index, 1790-1890
+
+Select source
+
+North Carolina, Compiled Census and Census Substitutes Index, 1790-1890
+
+Select source
+
+North Carolina, Compiled Census and Census Substitutes Index, 1790-1890
+
+Select source
+
+U.S. and International Marriage Records, 1560-1900
+
+Select source
+
+U.S. Census Reconstructed Records, 1660-1820
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Web links
+Select source
+
+Grave Site
+
+http://www.findagrave.com/cgi-bin/fg.cgi?page=gr&GRid=15860205&ref=acom
+
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+John Bray
+
+1696–
+
+Mary Wilson
+
+1700–1758
+
+Spouse and children
+Martha Scott
+
+1730–1758
+
+David Bray
+
+1743–1836
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Peter Minister /Bray/
+  2 GIVN Peter Minister
+  2 SURN Bray
+  2 SOUR @S_964048199@
+  3 PAGE Document: Tax List - 1779 [NC State Archives]; Call Number: C.R. 085.701.5; Page Number: 64; Family Number: 53
+  3 _APID 1,2234::98599
+  2 SOUR @S_964048189@
+  3 _APID 1,3566::16607180
+  3 _APID 1,3566::16611497
+  3 _APID 1,3566::17279721
+  2 SOUR @S_964048177@
+  3 PAGE Year: 1790; Census Place: Montgomery, North Carolina; Series: M637; Roll: 7; Page: 406; Image: 561; Family History Library Film: 0568147
+  3 _APID 1,5058::181363
+  2 SOUR @S_964048177@
+  3 PAGE Year: 1790; Census Place: Sampson, North Carolina; Series: M637; Roll: 7; Page: 123; Image: 417; Family History Library Film: 0568147
+  3 _APID 1,5058::197433
+  2 SOUR @S_964048191@
+  3 PAGE Source number: 5388.036; Source type: Family group sheet, FGSE, listed as parents; Number of Pages: 1
+  3 _APID 1,7836::144454
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::104844088
+  1 SEX M
+  1 FAMC @F103@
+  1 FAMS @F12@
+  1 BIRT
+  2 DATE 1718
+  2 PLAC England
+  2 SOUR @S_964048191@
+  3 PAGE Source number: 5388.036; Source type: Family group sheet, FGSE, listed as parents; Number of Pages: 1
+  3 _APID 1,7836::144454
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::104844088
+  1 RESI
+  2 DATE 1780
+  2 PLAC Rowan County, North Carolina, United States
+  2 SOUR @S_964048199@
+  3 PAGE Document: Tax List - 1779 [NC State Archives]; Call Number: C.R. 085.701.5; Page Number: 64; Family Number: 53
+  3 _APID 1,2234::98599
+  1 RESI
+  2 DATE 1783
+  2 PLAC Early Tax List, Duplin County, NC
+  2 SOUR @S_964048189@
+  3 _APID 1,3566::16607180
+  3 _APID 1,3566::16611497
+  1 RESI
+  2 DATE 1784
+  2 PLAC Early Tax List, Sampson County, NC
+  2 SOUR @S_964048189@
+  3 _APID 1,3566::17279721
+  1 RESI
+  2 DATE 1790
+  2 PLAC Sampson, North Carolina, United States
+  2 SOUR @S_964048177@
+  3 PAGE Year: 1790; Census Place: Montgomery, North Carolina; Series: M637; Roll: 7; Page: 406; Image: 561; Family History Library Film: 0568147
+  3 _APID 1,5058::181363
+  2 SOUR @S_964048177@
+  3 PAGE Year: 1790; Census Place: Sampson, North Carolina; Series: M637; Roll: 7; Page: 123; Image: 417; Family History Library Film: 0568147
+  3 _APID 1,5058::197433
+  1 _WLNK
+  2 TITL Grave Site
+  2 NOTE http://www.findagrave.com/cgi-bin/fg.cgi?page=gr&GRid=15860205&ref=acom
+  1 DEAT
+  2 DATE 1810
+  2 PLAC Surry Co, North Carolina
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::104844088
+  1 BURI
+  2 PLAC Newark, Independence County, Arkansas, USA
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::104844088
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 959279413:1030:18489365
+  2 _APID 26050403563:1030:23635109
+  1 SOUR @S_964048199@
+  2 PAGE Document: Tax List - 1779 [NC State Archives]; Call Number: C.R. 085.701.5; Page Number: 64; Family Number: 53
+  2 _APID 1,2234::98599
+  1 SOUR @S_964048189@
+  2 _APID 1,3566::16607180
+  2 _APID 1,3566::16611497
+  2 _APID 1,3566::17279721
+  1 SOUR @S_964048177@
+  2 PAGE Year: 1790; Census Place: Montgomery, North Carolina; Series: M637; Roll: 7; Page: 406; Image: 561; Family History Library Film: 0568147
+  2 _APID 1,5058::181363
+  1 SOUR @S_964048177@
+  2 PAGE Year: 1790; Census Place: Sampson, North Carolina; Series: M637; Roll: 7; Page: 123; Image: 417; Family History Library Film: 0568147
+  2 _APID 1,5058::197433
+  1 SOUR @S_964048191@
+  2 PAGE Source number: 5388.036; Source type: Family group sheet, FGSE, listed as parents; Number of Pages: 1
+  2 _APID 1,7836::144454
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::104844088
+  1 OBJE @O274@
+  2 _PRIM Y

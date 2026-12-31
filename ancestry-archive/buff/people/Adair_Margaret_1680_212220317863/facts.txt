@@ -1,0 +1,138 @@
+Name: Margaret Adair
+Person ID: 212220317863
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212220317863/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Margaret Adair
+
+BIRTH 1680 • Ireland
+
+DEATH 1750 • Clinton, Laurens County, South Carolina, United States of America
+
+7th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1680
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1680 • Ireland
+
+Description
+1 source
+Possible marriage records
+Search
+Close
+
+1709
+Age
+29
+
+Birth of son Dr. James Robert Adair (1709–1783)
+
+1709 • Genoch, Antrim, Ireland
+
+1711
+Age
+31
+
+Birth of son Joseph Alexander Adair Sr (1711–1789)
+
+1711 • Ireland
+
+1716
+Age
+36
+
+Birth of daughter Mary Garner (1716–1786)
+
+1716 • North Carolina, United States of America
+
+1719
+Age
+39
+
+Birth of son William Adair (1719–1812)
+
+1719 • County Antrim, Northern Ireland
+
+1750
+Age
+70
+
+Select fact
+Death
+
+1750 • Clinton, Laurens County, South Carolina, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Thomas Benjamin Adair
+
+1680–1755
+
+Dr. James Robert Adair
+
+1709–1783
+
+Joseph Alexander Adair Sr
+
+1711–1789
+
+Mary Garner
+
+1716–1786
+
+William Adair
+
+1719–1812
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Margaret /Adair/
+    GIVN: Margaret
+    SURN: Adair
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::118230578
+  SEX: F
+  FAMS: @F77@
+  BIRT: 
+    DATE: 1680
+    PLAC: Ireland
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::118230578
+  DEAT: 
+    DATE: 1750
+    PLAC: Clinton, Laurens County, South Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::118230578
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    _APID: 1,60525::118230578

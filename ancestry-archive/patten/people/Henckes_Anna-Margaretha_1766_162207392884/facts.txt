@@ -1,0 +1,155 @@
+Name: Anna Margaretha Henckes
+Person ID: 162207392884
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162207392884/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Anna Margaretha Henckes
+
+BIRTH 1 OCT 1766
+
+DEATH 16 JUL 1803 • Hambrucken, Karlsruhe, Baden-Württemberg, Germany
+
+5th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1766
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1 OCT 1766
+
+Description
+1 source
+
+1783
+Age
+16
+
+Select fact
+Marriage
+
+4 Mär 1783 • Hambrücken, Baden-Württemberg, Deutschland
+
+Joannis Bischof
+
+1754–1806
+
+1792
+Age
+26
+
+Birth of son Johann Ludwig Bischof (1792–1836)
+
+1792 • Hambrücken, Baden-Württemberg, Deutschland
+
+1803
+Age
+36
+
+Select fact
+Death
+
+16 Jul 1803 • Hambrucken, Karlsruhe, Baden-Württemberg, Germany
+
+1 source
+
+1803
+
+Select fact
+Burial
+
+17 Jul 1803
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Germany, Lutheran Baptisms, Marriages, and Burials, 1518-1921
+
+Select source
+
+Germany, Select Births and Baptisms, 1558-1898
+
+Select source
+
+Germany, Select Deaths and Burials, 1582-1958
+
+Select source
+
+Germany, Select Marriages, 1558-1929
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Joannis Bischof
+
+1754–1806
+
+Johann Ludwig Bischof
+
+1792–1836
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Anna Margaretha /Henckes/
+  2 GIVN Anna Margaretha
+  2 SURN Henckes
+  2 SOUR @S_964091564@
+  3 _APID 1,9866::107467875
+  2 SOUR @S348475036@
+  3 _APID 1,9868::5468513
+  2 SOUR @S_964091720@
+  3 _APID 1,9870::20964484
+  2 SOUR @S348475062@
+  3 _APID 1,61456::310356668
+  1 SEX F
+  1 FAMS @F3@
+  1 BIRT
+  2 DATE 1 OCT 1766
+  2 SOUR @S348475036@
+  3 _APID 1,9868::5468513
+  1 DEAT
+  2 DATE 16 Jul 1803
+  2 PLAC Hambrucken, Karlsruhe, Baden-Württemberg, Germany
+  2 SOUR @S348475036@
+  3 _APID 1,9868::5468513
+  1 BURI
+  2 DATE 17 Jul 1803
+  2 SOUR @S348475036@
+  3 _APID 1,9868::5468513
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 210173502896:1030:119208873
+  1 SOUR @S_964091564@
+  2 _APID 1,9866::107467875
+  1 SOUR @S348475036@
+  2 _APID 1,9868::5468513
+  1 SOUR @S_964091720@
+  2 _APID 1,9870::20964484
+  1 SOUR @S348475062@
+  2 _APID 1,61456::310356668

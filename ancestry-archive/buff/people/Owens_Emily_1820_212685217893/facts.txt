@@ -1,0 +1,94 @@
+Name: Emily Owens
+Person ID: 212685217893
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212685217893/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Emily Owens
+
+BIRTH JUN 21, 1820 • Burke, Georgia, USA
+
+DEATH DEC 25, 1893 • Bainbridge, Decatur, Georgia, USA
+
+4th great-grandmotherAdd tags
+Hints2Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1820
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Jun 21, 1820 • Burke, Georgia, USA
+
+Possible marriage records
+Search
+Close
+
+1845
+Age
+25
+
+Birth of daughter Annie E Owens (1845–1927)
+
+24 Oct 1845 • Georgia
+
+1854
+Age
+33
+
+Death of husband William Owens (1810–1854)
+
+3 Jun 1854 • Burke County, GA
+
+1893
+Age
+73
+
+Select fact
+Death
+
+Dec 25, 1893 • Bainbridge, Decatur, Georgia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+William Owens
+
+1810–1854
+
+Annie E Owens
+
+1845–1927
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Emily /Owens/
+    GIVN: Emily
+    SURN: Owens
+  SEX: F
+  FAMS: @F20@
+  BIRT: 
+    DATE: Jun 21, 1820
+    PLAC: Burke, Georgia, USA
+  DEAT: 
+    DATE: Dec 25, 1893
+    PLAC: Bainbridge, Decatur, Georgia, USA

@@ -1,0 +1,94 @@
+Name: Mary Agnes Bush
+Person ID: 212778396374
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212778396374/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Mary Agnes Bush
+
+BIRTH 1724 • Essex, Virginia, United States
+
+DEATH 1793 • Caswell, North Carolina, United States
+
+6th great-grandmotherAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1724
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1724 • Essex, Virginia, United States
+
+Possible marriage records
+Search
+Close
+
+1756
+Age
+32
+
+Birth of son John Arthur Parr Sr (1756–1825)
+
+1756 • Essex County, Virginia, British Colonial America
+
+1788
+Age
+64
+
+Death of husband Capt William Parr (1707–1788)
+
+Oct 1788 • , Caswell, North Carolina, USA
+
+1793
+Age
+69
+
+Select fact
+Death
+
+1793 • Caswell, North Carolina, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Capt William Parr
+
+1707–1788
+
+John Arthur Parr Sr
+
+1756–1825
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Mary Agnes /Bush/
+    GIVN: Mary Agnes
+    SURN: Bush
+  SEX: F
+  FAMS: @F53@
+  BIRT: 
+    DATE: 1724
+    PLAC: Essex, Virginia, United States
+  DEAT: 
+    DATE: 1793
+    PLAC: Caswell, North Carolina, United States

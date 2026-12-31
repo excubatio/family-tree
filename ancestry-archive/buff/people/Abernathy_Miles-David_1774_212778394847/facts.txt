@@ -1,0 +1,96 @@
+Name: Miles David Abernathy
+Person ID: 212778394847
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212778394847/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Miles David Abernathy
+
+BIRTH 21 SEP 1774 • Lincoln, North Carolina, United States
+
+DEATH 17 AUG 1863 • Lincoln, North Carolina, United States
+
+4th great-grandfatherAdd tags
+Hints16Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1774
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+21 Sep 1774 • Lincoln, North Carolina, United States
+
+Possible marriage records
+Hints
+Close
+
+1812
+Age
+38
+
+Birth of son Miles Alexander Abernathy (1812–1869)
+
+1812 • Lincolnton, Lincoln, North Carolina, USA
+
+1846
+Age
+71
+
+Death of wife Susannah Parr (1789–1846)
+
+2 August 1846 • Gaston, North Carolina, USA
+
+1863
+Age
+88
+
+Select fact
+Death
+
+17 Aug 1863 • Lincoln, North Carolina, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Susannah Parr
+
+1789–1846
+
+Miles Alexander Abernathy
+
+1812–1869
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Miles David /Abernathy/
+    GIVN: Miles David
+    SURN: Abernathy
+  SEX: M
+  FAMS: @F60@
+  BIRT: 
+    DATE: 21 Sep 1774
+    PLAC: Lincoln, North Carolina, United States
+  DEAT: 
+    DATE: 17 Aug 1863
+    PLAC: Lincoln, North Carolina, United States
+  OBJE: @O39@ (Letters in post office in Lincolnton, NC,18 April 1831)
+    _PRIM: Y

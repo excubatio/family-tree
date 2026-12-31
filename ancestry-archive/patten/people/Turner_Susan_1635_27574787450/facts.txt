@@ -1,0 +1,114 @@
+Name: Susan Turner
+Person ID: 27574787450
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574787450/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Susan Turner
+
+BIRTH 1635 • USA,,Virginia,USA
+
+DEATH James City,,Virginia,USA
+
+10th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1635
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1635 • USA,,Virginia,USA
+
+1660
+Age
+25
+
+Select fact
+Marriage
+
+1660 • ,,Virginia,USA
+
+Reynold Henley
+
+1641–1694
+
+1674
+Age
+39
+
+Birth of son Leonard Henley (1674–1738)
+
+1674 • USA,James City,Virginia,USA
+
+1694
+Age
+59
+
+Death of husband Reynold Henley (1641–1694)
+
+1694 • ,,Virginia,USA
+
+1738
+Age
+103
+
+Death of son Leonard Henley (1674–1738)
+
+1738 • Virginia New, Kent, England
+
+Select fact
+Death
+
+James City,,Virginia,USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Reynold Henley
+
+1641–1694
+
+Leonard Henley
+
+1674–1738
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Susan /Turner/
+  2 GIVN Susan
+  2 SURN Turner
+  1 SEX F
+  1 FAMS @F98@
+  1 BIRT
+  2 DATE 1635
+  2 PLAC USA,,Virginia,USA
+  1 DEAT
+  2 PLAC James City,,Virginia,USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 13651718772:1030:53747468

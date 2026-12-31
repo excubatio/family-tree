@@ -1,0 +1,110 @@
+Name: Sadie Schwartzberg
+Person ID: 212548111669
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212548111669/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Sadie Schwartzberg
+
+BIRTH 1882 • Lithuania
+
+DEATH 3 OCT 1964 • New York, USA
+
+1st cousin 3x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1882
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1882 • Lithuania
+
+1891
+Age
+9
+
+Birth of brother William Schwartz (1891–1965)
+
+29 Nov 1891 • New York
+
+1891
+Age
+9
+
+Death of mother Ruth (Rachel) Buff (1852–1891)
+
+1891 • Vilnius, Vilniaus, Lithuania
+
+Possible marriage records
+Search
+Close
+
+1912
+Age
+30
+
+Death of father Louis (Leiba) Schwartzberg (1854–1912)
+
+10 Nov 1912 • Utica, Oneida, New York
+
+1964
+Age
+82
+
+Select fact
+Death
+
+3 Oct 1964 • New York, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Louis (Leiba) Schwartzberg
+
+1854–1912
+
+Ruth (Rachel) Buff
+
+1852–1891
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Sadie /Schwartzberg/
+    GIVN: Sadie
+    SURN: Schwartzberg
+  SEX: F
+  FAMC: @F44@
+  BIRT: 
+    DATE: 1882
+    PLAC: Lithuania
+  DEAT: 
+    DATE: 3 Oct 1964
+    PLAC: New York, USA
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 152184244878:1030:163403631

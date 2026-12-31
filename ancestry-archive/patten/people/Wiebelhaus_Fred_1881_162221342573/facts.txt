@@ -1,0 +1,242 @@
+Name: Fred Wiebelhaus
+Person ID: 162221342573
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162221342573/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Fred Wiebelhaus
+
+BIRTH 31 JUL 1881 • Bow Valley, Cedar County, Nebraska, United States of America
+
+DEATH 5 JUN 1970 • Wynot, Cedar, Nebraska, United States
+
+2nd great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1881
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+31 Jul 1881 • Bow Valley, Cedar County, Nebraska, United States of America
+
+Description
+2 sources
+
+1883
+Age
+1
+
+Birth and death of sister Susie Wiebelhaus (1883–1883)
+
+25 Feb 1883 • Bow Valley, Cedar County, Nebraska, USA
+
+1885
+Age
+4
+
+Birth of brother Henry Wiebelhaus (1885–)
+
+1885 • Bow Valley, Cedar County, Nebraska, United States of America
+
+1887
+Age
+5
+
+Birth of sister Mary Ann "Jenny" Wiebelhaus (1887–1887)
+
+28 Apr 1887 • Bow Valley, Cedar County, Nebraska, USA
+
+1887
+Age
+6
+
+Death of sister Mary Ann "Jenny" Wiebelhaus (1887–1887)
+
+9 Nov 1887 • Bow Valley, Cedar County, Nebraska, USA
+
+1888
+Age
+6
+
+Birth of sister Susanna C Wiebelhaus (1888–1963)
+
+13 Mar 1888 • Bow Valley , Cedar County, Nebraska, USA
+
+1892
+Age
+10
+
+Birth of sister Johanna Wiebelhaus (1892–1893)
+
+15 Jan 1892
+
+1893
+Age
+11
+
+Death of sister Johanna Wiebelhaus (1892–1893)
+
+25 Jan 1893
+
+1893
+Age
+12
+
+Death of father Herman Wiebelhaus (1826–1893)
+
+13 Aug 1893 • Bow Valley, Cedar, Nebraska, United States
+
+1900
+Age
+19
+
+Select fact
+Residence
+
+1900 • Precinct 5, Cedar, Nebraska, USA
+
+Marital Status: Single; Relation to Head: Son
+
+1 source
+Possible marriage records
+Search
+Close
+
+1922
+Age
+40
+
+Death of mother Ann Marie Pietz (1843–1922)
+
+13 Apr 1922 • Bow Valley, Cedar, Nebraska, United States
+
+1925
+Age
+44
+
+Death of sister Theresa Wiebelhaus (1876–1925)
+
+02 Nov 1925 • Bow Valley, Cedar, Nebraska, USA,
+
+1960
+Age
+79
+
+Death of brother Joseph Francis Wiebelhaus (1875–1960)
+
+6 November 1960 • Hartford, Washington County, Wisconsin, United States of America
+
+1963
+Age
+81
+
+Death of sister Susanna C Wiebelhaus (1888–1963)
+
+2 Jul 1963 • Fordyce, Cedar County, Nebraska
+
+1966
+Age
+84
+
+Death of brother Ferdinand H. Wiebelhaus (1879–1966)
+
+1 June 1966 • Fairfax, Gregory County, South Dakota, United States of America
+
+1970
+Age
+88
+
+Select fact
+Death
+
+5 Jun 1970 • Wynot, Cedar, Nebraska, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Nebraska, Marriage Records, 1855-1908
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Herman Wiebelhaus
+
+1826–1893
+
+Ann Marie Pietz
+
+1843–1922
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Fred /Wiebelhaus/
+  2 GIVN Fred
+  2 SURN Wiebelhaus
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Precinct 5, Cedar, Nebraska; Page: 11; Enumeration District: 0034; FHL microfilm: 1240919
+  3 _APID 1,7602::76610045
+  2 SOUR @S349937376@
+  3 PAGE Library and Archives of the Nebraska State Historical Society; Lincoln, Nebraska
+  3 _APID 1,61335::26256
+  1 SEX M
+  1 FAMC @F9@
+  1 BIRT
+  2 DATE 31 Jul 1881
+  2 PLAC Bow Valley, Cedar County, Nebraska, United States of America
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Precinct 5, Cedar, Nebraska; Page: 11; Enumeration District: 0034; FHL microfilm: 1240919
+  3 _APID 1,7602::76610045
+  2 SOUR @S349937376@
+  3 PAGE Library and Archives of the Nebraska State Historical Society; Lincoln, Nebraska
+  3 _APID 1,61335::26256
+  1 RESI
+  2 DATE 1900
+  2 PLAC Precinct 5, Cedar, Nebraska, USA
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Precinct 5, Cedar, Nebraska; Page: 11; Enumeration District: 0034; FHL microfilm: 1240919
+  3 _APID 1,7602::76610045
+  2 NOTE Marital Status: Single; Relation to Head: Son
+  1 DEAT
+  2 DATE 5 Jun 1970
+  2 PLAC Wynot, Cedar, Nebraska, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 192042327486:1030:69858823
+  1 SOUR @S_2081936676@
+  2 PAGE Year: 1900; Census Place: Precinct 5, Cedar, Nebraska; Page: 11; Enumeration District: 0034; FHL microfilm: 1240919
+  2 _APID 1,7602::76610045
+  1 SOUR @S349937376@
+  2 PAGE Library and Archives of the Nebraska State Historical Society; Lincoln, Nebraska
+  2 _APID 1,61335::26256
+  1 OBJE @O224@
+  2 _PRIM Y
+  1 OBJE @O206@
+  1 OBJE @O168@

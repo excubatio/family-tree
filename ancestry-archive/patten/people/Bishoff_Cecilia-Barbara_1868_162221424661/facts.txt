@@ -1,0 +1,184 @@
+Name: Cecilia Barbara Bishoff
+Person ID: 162221424661
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162221424661/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Cecilia Barbara Bishoff
+
+BIRTH ABT 1868 • Emmitsburg, Frederick, Maryland, USA
+
+DEATH Unknown
+
+2nd great-grandauntAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1868
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+abt 1868 • Emmitsburg, Frederick, Maryland, USA
+
+Description
+2 sources
+
+1870
+Age
+2
+
+Select fact
+Residence
+
+1870 • Emmitsburg, Frederick, Maryland, USA
+
+Residence Post Office: Creagerstown
+
+1 source
+
+1870
+Age
+2
+
+Birth of sister Annie Matilda Bishoff (1870–)
+
+Abt 1870 • Emmitsburg, Frederick, Maryland, USA
+
+1871
+Age
+3
+
+Birth of sister Julia Catherine Bishoff (1871–)
+
+Abt 1871 • Emmitsburg, Frederick, Maryland, USA
+
+1880
+Age
+12
+
+Select fact
+Residence
+
+1880 • Emmittsburg, Frederick, Maryland, USA
+
+Marital Status: Single; Relation to Head: Daughter
+
+1 source
+
+1890
+Age
+22
+
+Death of father Johann Georg Bischof (1828–1890)
+
+10 Mar 1890 • San Antonio, Pasco, Florida, USA
+
+Possible marriage records
+Search
+Close
+
+1907
+Age
+39
+
+Death of brother John Francis Bishoff (1867–1907)
+
+11 July 1907
+
+1914
+Age
+46
+
+Death of mother Annie Margaret F Trester (1837–1914)
+
+09 Dec 1914 • San Antonio, Pasco, Florida, USA
+
+1942
+Age
+74
+
+Death of brother Nicholas Peter Bishoff (1858–1942)
+
+18 Dec 1942 • Pueblo, Colorado, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1870 United States Federal Census
+
+Select source
+
+1880 United States Federal Census
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Johann Georg Bischof
+
+1828–1890
+
+Annie Margaret F Trester
+
+1837–1914
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Cecilia Barbara /Bishoff/
+  2 GIVN Cecilia Barbara
+  2 SURN Bishoff
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Emmittsburg, Frederick, Maryland; Roll: 510; Page: 233D; Enumeration District: 076
+  3 _APID 1,6742::35871020
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Emmitsburg, Frederick, Maryland; Roll: M593_586; Page: 286A; Family History Library Film: 552085
+  3 _APID 1,7163::23491487
+  1 SEX F
+  1 FAMC @F150@
+  1 BIRT
+  2 DATE abt 1868
+  2 PLAC Emmitsburg, Frederick, Maryland, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Emmittsburg, Frederick, Maryland; Roll: 510; Page: 233D; Enumeration District: 076
+  3 _APID 1,6742::35871020
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Emmitsburg, Frederick, Maryland; Roll: M593_586; Page: 286A; Family History Library Film: 552085
+  3 _APID 1,7163::23491487
+  1 RESI
+  2 DATE 1870
+  2 PLAC Emmitsburg, Frederick, Maryland, USA
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Emmitsburg, Frederick, Maryland; Roll: M593_586; Page: 286A; Family History Library Film: 552085
+  3 _APID 1,7163::23491487
+  2 NOTE Residence Post Office: Creagerstown
+  1 RESI
+  2 DATE 1880
+  2 PLAC Emmittsburg, Frederick, Maryland, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Emmittsburg, Frederick, Maryland; Roll: 510; Page: 233D; Enumeration District: 076
+  3 _APID 1,6742::35871020
+  2 NOTE Marital Status: Single; Relation to Head: Daughter
+  1 SOUR @S_2081925444@
+  2 PAGE Year: 1880; Census Place: Emmittsburg, Frederick, Maryland; Roll: 510; Page: 233D; Enumeration District: 076
+  2 _APID 1,6742::35871020
+  1 SOUR @S_964072434@
+  2 PAGE Year: 1870; Census Place: Emmitsburg, Frederick, Maryland; Roll: M593_586; Page: 286A; Family History Library Film: 552085
+  2 _APID 1,7163::23491487

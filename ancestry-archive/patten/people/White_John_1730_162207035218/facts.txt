@@ -1,0 +1,127 @@
+Name: John White
+Person ID: 162207035218
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162207035218/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+John White
+
+BIRTH 1730 • Edgecombe, Edgecombe, North Carolina, United States
+
+DEATH 25 AUG 1803 • Edgecombe, Edgecombe, North Carolina, United States
+
+7th great-grandfatherAdd tags
+Hints12Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1730
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1730 • Edgecombe, Edgecombe, North Carolina, United States
+
+1750
+Age
+20
+
+Select fact
+Marriage
+
+1750 • Edgecombe, Edgecombe, North Carolina, USA
+
+Anne Burgess
+
+1735–1805
+
+1753
+Age
+23
+
+Select fact
+Marriage
+
+1 Nov 1753
+
+Anne Burgess
+
+1735–1805
+
+1760
+Age
+30
+
+Birth of son Luke Alan White (1760–1837)
+
+1760 • Edgecombe, Edgecombe, North Carolina, USA
+
+1777
+Age
+47
+
+Select fact
+Marriage
+
+16 Jan 1777 • Edgecombe, Edgecombe, North Carolina, United States
+
+Anne Burgess
+
+1735–1805
+
+1803
+Age
+73
+
+Select fact
+Death
+
+25 Aug 1803 • Edgecombe, Edgecombe, North Carolina, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Spouse and children
+Anne Burgess
+
+1735–1805
+
+Luke Alan White
+
+1760–1837
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME John /White/
+  2 GIVN John
+  2 SURN White
+  1 SEX M
+  1 FAMS @F110@
+  1 BIRT
+  2 DATE 1730
+  2 PLAC Edgecombe, Edgecombe, North Carolina, United States
+  1 DEAT
+  2 DATE 25 Aug 1803
+  2 PLAC Edgecombe, Edgecombe, North Carolina, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 312189531987:1030:152779293

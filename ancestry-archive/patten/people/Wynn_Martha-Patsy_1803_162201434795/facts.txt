@@ -1,0 +1,341 @@
+Name: Martha "Patsy" Wynn
+Person ID: 162201434795
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162201434795/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Martha "Patsy" Wynn
+
+BIRTH 1803 • Madison Co., GA
+
+DEATH 5 MAR 1842 • Madison, Georgia, USA
+
+5th great-grandmotherAdd tags
+Hints5Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1803
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1803 • Madison Co., GA
+
+Description
+2 sources
+
+1819
+Age
+16
+
+Select fact
+Marriage
+
+23 Dec 1819 • Madison, Georgia
+
+1819
+Age
+16
+
+Select fact
+Marriage
+
+23 Dec 1819 • Madison, Georgia
+
+John Henry Patton
+
+1804–1864
+
+1821
+Age
+18
+
+Select fact
+Marriage
+
+23 Aug 1821 • Danielsville, Madison Co., GA
+
+John Henry Patton
+
+1804–1864
+
+1822
+Age
+19
+
+Birth of son Pvt. Samuel Warren Patten, CSA (1822–1864)
+
+1822 • MADISON CO. GA
+
+1825
+Age
+22
+
+Birth of daughter REBECCA ELIZABETH PATTEN (1825–1909)
+
+31 Dec 1825 • Madison Co. GA
+
+1827
+Age
+24
+
+Death of father John Posey Wynn (1775–1827)
+
+11-23-1827 • Madison County, Georgia, USA
+
+1828
+Age
+25
+
+Birth of daughter JANE E. PATTEN (1828–1900)
+
+16 Aug 1828 • Madison Co., GA
+
+1832
+Age
+29
+
+Birth of daughter SARAH A. PATTEN (1832–)
+
+1832 • Madison Co., GA
+
+1834
+Age
+31
+
+Birth of daughter MARY L. PATTEN (1834–1876)
+
+1834 • Madison Co., GA
+
+1835
+Age
+32
+
+Birth of son JOHN WYNN PATTEN (1835–1864)
+
+1835 • Madison Co., GA
+
+1837
+Age
+34
+
+Birth of son Hezekiah Daniel Patten (1837–1923)
+
+04 Mar 1837 • Madison Co., GA
+
+1839
+Age
+36
+
+Birth of son HENRY R. PATTEN (1839–1864)
+
+1839 • Madison Co., GA
+
+1840
+Age
+37
+
+Birth of daughter MARTHA F. PATTEN (1840–)
+
+1840 • Madison Co., GA
+
+1842
+Age
+39
+
+Select fact
+Death
+
+5 Mar 1842 • Madison, Georgia, USA
+
+1 source
+
+1850
+
+Select fact
+Residence
+
+1850 • Subdivision 56, Madison, Georgia, USA
+
+Description
+1 source
+Select fact
+Burial
+
+Comer, Madison County, Georgia, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1850 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Georgia Marriages to 1850
+
+Select source
+
+Georgia Marriages, 1699-1944
+
+Select source
+
+Georgia, Marriage Records From Select Counties, 1828-1978
+
+Select source
+
+U.S., Find a Grave® Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Web links
+Select source
+
+Find a Grave
+
+http://www.findagrave.com/cgi-bin/fg.cgi?page=gr&GRid=107922421
+
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+John Posey Wynn
+
+1775–1827
+
+Elizabeth Delilah Smith
+
+1775–1850
+
+Spouse and children
+John Henry Patton
+
+1804–1864
+
+Pvt. Samuel Warren Patten, CSA
+
+1822–1864
+
+REBECCA ELIZABETH PATTEN
+
+1825–1909
+
+JANE E. PATTEN
+
+1828–1900
+
+SARAH A. PATTEN
+
+1832–
+
+MARY L. PATTEN
+
+1834–1876
+
+JOHN WYNN PATTEN
+
+1835–1864
+
+Hezekiah Daniel Patten
+
+1837–1923
+
+HENRY R. PATTEN
+
+1839–1864
+
+MARTHA F. PATTEN
+
+1840–
+
+WILLIAM FREDERICK ALEXANDER PATTEN
+
+1850–1886
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Martha "Patsy" /Wynn/
+  2 GIVN Martha "Patsy"
+  2 SURN Wynn
+  2 SOUR @S_964085763@
+  3 _APID 1,8054::18797288
+  2 SOUR @S418661043@
+  3 _APID 1,60525::63046565
+  1 NAME MARTHA "PATSY" /WYNN/
+  2 GIVN MARTHA "PATSY"
+  2 SURN WYNN
+  1 SEX F
+  2 SOUR @S_964085763@
+  3 _APID 1,8054::18797288
+  2 SOUR @S418661043@
+  3 _APID 1,60525::63046565
+  1 FAMC @F96@
+  1 FAMS @F86@
+  1 BIRT
+  2 DATE 1803
+  2 PLAC Madison Co., GA
+  2 SOUR @S_964085763@
+  3 _APID 1,8054::18797288
+  2 SOUR @S418661043@
+  3 _APID 1,60525::63046565
+  1 BIRT
+  2 DATE 1804
+  2 PLAC Madison Co., GA
+  1 MARR
+  2 DATE 23 Dec 1819
+  2 PLAC Madison, Georgia
+  1 RESI
+  2 DATE 1850
+  2 PLAC Subdivision 56, Madison, Georgia, USA
+  2 SOUR @S_964085763@
+  3 _APID 1,8054::18797288
+  1 _WLNK
+  2 TITL Find a Grave
+  2 NOTE http://www.findagrave.com/cgi-bin/fg.cgi?page=gr&GRid=107922421
+  1 DEAT
+  2 DATE 5 Mar 1842
+  2 PLAC Madison, Georgia, USA
+  2 SOUR @S418661043@
+  3 _APID 1,60525::63046565
+  1 DEAT
+  2 DATE Aft. 1880
+  2 PLAC Danielsville, Madison Co., GA
+  1 BURI
+  2 PLAC Comer, Madison County, Georgia, United States of America
+  2 SOUR @S418661043@
+  3 _APID 1,60525::63046565
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 1486557965:1030:24186512
+  2 _APID 46036505975:1030:58437448
+  2 _APID 46036506778:1030:58437448
+  2 _APID 182306666562:1030:171660772
+  2 _APID 190003276970:1030:83320171
+  2 _APID 272101832726:1030:19245377
+  2 _APID 292122765217:1030:101293465
+  1 SOUR @S_964092069@
+  2 _APID 1,2085::131296
+  1 SOUR @S_964089717@
+  2 _APID 1,4766::20893457
+  1 SOUR @S_964089666@
+  2 _APID 1,7839::215323
+  1 SOUR @S_964085763@
+  2 _APID 1,8054::18797288
+  1 SOUR @S418661043@
+  2 _APID 1,60525::63046565

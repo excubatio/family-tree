@@ -1,0 +1,195 @@
+Name: William J P Harrell
+Person ID: 212685212015
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212685212015/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+William J P Harrell
+
+BIRTH ABT 1847
+
+DEATH Unknown
+
+3rd great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1847
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+abt 1847
+
+Description
+2 sources
+
+1850
+Age
+3
+
+Select fact
+Residence
+
+1850 • District 22, Decatur, Georgia, USA
+
+Description
+1 source
+
+1852
+Age
+5
+
+Birth of brother Charles Harrell (1852–1895)
+
+16 June 1852 • Bainbridge, Decatur County, Georgia, United States of America
+
+1860
+Age
+13
+
+Select fact
+Residence
+
+1860 • Bainbridge, Bainbridge, Decatur, Georgia, USA
+
+Description
+1 source
+
+1866
+Age
+19
+
+Birth of sister Annie Clifford Wilson (1866–1916)
+
+27 April 1866 • Bainbridge, Decatur County, Georgia, United States of America
+
+Possible marriage records
+Search
+Close
+
+1874
+Age
+27
+
+Death of sister Martha Isabella Bruton (1846–1874)
+
+11 August 1874
+
+1882
+Age
+35
+
+Death of mother Ann Beatrice Streeter Bird (1826–1882)
+
+30 July 1882 • Bainbridge, Decatur County, Georgia, United States of America
+
+1895
+Age
+48
+
+Death of brother Charles Harrell (1852–1895)
+
+29 July 1895 • Bainbridge, Decatur County, Georgia, United States of America
+
+1905
+Age
+58
+
+Death of brother 2nd Lt. John Duke Harrell, CSA (1844–1905)
+
+10 Oct 1905 • Bainbridge, Decatur, Georgia, USA
+
+1913
+Age
+66
+
+Death of father Col. William Washington Harrell, CSA (1822–1913)
+
+13 January 1913 • Climax, Decatur County, Georgia, United States of America
+
+1916
+Age
+69
+
+Death of sister Annie Clifford Wilson (1866–1916)
+
+16 July 1916 • Bainbridge, Decatur County, Georgia, United States of America
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1850 United States Federal Census
+
+Select source
+
+1860 United States Federal Census
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Col. William Washington Harrell, CSA
+
+1822–1913
+
+Ann Beatrice Streeter Bird
+
+1826–1882
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: William J P /Harrell/
+    GIVN: William J P
+    SURN: Harrell
+    SOUR: 1860 United States Federal Census @S598775867@
+      PAGE: The National Archives in Washington D.C.; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M653; Residence Date: 1860; Home in 1860: Bainbridge, Decatur, Georgia; Roll: M653_119; Page: 101; Family History Library F
+      _APID: 1,7667::10993372
+    SOUR: 1850 United States Federal Census @S598775873@
+      PAGE: The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: District 22, Decatur, Georgia; Roll: 67; Page: 57a
+      _APID: 1,8054::18597218
+  SEX: M
+  FAMC: @F4@
+  BIRT: 
+    DATE: abt 1847
+    SOUR: 1860 United States Federal Census @S598775867@
+      PAGE: The National Archives in Washington D.C.; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M653; Residence Date: 1860; Home in 1860: Bainbridge, Decatur, Georgia; Roll: M653_119; Page: 101; Family History Library F
+      _APID: 1,7667::10993372
+    SOUR: 1850 United States Federal Census @S598775873@
+      PAGE: The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: District 22, Decatur, Georgia; Roll: 67; Page: 57a
+      _APID: 1,8054::18597218
+  RESI: 
+    DATE: 1850
+    PLAC: District 22, Decatur, Georgia, USA
+    SOUR: 1850 United States Federal Census @S598775873@
+      PAGE: The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: District 22, Decatur, Georgia; Roll: 67; Page: 57a
+      _APID: 1,8054::18597218
+  RESI: 
+    DATE: 1860
+    PLAC: Bainbridge, Bainbridge, Decatur, Georgia, USA
+    SOUR: 1860 United States Federal Census @S598775867@
+      PAGE: The National Archives in Washington D.C.; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M653; Residence Date: 1860; Home in 1860: Bainbridge, Decatur, Georgia; Roll: M653_119; Page: 101; Family History Library F
+      _APID: 1,7667::10993372
+  SOUR: 1860 United States Federal Census @S598775867@
+    PAGE: The National Archives in Washington D.C.; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M653; Residence Date: 1860; Home in 1860: Bainbridge, Decatur, Georgia; Roll: M653_119; Page: 101; Family History Library F
+    _APID: 1,7667::10993372
+  SOUR: 1850 United States Federal Census @S598775873@
+    PAGE: The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: District 22, Decatur, Georgia; Roll: 67; Page: 57a
+    _APID: 1,8054::18597218

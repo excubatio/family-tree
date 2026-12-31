@@ -1,0 +1,89 @@
+Name: Samuel Richard III Woods
+Person ID: 162785003900
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162785003900/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Samuel Richard Woods III
+
+BIRTH 1774 • Rowan County, North Carolina, USA
+
+DEATH JULY 1 1828 • Madison County, Georgia, USA
+
+5th great-grandfatherAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1774
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1774 • Rowan County, North Carolina, USA
+
+Possible marriage records
+Hints
+Close
+
+1827
+Age
+53
+
+Birth of daughter Sarah Susannah Wood (1827–1920)
+
+abt 1827 • Georgia
+
+1828
+Age
+54
+
+Select fact
+Death
+
+July 1 1828 • Madison County, Georgia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Elizabeth Wynn Eberhart
+
+1779–1830
+
+Sarah Susannah Wood
+
+1827–1920
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Samuel Richard /Woods/ III
+  2 GIVN Samuel Richard
+  2 SURN Woods
+  2 NSFX III
+  1 SEX M
+  1 FAMS @F58@
+  1 BIRT
+  2 DATE 1774
+  2 PLAC Rowan County, North Carolina, USA
+  1 DEAT
+  2 DATE July 1 1828
+  2 PLAC Madison County, Georgia, USA
+  1 OBJE @O456@
+  2 _PRIM Y

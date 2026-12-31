@@ -1,0 +1,94 @@
+Name: Amelia Clarke
+Person ID: 162645439685
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162645439685/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Amelia Clarke
+
+BIRTH ABT. 1744 • Chesterfield, Chesterfield, Virginia, USA
+
+DEATH AFT. 1821 • Oglethorpe, Georgia, USA
+
+great-grandmother of husband of 2nd cousin 4x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1744
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Abt. 1744 • Chesterfield, Chesterfield, Virginia, USA
+
+Possible marriage records
+Search
+Close
+
+1790
+Age
+46
+
+Birth of son Isham (Josiah) Cheatham (1790–1882)
+
+abt 1790 • Chesterfield, Virginia, USA
+
+1793
+Age
+49
+
+Death of husband Josiah Cheatham Sgt. Sr. * Rev War Soldier; of Thomas Cheatham and Ann Pride (1735–1793)
+
+Abt. 9 Jan 1793 • Manchester, Chesterfield, Virginia, USA
+
+1821
+Age
+77
+
+Select fact
+Death
+
+Aft. 1821 • Oglethorpe, Georgia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Josiah Cheatham Sgt. Sr. * Rev War Soldier; of Thomas Cheatham and Ann Pride
+
+1735–1793
+
+Isham (Josiah) Cheatham
+
+1790–1882
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Amelia /Clarke/
+  2 GIVN Amelia
+  2 SURN Clarke
+  1 SEX F
+  1 FAMS @F57@
+  1 BIRT
+  2 DATE Abt. 1744
+  2 PLAC Chesterfield, Chesterfield, Virginia, USA
+  1 DEAT
+  2 DATE Aft. 1821
+  2 PLAC Oglethorpe, Georgia, USA

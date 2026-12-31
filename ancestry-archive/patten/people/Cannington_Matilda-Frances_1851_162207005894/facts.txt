@@ -1,0 +1,223 @@
+Name: Matilda Frances Cannington
+Person ID: 162207005894
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162207005894/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Matilda Frances Cannington
+
+BIRTH 28 JUNE 1851 • Georgia
+
+DEATH 18 NOVEMBER 1917 • South Carolina, USA
+
+3rd great-grandmotherAdd tags
+Hints6Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1851
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+28 June 1851 • Georgia
+
+Description
+2 sources
+
+1876
+Age
+25
+
+Select fact
+Marriage
+
+1876 • Madison, Georgia, USA
+
+Rev. James Mankin White +
+
+1857–1920
+
+2 sources
+
+1883
+Age
+32
+
+Birth of daughter Gussie Belle White (1883–1980)
+
+18 Dec 1883 • Madison, Georgia, United States
+
+1885
+Age
+34
+
+Death of mother Sarah C Porterfield (1827–1885)
+
+1885 • Madison Co., Georgia, USA
+
+1900
+Age
+49
+
+Select fact
+Residence
+
+1900 • Danielsville, Madison, Georgia, USA
+
+Marital Status: Married; Relation to Head: Wife
+
+1 source
+
+1902
+Age
+50
+
+Death of father King William Carrington (1822–1902)
+
+30 Jan 1902
+
+1917
+Age
+66
+
+Select fact
+Death
+
+18 November 1917 • South Carolina, USA
+
+2 sources
+Select fact
+Burial
+
+Madison County, Georgia, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+Georgia, Deaths Index, 1914-1927
+
+Select source
+
+Georgia, Marriage Records From Select Counties, 1828-1978
+
+Select source
+
+South Carolina, Death Records, 1821-1965
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Select source
+
+U.S., Social Security Applications and Claims Index, 1936-2007
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+King William Carrington
+
+1822–1902
+
+Sarah C Porterfield
+
+1827–1885
+
+Spouse and children
+Rev. James Mankin White +
+
+1857–1920
+
+Gussie Belle White
+
+1883–1980
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Matilda Frances /Cannington/
+  2 GIVN Matilda Frances
+  2 SURN Cannington
+  2 SOUR @S_964048359@
+  3 PAGE Georgia Department of Health and Vital Statistics; Atlanta, Georgia
+  3 _APID 1,2562::45123063
+  2 SOUR @S_964089717@
+  3 _APID 1,4766::20894560
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Danielsville, Madison, Georgia; Page: 11; Enumeration District: 0064; FHL microfilm: 1240210
+  3 _APID 1,7602::54654987
+  2 SOUR @S340086313@
+  3 PAGE South Carolina Department of Archives and History; Columbia, South Carolina; South Carolina Death Records; Year Range: 1925-1949; Death County or Certificate Range: Richland
+  3 _APID 1,8741::750689066
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::12189763
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::758903014
+  1 SEX F
+  2 SOUR @S_964089717@
+  3 _APID 1,4766::20894560
+  1 FAMC @F108@
+  1 FAMS @F74@
+  1 BIRT
+  2 DATE 28 June 1851
+  2 PLAC Georgia
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Danielsville, Madison, Georgia; Page: 11; Enumeration District: 0064; FHL microfilm: 1240210
+  3 _APID 1,7602::54654987
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::12189763
+  1 RESI
+  2 DATE 1900
+  2 PLAC Danielsville, Madison, Georgia, USA
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Danielsville, Madison, Georgia; Page: 11; Enumeration District: 0064; FHL microfilm: 1240210
+  3 _APID 1,7602::54654987
+  2 NOTE Marital Status: Married; Relation to Head: Wife
+  1 DEAT
+  2 DATE 18 November 1917
+  2 PLAC South Carolina, USA
+  2 SOUR @S340086313@
+  3 PAGE South Carolina Department of Archives and History; Columbia, South Carolina; South Carolina Death Records; Year Range: 1925-1949; Death County or Certificate Range: Richland
+  3 _APID 1,8741::750689066
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::12189763
+  1 BURI
+  2 PLAC Madison County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::12189763
+  1 SOUR @S_964048359@
+  2 PAGE Georgia Department of Health and Vital Statistics; Atlanta, Georgia
+  2 _APID 1,2562::45123063
+  1 SOUR @S_964089717@
+  2 _APID 1,4766::20894560
+  1 SOUR @S_2081936676@
+  2 PAGE Year: 1900; Census Place: Danielsville, Madison, Georgia; Page: 11; Enumeration District: 0064; FHL microfilm: 1240210
+  2 _APID 1,7602::54654987
+  1 SOUR @S340086313@
+  2 PAGE South Carolina Department of Archives and History; Columbia, South Carolina; South Carolina Death Records; Year Range: 1925-1949; Death County or Certificate Range: Richland
+  2 _APID 1,8741::750689066
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::12189763
+  1 SOUR @S_964090844@
+  2 _APID 1,60901::758903014
+  1 OBJE @O453@
+  2 _PRIM Y

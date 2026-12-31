@@ -1,0 +1,155 @@
+Name: Elizabeth Whittington
+Person ID: 212220296719
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212220296719/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Elizabeth Whittington
+
+BIRTH CAL. 1780 • Marlboro, South Carolina, United States
+
+DEATH 31 MAR 1862 • Marlboro, South Carolina, United States
+
+4th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1780
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Cal. 1780 • Marlboro, South Carolina, United States
+
+1800
+Age
+20
+
+Select fact
+Marriage
+
+1800 • , Marlboro, South Carolina, USA
+
+William Andrew McTyer Jr
+
+1760–1817
+
+1800
+Age
+20
+
+Birth of daughter Sarah Mctyer (1800–1880)
+
+1800 • South Carolina
+
+1802
+Age
+22
+
+Birth of son Robert Adair McTyer Sr (1802–1888)
+
+12 September 1802 • Blenheim, Marlboro County, South Carolina, United States of America
+
+1806
+Age
+26
+
+Birth of son William Mctyre (1806–1854)
+
+26 Feb 1806 • Marlboro County, South Carolina, USA
+
+1817
+Age
+37
+
+Death of husband William Andrew McTyer Jr (1760–1817)
+
+1817 • Marlboro, South Carolina, United States
+
+1835
+Age
+55
+
+Death of daughter Hezikiah Allison (1760–1835)
+
+1835
+
+1854
+Age
+74
+
+Death of son William Mctyre (1806–1854)
+
+Mar 1854 • Bibb County, Alabama, USA
+
+1862
+Age
+82
+
+Select fact
+Death
+
+31 Mar 1862 • Marlboro, South Carolina, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+William Andrew McTyer Jr
+
+1760–1817
+
+Hezikiah Allison
+
+1760–1835
+
+Sarah Mctyer
+
+1800–1880
+
+Robert Adair McTyer Sr
+
+1802–1888
+
+William Mctyre
+
+1806–1854
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Elizabeth /Whittington/
+    GIVN: Elizabeth
+    SURN: Whittington
+  SEX: F
+  FAMS: @F55@
+  BIRT: 
+    DATE: Cal. 1780
+    PLAC: Marlboro, South Carolina, United States
+  DEAT: 
+    DATE: 31 Mar 1862
+    PLAC: Marlboro, South Carolina, United States
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 42405571583:1030:75927616

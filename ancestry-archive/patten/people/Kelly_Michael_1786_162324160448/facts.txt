@@ -1,0 +1,84 @@
+Name: Michael Kelly
+Person ID: 162324160448
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162324160448/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Michael Kelly
+
+BIRTH 1786 • Carlow, Ireland
+
+DEATH 1865 • Laois, Ireland
+
+4th great-grandfatherAdd tags
+Hints1Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1786
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1786 • Carlow, Ireland
+
+1805
+Age
+19
+
+Birth of daughter Mary Kelly (1805–1876)
+
+1805 • Ireland
+
+Possible marriage records
+Search
+Close
+
+1865
+Age
+79
+
+Select fact
+Death
+
+1865 • Laois, Ireland
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Spouse and children
+Mary Gaffney
+
+1788–1865
+
+Mary Kelly
+
+1805–1876
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Michael /Kelly/
+  2 GIVN Michael
+  2 SURN Kelly
+  1 SEX M
+  1 FAMS @F68@
+  1 BIRT
+  2 DATE 1786
+  2 PLAC Carlow, Ireland
+  1 DEAT
+  2 DATE 1865
+  2 PLAC Laois, Ireland

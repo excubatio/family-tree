@@ -1,0 +1,163 @@
+Name: Hugh Patton
+Person ID: 162691328095
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162691328095/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Hugh Patton
+
+BIRTH 1731 • Chester County, Pennsylvania, USA
+
+DEATH MAY, 1795 • Bourbon County, Kentucky, USA
+
+7th great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1731
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1731 • Chester County, Pennsylvania, USA
+
+1742
+Age
+11
+
+Death of father William Patton (1691–1742)
+
+5 Sep 1742 • West Marlborough Township, Chester County, Pennsylvania, United States
+
+1753
+Age
+22
+
+Death of half-sister Jane Patton (1711–1753)
+
+1753 • Rowan County, North Carolina, United States
+
+Possible marriage records
+Search
+Close
+
+1755
+Age
+24
+
+Death of half-brother James PATTON (1713–1755)
+
+08 JUL 1755 • Virginia, USA
+
+1760
+Age
+29
+
+Death of half-sister Mary Elizabeth Patton (1710–1760)
+
+10 Aug 1760 • Rowan County, North Carolina USA
+
+1770
+Age
+39
+
+Death of half-brother John Logan PATTON (1718–1770)
+
+1770 • Rowan County, North Carolina, United States
+
+1771
+Age
+40
+
+Death of half-sister Prudence Hathaway Patton (1706–1771)
+
+1771 • Fayette City, Fayette, Pennsylvania, United States
+
+1772
+Age
+41
+
+Death of half-brother Capt. Robert Patton (1715–1772)
+
+6 May 1772 • Hiwassee Reservoir, Cherokee, North Carolina, United States
+
+1772
+Age
+41
+
+Death of half-brother Matthew Patton (1730–1772)
+
+1772 • , Rowan, North Carolina, USA
+
+1780
+Age
+49
+
+Death of half-brother William Patton (1716–1780)
+
+1780 • Guilford County, North Carolina, USA
+
+1784
+Age
+53
+
+Death of half-brother David Patton (1721–1784)
+
+September, 1784 • Paxtan Township, Dauphin County, Pennsylvania, USA
+
+1795
+Age
+64
+
+Select fact
+Death
+
+May, 1795 • Bourbon County, Kentucky, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+William Patton
+
+1691–1742
+
+Add mother
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Hugh /Patton/
+  2 GIVN Hugh
+  2 SURN Patton
+  1 SEX M
+  1 FAMC @F170@
+  1 BIRT
+  2 DATE 1731
+  2 PLAC Chester County, Pennsylvania, USA
+  1 DEAT
+  2 DATE May, 1795
+  2 PLAC Bourbon County, Kentucky, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 112382776518:1030:90494741

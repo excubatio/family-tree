@@ -1,0 +1,131 @@
+Name: Joseph Judson Key
+Person ID: 162645439760
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162645439760/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Joseph Judson Key
+
+BIRTH 20 JAN 1837 • , Meriwether, Georgia, USA
+
+DEATH 29 NOV 1863 • Knoxville, Knox, Tennessee, USA
+
+husband of 1st cousin 5x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1837
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+20 Jan 1837 • , Meriwether, Georgia, USA
+
+1855
+Age
+18
+
+Select fact
+Marriage
+
+2 Mar 1855 • Madison, Georgia, USA
+
+1855
+Age
+18
+
+Select fact
+Marriage
+
+1855 • Madison Co, GA
+
+1860
+Age
+23
+
+Birth of daughter Emma Key (1860–1913)
+
+1860 • Madison, Georgia, USA
+
+1863
+Age
+26
+
+Select fact
+Death
+
+29 Nov 1863 • Knoxville, Knox, Tennessee, USA
+
+2000
+
+Select fact
+Marriage
+
+2000 • Madison, Georgia, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+George Washington Key
+
+1791–
+
+Delilah Embry
+
+1795–1869
+
+Spouse and children
+Nancy Arminter Carithers
+
+1837–1918
+
+Emma Key
+
+1860–1913
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Joseph Judson /Key/
+  2 GIVN Joseph Judson
+  2 SURN Key
+  1 SEX M
+  1 FAMC @F132@
+  1 FAMS @F121@
+  1 BIRT
+  2 DATE 20 Jan 1837
+  2 PLAC , Meriwether, Georgia, USA
+  1 BIRT
+  2 DATE 20 Jan 1837
+  2 PLAC Meriwether County, Georgia, USA
+  1 MARR
+  2 DATE 1855
+  2 PLAC Madison  Co, GA
+  1 MARR
+  2 DATE 2 Mar 1855
+  2 PLAC Madison, Georgia, USA
+  1 MARR
+  2 DATE 2000
+  2 PLAC Madison, Georgia, United States
+  1 DEAT
+  2 DATE 29 Nov 1863
+  2 PLAC Knoxville, Knox, Tennessee, USA
+  1 DEAT
+  2 DATE abt 1863
+  2 PLAC Knoxville, Knox, Tennessee, USA
+  1 OBJE @O282@
+  2 _PRIM Y

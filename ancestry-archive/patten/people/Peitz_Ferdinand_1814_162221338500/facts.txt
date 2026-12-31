@@ -1,0 +1,97 @@
+Name: Ferdinand Peitz
+Person ID: 162221338500
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162221338500/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Ferdinand Peitz
+
+BIRTH 17 MARCH 1814
+
+DEATH 12 OCTOBER 1874
+
+Add tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1814
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+17 March 1814
+
+Description
+1 source
+Possible marriage records
+Search
+Close
+
+1874
+Age
+60
+
+Select fact
+Death
+
+12 October 1874
+
+1 source
+Select fact
+Burial
+
+Detroit, Wayne County, Michigan, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse
+Maria Theresa Peitz
+
+1822–1886
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Ferdinand /Peitz/
+  2 GIVN Ferdinand
+  2 SURN Peitz
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::24036748
+  1 FAMS @F52@
+  1 BIRT
+  2 DATE 17 March 1814
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::24036748
+  1 DEAT
+  2 DATE 12 October 1874
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::24036748
+  1 BURI
+  2 PLAC Detroit, Wayne County, Michigan, United States of America
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::24036748
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::24036748

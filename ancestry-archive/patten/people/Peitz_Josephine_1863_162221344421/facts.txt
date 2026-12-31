@@ -1,0 +1,129 @@
+Name: Josephine Peitz
+Person ID: 162221344421
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162221344421/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Josephine Peitz
+
+BIRTH 1863
+
+DEATH Unknown
+
+3rd great-grandauntAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1863
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1863
+
+1874
+Age
+11
+
+Death of father Johannes Ferdinand Peitz "Oberste" (1814–1874)
+
+12 October 1874 • 6th Ward Detroit, Wayne, Michigan, USA
+
+Possible marriage records
+Search
+Close
+
+1886
+Age
+23
+
+Death of mother Maria Theresa Roehrig (1822–1886)
+
+24 May 1886 • Bow Valley, Cedar, Nebraska, USA
+
+1899
+Age
+36
+
+Death of brother William C Peitz (1847–1899)
+
+23 Oct 1899 • Detroit, Wayne, Michigan, USA
+
+1904
+Age
+41
+
+Death of brother Joseph Peitz (1853–1904)
+
+31 Dec 1904 • Detroit, Wayne, Michigan, USA
+
+1915
+Age
+52
+
+Death of brother Ferdinand Peitz (1861–1915)
+
+16 Dec 1915 • Detroit, Wayne, Michigan, USA
+
+1919
+Age
+56
+
+Death of brother Casper Peitz (1849–1919)
+
+23 Nov 1919 • Detroit, Wayne, Michigan, USA
+
+1922
+Age
+59
+
+Death of sister Ann Marie Pietz (1843–1922)
+
+13 Apr 1922 • Bow Valley, Cedar, Nebraska, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Johannes Ferdinand Peitz "Oberste"
+
+1814–1874
+
+Maria Theresa Roehrig
+
+1822–1886
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Josephine /Peitz/
+  2 GIVN Josephine
+  2 SURN Peitz
+  1 SEX F
+  1 FAMC @F64@
+  1 BIRT
+  2 DATE 1863
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 192042330533:1030:69858823

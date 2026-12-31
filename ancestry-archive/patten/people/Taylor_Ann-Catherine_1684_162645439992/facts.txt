@@ -1,0 +1,176 @@
+Name: Ann Catherine Taylor
+Person ID: 162645439992
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162645439992/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Ann Catherine Taylor
+
+BIRTH 12 JANUARY 1684 • Hare Forest, King and Queen, Virginia, USA
+
+DEATH 5 OCTOBER 1731 • St George Parish, Spotsylvania, Virginia, USA
+
+3rd great-grandmother of husband of 1st cousin 5x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1684
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+12 January 1684 • Hare Forest, King and Queen, Virginia, USA
+
+1692
+Age
+8
+
+Select fact
+Marriage
+
+Abt. 1692 • Virginia
+
+1692
+Age
+8
+
+Select fact
+Marriage
+
+1692 • Virginia, Virginia, USA
+
+1698
+Age
+14
+
+Select fact
+Marriage
+
+1698 -or- 1699 • Gloucester, King & Queen, Virginia British Colonies, Colonial America, United States
+
+1699
+Age
+15
+
+Select fact
+Marriage
+
+1699 • VA
+
+1700
+Age
+15
+
+Birth of son Benjamin J. Clement Captian (1700–1780)
+
+02 Jan 1700 • King William City, King & Queen, Virginia Colony, United States
+
+1702
+Age
+18
+
+Select fact
+Marriage
+
+9 Dec 1702 • Warwickshire, England
+
+1704
+Age
+20
+
+Select fact
+Marriage
+
+1704 • , King & Queen, Virginia, USA
+
+1731
+Age
+47
+
+Select fact
+Death
+
+5 October 1731 • St George Parish, Spotsylvania, Virginia, USA
+
+1738
+
+Select fact
+Marriage
+
+23 Nov 1738 • Amelia County, Virginia, USA
+
+1758
+
+Select fact
+Marriage
+
+23 Nov 1758 • Amelia County, Virginia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Honorable Judge William Jeremiah Clements (John), Judge Courts of Amelia
+
+1680–1760
+
+Benjamin J. Clement Captian
+
+1700–1780
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Ann Catherine /Taylor/
+  2 GIVN Ann Catherine
+  2 SURN Taylor
+  1 SEX F
+  1 FAMS @F141@
+  1 BIRT
+  2 DATE 12 January 1684
+  2 PLAC Hare Forest, King and Queen, Virginia, USA
+  1 MARR
+  2 DATE 1698 -or- 1699
+  2 PLAC Gloucester, King & Queen, Virginia British Colonies, Colonial America, United States
+  1 MARR
+  2 DATE 1692
+  2 PLAC Virginia, Virginia, USA
+  1 MARR
+  2 DATE Abt. 1692
+  2 PLAC Virginia
+  1 MARR
+  2 DATE 1699
+  2 PLAC VA
+  1 MARR
+  2 DATE 9 Dec 1702
+  2 PLAC Warwickshire, England
+  1 MARR
+  2 DATE 1704
+  2 PLAC , King & Queen, Virginia, USA
+  1 MARR
+  2 DATE 23 Nov 1738
+  2 PLAC Amelia County, Virginia, USA
+  1 MARR
+  2 DATE 23 Nov 1758
+  2 PLAC Amelia County, Virginia, USA
+  1 DEAT
+  2 DATE 5 October 1731
+  2 PLAC St George Parish, Spotsylvania, Virginia, USA
+  1 OBJE @O104@
+  2 _PRIM Y

@@ -1,0 +1,86 @@
+Name: Stephen C Bowling
+Person ID: 212778370269
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212778370269/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Stephen C Bowling
+
+BIRTH 11 JAN 1845 • Greenville, South Carolina, United States
+
+DEATH 30 DEC 1913 • Greenville County, South Carolina, USA
+
+3rd great-grandfatherAdd tags
+Hints13Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1845
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+11 Jan 1845 • Greenville, South Carolina, United States
+
+Possible marriage records
+Hints
+Close
+
+1880
+Age
+35
+
+Birth of daughter Addie C Letha Bolan (1880–1950)
+
+19 April 1880 • South Carolina, USA
+
+1913
+Age
+68
+
+Select fact
+Death
+
+30 Dec 1913 • Greenville County, South Carolina, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Spouse and children
+Lydia 'Lidda' (Altom) Bolling
+
+1847–1917
+
+Addie C Letha Bolan
+
+1880–1950
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Stephen C /Bowling/
+    GIVN: Stephen C
+    SURN: Bowling
+  SEX: M
+  FAMS: @F57@
+  BIRT: 
+    DATE: 11 Jan 1845
+    PLAC: Greenville, South Carolina, United States
+  DEAT: 
+    DATE: 30 Dec 1913
+    PLAC: Greenville County, South Carolina, USA
+  OBJE: @O181@ ( S C Boling)
+    _PRIM: Y

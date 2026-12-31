@@ -1,0 +1,102 @@
+Name: Osborn Carrington
+Person ID: 162785003932
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162785003932/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Osborn Carrington
+
+BIRTH 28 SEPTEMBER 1786 • Wilkes Co., Georgia, USA
+
+DEATH BEF. 1840 • Madison Co., GA
+
+5th great-grandfatherAdd tags
+Hints13Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1786
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+28 September 1786 • Wilkes Co., Georgia, USA
+
+Possible marriage records
+Hints
+Close
+
+1822
+Age
+35
+
+Birth of son King William Carrington (1822–1902)
+
+Jan 1822 • Madison, Morgan, Georgia, USA
+
+1822
+Age
+36
+
+Death of father Timothy Reverend CARRINGTON (1750–1822)
+
+Sep 1822 • Comer, Madison, Georgia, USA
+
+1840
+Age
+54
+
+Select fact
+Death
+
+Bef. 1840 • Madison Co., GA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Timothy Reverend CARRINGTON
+
+1750–1822
+
+Winnifred "Winney" King
+
+1758–1852
+
+Spouse and children
+Mary "Polly" Thompson
+
+1790–1845
+
+King William Carrington
+
+1822–1902
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Osborn /Carrington/
+  2 GIVN Osborn
+  2 SURN Carrington
+  1 SEX M
+  1 FAMC @F78@
+  1 FAMS @F107@
+  1 BIRT
+  2 DATE 28 September 1786
+  2 PLAC Wilkes Co., Georgia, USA
+  1 DEAT
+  2 DATE Bef. 1840
+  2 PLAC Madison Co., GA
+  1 OBJE @O399@

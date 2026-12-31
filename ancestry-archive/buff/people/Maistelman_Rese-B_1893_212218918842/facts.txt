@@ -1,0 +1,248 @@
+Name: Rese B Maistelman
+Person ID: 212218918842
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212218918842/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Rese B Maistelman
+
+BIRTH ABT 1893 • Russia
+
+DEATH 1971 • Albany, Albany, New York, USA
+
+great-grandauntAdd tags
+Hints9Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1893
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+abt 1893 • Russia
+
+Description
+2 sources
+
+1895
+Age
+2
+
+Birth of sister Bessie Maistelman (1895–1989)
+
+18 Jan 1895 • Poland
+
+1896
+Age
+3
+
+Birth of brother Meyer Stanley Maistelman (1896–1963)
+
+30 Dec 1896 • Opotow Poland
+
+1900
+Age
+7
+
+Birth of brother David Maistelman (1900–)
+
+abt 1900 • Russia
+
+1902
+Age
+9
+
+Birth of brother Louis Maistelman (1902–1931)
+
+abt 1902 • Russia
+
+1903
+Age
+10
+
+Birth of brother Morris Maistelman (1903–1982)
+
+abt 1903 • Russia
+
+1906
+Age
+13
+
+Select fact
+Arrival
+
+1906
+
+Description
+1 source
+
+1910
+Age
+17
+
+Select fact
+Residence
+
+1910 • Albany Ward 4, Albany, New York, USA
+
+Marital Status: Single; Relation to Head of House: Daughter
+
+1 source
+
+1915
+Age
+22
+
+Select fact
+Residence
+
+1 June 1915 • Albany Ward 4, Albany, New York, United States
+
+Relation to Head of House: Daughter
+
+1 source
+Possible marriage records
+Hints
+Close
+
+1928
+Age
+35
+
+Death of father Abram Maistelman (1869–1928)
+
+2 Sep 1928 • Albany, N.Y.
+
+1931
+Age
+38
+
+Death of brother Louis Maistelman (1902–1931)
+
+1931
+
+1955
+Age
+62
+
+Death of brother Harry Maistelman (1891–1955)
+
+21 Jan 1955 • Albany, Albany, New York, USA
+
+1963
+Age
+70
+
+Death of brother Meyer Stanley Maistelman (1896–1963)
+
+18 Feb 1963 • Utica, Oneida, New York, USA
+
+1971
+Age
+78
+
+Select fact
+Death
+
+1971 • Albany, Albany, New York, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+New York, State Census, 1915
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Step father
+Abram Maistelman
+
+1869–1928
+
+Biological mother
+Chana Leah (Jennie) Stein
+
+1870–
+
+Additional parent relationships
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Rese B /Maistelman/
+    GIVN: Rese B
+    SURN: Maistelman
+    SOUR: New York, State Census, 1915 @S598762158@
+      PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1915; Election District: 03; Assembly District: 02; City: Albany Ward 4; County: Albany; Page: 03
+      _APID: 1,2703::156927
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Albany Ward 4, Albany, New York; Roll: T624_920; Page: 10B; Enumeration District: 0019; FHL microfilm: 1374933
+      _APID: 1,7884::103594459
+  SEX: F
+  FAMC: @F17@
+  FAMC: @F88@
+  BIRT: 
+    DATE: abt 1893
+    PLAC: Russia
+    SOUR: New York, State Census, 1915 @S598762158@
+      PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1915; Election District: 03; Assembly District: 02; City: Albany Ward 4; County: Albany; Page: 03
+      _APID: 1,2703::156927
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Albany Ward 4, Albany, New York; Roll: T624_920; Page: 10B; Enumeration District: 0019; FHL microfilm: 1374933
+      _APID: 1,7884::103594459
+  EVEN: 
+    TYPE: Arrival
+    DATE: 1906
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Albany Ward 4, Albany, New York; Roll: T624_920; Page: 10B; Enumeration District: 0019; FHL microfilm: 1374933
+      _APID: 1,7884::103594459
+  RESI: 
+    DATE: 1910
+    PLAC: Albany Ward 4, Albany, New York, USA
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Albany Ward 4, Albany, New York; Roll: T624_920; Page: 10B; Enumeration District: 0019; FHL microfilm: 1374933
+      _APID: 1,7884::103594459
+    NOTE: Marital Status: Single; Relation to Head of House: Daughter
+  RESI: 
+    DATE: 1 June 1915
+    PLAC: Albany Ward 4, Albany, New York, United States
+    SOUR: New York, State Census, 1915 @S598762158@
+      PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1915; Election District: 03; Assembly District: 02; City: Albany Ward 4; County: Albany; Page: 03
+      _APID: 1,2703::156927
+    NOTE: Relation to Head of House: Daughter
+  DEAT: 
+    DATE: 1971
+    PLAC: Albany, Albany, New York, USA
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 77000037791:1030:89262933
+    _APID: 432111551921:1030:82097079
+  SOUR: New York, State Census, 1915 @S598762158@
+    PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1915; Election District: 03; Assembly District: 02; City: Albany Ward 4; County: Albany; Page: 03
+    _APID: 1,2703::156927
+  SOUR: 1910 United States Federal Census @S598763223@
+    PAGE: Year: 1910; Census Place: Albany Ward 4, Albany, New York; Roll: T624_920; Page: 10B; Enumeration District: 0019; FHL microfilm: 1374933
+    _APID: 1,7884::103594459

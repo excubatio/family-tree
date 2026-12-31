@@ -1,0 +1,113 @@
+Name: William Wilson Benton
+Person ID: 162201489939
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162201489939/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+William Wilson Benton
+
+BIRTH 18 FEB 1801 • Virginia, USA
+
+DEATH 1887 • Madison County, Georgia, USA
+
+5th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1801
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+18 Feb 1801 • Virginia, USA
+
+1826
+Age
+24
+
+Select fact
+Marriage
+
+28 Jan 1826 • Jackson, Georgia
+
+Philey Malinda Wilson
+
+1804–1847
+
+1826
+Age
+25
+
+Birth of son Pvt. Willis R Benton, CSA Sr (1826–1910)
+
+1826 • Danielsville, Madison, Georgia, USA
+
+1847
+Age
+46
+
+Death of wife Philey Malinda Wilson (1804–1847)
+
+Sep 2, 1847 • Jackson County, Georgia
+
+1887
+Age
+86
+
+Select fact
+Death
+
+1887 • Madison County, Georgia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Philey Malinda Wilson
+
+1804–1847
+
+Pvt. Willis R Benton, CSA Sr
+
+1826–1910
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME William Wilson /Benton/
+  2 GIVN William Wilson
+  2 SURN Benton
+  1 SEX M
+  1 FAMS @F143@
+  1 BIRT
+  2 DATE 18 Feb 1801
+  2 PLAC Virginia, USA
+  1 DEAT
+  2 DATE 1887
+  2 PLAC Madison County, Georgia, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 26028224282:1030:54046546
+  2 _APID 44220025809:1030:70479527
+  2 _APID 380053911128:1030:61098504

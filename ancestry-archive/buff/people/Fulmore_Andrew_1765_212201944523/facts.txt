@@ -1,0 +1,157 @@
+Name: Andrew Fulmore
+Person ID: 212201944523
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212201944523/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Andrew Fulmore
+
+BIRTH 1765 • Philadelphia County, Pennsylvania, USA
+
+DEATH 2 FEBRUARY 1844
+
+4th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1765
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1765 • Philadelphia County, Pennsylvania, USA
+
+Description
+1 source
+
+1791
+Age
+26
+
+Select fact
+Marriage
+
+28 Aug 1791 • Robeson County, North Carolina
+
+From Find a Grave: https://www.findagrave.com/memorial/112912466/andrew-fulmore
+
+Agnes Cade
+
+1775–1842
+
+1809
+Age
+44
+
+Birth of daughter Annie M. Fulmore Harllee (1809–1863)
+
+27 September 1809 • North Carolina, United States of America
+
+1815
+Age
+50
+
+Birth of child Alexander H. Fulmore (1815–1890)
+
+11 June 1815
+
+1820
+Age
+55
+
+Birth of daughter Caroline Heizer Fulmore (1820–1903)
+
+3 August 1820 • Robeson County, North Carolina, USA
+
+1842
+Age
+77
+
+Death of wife Agnes Cade (1775–1842)
+
+1842
+
+1844
+Age
+79
+
+Select fact
+Death
+
+2 February 1844
+
+1 source
+Select fact
+Burial
+
+Robeson County, North Carolina, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Agnes Cade
+
+1775–1842
+
+Annie M. Fulmore Harllee
+
+1809–1863
+
+Alexander H. Fulmore
+
+1815–1890
+
+Caroline Heizer Fulmore
+
+1820–1903
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Andrew /Fulmore/
+    GIVN: Andrew
+    SURN: Fulmore
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::63799571
+  SEX: M
+  FAMS: @F76@
+  BIRT: 
+    DATE: 1765
+    PLAC: Philadelphia County, Pennsylvania, USA
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::63799571
+  DEAT: 
+    DATE: 2 February 1844
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::63799571
+  BURI: 
+    PLAC: Robeson County, North Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::63799571
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    _APID: 1,60525::63799571
+  OBJE: @O87@ (Fulmore-English)
+    _PRIM: Y

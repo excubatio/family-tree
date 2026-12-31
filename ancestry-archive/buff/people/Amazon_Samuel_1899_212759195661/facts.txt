@@ -1,0 +1,297 @@
+Name: Samuel Amazon
+Person ID: 212759195661
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212759195661/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Samuel Amazon
+
+BIRTH ABT. 1899 • Poland
+
+DEATH 1966
+
+husband of great-grandauntAdd tags
+Hints5Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1899
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Abt. 1899 • Poland
+
+Description
+4 sources
+
+1895
+
+Select fact
+Arrival
+
+1895
+
+Description
+1 source
+
+1899
+
+Select fact
+Arrival
+
+1899
+
+Description
+1 source
+
+1919
+Age
+20
+
+Select fact
+Marriage
+
+14 Sep 1919 • Albany, New York, USA
+
+Bessie Maistelman
+
+1895–1989
+
+1 source
+
+1920
+Age
+21
+
+Select fact
+Residence
+
+1920 • Schenectady Ward 9, Schenectady, New York, USA
+
+Occupation: Merchant; Marital Status: Married; Relation to Head of House: Head
+
+1 source
+
+1923
+Age
+24
+
+Birth of daughter Anna Leah Amazon (1923–2010)
+
+22 Feb 1923 • Schenectady, New York, USA
+
+1930
+Age
+31
+
+Select fact
+Residence
+
+1930 • Schenectady, Schenectady, Schenectady, New York, USA
+
+Marital Status: Married; Relation to Head of House: Head; Occupation: Retail merchant
+
+1 source
+
+1935
+Age
+36
+
+Select fact
+Residence
+
+1935 • Schenectady, Schenectady, New York
+
+Description
+1 source
+
+1940
+Age
+41
+
+Select fact
+Residence
+
+1940 • Schenectady, Schenectady, New York, USA
+
+Marital Status: Married; Relation to Head of House: Husband
+
+1 source
+
+1966
+Age
+67
+
+Select fact
+Death
+
+1966
+
+1 source
+Select fact
+Burial
+
+Rotterdam, Schenectady County, New York, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1920 United States Federal Census
+
+Select source
+
+1930 United States Federal Census
+
+Select source
+
+1940 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+New York State, Marriage Index, 1881-1967
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Spouse and children
+Bessie Maistelman
+
+1895–1989
+
+Anna Leah Amazon
+
+1923–2010
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Samuel /Amazon/
+    GIVN: Samuel
+    SURN: Amazon
+    SOUR: 1940 United States Federal Census @S598775716@
+      PAGE: Year: 1940; Census Place: Schenectady, Schenectady, New York; Roll: m-t0627-02777; Page: 1A; Enumeration District: 47-96
+      _APID: 1,2442::14854991
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Schenectady Ward 9, Schenectady, New York; Roll: T625_1263; Page: 10A; Enumeration District: 169
+      _APID: 1,6061::85370825
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Schenectady, Schenectady, New York; Page: 1A; Enumeration District: 0044; FHL microfilm: 2341379
+      _APID: 1,6224::46121001
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/122678135/samuel-amazon
+      _APID: 1,60525::69246365
+    SOUR: New York State, Marriage Index, 1881-1967 @S598762351@
+      PAGE: New York State Department of Health; Albany, NY, USA; New York State Marriage Index
+      _APID: 1,61632::6786896
+  SEX: M
+  FAMS: @F46@
+  BIRT: 
+    DATE: Abt. 1899
+    PLAC: Poland
+    SOUR: 1940 United States Federal Census @S598775716@
+      PAGE: Year: 1940; Census Place: Schenectady, Schenectady, New York; Roll: m-t0627-02777; Page: 1A; Enumeration District: 47-96
+      _APID: 1,2442::14854991
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Schenectady Ward 9, Schenectady, New York; Roll: T625_1263; Page: 10A; Enumeration District: 169
+      _APID: 1,6061::85370825
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Schenectady, Schenectady, New York; Page: 1A; Enumeration District: 0044; FHL microfilm: 2341379
+      _APID: 1,6224::46121001
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/122678135/samuel-amazon
+      _APID: 1,60525::69246365
+  EVEN: 
+    TYPE: Arrival
+    DATE: 1895
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Schenectady Ward 9, Schenectady, New York; Roll: T625_1263; Page: 10A; Enumeration District: 169
+      _APID: 1,6061::85370825
+  EVEN: 
+    TYPE: Arrival
+    DATE: 1899
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Schenectady, Schenectady, New York; Page: 1A; Enumeration District: 0044; FHL microfilm: 2341379
+      _APID: 1,6224::46121001
+  RESI: 
+    DATE: 1920
+    PLAC: Schenectady Ward 9, Schenectady, New York, USA
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Schenectady Ward 9, Schenectady, New York; Roll: T625_1263; Page: 10A; Enumeration District: 169
+      _APID: 1,6061::85370825
+    NOTE: Occupation: Merchant; Marital Status: Married; Relation to Head of House: Head
+  RESI: 
+    DATE: 1930
+    PLAC: Schenectady, Schenectady, Schenectady, New York, USA
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Schenectady, Schenectady, New York; Page: 1A; Enumeration District: 0044; FHL microfilm: 2341379
+      _APID: 1,6224::46121001
+    NOTE: Marital Status: Married; Relation to Head of House: Head; Occupation: Retail merchant
+  RESI: 
+    DATE: 1935
+    PLAC: Schenectady, Schenectady, New York
+    SOUR: 1940 United States Federal Census @S598775716@
+      PAGE: Year: 1940; Census Place: Schenectady, Schenectady, New York; Roll: m-t0627-02777; Page: 1A; Enumeration District: 47-96
+      _APID: 1,2442::14854991
+  RESI: 
+    DATE: 1940
+    PLAC: Schenectady, Schenectady, New York, USA
+    SOUR: 1940 United States Federal Census @S598775716@
+      PAGE: Year: 1940; Census Place: Schenectady, Schenectady, New York; Roll: m-t0627-02777; Page: 1A; Enumeration District: 47-96
+      _APID: 1,2442::14854991
+    NOTE: Marital Status: Married; Relation to Head of House: Husband
+  DEAT: 
+    DATE: 1966
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/122678135/samuel-amazon
+      _APID: 1,60525::69246365
+  BURI: 
+    PLAC: Rotterdam, Schenectady County, New York, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/122678135/samuel-amazon
+      _APID: 1,60525::69246365
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 48450415701:1030:82097079
+  SOUR: 1940 United States Federal Census @S598775716@
+    PAGE: Year: 1940; Census Place: Schenectady, Schenectady, New York; Roll: m-t0627-02777; Page: 1A; Enumeration District: 47-96
+    _APID: 1,2442::14854991
+  SOUR: 1920 United States Federal Census @S598762338@
+    PAGE: Year: 1920; Census Place: Schenectady Ward 9, Schenectady, New York; Roll: T625_1263; Page: 10A; Enumeration District: 169
+    _APID: 1,6061::85370825
+  SOUR: 1930 United States Federal Census @S598762654@
+    PAGE: Year: 1930; Census Place: Schenectady, Schenectady, New York; Page: 1A; Enumeration District: 0044; FHL microfilm: 2341379
+    _APID: 1,6224::46121001
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    DATA: 
+      WWW: https://www.findagrave.com/memorial/122678135/samuel-amazon
+    _APID: 1,60525::69246365
+  SOUR: New York State, Marriage Index, 1881-1967 @S598762351@
+    PAGE: New York State Department of Health; Albany, NY, USA; New York State Marriage Index
+    _APID: 1,61632::6786896

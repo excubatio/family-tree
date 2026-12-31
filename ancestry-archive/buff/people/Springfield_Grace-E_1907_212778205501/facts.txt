@@ -1,0 +1,150 @@
+Name: Grace E Springfield
+Person ID: 212778205501
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212778205501/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Grace E Springfield
+
+BIRTH ABT 1907 • South Carolina
+
+DEATH Unknown
+
+1st cousin 3x removedAdd tags
+Hints14Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1907
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+abt 1907 • South Carolina
+
+Description
+1 source
+
+1910
+Age
+3
+
+Birth of sibling Faye Wright (1910–1949)
+
+11 March 1910
+
+1913
+Age
+6
+
+Birth of brother Theo S Lineburger (1913–2009)
+
+abt 1913 • South Carolina
+
+1930
+Age
+23
+
+Select fact
+Residence
+
+1930 • Greenville, Greenville, Greenville, South Carolina, USA
+
+Relation to Head of House: Daughter
+
+1 source
+
+1949
+Age
+42
+
+Death of sibling Faye Wright (1910–1949)
+
+31 December 1949
+
+1951
+Age
+44
+
+Death of mother Garrie E Lineburger (1877–1951)
+
+12 October 1951 • Greenville, Greenville County, South Carolina, United States of America
+
+1954
+Age
+47
+
+Death of father Samuel Linebarger (1873–1954)
+
+15 February 1954 • Richland County, South Carolina, United States of America
+
+2009
+Age
+102
+
+Death of brother Theo S Lineburger (1913–2009)
+
+31 March 2009 • Marietta, Greenville County, South Carolina, United States of America
+
+Possible death records
+Hints
+Close
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1930 United States Federal Census
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Samuel Linebarger
+
+1873–1954
+
+Garrie E Lineburger
+
+1877–1951
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Grace E /Springfield/
+    GIVN: Grace E
+    SURN: Springfield
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Greenville, Greenville, South Carolina; Page: 18A; Enumeration District: 0047; FHL microfilm: 2341933
+      _APID: 1,6224::96199551
+  SEX: F
+  FAMC: @F49@
+  BIRT: 
+    DATE: abt 1907
+    PLAC: South Carolina
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Greenville, Greenville, South Carolina; Page: 18A; Enumeration District: 0047; FHL microfilm: 2341933
+      _APID: 1,6224::96199551
+  RESI: 
+    DATE: 1930
+    PLAC: Greenville, Greenville, Greenville, South Carolina, USA
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Greenville, Greenville, South Carolina; Page: 18A; Enumeration District: 0047; FHL microfilm: 2341933
+      _APID: 1,6224::96199551
+    NOTE: Relation to Head of House: Daughter
+  SOUR: 1930 United States Federal Census @S598762654@
+    PAGE: Year: 1930; Census Place: Greenville, Greenville, South Carolina; Page: 18A; Enumeration District: 0047; FHL microfilm: 2341933
+    _APID: 1,6224::96199551

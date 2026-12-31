@@ -1,0 +1,100 @@
+Name: Martha A Johnson-White
+Person ID: 162207033428
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162207033428/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Martha A Johnson-White
+
+BIRTH 1825 • Elbert County, United States of America
+
+DEATH 1891
+
+wife of 5th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1825
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1825 • Elbert County, United States of America
+
+1865
+Age
+40
+
+Select fact
+Marriage
+
+4 May 1865 • Hart, Georgia, USA
+
+Martin V. White
+
+1802–1889
+
+1889
+Age
+64
+
+Death of husband Martin V. White (1802–1889)
+
+1889 • Elberton, Elbert, Georgia, United States
+
+1891
+Age
+66
+
+Select fact
+Death
+
+1891
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse
+Martin V. White
+
+1802–1889
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Martha A /Johnson-White/
+  2 GIVN Martha A
+  2 SURN Johnson-White
+  1 SEX F
+  1 FAMS @F23@
+  1 BIRT
+  2 DATE 1825
+  2 PLAC Elbert County, United States of America
+  1 DEAT
+  2 DATE 1891
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 230077638950:1030:100451823
+  2 _APID 272089742032:1030:104609177
+  2 _APID 412194910859:1030:106029099

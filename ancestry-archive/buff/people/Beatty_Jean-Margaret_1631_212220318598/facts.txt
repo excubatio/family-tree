@@ -1,0 +1,94 @@
+Name: Jean Margaret Beatty
+Person ID: 212220318598
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212220318598/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Jean Margaret Beatty
+
+BIRTH 1631
+
+DEATH 1675
+
+9th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1631
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1631
+
+Possible marriage records
+Search
+Close
+
+1658
+Age
+27
+
+Birth of son Alexander Adair (1658–1715)
+
+1658 • Scotland
+
+1675
+Age
+44
+
+Select fact
+Death
+
+1675
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Web links
+Select source
+
+Find a Grave of Son Alexander Adair
+
+https://www.findagrave.com/memorial/179165780/alexander-adair
+
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Reverend Patrick Adair
+
+1625–1694
+
+Alexander Adair
+
+1658–1715
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Jean Margaret /Beatty/
+    GIVN: Jean Margaret
+    SURN: Beatty
+  SEX: F
+  FAMS: @F68@
+  BIRT: 
+    DATE: 1631
+  _WLNK: 
+    TITL: Find a Grave of Son Alexander Adair
+    NOTE: https://www.findagrave.com/memorial/179165780/alexander-adair
+  DEAT: 
+    DATE: 1675

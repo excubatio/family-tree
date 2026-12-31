@@ -1,0 +1,113 @@
+Name: Rasya Berezovski
+Person ID: 212640980757
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212640980757/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Rasya Berezovski
+
+BIRTH 1789
+
+DEATH Unknown
+
+wife of 5th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1789
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1789
+
+Possible marriage records
+Search
+Close
+
+1824
+Age
+35
+
+Birth of son Govsey Berezovski (1824–)
+
+1824 • Ostryna, Grodno, Belarus
+
+1826
+Age
+37
+
+Birth of daughter Rivka Reyza Berezovski (1826–)
+
+1826 • Ostryna, Grodno, Belarus
+
+1828
+Age
+39
+
+Birth of son Movsha Berezovski (1828–)
+
+1828 • Ostryna, Grodno, Belarus
+
+1837
+Age
+48
+
+Death of husband Benjamin Berezovski (1784–1837)
+
+1837
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Benjamin Berezovski
+
+1784–1837
+
+Govsey Berezovski
+
+1824–
+
+Rivka Reyza Berezovski
+
+1826–
+
+Movsha Berezovski
+
+1828–
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Rasya /Berezovski/
+    GIVN: Rasya
+    SURN: Berezovski
+  SEX: F
+  FAMS: @F37@
+  BIRT: 
+    DATE: 1789
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 242629490354:1030:201837478

@@ -1,0 +1,80 @@
+Name: Richard B 6 Merit
+Person ID: 162645439601
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162645439601/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Richard B Merit 6
+
+BIRTH 1727 • Burlington County, New Jersey, USA
+
+DEATH Unknown
+
+2nd great-grandfather of husband of 2nd cousin 4x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1727
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1727 • Burlington County, New Jersey, USA
+
+Possible marriage records
+Search
+Close
+
+1762
+Age
+35
+
+Birth of son Toren Merit 5 (1762–1843)
+
+1762 • Georgia, Georgia, USA
+
+1843
+Age
+116
+
+Death of son Toren Merit 5 (1762–1843)
+
+1843 • Georgia
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Add spouse
+Toren Merit 5
+
+1762–1843
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Richard B /Merit/ 6
+  2 GIVN Richard B
+  2 SURN Merit
+  2 NSFX 6
+  1 SEX M
+  1 FAMS @F151@
+  1 BIRT
+  2 DATE 1727
+  2 PLAC Burlington County, New Jersey, USA

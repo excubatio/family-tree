@@ -1,0 +1,149 @@
+Name: Marry Ann Linebarger Blalock
+Person ID: 212641569278
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212641569278/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Marry Ann Linebarger Blalock
+
+BIRTH 1855 • Catawba County, North Carolina, USA
+
+DEATH 11 JAN 1928 • Caldwell, Catawba, North Carolina, USA
+
+3rd great-grandauntAdd tags
+Hints10Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1855
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1855 • Catawba County, North Carolina, USA
+
+Description
+1 source
+
+1856
+Age
+1
+
+Birth of sister Florence Ruth Limberger (1856–1939)
+
+27 Jun 1856 • North Carolina, USA
+
+1858
+Age
+3
+
+Birth of brother Robert Augustus Lineberger (1858–1937)
+
+29 Sep 1858 • North Carolina
+
+1877
+Age
+22
+
+Death of mother Lavina Fish (1825–1877)
+
+16 Feb 1877 • Catawba, North Carolina, United States
+
+Possible marriage records
+Hints
+Close
+
+1905
+Age
+50
+
+Death of father Frederick Middleton Linebarger (1824–1905)
+
+24 Jul 1905 • Catawba, North Carolina, United States
+
+1928
+Age
+73
+
+Select fact
+Death
+
+11 Jan 1928 • Caldwell, Catawba, North Carolina, USA
+
+1 source
+
+1928
+
+Select fact
+Burial
+
+12 Jan 1928
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+North Carolina, U.S., Deaths, 1906-1930
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Frederick Middleton Linebarger
+
+1824–1905
+
+Lavina Fish
+
+1825–1877
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Marry Ann /Linebarger Blalock/
+    GIVN: Marry Ann
+    SURN: Linebarger Blalock
+    SOUR: 
+      _APID: 1,60090::556963
+  SEX: F
+  FAMC: @F69@
+  BIRT: 
+    DATE: 1855
+    PLAC: Catawba County, North Carolina, USA
+    SOUR: 
+      _APID: 1,60090::556963
+  DEAT: 
+    DATE: 11 Jan 1928
+    PLAC: Caldwell, Catawba, North Carolina, USA
+    SOUR: 
+      _APID: 1,60090::556963
+  BURI: 
+    DATE: 12 Jan 1928
+    SOUR: 
+      _APID: 1,60090::556963
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 122117960131:1030:111483044
+    _APID: 242001771173:1030:120556942
+    _APID: 270075438082:1030:85357255
+  SOUR: 
+    _APID: 1,60090::556963

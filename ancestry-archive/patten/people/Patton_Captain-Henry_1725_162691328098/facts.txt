@@ -1,0 +1,218 @@
+Name: Captain Henry Patton
+Person ID: 162691328098
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162691328098/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Captain Henry Patton
+
+BIRTH ABT 1725 • Virginia
+
+DEATH Unknown
+
+7th great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1725
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+abt 1725 • Virginia
+
+1727
+Age
+2
+
+Birth of half-sister Elizabeth Patton (1727–1818)
+
+1727 • Chester County, Pennsylvania, USA
+
+1730
+Age
+5
+
+Death of mother Mary Byrne (1692–1730)
+
+09 Jan 1730 • Marlboro, Chester County, Pennsylvania, USA
+
+1730
+Age
+5
+
+Birth of brother James Peyton/Patton (1730–1803)
+
+1730 • Londonderry, County Londonderry, Ireland
+
+1730
+Age
+5
+
+Birth of brother Matthew Patton (1730–1772)
+
+ABT 1730 • Londonderry, County Londonderry, Ireland
+
+1731
+Age
+6
+
+Birth of half-brother Hugh Patton (1731–1795)
+
+1731 • Chester County, Pennsylvania, USA
+
+1742
+Age
+17
+
+Death of father William Patton (1691–1742)
+
+5 Sep 1742 • West Marlborough Township, Chester County, Pennsylvania, United States
+
+Possible marriage records
+Search
+Close
+
+1753
+Age
+28
+
+Death of sister Jane Patton (1711–1753)
+
+1753 • Rowan County, North Carolina, United States
+
+1755
+Age
+30
+
+Death of brother James PATTON (1713–1755)
+
+08 JUL 1755 • Virginia, USA
+
+1760
+Age
+35
+
+Death of sister Mary Elizabeth Patton (1710–1760)
+
+10 Aug 1760 • Rowan County, North Carolina USA
+
+1770
+Age
+45
+
+Death of brother John Logan PATTON (1718–1770)
+
+1770 • Rowan County, North Carolina, United States
+
+1771
+Age
+46
+
+Death of sister Prudence Hathaway Patton (1706–1771)
+
+1771 • Fayette City, Fayette, Pennsylvania, United States
+
+1772
+Age
+47
+
+Death of brother Capt. Robert Patton (1715–1772)
+
+6 May 1772 • Hiwassee Reservoir, Cherokee, North Carolina, United States
+
+1772
+Age
+47
+
+Death of brother Matthew Patton (1730–1772)
+
+1772 • , Rowan, North Carolina, USA
+
+1780
+Age
+55
+
+Death of brother William Patton (1716–1780)
+
+1780 • Guilford County, North Carolina, USA
+
+1784
+Age
+59
+
+Death of brother David Patton (1721–1784)
+
+September, 1784 • Paxtan Township, Dauphin County, Pennsylvania, USA
+
+1795
+Age
+70
+
+Death of half-brother Hugh Patton (1731–1795)
+
+May, 1795 • Bourbon County, Kentucky, USA
+
+1803
+Age
+78
+
+Death of brother James Peyton/Patton (1730–1803)
+
+03 May 1803 • Clark, Kentucky, USA
+
+1818
+Age
+93
+
+Death of half-sister Elizabeth Patton (1727–1818)
+
+7 July, 1818 • Roxboro, Person County, North Carolina, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+William Patton
+
+1691–1742
+
+Mary Byrne
+
+1692–1730
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Captain Henry /Patton/
+  2 GIVN Captain Henry
+  2 SURN Patton
+  1 SEX M
+  1 FAMC @F72@
+  1 BIRT
+  2 DATE abt 1725
+  2 PLAC Virginia
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 112175947485:1030:90494741

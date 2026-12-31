@@ -1,0 +1,111 @@
+Name: Sarah C Porterfield
+Person ID: 162785003921
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162785003921/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Sarah C Porterfield
+
+BIRTH 1827 • Madison Co., Georgia, USA
+
+DEATH 1885 • Madison Co., Georgia, USA
+
+4th great-grandmotherAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1827
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1827 • Madison Co., Georgia, USA
+
+Possible marriage records
+Hints
+Close
+
+1851
+Age
+24
+
+Birth of daughter Matilda Frances Cannington (1851–1917)
+
+28 June 1851 • Georgia
+
+1860
+Age
+33
+
+Death of father David Porterfield (1790–1860)
+
+1860 • Madison, Georgia, United States
+
+1860
+Age
+33
+
+Death of mother Sarah "Sally" New (1796–1860)
+
+1860 • Madison County, Georgia, USA
+
+1885
+Age
+58
+
+Select fact
+Death
+
+1885 • Madison Co., Georgia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+David Porterfield
+
+1790–1860
+
+Sarah "Sally" New
+
+1796–1860
+
+Spouse and children
+King William Carrington
+
+1822–1902
+
+Matilda Frances Cannington
+
+1851–1917
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Sarah C /Porterfield/
+  2 GIVN Sarah C
+  2 SURN Porterfield
+  1 SEX F
+  1 FAMC @F114@
+  1 FAMS @F108@
+  1 BIRT
+  2 DATE 1827
+  2 PLAC Madison Co., Georgia, USA
+  1 DEAT
+  2 DATE 1885
+  2 PLAC Madison Co., Georgia, USA
+  1 OBJE @O99@
+  2 _PRIM Y

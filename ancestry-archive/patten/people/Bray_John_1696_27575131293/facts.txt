@@ -1,0 +1,103 @@
+Name: John Bray
+Person ID: 27575131293
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27575131293/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+John Bray
+
+BIRTH 1696 • , , , England
+
+DEATH , , , England
+
+8th great-grandfatherAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1696
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1696 • , , , England
+
+1718
+Age
+22
+
+Birth of son Peter Minister Bray (1718–1810)
+
+1718 • England
+
+Possible marriage records
+Search
+Close
+
+1758
+Age
+62
+
+Death of wife Mary Wilson (1700–1758)
+
+1758 • , , , England
+
+1810
+Age
+114
+
+Death of son Peter Minister Bray (1718–1810)
+
+1810 • Surry Co, North Carolina
+
+Select fact
+Death
+
+, , , England
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Spouse and children
+Mary Wilson
+
+1700–1758
+
+Peter Minister Bray
+
+1718–1810
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME John /Bray/
+  2 GIVN John
+  2 SURN Bray
+  1 SEX M
+  1 FAMS @F103@
+  1 BIRT
+  2 DATE 1696
+  2 PLAC , , , England
+  1 DEAT
+  2 PLAC , , , England
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 26050413795:1030:23635109

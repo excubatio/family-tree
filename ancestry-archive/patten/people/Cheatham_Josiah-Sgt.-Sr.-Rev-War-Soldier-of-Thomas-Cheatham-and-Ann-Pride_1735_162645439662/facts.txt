@@ -1,0 +1,164 @@
+Name: Josiah Sgt. Sr. * Rev War Soldier; of Thomas Cheatham and Ann Pride Cheatham
+Person ID: 162645439662
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162645439662/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Josiah Cheatham Sgt. Sr. * Rev War Soldier; of Thomas Cheatham and Ann Pride
+
+BIRTH ABT. 1735 • Trellises Plantation, Chesterfield, Chesterfield, Virginia, USA
+
+DEATH ABT. 9 JAN 1793 • Manchester, Chesterfield, Virginia, USA
+
+great-grandfather of husband of 2nd cousin 4x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1735
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Abt. 1735 • Trellises Plantation, Chesterfield, Chesterfield, Virginia, USA
+
+1760
+Age
+25
+
+Select fact
+Marriage
+
+1760 • Chesterfield County, Virginia, USA
+
+1779
+Age
+44
+
+Select fact
+Marriage
+
+Abt. 1779 • Chesterfield County, Virginia, USA
+
+1786
+Age
+51
+
+Select fact
+Marriage
+
+1786 • Chesterfield County, Virginia, USA
+
+1790
+Age
+55
+
+Birth of son Isham (Josiah) Cheatham (1790–1882)
+
+abt 1790 • Chesterfield, Virginia, USA
+
+1793
+Age
+58
+
+Select fact
+Death
+
+Abt. 9 Jan 1793 • Manchester, Chesterfield, Virginia, USA
+
+Death of mother Mary (Pride) Cheatham (1708–1755)
+
+1771 or 1755 • , Chesterfield, Virginia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Mary (Pride) Cheatham
+
+1708–1755
+
+Spouse and children
+Amelia Clarke
+
+1744–1821
+
+Isham (Josiah) Cheatham
+
+1790–1882
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Josiah /Cheatham/ Sgt. Sr. * Rev War Soldier; of Thomas Cheatham and Ann Pride
+  2 GIVN Josiah
+  2 SURN Cheatham
+  2 NSFX Sgt. Sr. * Rev War Soldier; of Thomas Cheatham and Ann Pride
+  1 NAME Josiah /Cheatham/
+  2 GIVN Josiah
+  2 SURN Cheatham
+  1 NAME Josiah /Cheatham/ I
+  2 GIVN Josiah
+  2 SURN Cheatham
+  2 NSFX I
+  1 NAME Josiah /Cheatham/
+  2 GIVN Josiah
+  2 SURN Cheatham
+  1 NAME Josiah /Cheatham/ * of Thomas III Cheatham and Ann Pride
+  2 GIVN Josiah
+  2 SURN Cheatham
+  2 NSFX * of Thomas III Cheatham and Ann Pride
+  1 NAME Josiah /Cheatham/
+  2 GIVN Josiah
+  2 SURN Cheatham
+  1 SEX M
+  1 FAMC @F162@
+  1 FAMS @F57@
+  1 BIRT
+  2 DATE Abt. 1735
+  2 PLAC Trellises Plantation, Chesterfield, Chesterfield, Virginia, USA
+  1 BIRT
+  2 DATE Abt 1738
+  2 PLAC Trellises Plantation, Chesterfield, Chesterfield, Virginia, USA
+  1 BIRT
+  2 DATE 1739
+  2 PLAC Trellises Plantation, Chesterfield, Chesterfield, Virginia, USA
+  1 BIRT
+  2 DATE Abt. 1754
+  2 PLAC Trellises Plantation, Chesterfield, Virginia, USA
+  1 BIRT
+  2 DATE abt. 1736
+  2 PLAC Chesterfield, Chesterfield, Virginia, USA
+  1 MARR
+  2 DATE 1760
+  2 PLAC Chesterfield County, Virginia, USA
+  1 MARR
+  2 DATE Abt. 1779
+  2 PLAC Chesterfield County, Virginia, USA
+  1 MARR
+  2 DATE 1786
+  2 PLAC Chesterfield County, Virginia, USA
+  1 DEAT
+  2 DATE Abt. 9 Jan 1793
+  2 PLAC Manchester, Chesterfield, Virginia, USA
+  1 DEAT
+  2 DATE 9 Jan 1793-9 Dec 1793
+  2 PLAC Manchester, Chesterfield, Virginia, USA
+  1 DEAT
+  2 DATE 9 Jan 1793
+  2 PLAC Trellises Plantation, Chesterfield County, Virginia, USA
+  1 OBJE @O37@
+  2 _PRIM Y

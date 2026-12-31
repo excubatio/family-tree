@@ -1,0 +1,420 @@
+Name: Samuel Linebarger
+Person ID: 212261358504
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212261358504/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Samuel Linebarger
+
+BIRTH ABT 1873 • North Carolina
+
+DEATH 15 FEBRUARY 1954 • Richland County, South Carolina, United States of America
+
+2nd great-granduncleAdd tags
+Hints8Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1873
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Abt 1873 • North Carolina
+
+Description
+5 sources
+
+1875
+Age
+2
+
+Birth of brother Alfred Linebarger (1875–)
+
+Abt 1875 • North Carolina
+
+1876
+Age
+3
+
+Birth of sister Addie Linebarger (1876–1926)
+
+Abt 1876 • North Carolina
+
+1877
+Age
+4
+
+Birth of sister Laura Eva Linebarger (1877–1913)
+
+30 Dec 1877 • North Carolina
+
+1879
+Age
+6
+
+Birth of sister Bessie Susan Dellinger (1879–1963)
+
+23 August 1879 • North Carolina
+
+1880
+Age
+7
+
+Select fact
+Residence
+
+1880 • Ironton, Lincoln, North Carolina, USA
+
+Marital Status: Single; Relation to Head: Son
+
+1 source
+
+1883
+Age
+10
+
+Birth of brother Robert Lee Lineberger (1883–1967)
+
+1883
+
+1885
+Age
+12
+
+Birth of brother Coleman Avery Lineberger (1885–1958)
+
+29 August 1885
+
+Possible marriage records
+Hints
+Close
+
+1906
+Age
+33
+
+Death of mother Margaret Gabriella Lineberger (1849–1906)
+
+23 December 1906
+
+1907
+Age
+34
+
+Birth of daughter Grace E Springfield (1907–)
+
+abt 1907 • South Carolina
+
+1910
+Age
+37
+
+Birth of child Faye Wright (1910–1949)
+
+11 March 1910
+
+1910
+Age
+37
+
+Select fact
+Residence
+
+1910 • Greenville, Greenville, South Carolina, USA
+
+Occupation: Real Estate Agent; Marital Status: Married; Relation to Head of House: Head
+
+1 source
+
+1913
+Age
+40
+
+Death of sister Laura Eva Linebarger (1877–1913)
+
+21 Nov 1913
+
+1913
+Age
+40
+
+Birth of son Theo S Lineburger (1913–2009)
+
+abt 1913 • South Carolina
+
+1926
+Age
+53
+
+Death of sister Addie Linebarger (1876–1926)
+
+21 Jun 1926 • Lincoln, North Carolina
+
+1930
+Age
+57
+
+Select fact
+Residence
+
+1930 • Greenville, Greenville, Greenville, South Carolina, USA
+
+Marital Status: Married; Relation to Head of House: Head; Occupation: Proprietor
+
+1 source
+
+1935
+Age
+62
+
+Select fact
+Residence
+
+1935 • Greenville, Greenville, South Carolina
+
+Description
+1 source
+
+1940
+Age
+67
+
+Death of father Adolphus Coleman Lineberger (1851–1940)
+
+23 June 1940 • Lincoln County, North Carolina, United States of America
+
+1940
+Age
+67
+
+Select fact
+Residence
+
+1940 • Greenville Twp., Greenville, Greenville, South Carolina, USA
+
+Marital Status: Married; Relation to Head of House: Head
+
+1 source
+
+1946
+Age
+73
+
+Death of sister Mary Ida Lineberger (1869–1946)
+
+10 July 1946 • Charlotte, Mecklenburg County, North Carolina, United States of America
+
+1949
+Age
+76
+
+Death of child Faye Wright (1910–1949)
+
+31 December 1949
+
+1951
+Age
+78
+
+Death of wife Garrie E Lineburger (1877–1951)
+
+12 October 1951 • Greenville, Greenville County, South Carolina, United States of America
+
+1952
+Age
+79
+
+Death of brother Daniel Edgar Linebarger (1870–1952)
+
+8 July 1952 • Greenville, Greenville, South Carolina, USA
+
+1954
+Age
+81
+
+Select fact
+Death
+
+15 February 1954 • Richland County, South Carolina, United States of America
+
+1 source
+Select fact
+Burial
+
+Greenville, Greenville County, South Carolina, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1880 United States Federal Census
+
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+1930 United States Federal Census
+
+Select source
+
+1940 United States Federal Census
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Adolphus Coleman Lineberger
+
+1851–1940
+
+Margaret Gabriella Lineberger
+
+1849–1906
+
+Siblings
+Spouse and children
+Garrie E Lineburger
+
+1877–1951
+
+Grace E Springfield
+
+1907–
+
+Faye Wright
+
+1910–1949
+
+Theo S Lineburger
+
+1913–2009
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Samuel /Linebarger/
+    GIVN: Samuel
+    SURN: Linebarger
+    SOUR: 1940 United States Federal Census @S598775716@
+      PAGE: Year: 1940; Census Place: Greenville, Greenville, South Carolina; Roll: m-t0627-03813; Page: 18A; Enumeration District: 23-62
+      _APID: 1,2442::138793404
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Greenville, Greenville, South Carolina; Page: 18A; Enumeration District: 0047; FHL microfilm: 2341933
+      _APID: 1,6224::96199534
+    SOUR: 1880 United States Federal Census @S598775828@
+      PAGE: Year: 1880; Census Place: Ironton, Lincoln, North Carolina; Roll: 970; Page: 285A; Enumeration District: 101
+      _APID: 1,6742::13300340
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Greenville, Greenville, South Carolina; Roll: T624_1461; Page: 6a; Enumeration District: 0017; FHL microfilm: 1375474
+      _APID: 1,7884::26563970
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/37320924/samuel-theodore-lineberger
+      _APID: 1,60525::25370985
+  SEX: M
+  FAMC: @F45@
+  FAMS: @F49@
+  BIRT: 
+    DATE: Abt 1873
+    PLAC: North Carolina
+    SOUR: 1940 United States Federal Census @S598775716@
+      PAGE: Year: 1940; Census Place: Greenville, Greenville, South Carolina; Roll: m-t0627-03813; Page: 18A; Enumeration District: 23-62
+      _APID: 1,2442::138793404
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Greenville, Greenville, South Carolina; Page: 18A; Enumeration District: 0047; FHL microfilm: 2341933
+      _APID: 1,6224::96199534
+    SOUR: 1880 United States Federal Census @S598775828@
+      PAGE: Year: 1880; Census Place: Ironton, Lincoln, North Carolina; Roll: 970; Page: 285A; Enumeration District: 101
+      _APID: 1,6742::13300340
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Greenville, Greenville, South Carolina; Roll: T624_1461; Page: 6a; Enumeration District: 0017; FHL microfilm: 1375474
+      _APID: 1,7884::26563970
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/37320924/samuel-theodore-lineberger
+      _APID: 1,60525::25370985
+  RESI: 
+    DATE: 1880
+    PLAC: Ironton, Lincoln, North Carolina, USA
+    SOUR: 1880 United States Federal Census @S598775828@
+      PAGE: Year: 1880; Census Place: Ironton, Lincoln, North Carolina; Roll: 970; Page: 285A; Enumeration District: 101
+      _APID: 1,6742::13300340
+    NOTE: Marital Status: Single; Relation to Head: Son
+  RESI: 
+    DATE: 1910
+    PLAC: Greenville, Greenville, South Carolina, USA
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Greenville, Greenville, South Carolina; Roll: T624_1461; Page: 6a; Enumeration District: 0017; FHL microfilm: 1375474
+      _APID: 1,7884::26563970
+    NOTE: Occupation: Real Estate Agent; Marital Status: Married; Relation to Head of House: Head
+  RESI: 
+    DATE: 1930
+    PLAC: Greenville, Greenville, Greenville, South Carolina, USA
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Greenville, Greenville, South Carolina; Page: 18A; Enumeration District: 0047; FHL microfilm: 2341933
+      _APID: 1,6224::96199534
+    NOTE: Marital Status: Married; Relation to Head of House: Head; Occupation: Proprietor
+  RESI: 
+    DATE: 1935
+    PLAC: Greenville, Greenville, South Carolina
+    SOUR: 1940 United States Federal Census @S598775716@
+      PAGE: Year: 1940; Census Place: Greenville, Greenville, South Carolina; Roll: m-t0627-03813; Page: 18A; Enumeration District: 23-62
+      _APID: 1,2442::138793404
+  RESI: 
+    DATE: 1940
+    PLAC: Greenville Twp., Greenville, Greenville, South Carolina, USA
+    SOUR: 1940 United States Federal Census @S598775716@
+      PAGE: Year: 1940; Census Place: Greenville, Greenville, South Carolina; Roll: m-t0627-03813; Page: 18A; Enumeration District: 23-62
+      _APID: 1,2442::138793404
+    NOTE: Marital Status: Married; Relation to Head of House: Head
+  DEAT: 
+    DATE: 15 February 1954
+    PLAC: Richland County, South Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/37320924/samuel-theodore-lineberger
+      _APID: 1,60525::25370985
+  BURI: 
+    PLAC: Greenville, Greenville County, South Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/37320924/samuel-theodore-lineberger
+      _APID: 1,60525::25370985
+  SOUR: 1940 United States Federal Census @S598775716@
+    PAGE: Year: 1940; Census Place: Greenville, Greenville, South Carolina; Roll: m-t0627-03813; Page: 18A; Enumeration District: 23-62
+    _APID: 1,2442::138793404
+  SOUR: 1930 United States Federal Census @S598762654@
+    PAGE: Year: 1930; Census Place: Greenville, Greenville, South Carolina; Page: 18A; Enumeration District: 0047; FHL microfilm: 2341933
+    _APID: 1,6224::96199534
+  SOUR: 1880 United States Federal Census @S598775828@
+    PAGE: Year: 1880; Census Place: Ironton, Lincoln, North Carolina; Roll: 970; Page: 285A; Enumeration District: 101
+    _APID: 1,6742::13300340
+  SOUR: 1910 United States Federal Census @S598763223@
+    PAGE: Year: 1910; Census Place: Greenville, Greenville, South Carolina; Roll: T624_1461; Page: 6a; Enumeration District: 0017; FHL microfilm: 1375474
+    _APID: 1,7884::26563970
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    DATA: 
+      WWW: https://www.findagrave.com/memorial/37320924/samuel-theodore-lineberger
+    _APID: 1,60525::25370985
+  OBJE: @O218@ (37320924_136745712764)
+    _PRIM: Y
+  OBJE: @O102@ (Gravestone of Samuel Theodore and Garrie E Furr Lineberger)

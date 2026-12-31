@@ -1,0 +1,197 @@
+Name: Samuel R Woodberry
+Person ID: 212219754006
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212219754006/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Samuel R Woodberry
+
+BIRTH JUL 1868 • Gadsden County, Florida
+
+DEATH 1949 • Gadsden, Florida, United States
+
+great-granduncleAdd tags
+Hints8Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1868
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Jul 1868 • Gadsden County, Florida
+
+Description
+1 source
+
+1870
+Age
+1
+
+Birth of brother Edward Banks Woodbery (1870–1937)
+
+Jun 1870 • Gadsden County, Florida
+
+1870
+Age
+2
+
+Birth of brother Robert L. Woodbury (1870–)
+
+abt 1870 • Gadsden County, Florida, USA
+
+1882
+Age
+14
+
+Birth of brother Thomas Dee Woodbery (1882–1953)
+
+30 Aug 1882 • Florida, USA
+
+1882
+Age
+14
+
+Birth of brother Richard Collins Woodbery Sr (1882–1956)
+
+23 November 1882 • Quincy, Gadsden, Florida, USA
+
+1888
+Age
+19
+
+Birth of brother Raymond Jones Woodberry (1888–1927)
+
+17 January 1888 • Quincy, Gadsden, Florida, United States
+
+Possible marriage records
+Search
+Close
+
+1892
+Age
+24
+
+Death of father Edward Benson Woodbery (1846–1892)
+
+24 October 1892 • Thomas, Georgia
+
+1900
+Age
+32
+
+Select fact
+Residence
+
+1900 • Quincy, Gadsden, Florida, USA
+
+Marital Status: Single; Relation to Head: Brother
+
+1 source
+
+1918
+Age
+49
+
+Death of mother Mary Eugenia Jones (1847–1918)
+
+18 June 1918
+
+1927
+Age
+58
+
+Death of brother Raymond Jones Woodberry (1888–1927)
+
+3 February 1927 • Orange, Florida, United States
+
+1937
+Age
+68
+
+Death of brother Edward Banks Woodbery (1870–1937)
+
+28 January 1937 • Thomasville, Thomas, Georgia, USA
+
+1949
+Age
+81
+
+Select fact
+Death
+
+1949 • Gadsden, Florida, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Edward Benson Woodbery
+
+1846–1892
+
+Mary Eugenia Jones
+
+1847–1918
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Samuel R /Woodberry/
+    GIVN: Samuel R
+    SURN: Woodberry
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Quincy, Gadsden, Florida; Page: 4; Enumeration District: 0032; FHL microfilm: 1240169
+      _APID: 1,7602::34014816
+  SEX: M
+  FAMC: @F81@
+  BIRT: 
+    DATE: Jul 1868
+    PLAC: Gadsden County, Florida
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Quincy, Gadsden, Florida; Page: 4; Enumeration District: 0032; FHL microfilm: 1240169
+      _APID: 1,7602::34014816
+  RESI: 
+    DATE: 1900
+    PLAC: Quincy, Gadsden, Florida, USA
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Quincy, Gadsden, Florida; Page: 4; Enumeration District: 0032; FHL microfilm: 1240169
+      _APID: 1,7602::34014816
+    NOTE: Marital Status: Single; Relation to Head: Brother
+  DEAT: 
+    DATE: 1949
+    PLAC: Gadsden, Florida, United States
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 6021339321:1030:6220653
+    _APID: 18016110533:1030:22731763
+    _APID: 42426144589:1030:80692456
+    _APID: 272396293792:1030:12249571
+  SOUR: 1900 United States Federal Census @S598775819@
+    PAGE: Year: 1900; Census Place: Quincy, Gadsden, Florida; Page: 4; Enumeration District: 0032; FHL microfilm: 1240169
+    _APID: 1,7602::34014816

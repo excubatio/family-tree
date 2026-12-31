@@ -1,0 +1,244 @@
+Name: SARAH A. PATTEN
+Person ID: 162201434799
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162201434799/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+SARAH A. PATTEN
+
+BIRTH 1832 • Madison Co., GA
+
+DEATH Madison Co, GA
+
+4th great-grandauntAdd tags
+Hints8Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1832
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1832 • Madison Co., GA
+
+Description
+1 source
+
+1834
+Age
+2
+
+Birth of sister MARY L. PATTEN (1834–1876)
+
+1834 • Madison Co., GA
+
+1835
+Age
+3
+
+Birth of brother JOHN WYNN PATTEN (1835–1864)
+
+1835 • Madison Co., GA
+
+1837
+Age
+5
+
+Birth of brother Hezekiah Daniel Patten (1837–1923)
+
+04 Mar 1837 • Madison Co., GA
+
+1839
+Age
+7
+
+Birth of brother HENRY R. PATTEN (1839–1864)
+
+1839 • Madison Co., GA
+
+1840
+Age
+8
+
+Birth of sister MARTHA F. PATTEN (1840–)
+
+1840 • Madison Co., GA
+
+1842
+Age
+10
+
+Death of mother Martha "Patsy" Wynn (1803–1842)
+
+5 Mar 1842 • Madison, Georgia, USA
+
+1850
+Age
+18
+
+Select fact
+Residence
+
+1850 • Subdivision 56, Madison, Georgia, USA
+
+Description
+1 source
+
+1850
+Age
+18
+
+Birth of brother WILLIAM FREDERICK ALEXANDER PATTEN (1850–1886)
+
+14 Feb 1850 • Madison Co., GA
+
+Possible marriage records
+Hints
+Close
+
+1864
+Age
+32
+
+Death of brother JOHN WYNN PATTEN (1835–1864)
+
+14 May 1864 • Resaca, Chattanooga, TN CSA in Civil War
+
+1864
+Age
+32
+
+Death of father John Henry Patton (1804–1864)
+
+25 May 1864 • Madison Co., GA
+
+1864
+Age
+32
+
+Death of brother HENRY R. PATTEN (1839–1864)
+
+18 Aug 1864 • CSA Hosp, Macon, Bibb Co., GA
+
+1864
+Age
+32
+
+Death of brother Pvt. Samuel Warren Patten, CSA (1822–1864)
+
+20 September 1864 • CAMP CHASE PRISON COLUMBUS OHIO
+
+Death of sister MARY L. PATTEN (1834–1876)
+
+Bet. 23 Mar–Apr 1876 • Madison Co., GA
+
+1886
+Age
+54
+
+Death of brother WILLIAM FREDERICK ALEXANDER PATTEN (1850–1886)
+
+15 Sep 1886 • Madison Co., GA
+
+1900
+Age
+68
+
+Death of sister JANE E. PATTEN (1828–1900)
+
+08 May 1900 • Madison Co., GA
+
+1909
+Age
+77
+
+Death of sister REBECCA ELIZABETH PATTEN (1825–1909)
+
+03 May 1909 • Georgia
+
+1923
+Age
+91
+
+Death of brother Hezekiah Daniel Patten (1837–1923)
+
+04 Jan 1923 • Lewisville, Denton, TX
+
+Select fact
+Death
+
+Madison Co, GA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1850 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+John Henry Patton
+
+1804–1864
+
+Martha "Patsy" Wynn
+
+1803–1842
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME SARAH A. /PATTEN/
+  2 GIVN SARAH A.
+  2 SURN PATTEN
+  2 SOUR @S_964085763@
+  3 PAGE The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: Subdivision 56, Madison, Georgia; Roll: 76; Page: 175b
+  3 _APID 1,8054::18797289
+  1 SEX F
+  2 SOUR @S_964085763@
+  3 PAGE The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: Subdivision 56, Madison, Georgia; Roll: 76; Page: 175b
+  3 _APID 1,8054::18797289
+  1 FAMC @F86@
+  1 BIRT
+  2 DATE 1832
+  2 PLAC Madison Co., GA
+  2 SOUR @S_964085763@
+  3 PAGE The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: Subdivision 56, Madison, Georgia; Roll: 76; Page: 175b
+  3 _APID 1,8054::18797289
+  1 RESI
+  2 DATE 1850
+  2 PLAC Subdivision 56, Madison, Georgia, USA
+  2 SOUR @S_964085763@
+  3 PAGE The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: Subdivision 56, Madison, Georgia; Roll: 76; Page: 175b
+  3 _APID 1,8054::18797289
+  1 DEAT
+  2 PLAC Madison Co, GA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 46036506801:1030:58437448
+  2 _APID 182303710886:1030:171660772
+  2 _APID 190003417272:1030:83320171
+  1 SOUR @S_964085763@
+  2 PAGE The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: Subdivision 56, Madison, Georgia; Roll: 76; Page: 175b
+  2 _APID 1,8054::18797289

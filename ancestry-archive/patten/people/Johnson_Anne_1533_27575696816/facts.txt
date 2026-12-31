@@ -1,0 +1,92 @@
+Name: Anne Johnson
+Person ID: 27575696816
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27575696816/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Anne Johnson
+
+BIRTH 1533 • Boston, Lincolnshire, England
+
+DEATH 1571 • Lincolnshire, England
+
+13th great-grandmotherAdd tags
+Hints17Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1533
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1533 • Boston, Lincolnshire, England
+
+Possible marriage records
+Search
+Close
+
+1565
+Age
+32
+
+Birth of son Gratian Patten (1565–1603)
+
+1565 • Holborn, Middlesex, England
+
+1571
+Age
+38
+
+Select fact
+Death
+
+1571 • Lincolnshire, England
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Spouse and children
+William Patten (The Historian)
+
+1533–1571
+
+Gratian Patten
+
+1565–1603
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Anne /Johnson/
+  2 GIVN Anne
+  2 SURN Johnson
+  1 SEX F
+  1 FAMS @F10@
+  1 BIRT
+  2 DATE 1533
+  2 PLAC Boston, Lincolnshire, England
+  1 DEAT
+  2 DATE 1571
+  2 PLAC Lincolnshire, England
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 18223125724:1030:20238107

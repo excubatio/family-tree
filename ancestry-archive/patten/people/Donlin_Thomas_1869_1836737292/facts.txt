@@ -1,0 +1,630 @@
+Name: Thomas Donlin
+Person ID: 1836737292
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/1836737292/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Thomas Donlin
+
+BIRTH 6 MAY 1869 • Barnesville, Schuylkill, Pennsylvania, United States
+
+DEATH 10 OCT 1954 • U S Hwy 281, Boyd, Nebraska, United States
+
+2nd great-grandfatherAdd tags
+Hints8Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1869
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+6 May 1869 • Barnesville, Schuylkill, Pennsylvania, United States
+
+Description
+12 sources
+
+1870
+Age
+1
+
+Select fact
+Residence
+
+1870 • Rush, Schuylkill, Pennsylvania, United States
+
+Residence Post Office: Barnesville
+
+1 source
+
+1880
+Age
+11
+
+Select fact
+Residence
+
+1880 • Paddock and Steel Creek, Holt, Nebraska, USA
+
+Marital Status: Single; Relation to Head: Son
+
+1 source
+
+1885
+Age
+16
+
+Select fact
+Residence
+
+1885 • Saratoga, Holt, Nebraska
+
+Description
+1 source
+
+1887
+Age
+18
+
+Select fact
+Arrival
+
+1887 • South Dakota, USA
+
+Description
+1 source
+Select fact
+Arrival
+
+USA
+
+Description
+1 source
+
+1893
+Age
+24
+
+Select fact
+Marriage
+
+30 Nov 1893 • Sidney, Cheyenne, Nebraska, United States
+
+Catherine Cassidy
+
+1871–1909
+
+3 sources
+
+1900
+Age
+31
+
+Select fact
+Residence
+
+1900 • Township 95, Gregory, South Dakota, USA
+
+Marital Status: Married; Relation to Head of House: Head
+
+1 source
+
+1902
+Age
+32
+
+Birth of son Thomas F Donlin (1902–1978)
+
+18 April 1902 • Nebraska, USA
+
+1904
+Age
+34
+
+Death of mother Margaret Mary Reynolds (1830–1904)
+
+14 March 1904 • Nebraska
+
+1905
+Age
+36
+
+Birth of daughter Margaret Donlin (1905–1992)
+
+13 Oct 1905 • Ft Randall G, South Dakota
+
+1909
+Age
+39
+
+Death of wife Catherine Cassidy (1871–1909)
+
+6 March 1909 • Charles Mix County, Nebraska, United States
+
+1910
+Age
+41
+
+Select fact
+Residence
+
+1910 • O Neill Ward 2, Holt, Nebraska, USA
+
+Marital Status: Widowed; Relation to Head of House: Head
+
+1 source
+
+1920
+Age
+51
+
+Select fact
+Residence
+
+1920 • Randall, Gregory, South Dakota, USA
+
+Marital Status: Widowed; Marital Status: Widow; Relation to Head of House: Head
+
+2 sources
+
+1924
+Age
+55
+
+Death of father John Donlin (1828–1924)
+
+5 December 1924 • Nebraska
+
+1925
+Age
+56
+
+Select fact
+Residence
+
+1925 • South Dakota, USA
+
+Marital Status: Widowed
+
+1 source
+
+1930
+Age
+61
+
+Select fact
+Residence
+
+1930 • Township 95, Gregory, South Dakota, USA
+
+Marital Status: Widowed; Relation to Head of House: Head
+
+1 source
+
+1933
+Age
+64
+
+Death of brother Stephen Donlin (1860–1933)
+
+1933
+
+1935
+Age
+66
+
+Select fact
+Residence
+
+1935 • Rural, South Dakota
+
+Description
+1 source
+
+1940
+Age
+70
+
+Select fact
+Residence
+
+1 Apr 1940 • O'Neill, Holt, Nebraska, USA
+
+Marital Status: Married; Relation to Head of House: Head
+
+1 source
+
+1948
+Age
+79
+
+Death of sister Mary Donlin (1868–1948)
+
+14 Dec 1948 • Pittsburgh, Allegheny, Pennsylvania, USA
+
+1954
+Age
+85
+
+Select fact
+Death
+
+10 Oct 1954 • U S Hwy 281, Boyd, Nebraska, United States
+
+2 sources
+Select fact
+Burial
+
+Spencer, Boyd County, Nebraska, USA
+
+2 sources
+Select fact
+Residence
+
+Branchdale
+
+Description
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1870 United States Federal Census
+
+Select source
+
+1880 United States Federal Census
+
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+1920 United States Federal Census
+
+Select source
+
+1920 United States Federal Census
+
+Select source
+
+1930 United States Federal Census
+
+Select source
+
+1940 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Beta: Newspapers.com Obituary Index, 1940-1955
+
+Select source
+
+Nebraska, Marriage Records, 1855-1908
+
+Select source
+
+Nebraska, State Census Collection, 1860-1885
+
+Select source
+
+South Dakota, State Census, 1925
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Select source
+
+U.S., Social Security Applications and Claims Index, 1936-2007
+
+Search on Ancestry
+Add source
+Web links
+Select source
+
+Find a Grave
+
+http://www.findagrave.com/cgi-bin/fg.cgi?page=gr&GRid=118873424&ref=acom
+
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+John Donlin
+
+1828–1924
+
+Margaret Mary Reynolds
+
+1830–1904
+
+Siblings
+Spouse and children
+Catherine Cassidy
+
+1871–1909
+
+Thomas F Donlin
+
+1902–1978
+
+Margaret Donlin
+
+1905–1992
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Thomas /Donlin/
+  2 GIVN Thomas
+  2 SURN Donlin
+  2 SOUR @S_963975038@
+  3 PAGE National Archives and Records Administration; Nebraska State Census; Year: 1885; Series/Record Group: M352; County: Holt; Township: Saratoga; Page: 6
+  3 _APID 1,1668::1306253
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: O'Neill, Holt, Nebraska; Roll: T627_2250; Page: 21B; Enumeration District: 45-27
+  3 _APID 1,2442::61755137
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Grattan, Holt, Nebraska; Roll: T625_993; Page: 20B; Enumeration District: 152; Image: 895
+  3 _APID 1,6061::18250227
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Randall, Gregory, South Dakota; Roll: T625_1719; Page: 2B; Enumeration District: 62; Image: 147
+  3 _APID 1,6061::53062373
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: Township 95, Gregory, South Dakota; Roll: 2223; Page: 1A; Enumeration District: 0029; Image: 499.0; FHL microfilm: 2341957
+  3 _APID 1,6224::122279136
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Paddock and Steel Creek, Holt, Nebraska; Roll: 750; Page: 477D; Enumeration District: 147
+  3 _APID 1,6742::48200999
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Rush, Schuylkill, Pennsylvania; Roll: M593_1448; Page: 415A; Family History Library Film: 552947
+  3 _APID 1,7163::6457930
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Township 95, Gregory, South Dakota; Roll: 1550; Page: 22A; Enumeration District: 0041; FHL microfilm: 1241550
+  3 _APID 1,7602::59756404
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: O Neill Ward 2, Holt, Nebraska; Roll: T624_848; Page: 6A; Enumeration District: 0139; FHL microfilm: 1374861
+  3 _APID 1,7884::15570266
+  2 SOUR @S_963975533@
+  3 _APID 1,60161::182180
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::58401368
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::635018223
+  2 SOUR @S349937376@
+  3 PAGE Library and Archives of the Nebraska State Historical Society; Lincoln, Nebraska
+  3 _APID 1,61335::9486
+  2 SOUR @S340086946@
+  3 PAGE Pottsville Republican; Publication Date: 14/ Mar/ 1947; Publication Place: Pottsville, Pennsylvania, USA; URL: https://www.newspapers.com/image/450206717/?article=195e3f7b-55ba-42f8-8c35-e12b05591a63&focus=0.015051648,0.32125342,0.14250666,0.418751
+  4 CONC 36&xid=2
+  3 _APID 1,61843::14655538
+  1 SEX M
+  1 FAMC @F109@
+  1 FAMS @F46@
+  1 BIRT
+  2 DATE 6 May 1869
+  2 PLAC Barnesville, Schuylkill, Pennsylvania, United States
+  2 SOUR @S_963975038@
+  3 PAGE National Archives and Records Administration; Nebraska State Census; Year: 1885; Series/Record Group: M352; County: Holt; Township: Saratoga; Page: 6
+  3 _APID 1,1668::1306253
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: O'Neill, Holt, Nebraska; Roll: T627_2250; Page: 21B; Enumeration District: 45-27
+  3 _APID 1,2442::61755137
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Grattan, Holt, Nebraska; Roll: T625_993; Page: 20B; Enumeration District: 152; Image: 895
+  3 _APID 1,6061::18250227
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Randall, Gregory, South Dakota; Roll: T625_1719; Page: 2B; Enumeration District: 62; Image: 147
+  3 _APID 1,6061::53062373
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: Township 95, Gregory, South Dakota; Roll: 2223; Page: 1A; Enumeration District: 0029; Image: 499.0; FHL microfilm: 2341957
+  3 _APID 1,6224::122279136
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Paddock and Steel Creek, Holt, Nebraska; Roll: 750; Page: 477D; Enumeration District: 147
+  3 _APID 1,6742::48200999
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Rush, Schuylkill, Pennsylvania; Roll: M593_1448; Page: 415A; Family History Library Film: 552947
+  3 _APID 1,7163::6457930
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Township 95, Gregory, South Dakota; Roll: 1550; Page: 22A; Enumeration District: 0041; FHL microfilm: 1241550
+  3 _APID 1,7602::59756404
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: O Neill Ward 2, Holt, Nebraska; Roll: T624_848; Page: 6A; Enumeration District: 0139; FHL microfilm: 1374861
+  3 _APID 1,7884::15570266
+  2 SOUR @S_963975533@
+  3 _APID 1,60161::182180
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::58401368
+  2 SOUR @S340086946@
+  3 PAGE Pottsville Republican; Publication Date: 14/ Mar/ 1947; Publication Place: Pottsville, Pennsylvania, USA; URL: https://www.newspapers.com/image/450206717/?article=195e3f7b-55ba-42f8-8c35-e12b05591a63&focus=0.015051648,0.32125342,0.14250666,0.418751
+  4 CONC 36&xid=2
+  3 _APID 1,61843::14655538
+  1 RESI
+  2 DATE 1870
+  2 PLAC Rush, Schuylkill, Pennsylvania, United States
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Rush, Schuylkill, Pennsylvania; Roll: M593_1448; Page: 415A; Family History Library Film: 552947
+  3 _APID 1,7163::6457930
+  2 NOTE Residence Post Office: Barnesville
+  1 RESI
+  2 DATE 1880
+  2 PLAC Paddock and Steel Creek, Holt, Nebraska, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Paddock and Steel Creek, Holt, Nebraska; Roll: 750; Page: 477D; Enumeration District: 147
+  3 _APID 1,6742::48200999
+  2 NOTE Marital Status: Single; Relation to Head: Son
+  1 RESI
+  2 DATE 1885
+  2 PLAC Saratoga, Holt, Nebraska
+  2 SOUR @S_963975038@
+  3 PAGE National Archives and Records Administration; Nebraska State Census; Year: 1885; Series/Record Group: M352; County: Holt; Township: Saratoga; Page: 6
+  3 _APID 1,1668::1306253
+  1 EVEN
+  2 TYPE Arrival
+  2 DATE 1887
+  2 PLAC South Dakota, USA
+  2 SOUR @S_963975533@
+  3 _APID 1,60161::182180
+  1 RESI
+  2 DATE 1900
+  2 PLAC Township 95, Gregory, South Dakota, USA
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Township 95, Gregory, South Dakota; Roll: 1550; Page: 22A; Enumeration District: 0041; FHL microfilm: 1241550
+  3 _APID 1,7602::59756404
+  2 NOTE Marital Status: Married; Relation to Head of House: Head
+  1 RESI
+  2 DATE 1910
+  2 PLAC O Neill Ward 2, Holt, Nebraska, USA
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: O Neill Ward 2, Holt, Nebraska; Roll: T624_848; Page: 6A; Enumeration District: 0139; FHL microfilm: 1374861
+  3 _APID 1,7884::15570266
+  2 NOTE Marital Status: Widowed; Relation to Head of House: Head
+  1 RESI
+  2 DATE 1920
+  2 PLAC Randall, Gregory, South Dakota, USA
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Grattan, Holt, Nebraska; Roll: T625_993; Page: 20B; Enumeration District: 152; Image: 895
+  3 _APID 1,6061::18250227
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Randall, Gregory, South Dakota; Roll: T625_1719; Page: 2B; Enumeration District: 62; Image: 147
+  3 _APID 1,6061::53062373
+  2 NOTE Marital Status: Widowed; Marital Status: Widow; Relation to Head of House: Head
+  1 RESI
+  2 DATE 1925
+  2 PLAC South Dakota, USA
+  2 SOUR @S_963975533@
+  3 _APID 1,60161::182180
+  2 NOTE Marital Status: Widowed
+  1 RESI
+  2 DATE 1930
+  2 PLAC Township 95, Gregory, South Dakota, USA
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: Township 95, Gregory, South Dakota; Roll: 2223; Page: 1A; Enumeration District: 0029; Image: 499.0; FHL microfilm: 2341957
+  3 _APID 1,6224::122279136
+  2 NOTE Marital Status: Widowed; Relation to Head of House: Head
+  1 RESI
+  2 DATE 1935
+  2 PLAC Rural, South Dakota
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: O'Neill, Holt, Nebraska; Roll: T627_2250; Page: 21B; Enumeration District: 45-27
+  3 _APID 1,2442::61755137
+  1 RESI
+  2 DATE 1 Apr 1940
+  2 PLAC O'Neill, Holt, Nebraska, USA
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: O'Neill, Holt, Nebraska; Roll: T627_2250; Page: 21B; Enumeration District: 45-27
+  3 _APID 1,2442::61755137
+  2 NOTE Marital Status: Married; Relation to Head of House: Head
+  1 EVEN
+  2 TYPE Arrival
+  2 PLAC USA
+  2 SOUR @S_963975533@
+  3 _APID 1,60161::182180
+  1 RESI
+  2 PLAC Branchdale
+  2 SOUR @S340086946@
+  3 PAGE Pottsville Republican; Publication Date: 14/ Mar/ 1947; Publication Place: Pottsville, Pennsylvania, USA; URL: https://www.newspapers.com/image/450206717/?article=195e3f7b-55ba-42f8-8c35-e12b05591a63&focus=0.015051648,0.32125342,0.14250666,0.418751
+  4 CONC 36&xid=2
+  3 _APID 1,61843::14655538
+  1 _WLNK
+  2 TITL Find a Grave
+  2 NOTE http://www.findagrave.com/cgi-bin/fg.cgi?page=gr&GRid=118873424&ref=acom
+  1 DEAT
+  2 DATE 10 Oct 1954
+  2 PLAC U S Hwy 281, Boyd, Nebraska, United States
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::58401368
+  2 SOUR @S340086946@
+  3 PAGE Pottsville Republican; Publication Date: 14/ Mar/ 1947; Publication Place: Pottsville, Pennsylvania, USA; URL: https://www.newspapers.com/image/450206717/?article=195e3f7b-55ba-42f8-8c35-e12b05591a63&focus=0.015051648,0.32125342,0.14250666,0.418751
+  4 CONC 36&xid=2
+  3 _APID 1,61843::14655538
+  1 BURI
+  2 PLAC Spencer, Boyd County, Nebraska, USA
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::58401368
+  2 SOUR @S340086946@
+  3 PAGE Pottsville Republican; Publication Date: 14/ Mar/ 1947; Publication Place: Pottsville, Pennsylvania, USA; URL: https://www.newspapers.com/image/450206717/?article=195e3f7b-55ba-42f8-8c35-e12b05591a63&focus=0.015051648,0.32125342,0.14250666,0.418751
+  4 CONC 36&xid=2
+  3 _APID 1,61843::14655538
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Trees
+  2 _APID -176108951:1030:1561726
+  2 _APID 780179811:1030:19284787
+  2 _APID 1494123951:1030:24241934
+  2 _APID 5014583904:1030:3150484
+  2 _APID -176108951:1030:1561726
+  2 _APID 780179811:1030:19284787
+  2 _APID 1494123951:1030:24241934
+  2 _APID 5014583904:1030:3150484
+  2 _APID -176108951:1030:1561726
+  2 _APID 780179811:1030:19284787
+  2 _APID 1494123951:1030:24241934
+  2 _APID 5014583904:1030:3150484
+  1 SOUR @S_963975038@
+  2 PAGE National Archives and Records Administration; Nebraska State Census; Year: 1885; Series/Record Group: M352; County: Holt; Township: Saratoga; Page: 6
+  2 _APID 1,1668::1306253
+  1 SOUR @S_964090994@
+  2 PAGE Year: 1940; Census Place: O'Neill, Holt, Nebraska; Roll: T627_2250; Page: 21B; Enumeration District: 45-27
+  2 _APID 1,2442::61755137
+  1 SOUR @S_2082833031@
+  2 PAGE Year: 1920; Census Place: Grattan, Holt, Nebraska; Roll: T625_993; Page: 20B; Enumeration District: 152; Image: 895
+  2 _APID 1,6061::18250227
+  1 SOUR @S_2082833031@
+  2 PAGE Year: 1920; Census Place: Randall, Gregory, South Dakota; Roll: T625_1719; Page: 2B; Enumeration District: 62; Image: 147
+  2 _APID 1,6061::53062373
+  1 SOUR @S_2081921299@
+  2 PAGE Year: 1930; Census Place: Township 95, Gregory, South Dakota; Roll: 2223; Page: 1A; Enumeration District: 0029; Image: 499.0; FHL microfilm: 2341957
+  2 _APID 1,6224::122279136
+  1 SOUR @S_2081925444@
+  2 PAGE Year: 1880; Census Place: Paddock and Steel Creek, Holt, Nebraska; Roll: 750; Page: 477D; Enumeration District: 147
+  2 _APID 1,6742::48200999
+  1 SOUR @S_964072434@
+  2 PAGE Year: 1870; Census Place: Rush, Schuylkill, Pennsylvania; Roll: M593_1448; Page: 415A; Family History Library Film: 552947
+  2 _APID 1,7163::6457930
+  1 SOUR @S_2081936676@
+  2 PAGE Year: 1900; Census Place: Township 95, Gregory, South Dakota; Roll: 1550; Page: 22A; Enumeration District: 0041; FHL microfilm: 1241550
+  2 _APID 1,7602::59756404
+  1 SOUR @S_2081925528@
+  2 PAGE Year: 1910; Census Place: O Neill Ward 2, Holt, Nebraska; Roll: T624_848; Page: 6A; Enumeration District: 0139; FHL microfilm: 1374861
+  2 _APID 1,7884::15570266
+  1 SOUR @S_963975533@
+  2 _APID 1,60161::182180
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::58401368
+  1 SOUR @S_964090844@
+  2 _APID 1,60901::635018223
+  1 SOUR @S349937376@
+  2 PAGE Library and Archives of the Nebraska State Historical Society; Lincoln, Nebraska
+  2 _APID 1,61335::9486
+  1 SOUR @S340086946@
+  2 PAGE Pottsville Republican; Publication Date: 14/ Mar/ 1947; Publication Place: Pottsville, Pennsylvania, USA; URL: https://www.newspapers.com/image/450206717/?article=195e3f7b-55ba-42f8-8c35-e12b05591a63&focus=0.015051648,0.32125342,0.14250666,0.418751
+  3 CONC 36&xid=2
+  2 _APID 1,61843::14655538

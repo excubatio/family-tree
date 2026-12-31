@@ -1,0 +1,214 @@
+Name: Carice Newton "Pat" Patten
+Person ID: 1836718543
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/1836718543/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Carice Newton "Pat" Patten
+
+BIRTH 24 JUL 1912 • Madison Co, GA
+
+DEATH 14 MAY 1982 • Greenville, SC
+
+great-granduncleAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1912
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+24 JUL 1912 • Madison Co, GA
+
+Description
+3 sources
+
+1916
+Age
+3
+
+Birth of brother Alan Daniel [Sr] Patten (1916–1963)
+
+15 FEB 1916 • Madison Co, GA
+
+1918
+Age
+5
+
+Birth of brother Leroy Dalton Patten (1918–1997)
+
+28 FEB 1918 • Madison Co, GA
+
+1930
+Age
+18
+
+Select fact
+Residence
+
+1930 • Danielsville, Madison, Georgia, USA
+
+Marital Status: Single; Relation to Head: Son
+
+1 source
+Possible marriage records
+Hints
+Close
+
+1953
+Age
+40
+
+Death of father James David Patten Sr (1878–1953)
+
+6 Jan 1953 • Clarke, Georgia, USA
+
+1963
+Age
+50
+
+Death of brother Alan Daniel [Sr] Patten (1916–1963)
+
+18 JUN 1963 • Greenville, SC
+
+1977
+Age
+64
+
+Death of mother Amanda Evie Lelia Carithers (1886–1977)
+
+23 MAR 1977 • Oakmont Nursing Home, Greenville, Greenville Co, SC
+
+1982
+Age
+69
+
+Select fact
+Death
+
+14 MAY 1982 • Greenville, SC
+
+2 sources
+Select fact
+Burial
+
+Comer, Madison County, Georgia, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1930 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Beta: Newspapers.com Obituary Index, 1940-1955
+
+Select source
+
+Geneanet Community Trees Index
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+James David Patten Sr
+
+1878–1953
+
+Amanda Evie Lelia Carithers
+
+1886–1977
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Carice Newton "Pat" /Patten/
+  2 GIVN Carice Newton "Pat"
+  2 SURN Patten
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: Danielsville, Madison, Georgia; Page: 20A; Enumeration District: 0004; FHL microfilm: 2340109
+  3 _APID 1,6224::19399895
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::89843259
+  2 SOUR @S340086946@
+  3 PAGE The Greenville News; Publication Date: 24/ Mar/ 1977; Publication Place: Greenville, South Carolina, United States of America; URL: https://www.newspapers.com/image/188244862/?article=ba29700c-2c14-42a9-890f-4b728dc9696c&focus=0.33510396,0.5641139,
+  4 CONC 0.439077
+  3 _APID 1,61843::202982410
+  2 SOUR @S401604776@
+  3 _APID 1,62476::5595293596
+  1 SEX M
+  2 SOUR @S401604776@
+  3 _APID 1,62476::5595293596
+  1 FAMC @F20@
+  1 BIRT
+  2 DATE 24 JUL 1912
+  2 PLAC Madison Co, GA
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: Danielsville, Madison, Georgia; Page: 20A; Enumeration District: 0004; FHL microfilm: 2340109
+  3 _APID 1,6224::19399895
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::89843259
+  2 SOUR @S401604776@
+  3 _APID 1,62476::5595293596
+  1 RESI
+  2 DATE 1930
+  2 PLAC Danielsville, Madison, Georgia, USA
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: Danielsville, Madison, Georgia; Page: 20A; Enumeration District: 0004; FHL microfilm: 2340109
+  3 _APID 1,6224::19399895
+  2 NOTE Marital Status: Single; Relation to Head: Son
+  1 DEAT
+  2 DATE 14 MAY 1982
+  2 PLAC Greenville, SC
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::89843259
+  2 SOUR @S401604776@
+  3 _APID 1,62476::5595293596
+  1 BURI
+  2 PLAC Comer, Madison County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::89843259
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Trees
+  2 _APID 663121134:1030:18466835
+  2 _APID 352133883158:1030:163862549
+  2 _APID 420138821802:1030:67895244
+  1 SOUR @S_2081921299@
+  2 PAGE Year: 1930; Census Place: Danielsville, Madison, Georgia; Page: 20A; Enumeration District: 0004; FHL microfilm: 2340109
+  2 _APID 1,6224::19399895
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::89843259
+  1 SOUR @S340086946@
+  2 PAGE The Greenville News; Publication Date: 24/ Mar/ 1977; Publication Place: Greenville, South Carolina, United States of America; URL: https://www.newspapers.com/image/188244862/?article=ba29700c-2c14-42a9-890f-4b728dc9696c&focus=0.33510396,0.5641139,
+  3 CONC 0.439077
+  2 _APID 1,61843::202982410
+  1 SOUR @S401604776@
+  2 _APID 1,62476::5595293596
+  1 OBJE @O461@
+  2 _PRIM Y

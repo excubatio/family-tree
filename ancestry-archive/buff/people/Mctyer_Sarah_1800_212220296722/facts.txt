@@ -1,0 +1,134 @@
+Name: Sarah Mctyer
+Person ID: 212220296722
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212220296722/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Sarah Mctyer
+
+BIRTH 1800 • South Carolina
+
+DEATH 1880 • Jefferies Creek, South Carolina, United States (Florence)
+
+3rd great-grandauntAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1800
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1800 • South Carolina
+
+1802
+Age
+2
+
+Birth of brother Robert Adair McTyer Sr (1802–1888)
+
+12 September 1802 • Blenheim, Marlboro County, South Carolina, United States of America
+
+1806
+Age
+6
+
+Birth of brother William Mctyre (1806–1854)
+
+26 Feb 1806 • Marlboro County, South Carolina, USA
+
+1817
+Age
+17
+
+Death of father William Andrew McTyer Jr (1760–1817)
+
+1817 • Marlboro, South Carolina, United States
+
+Possible marriage records
+Search
+Close
+
+1835
+Age
+35
+
+Death of sister Hezikiah Allison (1760–1835)
+
+1835
+
+1854
+Age
+54
+
+Death of brother William Mctyre (1806–1854)
+
+Mar 1854 • Bibb County, Alabama, USA
+
+1862
+Age
+62
+
+Death of mother Elizabeth Whittington (1780–1862)
+
+31 Mar 1862 • Marlboro, South Carolina, United States
+
+1880
+Age
+80
+
+Select fact
+Death
+
+1880 • Jefferies Creek, South Carolina, United States (Florence)
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+William Andrew McTyer Jr
+
+1760–1817
+
+Elizabeth Whittington
+
+1780–1862
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Sarah /Mctyer/
+    GIVN: Sarah
+    SURN: Mctyer
+  SEX: F
+  FAMC: @F55@
+  BIRT: 
+    DATE: 1800
+    PLAC: South Carolina
+  DEAT: 
+    DATE: 1880
+    PLAC: Jefferies Creek, South Carolina, United States (Florence)
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 42405617857:1030:75927616

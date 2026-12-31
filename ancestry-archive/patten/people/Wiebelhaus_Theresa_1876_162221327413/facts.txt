@@ -1,0 +1,387 @@
+Name: Theresa Wiebelhaus
+Person ID: 162221327413
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162221327413/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Theresa Wiebelhaus
+
+BIRTH 18 SEP 1876 • Bow Valley, Cedar County, Nebraska, United States of America
+
+DEATH 02 NOV 1925 • Bow Valley, Cedar, Nebraska, USA,
+
+2nd great-grandauntAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1876
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+18 Sep 1876 • Bow Valley, Cedar County, Nebraska, United States of America
+
+Description
+6 sources
+
+1879
+Age
+2
+
+Birth of brother Ferdinand H. Wiebelhaus (1879–1966)
+
+25 July 1879 • Bow Valley, Cedar County, Nebraska, United States of America
+
+1880
+Age
+4
+
+Select fact
+Residence
+
+1880 • Precinct 5, Cedar, Nebraska, USA
+
+Marital Status: Single; Relation to Head: Daughter
+
+1 source
+
+1881
+Age
+4
+
+Birth of brother Fred Wiebelhaus (1881–1970)
+
+31 Jul 1881 • Bow Valley, Cedar County, Nebraska, United States of America
+
+1883
+Age
+6
+
+Birth and death of sister Susie Wiebelhaus (1883–1883)
+
+25 Feb 1883 • Bow Valley, Cedar County, Nebraska, USA
+
+1885
+Age
+9
+
+Birth of brother Henry Wiebelhaus (1885–)
+
+1885 • Bow Valley, Cedar County, Nebraska, United States of America
+
+1887
+Age
+10
+
+Birth of sister Mary Ann "Jenny" Wiebelhaus (1887–1887)
+
+28 Apr 1887 • Bow Valley, Cedar County, Nebraska, USA
+
+1887
+Age
+11
+
+Death of sister Mary Ann "Jenny" Wiebelhaus (1887–1887)
+
+9 Nov 1887 • Bow Valley, Cedar County, Nebraska, USA
+
+1888
+Age
+11
+
+Birth of sister Susanna C Wiebelhaus (1888–1963)
+
+13 Mar 1888 • Bow Valley , Cedar County, Nebraska, USA
+
+1892
+Age
+15
+
+Birth of sister Johanna Wiebelhaus (1892–1893)
+
+15 Jan 1892
+
+1893
+Age
+16
+
+Death of sister Johanna Wiebelhaus (1892–1893)
+
+25 Jan 1893
+
+1893
+Age
+16
+
+Death of father Herman Wiebelhaus (1826–1893)
+
+13 Aug 1893 • Bow Valley, Cedar, Nebraska, United States
+
+Possible marriage records
+Search
+Close
+
+1900
+Age
+24
+
+Select fact
+Residence
+
+1900 • Precinct 5, Cedar, Nebraska, USA
+
+Marital Status: Single; Relation to Head: Daughter
+
+1 source
+
+1910
+Age
+34
+
+Select fact
+Residence
+
+1910 • Precinct 8, Cedar, Nebraska, USA
+
+Marital Status: Married; Relation to Head of House: Wife
+
+1 source
+
+1920
+Age
+44
+
+Select fact
+Residence
+
+1920 • Hartington, Cedar, Nebraska, USA
+
+Marital Status: Married; Relation to Head: Wife
+
+1 source
+
+1922
+Age
+45
+
+Death of mother Ann Marie Pietz (1843–1922)
+
+13 Apr 1922 • Bow Valley, Cedar, Nebraska, United States
+
+1925
+Age
+49
+
+Select fact
+Death
+
+02 Nov 1925 • Bow Valley, Cedar, Nebraska, USA,
+
+1 source
+
+1940
+
+Select fact
+Residence
+
+1940 • Hartford, Connecticut, USA
+
+Description
+1 source
+Select fact
+Burial
+
+Hartington, Cedar County, Nebraska, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1880 United States Federal Census
+
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+1920 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Iowa, Marriage Records, 1880-1937
+
+Select source
+
+Nebraska, Marriage Records, 1855-1908
+
+Select source
+
+U.S. City Directories, 1821-1989
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Herman Wiebelhaus
+
+1826–1893
+
+Ann Marie Pietz
+
+1843–1922
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Theresa /Wiebelhaus/
+  2 GIVN Theresa
+  2 SURN Wiebelhaus
+  2 SOUR @S_964091527@
+  3 _APID 1,2469::18120700
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Hartington, Cedar, Nebraska; Roll: T625_983; Page: 15A; Enumeration District: 44
+  3 _APID 1,6061::78542364
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Precinct 5, Cedar, Nebraska; Roll: 744; Page: 303A; Enumeration District: 086
+  3 _APID 1,6742::48163297
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Precinct 5, Cedar, Nebraska; Page: 11; Enumeration District: 0034; FHL microfilm: 1240919
+  3 _APID 1,7602::76610043
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Precinct 8, Cedar, Nebraska; Roll: T624_840; Page: 9A; Enumeration District: 0038; FHL microfilm: 1374853
+  3 _APID 1,7884::160741092
+  2 SOUR @S306577172@
+  3 PAGE Iowa Department of Public Health; Des Moines, Iowa; Series Title: Iowa Marriage Records, 1923–1937; Record Type: Marriage
+  3 _APID 1,8823::1203085834
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::60504497
+  2 SOUR @S349937376@
+  3 PAGE Library and Archives of the Nebraska State Historical Society; Lincoln, Nebraska
+  3 _APID 1,61335::900025893
+  1 SEX F
+  1 FAMC @F9@
+  1 BIRT
+  2 DATE 18 Sep 1876
+  2 PLAC Bow Valley, Cedar County, Nebraska, United States of America
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Hartington, Cedar, Nebraska; Roll: T625_983; Page: 15A; Enumeration District: 44
+  3 _APID 1,6061::78542364
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Precinct 5, Cedar, Nebraska; Roll: 744; Page: 303A; Enumeration District: 086
+  3 _APID 1,6742::48163297
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Precinct 5, Cedar, Nebraska; Page: 11; Enumeration District: 0034; FHL microfilm: 1240919
+  3 _APID 1,7602::76610043
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Precinct 8, Cedar, Nebraska; Roll: T624_840; Page: 9A; Enumeration District: 0038; FHL microfilm: 1374853
+  3 _APID 1,7884::160741092
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::60504497
+  2 SOUR @S349937376@
+  3 PAGE Library and Archives of the Nebraska State Historical Society; Lincoln, Nebraska
+  3 _APID 1,61335::900025893
+  1 RESI
+  2 DATE 1880
+  2 PLAC Precinct 5, Cedar, Nebraska, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Precinct 5, Cedar, Nebraska; Roll: 744; Page: 303A; Enumeration District: 086
+  3 _APID 1,6742::48163297
+  2 NOTE Marital Status: Single; Relation to Head: Daughter
+  1 RESI
+  2 DATE 1900
+  2 PLAC Precinct 5, Cedar, Nebraska, USA
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Precinct 5, Cedar, Nebraska; Page: 11; Enumeration District: 0034; FHL microfilm: 1240919
+  3 _APID 1,7602::76610043
+  2 NOTE Marital Status: Single; Relation to Head: Daughter
+  1 RESI
+  2 DATE 1910
+  2 PLAC Precinct 8, Cedar, Nebraska, USA
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Precinct 8, Cedar, Nebraska; Roll: T624_840; Page: 9A; Enumeration District: 0038; FHL microfilm: 1374853
+  3 _APID 1,7884::160741092
+  2 NOTE Marital Status: Married; Relation to Head of House: Wife
+  1 RESI
+  2 DATE 1920
+  2 PLAC Hartington, Cedar, Nebraska, USA
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Hartington, Cedar, Nebraska; Roll: T625_983; Page: 15A; Enumeration District: 44
+  3 _APID 1,6061::78542364
+  2 NOTE Marital Status: Married; Relation to Head: Wife
+  1 RESI
+  2 DATE 1940
+  2 PLAC Hartford, Connecticut, USA
+  2 SOUR @S_964091527@
+  3 _APID 1,2469::18120700
+  1 DEAT
+  2 DATE 02 Nov 1925
+  2 PLAC Bow Valley, Cedar, Nebraska, USA,
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::60504497
+  1 BURI
+  2 PLAC Hartington, Cedar County, Nebraska, United States of America
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::60504497
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 192042327504:1030:69858823
+  2 _APID 200062260662:1030:107988056
+  1 SOUR @S_964091527@
+  2 _APID 1,2469::18120700
+  1 SOUR @S_2082833031@
+  2 PAGE Year: 1920; Census Place: Hartington, Cedar, Nebraska; Roll: T625_983; Page: 15A; Enumeration District: 44
+  2 _APID 1,6061::78542364
+  1 SOUR @S_2081925444@
+  2 PAGE Year: 1880; Census Place: Precinct 5, Cedar, Nebraska; Roll: 744; Page: 303A; Enumeration District: 086
+  2 _APID 1,6742::48163297
+  1 SOUR @S_2081936676@
+  2 PAGE Year: 1900; Census Place: Precinct 5, Cedar, Nebraska; Page: 11; Enumeration District: 0034; FHL microfilm: 1240919
+  2 _APID 1,7602::76610043
+  1 SOUR @S_2081925528@
+  2 PAGE Year: 1910; Census Place: Precinct 8, Cedar, Nebraska; Roll: T624_840; Page: 9A; Enumeration District: 0038; FHL microfilm: 1374853
+  2 _APID 1,7884::160741092
+  1 SOUR @S306577172@
+  2 PAGE Iowa Department of Public Health; Des Moines, Iowa; Series Title: Iowa Marriage Records, 1923–1937; Record Type: Marriage
+  2 _APID 1,8823::1203085834
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::60504497
+  1 SOUR @S349937376@
+  2 PAGE Library and Archives of the Nebraska State Historical Society; Lincoln, Nebraska
+  2 _APID 1,61335::900025893
+  1 OBJE @O329@
+  2 _PRIM Y
+  1 OBJE @O44@
+  1 OBJE @O312@
+  1 OBJE @O452@
+  1 OBJE @O127@
+  1 OBJE @O467@
+  1 OBJE @O45@

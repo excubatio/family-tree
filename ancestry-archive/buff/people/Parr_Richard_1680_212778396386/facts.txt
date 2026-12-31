@@ -1,0 +1,84 @@
+Name: Richard Parr
+Person ID: 212778396386
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212778396386/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Richard Parr
+
+BIRTH 29 DEC 1680 • St Giles, Newcastle under Lyme, Staffordshire, England
+
+DEATH 11 FEB 1759 • Rattlesden, Suffolk, England
+
+7th great-grandfatherAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1680
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+29 Dec 1680 • St Giles, Newcastle under Lyme, Staffordshire, England
+
+Possible marriage records
+Hints
+Close
+
+1707
+Age
+27
+
+Birth of son Capt William Parr (1707–1788)
+
+1707 • Migrated Caswell, Sussex, , England
+
+1759
+Age
+78
+
+Select fact
+Death
+
+11 Feb 1759 • Rattlesden, Suffolk, England
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Spouse and children
+Judith Elizabeth Fletcher
+
+1680–
+
+Capt William Parr
+
+1707–1788
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Richard /Parr/
+    GIVN: Richard
+    SURN: Parr
+  SEX: M
+  FAMS: @F38@
+  BIRT: 
+    DATE: 29 Dec 1680
+    PLAC: St Giles, Newcastle under Lyme, Staffordshire, England
+  DEAT: 
+    DATE: 11 Feb 1759
+    PLAC: Rattlesden, Suffolk, England

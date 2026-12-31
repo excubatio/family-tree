@@ -1,0 +1,120 @@
+Name: Faye Wright
+Person ID: 212778205574
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212778205574/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Faye Wright
+
+BIRTH 11 MARCH 1910
+
+DEATH 31 DECEMBER 1949
+
+1st cousin 3x removedAdd tags
+Hints12Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1910
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+11 March 1910
+
+Description
+1 source
+
+1913
+Age
+3
+
+Birth of brother Theo S Lineburger (1913–2009)
+
+abt 1913 • South Carolina
+
+Possible marriage records
+Hints
+Close
+
+1949
+Age
+39
+
+Select fact
+Death
+
+31 December 1949
+
+1 source
+Select fact
+Burial
+
+Greenville, Greenville County, South Carolina, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Samuel Linebarger
+
+1873–1954
+
+Garrie E Lineburger
+
+1877–1951
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Faye /Wright/
+    GIVN: Faye
+    SURN: Wright
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/37322391/faye-wright
+      _APID: 1,60525::25372404
+  FAMC: @F49@
+  BIRT: 
+    DATE: 11 March 1910
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/37322391/faye-wright
+      _APID: 1,60525::25372404
+  DEAT: 
+    DATE: 31 December 1949
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/37322391/faye-wright
+      _APID: 1,60525::25372404
+  BURI: 
+    PLAC: Greenville, Greenville County, South Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/37322391/faye-wright
+      _APID: 1,60525::25372404
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    DATA: 
+      WWW: https://www.findagrave.com/memorial/37322391/faye-wright
+    _APID: 1,60525::25372404

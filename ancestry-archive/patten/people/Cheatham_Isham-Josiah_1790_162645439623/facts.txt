@@ -1,0 +1,136 @@
+Name: Isham (Josiah) Cheatham
+Person ID: 162645439623
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162645439623/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Isham (Josiah) Cheatham
+
+BIRTH ABT 1790 • Chesterfield, Virginia, USA
+
+DEATH 03 OCT 1882 • Madison County, Georgia
+
+maternal grandfather of husband of 2nd cousin 4x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1790
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+abt 1790 • Chesterfield, Virginia, USA
+
+1793
+Age
+3
+
+Death of father Josiah Cheatham Sgt. Sr. * Rev War Soldier; of Thomas Cheatham and Ann Pride (1735–1793)
+
+Abt. 9 Jan 1793 • Manchester, Chesterfield, Virginia, USA
+
+1813
+Age
+23
+
+Select fact
+Marriage
+
+25 Feb 1813 • Oglethorpe, Georgia, USA
+
+1821
+Age
+31
+
+Death of mother Amelia Clarke (1744–1821)
+
+Aft. 1821 • Oglethorpe, Georgia, USA
+
+1823
+Age
+33
+
+Birth of daughter Catherine Cheatham (1823–1897)
+
+Mar 16 1823 • Oglethorpe County, Georgia, USA
+
+1850
+Age
+60
+
+Death of wife Cynthia "Centhy" Jones (1795–1850)
+
+1850 • Madison County, Georgia, USA
+
+1852
+Age
+62
+
+Select fact
+Marriage
+
+30 Aug 1852
+
+1882
+Age
+92
+
+Select fact
+Death
+
+03 Oct 1882 • Madison County, Georgia
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Josiah Cheatham Sgt. Sr. * Rev War Soldier; of Thomas Cheatham and Ann Pride
+
+1735–1793
+
+Amelia Clarke
+
+1744–1821
+
+Spouse and children
+Cynthia "Centhy" Jones
+
+1795–1850
+
+Catherine Cheatham
+
+1823–1897
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Isham (Josiah) /Cheatham/
+  2 GIVN Isham (Josiah)
+  2 SURN Cheatham
+  1 SEX M
+  1 FAMC @F57@
+  1 FAMS @F89@
+  1 BIRT
+  2 DATE abt 1790
+  2 PLAC Chesterfield, Virginia, USA
+  1 MARR
+  2 DATE 25 Feb 1813
+  2 PLAC Oglethorpe, Georgia, USA
+  1 MARR
+  2 DATE 30 Aug 1852
+  1 DEAT
+  2 DATE 03 Oct 1882
+  2 PLAC Madison County, Georgia

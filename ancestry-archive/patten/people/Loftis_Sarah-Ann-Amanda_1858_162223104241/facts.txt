@@ -1,0 +1,180 @@
+Name: Sarah Ann Amanda Loftis
+Person ID: 162223104241
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162223104241/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Sarah Ann Amanda Loftis
+
+BIRTH 18 AUGUST 1858 • Georgia, United States of America
+
+DEATH 12 JANUARY 1928 • Carlton, Madison County, Georgia, United States of America
+
+3rd great-grandaunt/granduncleAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1858
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+18 August 1858 • Georgia, United States of America
+
+Description
+1 source
+
+1865
+Age
+7
+
+Birth of sister Laura L. Loftis (1865–)
+
+Abt 1865 • Georgia
+
+1866
+Age
+8
+
+Birth of brother George W Loftis (1866–1944)
+
+25 December 1866 • Madison County, Georgia, United States of America
+
+1869
+Age
+11
+
+Birth of sister Mary E. Loftis (1869–)
+
+Abt 1869 • Georgia
+
+1872
+Age
+14
+
+Birth of brother James W. Loftis (1872–)
+
+Abt 1872 • Georgia
+
+1873
+Age
+15
+
+Birth of sister Mollie Loftis (1873–)
+
+Nov 1873 • Georgia, USA
+
+1875
+Age
+17
+
+Birth of brother Thomas E. Loftis (1875–)
+
+Sep 1875 • Georgia, USA
+
+1877
+Age
+19
+
+Birth of brother John A. Loftis (1877–)
+
+Nov 1877 • Georgia, USA
+
+Possible marriage records
+Hints
+Close
+
+1912
+Age
+53
+
+Death of father William F. Loftis (1828–1912)
+
+17 January 1912 • Georgia, USA
+
+1913
+Age
+54
+
+Death of mother Elizabeth Satterwhite Hall (1834–1913)
+
+14 July 1913
+
+1928
+Age
+69
+
+Select fact
+Death
+
+12 January 1928 • Carlton, Madison County, Georgia, United States of America
+
+1 source
+Select fact
+Burial
+
+Madison County, Georgia, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+SUGGESTED
+Hunt through the headlines—see if Sarah's story awaits in Newspapers.com
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+William F. Loftis
+
+1828–1912
+
+Elizabeth Satterwhite Hall
+
+1834–1913
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Sarah Ann Amanda /Loftis/
+  2 GIVN Sarah Ann Amanda
+  2 SURN Loftis
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::12195390
+  1 FAMC @F138@
+  1 BIRT
+  2 DATE 18 August 1858
+  2 PLAC Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::12195390
+  1 DEAT
+  2 DATE 12 January 1928
+  2 PLAC Carlton, Madison County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::12195390
+  1 BURI
+  2 PLAC Madison County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::12195390
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::12195390
+  1 OBJE @O209@
+  2 _PRIM Y

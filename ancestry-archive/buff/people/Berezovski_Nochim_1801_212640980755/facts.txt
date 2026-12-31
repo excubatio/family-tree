@@ -1,0 +1,98 @@
+Name: Nochim Berezovski
+Person ID: 212640980755
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212640980755/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Nochim Berezovski
+
+BIRTH 1801 • Ostryna, Grodno, Belarus
+
+DEATH 1812 • Ostryna, Grodno, Belarus
+
+4th great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1801
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1801 • Ostryna, Grodno, Belarus
+
+1808
+Age
+7
+
+Birth of brother Yuda Leib Berezovski (1808–)
+
+1808 • Ostryna, Grodno, Belarus
+
+1811
+Age
+10
+
+Birth of sister Zislya Berezovski (1811–)
+
+1811 • Ostryna, Grodno, Belarus
+
+1812
+Age
+11
+
+Select fact
+Death
+
+1812 • Ostryna, Grodno, Belarus
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Benjamin Berezovski
+
+1784–1837
+
+Rivka
+
+1783–
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Nochim /Berezovski/
+    GIVN: Nochim
+    SURN: Berezovski
+  SEX: M
+  FAMC: @F82@
+  BIRT: 
+    DATE: 1801
+    PLAC: Ostryna, Grodno, Belarus
+  DEAT: 
+    DATE: 1812
+    PLAC: Ostryna, Grodno, Belarus
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 242629490238:1030:201837478

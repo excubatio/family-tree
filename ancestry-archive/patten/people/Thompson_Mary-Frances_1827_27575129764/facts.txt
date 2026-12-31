@@ -1,0 +1,380 @@
+Name: Mary Frances Thompson
+Person ID: 27575129764
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27575129764/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Mary Frances Thompson
+
+BIRTH OCT 1827 • Georgia, USA
+
+DEATH 03 JUN 1897 • Madison, Georgia, USA
+
+4th great-grandmotherAdd tags
+Hints3Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1827
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Oct 1827 • Georgia, USA
+
+1836
+Age
+8
+
+Select fact
+Marriage
+
+16 Aug 1836 • Madison, Georgia, USA
+
+James Walton Carithers
+
+1815–
+
+1842
+Age
+14
+
+Select fact
+Marriage
+
+19 Jan 1842 • Madison County, Georgia
+
+James Walton Carithers
+
+1815–
+
+2 sources
+
+1842
+Age
+14
+
+Select fact
+Marriage
+
+19 Jan 1842 • , Madison, Georgia, USA
+
+James Walton Carithers
+
+1815–
+
+1846
+Age
+18
+
+Birth of daughter Amanda Evelina "Pinkie" CARITHERS (1846–1887)
+
+2 Apr 1846 • Madison County, Georgia USA
+
+1848
+Age
+21
+
+Birth of daughter Elizabeth O. CARITHERS (1848–1878)
+
+1848 • Madison County, Georgia USA
+
+1849
+Age
+21
+
+Birth of son Walton "Walt" Monroe Carithers (1849–1924)
+
+26 Jun 1849 • Madison Co.
+
+1850
+Age
+23
+
+Select fact
+Residence
+
+1850 • Subdivision 56, Madison, Georgia, USA
+
+Description
+1 source
+
+1852
+Age
+25
+
+Birth of son William T. CARITHERS (1852–)
+
+Dec 1852 • Madison County, Georgia USA
+
+1854
+Age
+27
+
+Birth of daughter Amy Carithers (1854–)
+
+abt 1854 • Georgia, USA
+
+1854
+Age
+27
+
+Birth of son George CARITHERS (1854–)
+
+1854 • Madison County, Georgia USA
+
+1854
+Age
+27
+
+Birth of son Cornelius CARITHERS (1854–)
+
+1854 • Madison County, Georgia USA
+
+1859
+Age
+32
+
+Birth of son Cornelius CARITHERS (1859–)
+
+1859 • Madison County, Georgia USA
+
+1860
+Age
+33
+
+Select fact
+Residence
+
+1860 • Madison, Georgia, USA
+
+Description
+1 source
+
+1870
+Age
+43
+
+Select fact
+Residence
+
+1870 • Madison, Georgia, USA
+
+Post Office: Danielsville
+
+1 source
+
+1878
+Age
+51
+
+Death of daughter Elizabeth O. CARITHERS (1848–1878)
+
+1878 • , Madison, Georgia, USA
+
+1887
+Age
+59
+
+Death of daughter Amanda Evelina "Pinkie" CARITHERS (1846–1887)
+
+11 Mar 1887 • Jackson County, Georgia, USA
+
+1897
+Age
+69
+
+Select fact
+Death
+
+03 Jun 1897 • Madison, Georgia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1850 United States Federal Census
+
+Select source
+
+1860 United States Federal Census
+
+Select source
+
+1870 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Georgia Marriages to 1850
+
+Select source
+
+Georgia Marriages to 1850
+
+Select source
+
+Georgia, Deaths Index, 1914-1927
+
+Select source
+
+Georgia, Marriage Records From Select Counties, 1828-1978
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+James Walton Carithers
+
+1815–
+
+Amanda Evelina "Pinkie" CARITHERS
+
+1846–1887
+
+Elizabeth O. CARITHERS
+
+1848–1878
+
+Walton "Walt" Monroe Carithers
+
+1849–1924
+
+William T. CARITHERS
+
+1852–
+
+Amy Carithers
+
+1854–
+
+George CARITHERS
+
+1854–
+
+Cornelius CARITHERS
+
+1854–
+
+Cornelius CARITHERS
+
+1859–
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Mary Frances /Thompson/
+  2 GIVN Mary Frances
+  2 SURN Thompson
+  1 NAME Mary Frances Farrow /THOMPSON/
+  2 GIVN Mary Frances Farrow
+  2 SURN THOMPSON
+  2 SOUR @S_2081920136@
+  3 PAGE Ancestry Family Tree
+  2 SOUR @S_964092069@
+  3 _APID 1,2085::48116
+  3 _APID 1,2085::131889
+  2 SOUR @S_964089717@
+  3 _APID 1,4766::20892328
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Madison, Georgia; Roll: M593_164; Page: 37B; Image: 69609; Family History Library Film: 545663
+  3 _APID 1,7163::1300132
+  2 SOUR @S_964048327@
+  3 PAGE Year: 1860; Census Place: Madison, Georgia; Roll: M653_130; Page: 176; Image: 178; Family History Library Film: 803130
+  3 _APID 1,7667::11432114
+  2 SOUR @S_964085763@
+  3 PAGE Year: 1850; Census Place: Subdivision 56, Madison, Georgia; Roll: M432_76; Page: 171B; Image: 353
+  3 _APID 1,8054::18796930
+  1 NAME Polly /Thompson/
+  2 GIVN Polly
+  2 SURN Thompson
+  2 SOUR @S_964048359@
+  3 PAGE Georgia Department of Health and Vital Statistics; Atlanta, Georgia
+  3 _APID 1,2562::75217850
+  1 SEX F
+  1 FAMS @F117@
+  1 BIRT
+  2 DATE Oct 1827
+  2 PLAC Georgia, USA
+  1 BIRT
+  2 DATE 12 May 1823
+  2 PLAC Madison County, Georgia
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Madison, Georgia; Roll: M593_164; Page: 37B; Image: 69609; Family History Library Film: 545663
+  3 _APID 1,7163::1300132
+  2 SOUR @S_964048327@
+  3 PAGE Year: 1860; Census Place: Madison, Georgia; Roll: M653_130; Page: 176; Image: 178; Family History Library Film: 803130
+  3 _APID 1,7667::11432114
+  2 SOUR @S_964085763@
+  3 PAGE Year: 1850; Census Place: Subdivision 56, Madison, Georgia; Roll: M432_76; Page: 171B; Image: 353
+  3 _APID 1,8054::18796930
+  1 RESI
+  2 DATE 1850
+  2 PLAC Subdivision 56, Madison, Georgia, USA
+  2 SOUR @S_964085763@
+  3 PAGE Year: 1850; Census Place: Subdivision 56, Madison, Georgia; Roll: M432_76; Page: 171B; Image: 353
+  3 _APID 1,8054::18796930
+  1 RESI
+  2 DATE 1860
+  2 PLAC Madison, Georgia, USA
+  2 SOUR @S_964048327@
+  3 PAGE Year: 1860; Census Place: Madison, Georgia; Roll: M653_130; Page: 176; Image: 178; Family History Library Film: 803130
+  3 _APID 1,7667::11432114
+  1 RESI
+  2 DATE 1870
+  2 PLAC Madison, Georgia, USA
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Madison, Georgia; Roll: M593_164; Page: 37B; Image: 69609; Family History Library Film: 545663
+  3 _APID 1,7163::1300132
+  2 NOTE Post Office: Danielsville
+  1 DEAT
+  2 DATE 03 Jun 1897
+  2 PLAC Madison, Georgia, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID -2065609136:1030:232563
+  2 _APID -1178098096:1030:3926812
+  2 _APID -1023211816:1030:7870580
+  2 _APID -1023208791:1030:7870580
+  2 _APID 1218424853:1030:11289027
+  2 _APID 1652641755:1030:24865177
+  2 _APID 1854637612:1030:3342976
+  2 _APID 24435876649:1030:7613889
+  2 _APID 40217727435:1030:69985665
+  2 _APID 102142851125:1030:85551650
+  2 _APID 270145208535:1030:101290913
+  2 _APID 352168933136:1030:164821927
+  1 SOUR @S_964092069@
+  2 _APID 1,2085::48116
+  2 _APID 1,2085::131889
+  1 SOUR @S_964048359@
+  2 PAGE Georgia Department of Health and Vital Statistics; Atlanta, Georgia
+  2 _APID 1,2562::75217850
+  1 SOUR @S_964089717@
+  2 _APID 1,4766::20892328
+  1 SOUR @S_964072434@
+  2 PAGE Year: 1870; Census Place: Madison, Georgia; Roll: M593_164; Page: 37B; Image: 69609; Family History Library Film: 545663
+  2 _APID 1,7163::1300132
+  1 SOUR @S_964048327@
+  2 PAGE Year: 1860; Census Place: Madison, Georgia; Roll: M653_130; Page: 176; Image: 178; Family History Library Film: 803130
+  2 _APID 1,7667::11432114
+  1 SOUR @S_964085763@
+  2 PAGE Year: 1850; Census Place: Subdivision 56, Madison, Georgia; Roll: M432_76; Page: 171B; Image: 353
+  2 _APID 1,8054::18796930

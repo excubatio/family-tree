@@ -1,0 +1,113 @@
+Name: David Evans
+Person ID: 27574787049
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574787049/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+David Evans
+
+BIRTH 1690 • Cardiff, Glamorgan, Wales
+
+DEATH MAR 1735 • Prince George's, Maryland, United States
+
+8th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1690
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1690 • Cardiff, Glamorgan, Wales
+
+1710
+Age
+20
+
+Death of father David Evans (1664–1710)
+
+17 May 1710 • Radnor, Chester, Pennsylvania, United States
+
+Possible marriage records
+Search
+Close
+
+1713
+Age
+23
+
+Death of mother Mary Jones (1670–1713)
+
+26 Sep 1713 • Pennsylvania, United States
+
+1720
+Age
+30
+
+Birth of son Arden Evans (1720–1784)
+
+15 Mar 1720 • Saint Barnabas Church, Queen Anne Parish, Prince Georges, Maryland
+
+1735
+Age
+45
+
+Select fact
+Death
+
+Mar 1735 • Prince George's, Maryland, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+David Evans
+
+1664–1710
+
+Mary Jones
+
+1670–1713
+
+Spouse and children
+Anne Arden
+
+1699–1735
+
+Arden Evans
+
+1720–1784
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME David /Evans/
+  2 GIVN David
+  2 SURN Evans
+  1 SEX M
+  1 FAMC @F140@
+  1 FAMS @F47@
+  1 BIRT
+  2 DATE 1690
+  2 PLAC Cardiff, Glamorgan, Wales
+  1 DEAT
+  2 DATE Mar 1735
+  2 PLAC Prince George's, Maryland, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  1 OBJE @O410@
+  2 _PRIM Y

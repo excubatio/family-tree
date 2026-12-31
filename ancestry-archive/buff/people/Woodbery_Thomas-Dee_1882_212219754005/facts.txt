@@ -1,0 +1,182 @@
+Name: Thomas Dee Woodbery
+Person ID: 212219754005
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212219754005/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Thomas Dee Woodbery
+
+BIRTH 30 AUG 1882 • Florida, USA
+
+DEATH 20 JUNE 1953 • Hillsborough, Florida, United States
+
+great-granduncleAdd tags
+Hints19Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1882
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+30 Aug 1882 • Florida, USA
+
+Description
+1 source
+
+1882
+
+Birth of brother Richard Collins Woodbery Sr (1882–1956)
+
+23 November 1882 • Quincy, Gadsden, Florida, USA
+
+1888
+Age
+5
+
+Birth of brother Raymond Jones Woodberry (1888–1927)
+
+17 January 1888 • Quincy, Gadsden, Florida, United States
+
+1892
+Age
+10
+
+Death of father Edward Benson Woodbery (1846–1892)
+
+24 October 1892 • Thomas, Georgia
+
+1900
+Age
+18
+
+Select fact
+Residence
+
+1900 • Quincy, Gadsden, Florida, USA
+
+Marital Status: Single; Relation to Head: Brother
+
+1 source
+Possible marriage records
+Search
+Close
+
+1918
+Age
+35
+
+Death of mother Mary Eugenia Jones (1847–1918)
+
+18 June 1918
+
+1927
+Age
+44
+
+Death of brother Raymond Jones Woodberry (1888–1927)
+
+3 February 1927 • Orange, Florida, United States
+
+1937
+Age
+54
+
+Death of brother Edward Banks Woodbery (1870–1937)
+
+28 January 1937 • Thomasville, Thomas, Georgia, USA
+
+1949
+Age
+67
+
+Death of brother Samuel R Woodberry (1868–1949)
+
+1949 • Gadsden, Florida, United States
+
+1953
+Age
+70
+
+Select fact
+Death
+
+20 June 1953 • Hillsborough, Florida, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Edward Benson Woodbery
+
+1846–1892
+
+Mary Eugenia Jones
+
+1847–1918
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Thomas Dee /Woodbery/
+    GIVN: Thomas Dee
+    SURN: Woodbery
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Quincy, Gadsden, Florida; Page: 4; Enumeration District: 0032; FHL microfilm: 1240169
+      _APID: 1,7602::34014815
+  SEX: M
+  FAMC: @F81@
+  BIRT: 
+    DATE: 30 Aug 1882
+    PLAC: Florida, USA
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Quincy, Gadsden, Florida; Page: 4; Enumeration District: 0032; FHL microfilm: 1240169
+      _APID: 1,7602::34014815
+  RESI: 
+    DATE: 1900
+    PLAC: Quincy, Gadsden, Florida, USA
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Quincy, Gadsden, Florida; Page: 4; Enumeration District: 0032; FHL microfilm: 1240169
+      _APID: 1,7602::34014815
+    NOTE: Marital Status: Single; Relation to Head: Brother
+  DEAT: 
+    DATE: 20 June 1953
+    PLAC: Hillsborough, Florida, United States
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 6015179149:1030:6220653
+    _APID: 18016110534:1030:22731763
+    _APID: 27341133648:1030:12249571
+    _APID: 42426144588:1030:80692456
+  SOUR: 1900 United States Federal Census @S598775819@
+    PAGE: Year: 1900; Census Place: Quincy, Gadsden, Florida; Page: 4; Enumeration District: 0032; FHL microfilm: 1240169
+    _APID: 1,7602::34014815
+  OBJE: @O227@ (Thomas Dee Woodbery Sr Photo)
+    _PRIM: Y
+  OBJE: @O84@ (TD_Woodbery_Sr__funeral_notice__Tallahassee_Democrat__June_21__1953)
+  OBJE: @O233@ (Thomas D Woodbery Sr)

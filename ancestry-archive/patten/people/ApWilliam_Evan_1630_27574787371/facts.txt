@@ -1,0 +1,116 @@
+Name: Evan ApWilliam
+Person ID: 27574787371
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574787371/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Evan ApWilliam
+
+BIRTH 1630 • Llanvachreth, Merionethshire, Wales
+
+DEATH 1684 • Pennsylvania, Somerset, Pennsylvania, United States
+
+10th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1630
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1630 • Llanvachreth, Merionethshire, Wales
+
+1640
+Age
+10
+
+Select fact
+Marriage
+
+23 Jul 1640 • Shropshire, England
+
+Gwen U Evan
+
+1620–1692
+
+1664
+Age
+34
+
+Birth of son David Evans (1664–1710)
+
+1664 • Llanvachreth, Merionthshire, Wales
+
+1665
+Age
+35
+
+Select fact
+Marriage
+
+1665 • North Wales, Montgomery, Pennsylvania, United States
+
+Gwen U Evan
+
+1620–1692
+
+1684
+Age
+54
+
+Select fact
+Death
+
+1684 • Pennsylvania, Somerset, Pennsylvania, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Gwen U Evan
+
+1620–1692
+
+David Evans
+
+1664–1710
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Evan /ApWilliam/
+  2 GIVN Evan
+  2 SURN ApWilliam
+  1 SEX M
+  1 FAMS @F79@
+  1 BIRT
+  2 DATE 1630
+  2 PLAC Llanvachreth, Merionethshire, Wales
+  1 DEAT
+  2 DATE 1684
+  2 PLAC Pennsylvania, Somerset, Pennsylvania, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 30002764775:1030:55932020

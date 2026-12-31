@@ -1,0 +1,191 @@
+Name: Nathaniel Benjamin Bullock
+Person ID: 27574785161
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574785161/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Nathaniel Benjamin Bullock
+
+BIRTH 1738 • Oxford, Granville, North Carolina, USA
+
+DEATH 1794 • Oglethorpe, Macon, Georgia, USA
+
+7th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1738
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1738 • Oxford, Granville, North Carolina, USA
+
+Description
+3 sources
+
+1760
+Age
+22
+
+Select fact
+Marriage
+
+12 Aug 1760 • Oxford, Granville, North Carolina, USA
+
+Mary Hawkins
+
+1746–1830
+
+3 sources
+
+1764
+Age
+26
+
+Death of father Richard Bullock (1690–1764)
+
+27 October 1764 • Granville, North Carolina, United States
+
+1764
+Age
+26
+
+Death of mother Anne Henley (1683–1764)
+
+1764 • Granville, North Carolina, United States
+
+1770
+Age
+32
+
+Birth of daughter Frances Bullock (1770–1820)
+
+9 Apr 1770 • Warren County, North Carolina, USA
+
+1794
+Age
+56
+
+Select fact
+Death
+
+1794 • Oglethorpe, Macon, Georgia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+American Genealogical-Biographical Index (AGBI)
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Family Data Collection - Births
+
+Select source
+
+Millennium File
+
+Select source
+
+North Carolina, Marriage Index, 1741-2004
+
+Select source
+
+North Carolina, Marriage Records, 1741-2011
+
+Select source
+
+Web: RootsWeb Marriage Records Index
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Richard Bullock
+
+1690–1764
+
+Anne Henley
+
+1683–1764
+
+Spouse and children
+Mary Hawkins
+
+1746–1830
+
+Frances Bullock
+
+1770–1820
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Nathaniel Benjamin /Bullock/
+  2 GIVN Nathaniel Benjamin
+  2 SURN Bullock
+  2 SOUR @S_964085755@
+  3 _APID 1,3599::2030815
+  2 SOUR @S_964092161@
+  3 _APID 1,5769::667968
+  2 SOUR @S_964091607@
+  3 _APID 1,7249::10794007
+  2 SOUR @S_964092166@
+  3 _APID 1,8909::2587175
+  2 SOUR @S306588341@
+  3 _APID 1,60548::3054429
+  2 SOUR @S306588350@
+  3 _APID 1,70453::155072
+  1 SEX M
+  1 FAMC @F139@
+  1 FAMS @F111@
+  1 BIRT
+  2 DATE 1738
+  2 PLAC Oxford, Granville, North Carolina, USA
+  2 SOUR @S_964085755@
+  3 _APID 1,3599::2030815
+  2 SOUR @S_964092161@
+  3 _APID 1,5769::667968
+  2 SOUR @S_964091607@
+  3 _APID 1,7249::10794007
+  1 DEAT
+  2 DATE 1794
+  2 PLAC Oglethorpe, Macon, Georgia, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID -130499870:1030:9545720
+  2 _APID 12964948027:1030:47963152
+  2 _APID 29565391682:1030:39837782
+  1 SOUR @S_964085755@
+  2 _APID 1,3599::2030815
+  1 SOUR @S_964092161@
+  2 _APID 1,5769::667968
+  1 SOUR @S_964091607@
+  2 _APID 1,7249::10794007
+  1 SOUR @S_964092166@
+  2 _APID 1,8909::2587175
+  1 SOUR @S306588341@
+  2 _APID 1,60548::3054429
+  1 SOUR @S306588350@
+  2 _APID 1,70453::155072
+  1 OBJE @O283@
+  2 _PRIM Y
+  1 OBJE @O407@
+  1 OBJE @O430@

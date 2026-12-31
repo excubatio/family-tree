@@ -1,0 +1,115 @@
+Name: Catherine Caty Harkey
+Person ID: 27574828344
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574828344/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Catherine Caty Harkey
+
+BIRTH 1735 • North Carolina, United States
+
+DEATH 4 JAN 1811 • Elbert, Georgia, United States
+
+7th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1735
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1735 • North Carolina, United States
+
+1754
+Age
+19
+
+Select fact
+Marriage
+
+1754 • Cabarrus, North Carolina, United States
+
+Jacob Eberhardt
+
+1728–1811
+
+1775
+Age
+40
+
+Birth of daughter Catherine Eberhart (1775–1835)
+
+1775 • Burke Co., NC
+
+1811
+Age
+76
+
+Death of husband Jacob Eberhardt (1728–1811)
+
+4 Jan 1811 • Elberton, Elbert, Georgia, United States
+
+1811
+Age
+76
+
+Select fact
+Death
+
+4 Jan 1811 • Elbert, Georgia, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Jacob Eberhardt
+
+1728–1811
+
+Catherine Eberhart
+
+1775–1835
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Catherine Caty /Harkey/
+  2 GIVN Catherine Caty
+  2 SURN Harkey
+  1 SEX F
+  1 FAMS @F71@
+  1 BIRT
+  2 DATE 1735
+  2 PLAC North Carolina, United States
+  1 BIRT
+  2 DATE 1733
+  2 PLAC North Carolina, United States
+  1 DEAT
+  2 DATE 4 Jan 1811
+  2 PLAC Elbert, Georgia, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 12491019850:1030:12537193
+  2 _APID 24429003352:1030:45490409

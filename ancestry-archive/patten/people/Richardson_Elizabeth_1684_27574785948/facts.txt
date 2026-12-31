@@ -1,0 +1,147 @@
+Name: Elizabeth Richardson
+Person ID: 27574785948
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574785948/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Elizabeth Richardson
+
+BIRTH 1684 • ,,Virginia,USA
+
+DEATH 1776 • New Kent, New Kent, Virginia, United States
+
+9th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1684
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1684 • ,,Virginia,USA
+
+1700
+Age
+16
+
+Select fact
+Marriage
+
+1700 • New Kent,,Virginia,USA
+
+Leonard Henley
+
+1674–1738
+
+1738
+Age
+54
+
+Death of husband Leonard Henley (1674–1738)
+
+1738 • Virginia New, Kent, England
+
+1756
+Age
+72
+
+Select fact
+Marriage
+
+1756 • New Kent, Virginia, USA
+
+Leonard Henley
+
+1674–1738
+
+1756
+Age
+72
+
+Select fact
+Marriage
+
+1756 • New Kent, Virginia, USA
+
+Leonard Henley
+
+1674–1738
+
+1764
+Age
+80
+
+Death of daughter Anne Henley (1683–1764)
+
+1764 • Granville, North Carolina, United States
+
+1776
+Age
+92
+
+Select fact
+Death
+
+1776 • New Kent, New Kent, Virginia, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Leonard Henley
+
+1674–1738
+
+Anne Henley
+
+1683–1764
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Elizabeth /Richardson/
+  2 GIVN Elizabeth
+  2 SURN Richardson
+  1 SEX F
+  1 FAMS @F5@
+  1 BIRT
+  2 DATE 1684
+  2 PLAC ,,Virginia,USA
+  1 DEAT
+  2 DATE 1776
+  2 PLAC New Kent, New Kent, Virginia, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID -953251572:1030:6353042
+  2 _APID 123968236:1030:10889390
+  2 _APID 191255698:1030:9758196
+  2 _APID 12018176215:1030:25675042
+  2 _APID 13651316069:1030:53747468
+  2 _APID 19856459931:1030:31751627
+  2 _APID 24201497306:1030:379280
+  2 _APID 26130106184:1030:53528092
+  2 _APID 26430416505:1030:24732982
+  2 _APID 28133819626:1030:22168992
+  2 _APID 28881004840:1030:19574431

@@ -1,0 +1,139 @@
+Name: Gratian Patten
+Person ID: 27575691348
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27575691348/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Gratian Patten
+
+BIRTH 1565 • Holborn, Middlesex, England
+
+DEATH 1603 • Fifeshire, Scotland
+
+12th great-grandfatherAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1565
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1565 • Holborn, Middlesex, England
+
+1571
+Age
+6
+
+Death of father William Patten (The Historian) (1533–1571)
+
+1571 • London, London, England
+
+1571
+Age
+6
+
+Death of mother Anne Johnson (1533–1571)
+
+1571 • Lincolnshire, England
+
+1590
+Age
+25
+
+Birth of son Rev. William Patton (1590–1642)
+
+1590 • Fifeshire, Scotland
+
+1598
+Age
+33
+
+Select fact
+Marriage
+
+29 Aug 1598 • St Martin Ludgate, London, England
+
+Elizabeth Coillis
+
+1565–1603
+
+1603
+Age
+38
+
+Select fact
+Death
+
+1603 • Fifeshire, Scotland
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+UK, Extracted Probate Records, 1269-1975
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+William Patten (The Historian)
+
+1533–1571
+
+Anne Johnson
+
+1533–1571
+
+Spouse and children
+Elizabeth Coillis
+
+1565–1603
+
+Rev. William Patton
+
+1590–1642
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Gratian /Patten/
+  2 GIVN Gratian
+  2 SURN Patten
+  2 SOUR @S_963980483@
+  3 _APID 1,1610::1186131
+  1 SEX M
+  1 FAMC @F10@
+  1 FAMS @F55@
+  1 BIRT
+  2 DATE 1565
+  2 PLAC Holborn, Middlesex, England
+  1 DEAT
+  2 DATE 1603
+  2 PLAC Fifeshire, Scotland
+  2 SOUR @S_963980483@
+  3 _APID 1,1610::1186131
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 18028723813:1030:20238107
+  1 SOUR @S_963980483@
+  2 _APID 1,1610::1186131
+  1 OBJE @O385@
+  2 _PRIM Y

@@ -1,0 +1,139 @@
+Name: John Francis Bishoff
+Person ID: 162221423521
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162221423521/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+John Francis Bishoff
+
+BIRTH 3 APRIL 1867 • Emmitsburg, Frederick, Maryland, USA
+
+DEATH 11 JULY 1907
+
+2nd great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1867
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+3 April 1867 • Emmitsburg, Frederick, Maryland, USA
+
+Description
+1 source
+
+1868
+Age
+1
+
+Birth of sister Cecilia Barbara Bishoff (1868–)
+
+abt 1868 • Emmitsburg, Frederick, Maryland, USA
+
+1870
+Age
+3
+
+Birth of sister Annie Matilda Bishoff (1870–)
+
+Abt 1870 • Emmitsburg, Frederick, Maryland, USA
+
+1871
+Age
+4
+
+Birth of sister Julia Catherine Bishoff (1871–)
+
+Abt 1871 • Emmitsburg, Frederick, Maryland, USA
+
+Possible marriage records
+Search
+Close
+
+1890
+Age
+22
+
+Death of father Johann Georg Bischof (1828–1890)
+
+10 Mar 1890 • San Antonio, Pasco, Florida, USA
+
+1907
+Age
+40
+
+Select fact
+Death
+
+11 July 1907
+
+1 source
+Select fact
+Burial
+
+San Antonio, Pasco County, Florida, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Johann Georg Bischof
+
+1828–1890
+
+Annie Margaret F Trester
+
+1837–1914
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME John Francis /Bishoff/
+  2 GIVN John Francis
+  2 SURN Bishoff
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::91369630
+  1 SEX M
+  1 FAMC @F150@
+  1 BIRT
+  2 DATE 3 April 1867
+  2 PLAC Emmitsburg, Frederick, Maryland, USA
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::91369630
+  1 DEAT
+  2 DATE 11 July 1907
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::91369630
+  1 BURI
+  2 PLAC San Antonio, Pasco County, Florida, United States of America
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::91369630
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::91369630
+  1 OBJE @O40@
+  2 _PRIM Y
+  1 OBJE @O34@

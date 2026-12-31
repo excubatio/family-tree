@@ -1,0 +1,347 @@
+Name: Harriet Mary Cantwell
+Person ID: 27574789486
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574789486/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Harriet Mary Cantwell
+
+BIRTH 04 JUL 1866 • Missouri, USA
+
+DEATH 28 FEB 1919 • Pueblo County, Colorado, USA
+
+2nd great-grandmotherAdd tags
+Hints1Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1866
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+04 Jul 1866 • Missouri, USA
+
+Description
+4 sources
+
+1870
+Age
+4
+
+Death of father James Aloysius Cantwell (1834–1870)
+
+15 Nov 1870 • St Louis, Missouri
+
+1880
+Age
+14
+
+Select fact
+Residence
+
+1880 • Saint Louis, St Louis (Independent City), Missouri, USA
+
+Marital Status: Single
+
+1 source
+
+1885
+Age
+19
+
+Select fact
+Marriage
+
+14 Oct 1885 • St Louis, Missouri, USA
+
+Nicholas Peter Bishoff
+
+1858–1942
+
+1 source
+
+1886
+Age
+20
+
+Birth of daughter Edna Bella Bishoff (1886–1970)
+
+11 Aug 1886 • St Leo, Pasco, Florida, USA
+
+1889
+Age
+23
+
+Birth of son Boniventure Liles Bishoff (1889–1948)
+
+3 Oct 1889 • St Leo, Pasco, Florida, USA
+
+1896
+Age
+29
+
+Death of mother Isabelle A Boyle (–1896)
+
+19 Jan 1896 • Jefferson, Missouri, USA
+
+1898
+Age
+31
+
+Birth of son Francis James Bishoff Sr. (1898–1966)
+
+25 Jun 1898 • Tampa, Hillsborough County, Florida, USA
+
+1900
+Age
+34
+
+Select fact
+Residence
+
+1900 • Tampa, Hillsborough, Florida, USA
+
+Marital Status: Married; Relation to Head of House: Wife
+
+1 source
+
+1901
+Age
+34
+
+Birth of son Norbert Bishoff (1901–)
+
+17 Mar 1901 • Tampa, Hillsborough County, Florida, USA
+
+1910
+Age
+44
+
+Select fact
+Residence
+
+1910 • Pueblo Ward 8, Pueblo, Colorado, USA
+
+Marital Status: Married; Relation to Head of House: Wife
+
+1 source
+
+1919
+Age
+52
+
+Select fact
+Death
+
+28 Feb 1919 • Pueblo County, Colorado, USA
+
+1 source
+
+1919
+
+Select fact
+Residence
+
+1919 • Pueblo, Colorado, USA
+
+Description
+1 source
+Select fact
+Burial
+
+Pueblo, Pueblo County, Colorado, United States of America
+
+1 source
+Select fact
+Residence
+
+Relation to Head of House: Mother
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1880 United States Federal Census
+
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+U.S. City Directories, 1821-1989
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Select source
+
+U.S., Social Security Applications and Claims Index, 1936-2007
+
+Select source
+
+U.S., World War I Draft Registration Cards, 1917-1918
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+James Aloysius Cantwell
+
+1834–1870
+
+Isabelle A Boyle
+
+–1896
+
+Siblings
+Spouse and children
+Nicholas Peter Bishoff
+
+1858–1942
+
+Edna Bella Bishoff
+
+1886–1970
+
+Boniventure Liles Bishoff
+
+1889–1948
+
+Francis James Bishoff Sr.
+
+1898–1966
+
+Norbert Bishoff
+
+1901–
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Harriet Mary /Cantwell/
+  2 GIVN Harriet Mary
+  2 SURN Cantwell
+  2 SOUR @S_964091527@
+  3 _APID 1,2469::963195006
+  2 SOUR @S_964090821@
+  3 _APID 1,6482::328465340
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Saint Louis, St Louis (Independent City), Missouri; Roll: 730; Page: 5B; Enumeration District: 167
+  3 _APID 1,6742::34663438
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Tampa, Hillsborough, Florida; Page: 1; Enumeration District: 0067; FHL microfilm: 1240170
+  3 _APID 1,7602::8023129
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Pueblo Ward 8, Pueblo, Colorado; Roll: T624_124; Page: 2B; Enumeration District: 0179; FHL microfilm: 1374137
+  3 _APID 1,7884::187379419
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::16046051
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::759396286
+  1 SEX F
+  2 SOUR @S_964090821@
+  3 _APID 1,6482::328465340
+  1 FAMC @F65@
+  1 FAMS @F101@
+  1 BIRT
+  2 DATE 04 Jul 1866
+  2 PLAC Missouri, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Saint Louis, St Louis (Independent City), Missouri; Roll: 730; Page: 5B; Enumeration District: 167
+  3 _APID 1,6742::34663438
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Tampa, Hillsborough, Florida; Page: 1; Enumeration District: 0067; FHL microfilm: 1240170
+  3 _APID 1,7602::8023129
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Pueblo Ward 8, Pueblo, Colorado; Roll: T624_124; Page: 2B; Enumeration District: 0179; FHL microfilm: 1374137
+  3 _APID 1,7884::187379419
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::16046051
+  1 RESI
+  2 DATE 1880
+  2 PLAC Saint Louis, St Louis (Independent City), Missouri, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Saint Louis, St Louis (Independent City), Missouri; Roll: 730; Page: 5B; Enumeration District: 167
+  3 _APID 1,6742::34663438
+  2 NOTE Marital Status: Single
+  1 RESI
+  2 DATE 1900
+  2 PLAC Tampa, Hillsborough, Florida, USA
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Tampa, Hillsborough, Florida; Page: 1; Enumeration District: 0067; FHL microfilm: 1240170
+  3 _APID 1,7602::8023129
+  2 NOTE Marital Status: Married; Relation to Head of House: Wife
+  1 RESI
+  2 DATE 1910
+  2 PLAC Pueblo Ward 8, Pueblo, Colorado, USA
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Pueblo Ward 8, Pueblo, Colorado; Roll: T624_124; Page: 2B; Enumeration District: 0179; FHL microfilm: 1374137
+  3 _APID 1,7884::187379419
+  2 NOTE Marital Status: Married; Relation to Head of House: Wife
+  1 RESI
+  2 DATE 1919
+  2 PLAC Pueblo, Colorado, USA
+  2 SOUR @S_964091527@
+  3 _APID 1,2469::963195006
+  1 RESI
+  2 SOUR @S_964090821@
+  3 _APID 1,6482::328465340
+  2 NOTE Relation to Head of House: Mother
+  1 DEAT
+  2 DATE 28 Feb 1919
+  2 PLAC Pueblo County, Colorado, USA
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::16046051
+  1 BURI
+  2 PLAC Pueblo, Pueblo County, Colorado, United States of America
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::16046051
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 1657807036:1030:21965665
+  2 _APID 32353181539:1030:76626461
+  2 _APID 430096474232:1030:112271977
+  1 SOUR @S_964091527@
+  2 _APID 1,2469::963195006
+  1 SOUR @S_964090821@
+  2 _APID 1,6482::328465340
+  1 SOUR @S_2081925444@
+  2 PAGE Year: 1880; Census Place: Saint Louis, St Louis (Independent City), Missouri; Roll: 730; Page: 5B; Enumeration District: 167
+  2 _APID 1,6742::34663438
+  1 SOUR @S_2081936676@
+  2 PAGE Year: 1900; Census Place: Tampa, Hillsborough, Florida; Page: 1; Enumeration District: 0067; FHL microfilm: 1240170
+  2 _APID 1,7602::8023129
+  1 SOUR @S_2081925528@
+  2 PAGE Year: 1910; Census Place: Pueblo Ward 8, Pueblo, Colorado; Roll: T624_124; Page: 2B; Enumeration District: 0179; FHL microfilm: 1374137
+  2 _APID 1,7884::187379419
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::16046051
+  1 SOUR @S_964090844@
+  2 _APID 1,60901::759396286
+  1 OBJE @O190@
+  2 _PRIM Y
+  1 OBJE @O76@
+  1 OBJE @O445@

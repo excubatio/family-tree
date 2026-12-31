@@ -1,0 +1,117 @@
+Name: Richard Bullock
+Person ID: 27574785548
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574785548/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Richard Bullock
+
+BIRTH 16 APR 1690 • Hanover, Virginia, United States
+
+DEATH 27 OCTOBER 1764 • Granville, North Carolina, United States
+
+8th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1690
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+16 Apr 1690 • Hanover, Virginia, United States
+
+1710
+Age
+20
+
+Select fact
+Marriage
+
+Dec 1710 • New Kent, New Kent, Virginia, United States
+
+Anne Henley
+
+1683–1764
+
+1738
+Age
+48
+
+Birth of son Nathaniel Benjamin Bullock (1738–1794)
+
+1738 • Oxford, Granville, North Carolina, USA
+
+1764
+Age
+74
+
+Select fact
+Death
+
+27 October 1764 • Granville, North Carolina, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Anne Henley
+
+1683–1764
+
+Nathaniel Benjamin Bullock
+
+1738–1794
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Richard /Bullock/
+  2 GIVN Richard
+  2 SURN Bullock
+  1 SEX M
+  1 FAMS @F139@
+  1 BIRT
+  2 DATE 16 Apr 1690
+  2 PLAC Hanover, Virginia, United States
+  1 BIRT
+  2 DATE 1607
+  2 PLAC Virginia, United States
+  1 DEAT
+  2 DATE 27 October 1764
+  2 PLAC Granville, North Carolina, United States
+  1 DEAT
+  2 DATE 1764
+  2 PLAC Granville, North Carolina, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID -64818367:1030:9545720
+  2 _APID 12964962717:1030:47963152
+  2 _APID 26130106219:1030:53528092
+  1 OBJE @O41@
+  2 _PRIM Y
+  1 OBJE @O275@
+  1 OBJE @O56@
+  1 OBJE @O464@
+  1 OBJE @O116@

@@ -1,0 +1,118 @@
+Name: Harriet Copeland
+Person ID: 212640980979
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212640980979/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Harriet Copeland
+
+BIRTH 1915 • Utica, Oneida, New York
+
+DEATH 2008 • Miami Dade, Florida
+
+2nd cousin 2x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1915
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1915 • Utica, Oneida, New York
+
+1919
+Age
+4
+
+Birth of sister Esther Copeland (1919–2016)
+
+1919 • Utica, Oneida, New York
+
+1925
+Age
+10
+
+Death of mother Anna Boff (1889–1925)
+
+1925 • Saranac Lake, New York
+
+Possible marriage records
+Search
+Close
+
+1949
+Age
+34
+
+Death of father David Copeland (1882–1949)
+
+1949 • Utica, Oneida, New York
+
+2006
+Age
+91
+
+Death of sister Ruth Copeland (1912–2006)
+
+2006 • Utica, Oneida, New York
+
+2008
+Age
+93
+
+Select fact
+Death
+
+2008 • Miami Dade, Florida
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+David Copeland
+
+1882–1949
+
+Anna Boff
+
+1889–1925
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Harriet /Copeland/
+    GIVN: Harriet
+    SURN: Copeland
+  SEX: F
+  FAMC: @F74@
+  BIRT: 
+    DATE: 1915
+    PLAC: Utica, Oneida, New York
+  DEAT: 
+    DATE: 2008
+    PLAC: Miami Dade, Florida
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 242629681482:1030:201837478

@@ -1,0 +1,154 @@
+Name: Estes Wright
+Person ID: 212777899394
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212777899394/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Estes Wright
+
+BIRTH ABT 1917 • Alabama
+
+DEATH APRIL 1974
+
+1st cousin 2x removedAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1917
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+abt 1917 • Alabama
+
+Description
+2 sources
+
+1930
+Age
+13
+
+Select fact
+Residence
+
+1930 • Rome, Rome, Floyd, Georgia, USA
+
+Marital Status: Single; Relation to Head of House: Son
+
+1 source
+Possible marriage records
+Hints
+Close
+
+1959
+Age
+42
+
+Death of father Harry Wright (1890–1959)
+
+6 October 1959 • Gadsden, Etowah County, Alabama, United States of America
+
+1974
+Age
+57
+
+Select fact
+Death
+
+April 1974
+
+1 source
+Select fact
+Burial
+
+Chattanooga, Hamilton County, Tennessee, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1930 United States Federal Census
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Harry Wright
+
+1890–1959
+
+Tommie Estes
+
+1895–1998
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Estes /Wright/
+    GIVN: Estes
+    SURN: Wright
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Rome, Floyd, Georgia; Page: 11A; Enumeration District: 0019; FHL microfilm: 2340091
+      _APID: 1,6224::2101728
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/126524327/thomas-estes-wright
+      _APID: 1,60525::75199612
+  SEX: M
+  FAMC: @F29@
+  BIRT: 
+    DATE: abt 1917
+    PLAC: Alabama
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Rome, Floyd, Georgia; Page: 11A; Enumeration District: 0019; FHL microfilm: 2340091
+      _APID: 1,6224::2101728
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/126524327/thomas-estes-wright
+      _APID: 1,60525::75199612
+  RESI: 
+    DATE: 1930
+    PLAC: Rome, Rome, Floyd, Georgia, USA
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Rome, Floyd, Georgia; Page: 11A; Enumeration District: 0019; FHL microfilm: 2340091
+      _APID: 1,6224::2101728
+    NOTE: Marital Status: Single; Relation to Head of House: Son
+  DEAT: 
+    DATE: April 1974
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/126524327/thomas-estes-wright
+      _APID: 1,60525::75199612
+  BURI: 
+    PLAC: Chattanooga, Hamilton County, Tennessee, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/126524327/thomas-estes-wright
+      _APID: 1,60525::75199612
+  SOUR: 1930 United States Federal Census @S598762654@
+    PAGE: Year: 1930; Census Place: Rome, Floyd, Georgia; Page: 11A; Enumeration District: 0019; FHL microfilm: 2340091
+    _APID: 1,6224::2101728
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    DATA: 
+      WWW: https://www.findagrave.com/memorial/126524327/thomas-estes-wright
+    _APID: 1,60525::75199612

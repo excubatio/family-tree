@@ -1,0 +1,145 @@
+Name: David Evans
+Person ID: 27574787125
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574787125/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+David Evans
+
+BIRTH 1664 • Llanvachreth, Merionthshire, Wales
+
+DEATH 17 MAY 1710 • Radnor, Chester, Pennsylvania, United States
+
+9th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1664
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1664 • Llanvachreth, Merionthshire, Wales
+
+1684
+Age
+20
+
+Death of father Evan ApWilliam (1630–1684)
+
+1684 • Pennsylvania, Somerset, Pennsylvania, United States
+
+1690
+Age
+26
+
+Select fact
+Marriage
+
+23 Aug 1690 • Pennsylvania, Somerset, Pennsylvania, United States
+
+Mary Jones
+
+1670–1713
+
+1690
+Age
+26
+
+Birth of son David Evans (1690–1735)
+
+1690 • Cardiff, Glamorgan, Wales
+
+1692
+Age
+28
+
+Death of mother Gwen U Evan (1620–1692)
+
+1692 • Radnor, Philadelphia, Pennsylvania, United States
+
+1707
+Age
+43
+
+Select fact
+Marriage
+
+1707 • Philadelphia, Delaware, Pennsylvania, United States
+
+Elizabeth OWEN
+
+1687–1753
+
+1710
+Age
+46
+
+Select fact
+Death
+
+17 May 1710 • Radnor, Chester, Pennsylvania, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Evan ApWilliam
+
+1630–1684
+
+Gwen U Evan
+
+1620–1692
+
+Spouse and children
+Mary Jones
+
+1670–1713
+
+David Evans
+
+1690–1735
+
+Spouse
+Elizabeth OWEN
+
+1687–1753
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME David /Evans/
+  2 GIVN David
+  2 SURN Evans
+  1 SEX M
+  1 FAMC @F79@
+  1 FAMS @F140@
+  1 FAMS @F81@
+  1 BIRT
+  2 DATE 1664
+  2 PLAC Llanvachreth, Merionthshire, Wales
+  1 DEAT
+  2 DATE 17 May 1710
+  2 PLAC Radnor, Chester, Pennsylvania, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 30002764726:1030:55932020

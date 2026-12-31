@@ -1,0 +1,88 @@
+Name: James Bird
+Person ID: 212685217923
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212685217923/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+James Bird
+
+BIRTH 13 DEC 1784 • Halifax, Halifax, North Carolina, USA
+
+DEATH 16 JUN 1855 • Blakely, Early Co., Georgia, USA
+
+5th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1784
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+13 Dec 1784 • Halifax, Halifax, North Carolina, USA
+
+Possible marriage records
+Search
+Close
+
+1826
+Age
+41
+
+Birth of daughter Ann Beatrice Streeter Bird (1826–1882)
+
+15 January 1826 • Hancock County, Georgia, United States of America
+
+1855
+Age
+70
+
+Select fact
+Death
+
+16 Jun 1855 • Blakely, Early Co., Georgia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+A M Harrill
+
+1790–1873
+
+Ann Beatrice Streeter Bird
+
+1826–1882
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: James /Bird/
+    GIVN: James
+    SURN: Bird
+  SEX: M
+  FAMS: @F73@
+  BIRT: 
+    DATE: 13 Dec 1784
+    PLAC: Halifax, Halifax, North Carolina, USA
+  DEAT: 
+    DATE: 16 Jun 1855
+    PLAC: Blakely, Early Co., Georgia, USA
+  OBJE: @O262@ (James Bird)
+    _PRIM: Y

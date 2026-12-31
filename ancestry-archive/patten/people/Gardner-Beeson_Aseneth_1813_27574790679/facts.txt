@@ -1,0 +1,297 @@
+Name: Aseneth Gardner-Beeson
+Person ID: 27574790679
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574790679/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Aseneth Gardner-Beeson
+
+BIRTH 10 MARCH 1813 • North Carolina, USA
+
+DEATH 26 NOVEMBER 1873 • Appanoose County, Iowa, USA
+
+4th great-grandmotherAdd tags
+Hints1Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1813
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+10 March 1813 • North Carolina, USA
+
+Description
+4 sources
+
+1838
+Age
+25
+
+Select fact
+Marriage
+
+11 Aug 1838 • Guilford, North Carolina, United States
+
+John W Bray
+
+1809–1863
+
+2 sources
+
+1839
+Age
+26
+
+Birth of son Pvt. Nathan Junius Bray, USA (1839–1901)
+
+09 JUN 1839 • Guilford, North Carolina, United States
+
+1850
+Age
+37
+
+Select fact
+Residence
+
+1850 • Southern Division, Guilford, North Carolina, USA
+
+Description
+1 source
+
+1860
+Age
+47
+
+Select fact
+Residence
+
+1860 • Washington, Appanoose, Iowa, USA
+
+Description
+1 source
+
+1863
+Age
+49
+
+Death of husband John W Bray (1809–1863)
+
+9 February 1863 • Appanoose County, Washington Township, Iowa, USA
+
+1867
+Age
+54
+
+Death of mother Mary Jane Bullock (1788–1867)
+
+17 MAR 1867 • Pettis, Missouri, USA
+
+1873
+Age
+60
+
+Death of father Abel Gardner (1788–1873)
+
+26 NOV 1873 • Deep River, Guilford, North Carolina, USA
+
+1873
+Age
+60
+
+Select fact
+Death
+
+26 November 1873 • Appanoose County, Iowa, USA
+
+1 source
+Select fact
+Burial
+
+Moravia, Appanoose County, Iowa, USA
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1850 United States Federal Census
+
+Select source
+
+1860 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Geneanet Community Trees Index
+
+Select source
+
+Iowa, Deaths and Burials, 1850-1990
+
+Select source
+
+North Carolina, Index to Marriage Bonds, 1741-1868
+
+Select source
+
+North Carolina, Marriage Index, 1741-2004
+
+Select source
+
+North Carolina, Marriage Index, 1741-2004
+
+Select source
+
+North Carolina, Marriage Records, 1741-2011
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Abel Gardner
+
+1788–1873
+
+Mary Jane Bullock
+
+1788–1867
+
+Spouse and children
+John W Bray
+
+1809–1863
+
+Pvt. Nathan Junius Bray, USA
+
+1839–1901
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Aseneth /Gardner-Beeson/
+  2 GIVN Aseneth
+  2 SURN Gardner-Beeson
+  2 SOUR @S306576377@
+  3 _APID 1,4802::1053543
+  2 SOUR @S_964048327@
+  3 PAGE Year: 1860; Census Place: Washington, Appanoose, Iowa; Roll: M653_311; Page: 601; Image: 215; Family History Library Film: 803311
+  3 _APID 1,7667::2231694
+  2 SOUR @S_964085763@
+  3 PAGE Year: 1850; Census Place: Southern Division, Guilford, North Carolina; Roll: M432_632; Page: 324B; Image: 229
+  3 _APID 1,8054::12766021
+  2 SOUR @S_964092166@
+  3 PAGE Data Source: County Court Records - FHL # 0536823-0536828
+  3 _APID 1,8909::2213396
+  2 SOUR @S306576372@
+  3 _APID 1,60283::632131
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::11140815
+  2 SOUR @S401604776@
+  3 DATA
+  4 WWW https://gw.geneanet.org/flohunt?n=aseneth&oc=&p=x
+  3 _APID 1,62476::5517177597
+  1 NAME Cenith /Beeson/
+  2 GIVN Cenith
+  2 SURN Beeson
+  2 SOUR @S306588341@
+  3 _APID 1,60548::8315491
+  1 NAME Cenith /Beeson/
+  2 GIVN Cenith
+  2 SURN Beeson
+  2 SOUR @S_964092166@
+  3 PAGE Data Source: County Court Records - FHL # 0536823-0536828
+  3 _APID 1,8909::2687685
+  1 SEX F
+  1 FAMC @F133@
+  1 FAMS @F134@
+  1 BIRT
+  2 DATE 10 March 1813
+  2 PLAC North Carolina, USA
+  2 SOUR @S_964048327@
+  3 PAGE Year: 1860; Census Place: Washington, Appanoose, Iowa; Roll: M653_311; Page: 601; Image: 215; Family History Library Film: 803311
+  3 _APID 1,7667::2231694
+  2 SOUR @S_964085763@
+  3 PAGE Year: 1850; Census Place: Southern Division, Guilford, North Carolina; Roll: M432_632; Page: 324B; Image: 229
+  3 _APID 1,8054::12766021
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::11140815
+  2 SOUR @S401604776@
+  3 DATA
+  4 WWW https://gw.geneanet.org/flohunt?n=aseneth&oc=&p=x
+  3 _APID 1,62476::5517177597
+  1 RESI
+  2 DATE 1850
+  2 PLAC Southern Division, Guilford, North Carolina, USA
+  2 SOUR @S_964085763@
+  3 PAGE Year: 1850; Census Place: Southern Division, Guilford, North Carolina; Roll: M432_632; Page: 324B; Image: 229
+  3 _APID 1,8054::12766021
+  1 RESI
+  2 DATE 1860
+  2 PLAC Washington, Appanoose, Iowa, USA
+  2 SOUR @S_964048327@
+  3 PAGE Year: 1860; Census Place: Washington, Appanoose, Iowa; Roll: M653_311; Page: 601; Image: 215; Family History Library Film: 803311
+  3 _APID 1,7667::2231694
+  1 DEAT
+  2 DATE 26 November 1873
+  2 PLAC Appanoose County, Iowa, USA
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::11140815
+  1 DEAT
+  2 DATE 26 November 1873
+  2 PLAC Appanoose County, Iowa, USA
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::11140815
+  1 BURI
+  2 PLAC Moravia, Appanoose County, Iowa, USA
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::11140815
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 1820810884:1030:26319329
+  2 _APID 13216400633:1030:51312185
+  1 SOUR @S306576377@
+  2 _APID 1,4802::1053543
+  1 SOUR @S_964048327@
+  2 PAGE Year: 1860; Census Place: Washington, Appanoose, Iowa; Roll: M653_311; Page: 601; Image: 215; Family History Library Film: 803311
+  2 _APID 1,7667::2231694
+  1 SOUR @S_964085763@
+  2 PAGE Year: 1850; Census Place: Southern Division, Guilford, North Carolina; Roll: M432_632; Page: 324B; Image: 229
+  2 _APID 1,8054::12766021
+  1 SOUR @S_964092166@
+  2 PAGE Data Source: County Court Records - FHL # 0536823-0536828
+  2 _APID 1,8909::2213396
+  2 _APID 1,8909::2687685
+  1 SOUR @S306576372@
+  2 _APID 1,60283::632131
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::11140815
+  1 SOUR @S306588341@
+  2 _APID 1,60548::8315491
+  1 SOUR @S401604776@
+  2 DATA
+  3 WWW https://gw.geneanet.org/flohunt?n=aseneth&oc=&p=x
+  2 _APID 1,62476::5517177597
+  1 OBJE @O29@
+  2 _PRIM Y
+  1 OBJE @O397@

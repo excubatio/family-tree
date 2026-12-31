@@ -1,0 +1,435 @@
+Name: Stella Bieliski
+Person ID: 212201937543
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212201937543/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Stella Bieliski
+
+BIRTH 20 SEP 1890 • Poland
+
+DEATH 20 MAR 1988 • Utica, Oneida, New York, USA
+
+great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1890
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+20 Sep 1890 • Poland
+
+Description
+8 sources
+
+1892
+Age
+2
+
+Select fact
+Residence
+
+1892 • Rochester, Monroe, New York
+
+Description
+1 source
+
+1907
+Age
+17
+
+Select fact
+Arrival
+
+1907
+
+Description
+2 sources
+
+1910
+Age
+20
+
+Select fact
+Marriage
+
+6 Nov 1910 • Monroe, New York, USA
+
+Abraham (Avraham Asher) Buff
+
+1886–1913
+
+1910
+Age
+20
+
+Select fact
+Marriage
+
+6 Nov 1910 • Monroe, New York, USA
+
+1911
+Age
+20
+
+Birth of son Henry Morris Buff (1911–2005)
+
+19 Aug 1911 • Herkimer, New York, USA
+
+1913
+Age
+22
+
+Death of husband Abraham (Avraham Asher) Buff (1886–1913)
+
+20 Jun 1913 • Rochester , Monroe, New York
+
+1915
+Age
+24
+
+Select fact
+Residence
+
+1 June 1915 • Rochester Ward 08, Monroe, New York, United States
+
+Relation to Head of House: Boarder
+
+1 source
+
+1920
+Age
+30
+
+Select fact
+Residence
+
+1920 • Rochester Ward 7, Monroe, New York, USA
+
+Marital Status: Widowed; Relation to Head: Head
+
+1 source
+
+1925
+Age
+35
+
+Select fact
+Residence
+
+1925 • Rochester Ward 17, Monroe
+
+Relation to Head: Head
+
+1 source
+
+1930
+Age
+40
+
+Select fact
+Residence
+
+1930 • Rochester, Monroe, New York, USA
+
+Marital Status: Widowed; Relation to Head: Head
+
+1 source
+
+1948
+Age
+58
+
+Select fact
+Residence
+
+1948 • Rochester, New York, USA
+
+Description
+1 source
+
+1951
+Age
+61
+
+Select fact
+Residence
+
+Before 1951 • New York
+
+Description
+1 source
+
+1988
+Age
+97
+
+Select fact
+Death
+
+20 Mar 1988 • Utica, Oneida, New York, USA
+
+3 sources
+Select fact
+Burial
+
+Whitesboro, Oneida County, New York, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1920 United States Federal Census
+
+Select source
+
+1930 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+New York, State Census, 1915
+
+Select source
+
+New York, State Census, 1925
+
+Select source
+
+New York, U.S., State Census, 1892
+
+Select source
+
+U.S. City Directories, 1822-1995
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Select source
+
+U.S., Social Security Applications and Claims Index, 1936-2007
+
+Select source
+
+U.S., Social Security Death Index, 1935-2014
+
+Search on Ancestry
+Add source
+Web links
+Select source
+
+Find a Grave Stella Buff
+
+https://www.findagrave.com/memorial/210313940/stella-buff
+
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Abraham (Avraham Asher) Buff
+
+1886–1913
+
+Henry Morris Buff
+
+1911–2005
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Stella /Bieliski/
+    GIVN: Stella
+    SURN: Bieliski
+    SOUR: U.S. City Directories, 1822-1995 @S598762372@
+      _APID: 1,2469::1202743379
+    SOUR: New York, State Census, 1915 @S598762158@
+      PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1915; Election District: 05; Assembly District: 02; City: Rochester Ward 08; County: Monroe; Page: 36
+      _APID: 1,2703::7789117
+    SOUR: New York, State Census, 1925 @S598762277@
+      PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1925; Election District: 10; Assembly District: 01; City: Rochester Ward 17; County: Monroe; Page: 14
+      _APID: 1,2704::20841018
+    SOUR: New York, U.S., State Census, 1892 @S673696890@
+      _APID: 1,3212::1084368
+    SOUR: U.S., Social Security Death Index, 1935-2014 @S598762116@
+      PAGE: Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+      _APID: 1,3693::7927121
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Rochester, Monroe, New York; Page: 9B; Enumeration District: 0189; FHL microfilm: 2341190
+      _APID: 1,6224::41096054
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/210313940/stella-buff
+      _APID: 1,60525::175431753
+    SOUR: U.S., Social Security Applications and Claims Index, 1936-2007 @S598762103@
+      _APID: 1,60901::801676055
+  NAME: Estella /Buff/
+    GIVN: Estella
+    SURN: Buff
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Rochester Ward 7, Monroe, New York; Roll: T625_1121; Page: 23A; Enumeration District: 84
+      _APID: 1,6061::90945772
+  SEX: F
+    SOUR: U.S. City Directories, 1822-1995 @S598762372@
+      _APID: 1,2469::1202743379
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/210313940/stella-buff
+      _APID: 1,60525::175431753
+  FAMS: @F30@
+  BIRT: 
+    DATE: 20 Sep 1890
+    PLAC: Poland
+    SOUR: New York, State Census, 1915 @S598762158@
+      PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1915; Election District: 05; Assembly District: 02; City: Rochester Ward 08; County: Monroe; Page: 36
+      _APID: 1,2703::7789117
+    SOUR: New York, State Census, 1925 @S598762277@
+      PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1925; Election District: 10; Assembly District: 01; City: Rochester Ward 17; County: Monroe; Page: 14
+      _APID: 1,2704::20841018
+    SOUR: New York, U.S., State Census, 1892 @S673696890@
+      _APID: 1,3212::1084368
+    SOUR: U.S., Social Security Death Index, 1935-2014 @S598762116@
+      PAGE: Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+      _APID: 1,3693::7927121
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Rochester Ward 7, Monroe, New York; Roll: T625_1121; Page: 23A; Enumeration District: 84
+      _APID: 1,6061::90945772
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Rochester, Monroe, New York; Page: 9B; Enumeration District: 0189; FHL microfilm: 2341190
+      _APID: 1,6224::41096054
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/210313940/stella-buff
+      _APID: 1,60525::175431753
+    SOUR: U.S., Social Security Applications and Claims Index, 1936-2007 @S598762103@
+      _APID: 1,60901::801676055
+  RESI: 
+    DATE: 1892
+    PLAC: Rochester, Monroe, New York
+    SOUR: New York, U.S., State Census, 1892 @S673696890@
+      _APID: 1,3212::1084368
+  EVEN: 
+    TYPE: Arrival
+    DATE: 1907
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Rochester Ward 7, Monroe, New York; Roll: T625_1121; Page: 23A; Enumeration District: 84
+      _APID: 1,6061::90945772
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Rochester, Monroe, New York; Page: 9B; Enumeration District: 0189; FHL microfilm: 2341190
+      _APID: 1,6224::41096054
+  RESI: 
+    DATE: 1 June 1915
+    PLAC: Rochester Ward 08, Monroe, New York, United States
+    SOUR: New York, State Census, 1915 @S598762158@
+      PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1915; Election District: 05; Assembly District: 02; City: Rochester Ward 08; County: Monroe; Page: 36
+      _APID: 1,2703::7789117
+    NOTE: Relation to Head of House: Boarder
+  RESI: 
+    DATE: 1920
+    PLAC: Rochester Ward 7, Monroe, New York, USA
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Rochester Ward 7, Monroe, New York; Roll: T625_1121; Page: 23A; Enumeration District: 84
+      _APID: 1,6061::90945772
+    NOTE: Marital Status: Widowed; Relation to Head: Head
+  RESI: 
+    DATE: 1925
+    PLAC: Rochester Ward 17, Monroe
+    SOUR: New York, State Census, 1925 @S598762277@
+      PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1925; Election District: 10; Assembly District: 01; City: Rochester Ward 17; County: Monroe; Page: 14
+      _APID: 1,2704::20841018
+    NOTE: Relation to Head: Head
+  RESI: 
+    DATE: 1930
+    PLAC: Rochester, Monroe, New York, USA
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Rochester, Monroe, New York; Page: 9B; Enumeration District: 0189; FHL microfilm: 2341190
+      _APID: 1,6224::41096054
+    NOTE: Marital Status: Widowed; Relation to Head: Head
+  RESI: 
+    DATE: 1948
+    PLAC: Rochester, New York, USA
+    SOUR: U.S. City Directories, 1822-1995 @S598762372@
+      _APID: 1,2469::1202743379
+  RESI: 
+    DATE: Before 1951
+    PLAC: New York
+    SOUR: U.S., Social Security Death Index, 1935-2014 @S598762116@
+      PAGE: Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+      _APID: 1,3693::7927121
+  _WLNK: 
+    TITL: Find a Grave Stella Buff
+    NOTE: https://www.findagrave.com/memorial/210313940/stella-buff
+  DEAT: 
+    DATE: 20 Mar 1988
+    PLAC: Utica, Oneida, New York, USA
+    SOUR: U.S., Social Security Death Index, 1935-2014 @S598762116@
+      PAGE: Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+      _APID: 1,3693::7927121
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/210313940/stella-buff
+      _APID: 1,60525::175431753
+    SOUR: U.S., Social Security Applications and Claims Index, 1936-2007 @S598762103@
+      _APID: 1,60901::801676055
+  BURI: 
+    PLAC: Whitesboro, Oneida County, New York, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/210313940/stella-buff
+      _APID: 1,60525::175431753
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 1350430255:1030:16043763
+    _APID: 48459379317:1030:82097079
+    _APID: 202073316920:1030:158150262
+    _APID: 242628951343:1030:201837478
+    _APID: 272622611404:1030:200506109
+    _APID: 282651231803:1030:202501366
+    _APID: 330058624785:1030:90346013
+    _APID: 372641178849:1030:201385971
+  SOUR: U.S. City Directories, 1822-1995 @S598762372@
+    _APID: 1,2469::1202743379
+  SOUR: New York, State Census, 1915 @S598762158@
+    PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1915; Election District: 05; Assembly District: 02; City: Rochester Ward 08; County: Monroe; Page: 36
+    _APID: 1,2703::7789117
+  SOUR: New York, State Census, 1925 @S598762277@
+    PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1925; Election District: 10; Assembly District: 01; City: Rochester Ward 17; County: Monroe; Page: 14
+    _APID: 1,2704::20841018
+  SOUR: New York, U.S., State Census, 1892 @S673696890@
+    _APID: 1,3212::1084368
+  SOUR: U.S., Social Security Death Index, 1935-2014 @S598762116@
+    PAGE: Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+    _APID: 1,3693::7927121
+  SOUR: 1920 United States Federal Census @S598762338@
+    PAGE: Year: 1920; Census Place: Rochester Ward 7, Monroe, New York; Roll: T625_1121; Page: 23A; Enumeration District: 84
+    _APID: 1,6061::90945772
+  SOUR: 1930 United States Federal Census @S598762654@
+    PAGE: Year: 1930; Census Place: Rochester, Monroe, New York; Page: 9B; Enumeration District: 0189; FHL microfilm: 2341190
+    _APID: 1,6224::41096054
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    DATA: 
+      WWW: https://www.findagrave.com/memorial/210313940/stella-buff
+    _APID: 1,60525::175431753
+  SOUR: U.S., Social Security Applications and Claims Index, 1936-2007 @S598762103@
+    _APID: 1,60901::801676055
+  OBJE: @O119@ (buffs)
+    _PRIM: Y

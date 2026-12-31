@@ -1,0 +1,392 @@
+Name: Charity Isabella (Cherokee-"Appearing Day") Leyestisky 'Lightsky'
+Person ID: 27574801761
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574801761/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Charity Isabella Leyestisky 'Lightsky' (Cherokee-"Appearing Day")
+
+BIRTH 1724 • North Carolina, USA
+
+DEATH 29 MAY 1803 • Newtown, Madison County, Georgia, United States of America
+
+7th great-grandmotherAdd tags
+Hints4Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1724
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1724 • North Carolina, USA
+
+Description
+4 sources
+
+1744
+Age
+20
+
+Select fact
+Marriage
+
+1744 • Pennsylvania USA
+
+Capt. Robert Patton
+
+1715–1772
+
+1746
+Age
+22
+
+Birth of son Francis Patton (1746–1795)
+
+1746 • Augusta, Virginia, United States
+
+1747
+Age
+23
+
+Select fact
+Marriage
+
+1747 • Pennsylvania, Somerset, Pennsylvania, United States
+
+Capt. Robert Patton
+
+1715–1772
+
+1748
+Age
+24
+
+Birth of son Robert Patton (1748–1813)
+
+3 Nov 1748 • Chester, Pennsylvania, United States
+
+1749
+Age
+25
+
+Birth of daughter Margaret Patton (1749–1814)
+
+1749 • Rowan, North Carolina, United States
+
+1752
+Age
+28
+
+Birth of child William Patton (1752–1828)
+
+1752 • Lancaster County, Pennsylvania, United States of America
+
+1753
+Age
+29
+
+Birth of daughter Mary Martha Patton (1753–1800)
+
+4 Apr 1753 • Rowan, Bladen, North Carolina, United States
+
+1755
+Age
+31
+
+Select fact
+Residence
+
+1755 • No Township Listed, Rowan County, NC
+
+Description
+1 source
+
+1761
+Age
+37
+
+Birth of son Samuel Patton Sr (1761–1810)
+
+1761 • Rowan County, North Carolina, United States of America
+
+1769
+Age
+45
+
+Death of mother MARY ELIZABETH "POLLY" WYESHA SHERWILL* (1701–1769)
+
+11 DEC 1769 • Burke, Fairfax, Virginia, USA
+
+1772
+Age
+48
+
+Death of husband Capt. Robert Patton (1715–1772)
+
+6 May 1772 • Hiwassee Reservoir, Cherokee, North Carolina, United States
+
+1795
+Age
+71
+
+Death of son Francis Patton (1746–1795)
+
+1795 • Morgantown, Alamance, North Carolina, United States
+
+1800
+Age
+76
+
+Death of daughter Mary Martha Patton (1753–1800)
+
+1800 • Burke County, , North Carolina Buried at Drucilla Presbyterian Cemetery, Dysartsville, N
+
+1803
+Age
+79
+
+Select fact
+Death
+
+29 May 1803 • Newtown, Madison County, Georgia, United States of America
+
+3 sources
+Select fact
+Burial
+
+Carlton, Madison County, Georgia, United States of America
+
+1 source
+Select fact
+Residence
+
+Burke, North Carolina, USA
+
+Description
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Family Data Collection - Births
+
+Select source
+
+Family Data Collection - Marriages
+
+Select source
+
+Geneanet Community Trees Index
+
+Select source
+
+Global, Find A Grave Index for Burials at Sea and other Select Burial Locations, 1300s-Current
+
+Select source
+
+North Carolina, Compiled Census and Census Substitutes Index, 1790-1890
+
+Select source
+
+North Carolina, Land Grant Files, 1693-1960
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Web links
+Select source
+
+Find a Grave
+
+http://www.findagrave.com/cgi-bin/fg.cgi?page=gr&GRid=62556330&ref=acom
+
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+George Robert Light Sky
+
+1700–
+
+MARY ELIZABETH "POLLY" WYESHA SHERWILL*
+
+1701–1769
+
+Spouse and children
+Capt. Robert Patton
+
+1715–1772
+
+Francis Patton
+
+1746–1795
+
+Robert Patton
+
+1748–1813
+
+Margaret Patton
+
+1749–1814
+
+William Patton
+
+1752–1828
+
+Mary Martha Patton
+
+1753–1800
+
+Samuel Patton Sr
+
+1761–1810
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Charity Isabella /Leyestisky 'Lightsky'/ (Cherokee-"Appearing Day")
+  2 GIVN Charity Isabella
+  2 SURN Leyestisky 'Lightsky'
+  2 NSFX (Cherokee-"Appearing Day")
+  2 SOUR @S_964048189@
+  3 _APID 1,3566::17243162
+  2 SOUR @S_964092161@
+  3 _APID 1,5769::3132085
+  2 SOUR @S_963981419@
+  3 _APID 1,5774::1694624
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/112629950/charity-isabella-patton
+  3 _APID 1,60525::58017162
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::118259970
+  2 SOUR @S_963981410@
+  3 _APID 1,60541::661163
+  2 SOUR @S347889901@
+  3 _APID 1,60621::89861
+  2 SOUR @S401604776@
+  3 DATA
+  4 WWW https://gw.geneanet.org/sweetandsassy7771?n=lightsky&oc=&p=charity+isabella
+  3 _APID 1,62476::6059211604
+  1 NAME Charity Isabella /Moore/
+  2 GIVN Charity Isabella
+  2 SURN Moore
+  1 SEX F
+  1 FAMC @F131@
+  1 FAMS @F99@
+  1 BIRT
+  2 DATE 1724
+  2 PLAC North Carolina, USA
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/112629950/charity-isabella-patton
+  3 _APID 1,60525::58017162
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::118259970
+  2 SOUR @S_963981410@
+  3 _APID 1,60541::661163
+  2 SOUR @S401604776@
+  3 DATA
+  4 WWW https://gw.geneanet.org/sweetandsassy7771?n=lightsky&oc=&p=charity+isabella
+  3 _APID 1,62476::6059211604
+  1 BIRT
+  2 DATE 1719
+  2 PLAC North Carolina, USA
+  2 SOUR @S_964092161@
+  3 _APID 1,5769::3132085
+  1 RESI
+  2 DATE 1755
+  2 PLAC No Township Listed, Rowan County, NC
+  2 SOUR @S_964048189@
+  3 _APID 1,3566::17243162
+  1 RESI
+  2 PLAC Burke, North Carolina, USA
+  2 SOUR @S347889901@
+  3 _APID 1,60621::89861
+  1 _WLNK
+  2 TITL Find a Grave
+  2 NOTE http://www.findagrave.com/cgi-bin/fg.cgi?page=gr&GRid=62556330&ref=acom
+  1 DEAT
+  2 DATE 29 May 1803
+  2 PLAC Newtown, Madison County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::118259970
+  2 SOUR @S_963981410@
+  3 _APID 1,60541::661163
+  2 SOUR @S401604776@
+  3 DATA
+  4 WWW https://gw.geneanet.org/sweetandsassy7771?n=lightsky&oc=&p=charity+isabella
+  3 _APID 1,62476::6059211604
+  1 DEAT
+  2 DATE 29 May 1806
+  2 PLAC Newtown, Madison County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/112629950/charity-isabella-patton
+  3 _APID 1,60525::58017162
+  1 DEAT
+  2 DATE 29 May 1806
+  2 PLAC Newtown, Madison County, Georgia, United States of America
+  1 BURI
+  2 PLAC Carlton, Madison County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/112629950/charity-isabella-patton
+  3 _APID 1,60525::58017162
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 18579191495:1030:34068692
+  2 _APID 19502735918:1030:40512583
+  2 _APID 46036505976:1030:58437448
+  2 _APID 112141201264:1030:90494741
+  2 _APID 210026106431:1030:90080869
+  2 _APID 222126831391:1030:49756734
+  1 SOUR @S_964048189@
+  2 _APID 1,3566::17243162
+  1 SOUR @S_964092161@
+  2 _APID 1,5769::3132085
+  1 SOUR @S_963981419@
+  2 _APID 1,5774::1694624
+  1 SOUR @S_964092360@
+  2 DATA
+  3 WWW https://www.findagrave.com/memorial/112629950/charity-isabella-patton
+  2 _APID 1,60525::58017162
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::118259970
+  1 SOUR @S_963981410@
+  2 _APID 1,60541::661163
+  1 SOUR @S347889901@
+  2 _APID 1,60621::89861
+  1 SOUR @S401604776@
+  2 DATA
+  3 WWW https://gw.geneanet.org/sweetandsassy7771?n=lightsky&oc=&p=charity+isabella
+  2 _APID 1,62476::6059211604
+  1 OBJE @O233@
+  2 _PRIM Y
+  1 OBJE @O157@
+  1 OBJE @O433@
+  1 OBJE @O4@
+  1 OBJE @O304@
+  1 OBJE @O42@

@@ -1,0 +1,185 @@
+Name: Garrie E Lineburger
+Person ID: 212778205502
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212778205502/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Garrie E Lineburger
+
+BIRTH 27 MARCH 1877 • North Carolina, United States of America
+
+DEATH 12 OCTOBER 1951 • Greenville, Greenville County, South Carolina, United States of America
+
+wife of 2nd great-granduncleAdd tags
+Hints12Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1877
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+27 March 1877 • North Carolina, United States of America
+
+Description
+2 sources
+Possible marriage records
+Hints
+Close
+
+1907
+Age
+30
+
+Birth of daughter Grace E Springfield (1907–)
+
+abt 1907 • South Carolina
+
+1910
+Age
+32
+
+Birth of child Faye Wright (1910–1949)
+
+11 March 1910
+
+1913
+Age
+36
+
+Birth of son Theo S Lineburger (1913–2009)
+
+abt 1913 • South Carolina
+
+1930
+Age
+53
+
+Select fact
+Residence
+
+1930 • Greenville, Greenville, Greenville, South Carolina, USA
+
+Marital Status: Married; Relation to Head of House: Wife
+
+1 source
+
+1949
+Age
+72
+
+Death of child Faye Wright (1910–1949)
+
+31 December 1949
+
+1951
+Age
+74
+
+Select fact
+Death
+
+12 October 1951 • Greenville, Greenville County, South Carolina, United States of America
+
+1 source
+Select fact
+Burial
+
+Greenville, Greenville County, South Carolina, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1930 United States Federal Census
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Spouse and children
+Samuel Linebarger
+
+1873–1954
+
+Grace E Springfield
+
+1907–
+
+Faye Wright
+
+1910–1949
+
+Theo S Lineburger
+
+1913–2009
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Garrie E /Lineburger/
+    GIVN: Garrie E
+    SURN: Lineburger
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Greenville, Greenville, South Carolina; Page: 18A; Enumeration District: 0047; FHL microfilm: 2341933
+      _APID: 1,6224::96199544
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/37320923/garrie-lineberger
+      _APID: 1,60525::25370984
+  SEX: F
+  FAMS: @F49@
+  BIRT: 
+    DATE: 27 March 1877
+    PLAC: North Carolina, United States of America
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Greenville, Greenville, South Carolina; Page: 18A; Enumeration District: 0047; FHL microfilm: 2341933
+      _APID: 1,6224::96199544
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/37320923/garrie-lineberger
+      _APID: 1,60525::25370984
+  RESI: 
+    DATE: 1930
+    PLAC: Greenville, Greenville, Greenville, South Carolina, USA
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Greenville, Greenville, South Carolina; Page: 18A; Enumeration District: 0047; FHL microfilm: 2341933
+      _APID: 1,6224::96199544
+    NOTE: Marital Status: Married; Relation to Head of House: Wife
+  DEAT: 
+    DATE: 12 October 1951
+    PLAC: Greenville, Greenville County, South Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/37320923/garrie-lineberger
+      _APID: 1,60525::25370984
+  BURI: 
+    PLAC: Greenville, Greenville County, South Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/37320923/garrie-lineberger
+      _APID: 1,60525::25370984
+  SOUR: 1930 United States Federal Census @S598762654@
+    PAGE: Year: 1930; Census Place: Greenville, Greenville, South Carolina; Page: 18A; Enumeration District: 0047; FHL microfilm: 2341933
+    _APID: 1,6224::96199544
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    DATA: 
+      WWW: https://www.findagrave.com/memorial/37320923/garrie-lineberger
+    _APID: 1,60525::25370984

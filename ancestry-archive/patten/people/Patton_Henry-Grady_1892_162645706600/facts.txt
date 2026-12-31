@@ -1,0 +1,104 @@
+Name: Henry Grady Patton
+Person ID: 162645706600
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162645706600/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Henry Grady Patton
+
+BIRTH 25 JAN 1892 • Madison County, Georgia
+
+DEATH 27 OCT 1925 • High Point, Davidson, North Carolina
+
+2nd great-granduncleAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1892
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+25 Jan 1892 • Madison County, Georgia
+
+1894
+Age
+2
+
+Death of brother Cleveland Patten (1889–1894)
+
+18 August 1894 • Madison, Georgia
+
+1911
+Age
+19
+
+Death of sister Lou Emma Patton (1886–1911)
+
+29 Jun 1911 • Madison, Georgia
+
+Possible marriage records
+Search
+Close
+
+1925
+Age
+33
+
+Death of brother Otha Thomas Bud Patten (1880–1925)
+
+26 Aug 1925 • Madison, Georgia, United States
+
+1925
+Age
+33
+
+Select fact
+Death
+
+27 Oct 1925 • High Point, Davidson, North Carolina
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+David Newton Patten
+
+1851–1940
+
+Emily Frances Loftis
+
+1853–1928
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Henry Grady /Patton/
+  2 GIVN Henry Grady
+  2 SURN Patton
+  1 SEX M
+  1 FAMC @F50@
+  1 BIRT
+  2 DATE 25 Jan 1892
+  2 PLAC Madison County, Georgia
+  1 DEAT
+  2 DATE 27 Oct 1925
+  2 PLAC High Point, Davidson, North Carolina
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree

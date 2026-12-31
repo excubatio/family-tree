@@ -1,0 +1,185 @@
+Name: Elizabeth Anne "Betsy" Powers
+Person ID: 162207010716
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162207010716/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Elizabeth Anne "Betsy" Powers
+
+BIRTH 15 FEBRUARY 1838 • Madison County, Georgia, United States of America
+
+DEATH 3 JUNE 1890 • Elbert County, Georgia, United States of America
+
+4th great-grandmotherAdd tags
+Hints7Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1838
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+15 February 1838 • Madison County, Georgia, United States of America
+
+Description
+1 source
+
+1855
+Age
+17
+
+Select fact
+Marriage
+
+6 Nov 1855 • Madison, Georgia, USA
+
+5th Sgt. Luke Hiram White, CSA
+
+1834–1863
+
+1 source
+
+1857
+Age
+19
+
+Birth of son Rev. James Mankin White + (1857–1920)
+
+18 December 1857 • Madison County, Georgia, United States of America
+
+1863
+Age
+25
+
+Death of husband 5th Sgt. Luke Hiram White, CSA (1834–1863)
+
+19 Nov 1863 • Point Lookout, St. Mary's County, Maryland, United States of America
+
+1870
+Age
+32
+
+Death of mother Eliza R Moore * (DNA match) (1811–1870)
+
+Aft. 11 Jun 1870 • Franklin or Madison Georgia
+
+1886
+Age
+48
+
+Death of father Rev. JAMES Mankin Power (1813–1886)
+
+Before 6 Dec 1886 • Madison County, Georgia
+
+1890
+Age
+52
+
+Select fact
+Death
+
+3 June 1890 • Elbert County, Georgia, United States of America
+
+1 source
+Select fact
+Burial
+
+Elbert County, Georgia, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Georgia, Deaths Index, 1914-1927
+
+Select source
+
+Georgia, Marriage Records From Select Counties, 1828-1978
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Rev. JAMES Mankin Power
+
+1813–1886
+
+Eliza R Moore * (DNA match)
+
+1811–1870
+
+Spouse and children
+5th Sgt. Luke Hiram White, CSA
+
+1834–1863
+
+Rev. James Mankin White +
+
+1857–1920
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Elizabeth Anne "Betsy" /Powers/
+  2 GIVN Elizabeth Anne "Betsy"
+  2 SURN Powers
+  2 SOUR @S_964048359@
+  3 PAGE Georgia Department of Health and Vital Statistics; Atlanta, Georgia
+  3 _APID 1,2562::75123063
+  2 SOUR @S_964089717@
+  3 _APID 1,4766::20894151
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::13920701
+  1 SEX F
+  1 FAMC @F19@
+  1 FAMS @F149@
+  1 BIRT
+  2 DATE 15 February 1838
+  2 PLAC Madison County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::13920701
+  1 DEAT
+  2 DATE 3 June 1890
+  2 PLAC Elbert County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::13920701
+  1 BURI
+  2 PLAC Elbert County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::13920701
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 24893500783:1030:5056939
+  2 _APID 170199876319:1030:41367025
+  2 _APID 300011713719:1030:101613372
+  1 SOUR @S_964048359@
+  2 PAGE Georgia Department of Health and Vital Statistics; Atlanta, Georgia
+  2 _APID 1,2562::75123063
+  1 SOUR @S_964089717@
+  2 _APID 1,4766::20894151
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::13920701
+  1 OBJE @O92@
+  2 _PRIM Y
+  1 OBJE @O300@

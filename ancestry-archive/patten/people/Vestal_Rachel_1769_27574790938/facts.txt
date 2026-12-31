@@ -1,0 +1,120 @@
+Name: Rachel Vestal
+Person ID: 27574790938
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574790938/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Rachel Vestal
+
+BIRTH 1769 • Chatham, North Carolina, United States
+
+DEATH 29 FEB 1844 • Russellville, Franklin, Alabama, United States
+
+6th great-grandmotherAdd tags
+Hints7Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1769
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1769 • Chatham, North Carolina, United States
+
+1779
+Age
+10
+
+Select fact
+Marriage
+
+1779
+
+Francis Bullock
+
+1767–1812
+
+1788
+Age
+19
+
+Birth of daughter Mary Jane Bullock (1788–1867)
+
+1788 • Guilford, North Carolina, USA
+
+1812
+Age
+43
+
+Death of husband Francis Bullock (1767–1812)
+
+1812 • Russellville, Franklin, Alabama, United States
+
+1844
+Age
+75
+
+Select fact
+Death
+
+29 Feb 1844 • Russellville, Franklin, Alabama, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add mother
+Spouse and children
+Francis Bullock
+
+1767–1812
+
+Mary Jane Bullock
+
+1788–1867
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Rachel /Vestal/
+  2 GIVN Rachel
+  2 SURN Vestal
+  1 NAME Vestal /Rachel/
+  2 GIVN Vestal
+  2 SURN Rachel
+  1 SEX F
+  1 FAMS @F54@
+  1 BIRT
+  2 DATE 1769
+  2 PLAC Chatham, North Carolina, United States
+  1 BIRT
+  2 DATE 1767
+  2 PLAC , , , Wales
+  1 DEAT
+  2 DATE 29 Feb 1844
+  2 PLAC Russellville, Franklin, Alabama, United States
+  1 DEAT
+  2 DATE 29 Feb 1844
+  2 PLAC Franklin, Alabama, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 313507001:1030:5170601
+  2 _APID 1997106882:1030:6525812

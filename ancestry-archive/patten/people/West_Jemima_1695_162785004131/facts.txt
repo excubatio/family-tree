@@ -1,0 +1,101 @@
+Name: Jemima West
+Person ID: 162785004131
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162785004131/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Jemima West
+
+BIRTH 1695 • Old Bath Co Area, Chowan, Craven, NC, North Carolina, USA
+
+DEATH 1756 • Craven, North Carolina, United States
+
+8th great-grandmotherAdd tags
+Hints4Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1695
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1695 • Old Bath Co Area, Chowan, Craven, NC, North Carolina, USA
+
+Possible marriage records
+Search
+Close
+
+1725
+Age
+30
+
+Birth of daughter Elizabeth Loftin (1725–1810)
+
+17 Dec 1725 • Craven County, Province Of North Carolina
+
+1744
+Age
+49
+
+Death of father Thomas Russell (1682–1744)
+
+1744 • Craven, North Carolina, USA
+
+1756
+Age
+61
+
+Select fact
+Death
+
+1756 • Craven, North Carolina, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Thomas Russell
+
+1682–1744
+
+Elisabeth Russell
+
+1679–1790
+
+Spouse and children
+Cornelius Two Loftin
+
+1695–1762
+
+Elizabeth Loftin
+
+1725–1810
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Jemima /West/
+  2 GIVN Jemima
+  2 SURN West
+  1 SEX F
+  1 FAMC @F100@
+  1 FAMS @F84@
+  1 BIRT
+  2 DATE 1695
+  2 PLAC Old Bath Co Area, Chowan, Craven, NC, North Carolina, USA
+  1 DEAT
+  2 DATE 1756
+  2 PLAC Craven, North Carolina, United States

@@ -1,0 +1,218 @@
+Name: Jacob Eberhardt
+Person ID: 27574828343
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574828343/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Jacob Eberhardt
+
+BIRTH 1728 • Rowan, North Carolina, USA
+
+DEATH 4 JAN 1811 • Elberton, Elbert, Georgia, United States
+
+7th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1728
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1728 • Rowan, North Carolina, USA
+
+1750
+Age
+22
+
+Death of mother Anna Margaretha Kalber (1691–1750)
+
+24 Oct 1750 • Oschelbronn, Pforzheim, Baden-Wuerttemberg, Germany
+
+1754
+Age
+26
+
+Select fact
+Marriage
+
+1754 • Cabarrus, North Carolina, United States
+
+Catherine Caty Harkey
+
+1735–1811
+
+1760
+Age
+32
+
+Select fact
+Residence
+
+1760 • Rowan County, NC
+
+Description
+1 source
+
+1767
+Age
+39
+
+Death of father Hans Anßhelm Eberhardt (1686–1767)
+
+10 Mar 1767 • Oeschelbronn, Baden-Wuerttemberg, Germany
+
+1775
+Age
+47
+
+Birth of daughter Catherine Eberhart (1775–1835)
+
+1775 • Burke Co., NC
+
+1800
+Age
+72
+
+Select fact
+Residence
+
+1800 • No Township, Oglethorpe County, GA
+
+Description
+1 source
+
+1811
+Age
+83
+
+Death of wife Catherine Caty Harkey (1735–1811)
+
+4 Jan 1811 • Elbert, Georgia, United States
+
+1811
+Age
+83
+
+Select fact
+Death
+
+4 Jan 1811 • Elberton, Elbert, Georgia, United States
+
+1833
+
+Select fact
+Residence
+
+1833 • Georgia
+
+Description
+1 source
+Select fact
+Residence
+
+Georgia, United States
+
+Description
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Georgia, Compiled Census and Census Substitutes Index, 1790-1890
+
+Select source
+
+North Carolina, Compiled Census and Census Substitutes Index, 1790-1890
+
+Select source
+
+U.S., Revolutionary War Pension and Bounty-Land Warrant Application Files, 1800-1900
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Hans Anßhelm Eberhardt
+
+1686–1767
+
+Anna Margaretha Kalber
+
+1691–1750
+
+Spouse and children
+Catherine Caty Harkey
+
+1735–1811
+
+Catherine Eberhart
+
+1775–1835
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Jacob /Eberhardt/
+  2 GIVN Jacob
+  2 SURN Eberhardt
+  2 SOUR @S_964048214@
+  3 _APID 1,1995::18825
+  2 SOUR @S_964047804@
+  3 _APID 1,3542::3737988
+  2 SOUR @S_964048189@
+  3 _APID 1,3566::17219105
+  1 SEX M
+  1 FAMC @F88@
+  1 FAMS @F71@
+  1 BIRT
+  2 DATE 1728
+  2 PLAC Rowan, North Carolina, USA
+  1 RESI
+  2 DATE 1760
+  2 PLAC Rowan County, NC
+  2 SOUR @S_964048189@
+  3 _APID 1,3566::17219105
+  1 RESI
+  2 DATE 1800
+  2 PLAC No Township, Oglethorpe County, GA
+  2 SOUR @S_964047804@
+  3 _APID 1,3542::3737988
+  1 RESI
+  2 DATE 1833
+  2 PLAC Georgia
+  2 SOUR @S_964048214@
+  3 _APID 1,1995::18825
+  1 RESI
+  2 PLAC Georgia, United States
+  2 SOUR @S_964048214@
+  3 _APID 1,1995::18825
+  1 DEAT
+  2 DATE 4 Jan 1811
+  2 PLAC Elberton, Elbert, Georgia, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 6926126625:1030:45490409
+  2 _APID 12491019849:1030:12537193
+  1 SOUR @S_964048214@
+  2 _APID 1,1995::18825
+  1 SOUR @S_964047804@
+  2 _APID 1,3542::3737988
+  1 SOUR @S_964048189@
+  2 _APID 1,3566::17219105

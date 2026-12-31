@@ -1,0 +1,127 @@
+Name: Eleanor Elizabeth "Esther" Thompson
+Person ID: 162645440027
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162645440027/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Eleanor Elizabeth "Esther" Thompson
+
+BIRTH 13 DECEMBER 1817 • Madison County, Georgia, United States of America
+
+DEATH 3 JUNE 1897 • Madison County, Georgia, United States of America
+
+wife of 4th great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1817
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+13 December 1817 • Madison County, Georgia, United States of America
+
+1836
+Age
+18
+
+Select fact
+Marriage
+
+16 Aug 1836 • Madison, Georgia, USA
+
+1837
+Age
+19
+
+Birth of daughter Nancy Arminter Carithers (1837–1918)
+
+02 Jun 1837 • Madison, Georgia, USA
+
+1844
+Age
+27
+
+Birth of daughter Harriett Johnson (1844–1927)
+
+abt 1844 • Madison Co. GA.
+
+1868
+Age
+50
+
+Death of husband Amos Carithers (1814–1868)
+
+25 Mar 1868 • Madison County, Georgia, United States
+
+1897
+Age
+79
+
+Select fact
+Death
+
+3 June 1897 • Madison County, Georgia, United States of America
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Georgia, Deaths Index, 1914-1927
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Amos Carithers
+
+1814–1868
+
+Nancy Arminter Carithers
+
+1837–1918
+
+Harriett Johnson
+
+1844–1927
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Eleanor Elizabeth "Esther" /Thompson/
+  2 GIVN Eleanor Elizabeth "Esther"
+  2 SURN Thompson
+  2 SOUR @S_964048359@
+  3 _APID 1,2562::75006548
+  1 SEX F
+  2 SOUR @S_964048359@
+  3 _APID 1,2562::75006548
+  1 FAMS @F33@
+  1 BIRT
+  2 DATE 13 December 1817
+  2 PLAC Madison County, Georgia, United States of America
+  1 MARR
+  2 DATE 16 Aug 1836
+  2 PLAC Madison, Georgia, USA
+  1 DEAT
+  2 DATE 3 June 1897
+  2 PLAC Madison County, Georgia, United States of America
+  1 SOUR @S_964048359@
+  2 _APID 1,2562::75006548
+  1 OBJE @O121@
+  2 _PRIM Y

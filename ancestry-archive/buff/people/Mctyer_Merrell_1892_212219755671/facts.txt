@@ -1,0 +1,126 @@
+Name: Merrell Mctyer
+Person ID: 212219755671
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212219755671/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Merrell Mctyer
+
+BIRTH OCT 1892 • Georgia, USA
+
+DEATH Unknown
+
+great-grandauntAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1892
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Oct 1892 • Georgia, USA
+
+Description
+1 source
+
+1900
+Age
+8
+
+Select fact
+Residence
+
+1900 • Bainbridge, Decatur, Georgia, USA
+
+Marital Status: Single; Relation to Head: Daughter
+
+1 source
+Possible marriage records
+Search
+Close
+
+1926
+Age
+34
+
+Death of father Robert McTyre (1858–1926)
+
+26 December 1926 • Orlando, Orange, Florida, USA
+
+1953
+Age
+60
+
+Death of mother Evelyn Haynes Harrell (1869–1953)
+
+22 January 1953 • Orange, Florida, United States
+
+1973
+Age
+81
+
+Death of sister Evelyn Adair McTyer (1887–1973)
+
+8 December 1973 • Orlando, Orange, Florida, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1900 United States Federal Census
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Robert McTyre
+
+1858–1926
+
+Evelyn Haynes Harrell
+
+1869–1953
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Merrell /Mctyer/
+    GIVN: Merrell
+    SURN: Mctyer
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Bainbridge, Decatur, Georgia; Page: 5; Enumeration District: 0029; FHL microfilm: 1240191
+      _APID: 1,7602::8636181
+  SEX: F
+  FAMC: @F78@
+  BIRT: 
+    DATE: Oct 1892
+    PLAC: Georgia, USA
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Bainbridge, Decatur, Georgia; Page: 5; Enumeration District: 0029; FHL microfilm: 1240191
+      _APID: 1,7602::8636181
+  RESI: 
+    DATE: 1900
+    PLAC: Bainbridge, Decatur, Georgia, USA
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Bainbridge, Decatur, Georgia; Page: 5; Enumeration District: 0029; FHL microfilm: 1240191
+      _APID: 1,7602::8636181
+    NOTE: Marital Status: Single; Relation to Head: Daughter
+  SOUR: 1900 United States Federal Census @S598775819@
+    PAGE: Year: 1900; Census Place: Bainbridge, Decatur, Georgia; Page: 5; Enumeration District: 0029; FHL microfilm: 1240191
+    _APID: 1,7602::8636181

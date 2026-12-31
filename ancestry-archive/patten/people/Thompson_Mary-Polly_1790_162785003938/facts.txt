@@ -1,0 +1,109 @@
+Name: Mary "Polly" Thompson
+Person ID: 162785003938
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162785003938/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Mary "Polly" Thompson
+
+BIRTH 1790 • North Carolina
+
+DEATH 1845 • Madison, Georgia
+
+5th great-grandmotherAdd tags
+Hints8Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1790
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1790 • North Carolina
+
+Possible marriage records
+Hints
+Close
+
+1822
+Age
+32
+
+Birth of son King William Carrington (1822–1902)
+
+Jan 1822 • Madison, Morgan, Georgia, USA
+
+1840
+Age
+50
+
+Death of husband Osborn Carrington (1786–1840)
+
+Bef. 1840 • Madison Co., GA
+
+1840
+Age
+50
+
+Death of mother Sarah Hodge Saye Thompson (1767–1840)
+
+1840 • Madison, Morgan, Georgia
+
+1845
+Age
+55
+
+Select fact
+Death
+
+1845 • Madison, Georgia
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+James Hardy Thompson SAR
+
+1763–1851
+
+Sarah Hodge Saye Thompson
+
+1767–1840
+
+Spouse and children
+Osborn Carrington
+
+1786–1840
+
+King William Carrington
+
+1822–1902
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Mary "Polly" /Thompson/
+  2 GIVN Mary "Polly"
+  2 SURN Thompson
+  1 SEX F
+  1 FAMC @F94@
+  1 FAMS @F107@
+  1 BIRT
+  2 DATE 1790
+  2 PLAC North Carolina
+  1 DEAT
+  2 DATE 1845
+  2 PLAC Madison, Georgia

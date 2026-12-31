@@ -1,0 +1,199 @@
+Name: Coleman Avery Lineberger
+Person ID: 212261359195
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212261359195/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Coleman Avery Lineberger
+
+BIRTH 29 AUGUST 1885
+
+DEATH 1 MAY 1958
+
+2nd great-granduncleAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1885
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+29 August 1885
+
+Description
+1 source
+
+1906
+Age
+21
+
+Death of mother Margaret Gabriella Lineberger (1849–1906)
+
+23 December 1906
+
+Possible marriage records
+Hints
+Close
+
+1908
+Age
+23
+
+Birth of daughter Mary Lena Beacham (1908–2006)
+
+8 November 1908 • Alexis, Gaston County, North Carolina, United States of America
+
+1913
+Age
+28
+
+Death of sister Laura Eva Linebarger (1877–1913)
+
+21 Nov 1913
+
+1915
+Age
+30
+
+Birth of daughter Maude Esther Fallon (1915–1990)
+
+5 September 1915 • Marshallberg, Carteret County, North Carolina, United States of America
+
+1926
+Age
+40
+
+Death of sister Addie Linebarger (1876–1926)
+
+21 Jun 1926 • Lincoln, North Carolina
+
+1940
+Age
+54
+
+Death of father Adolphus Coleman Lineberger (1851–1940)
+
+23 June 1940 • Lincoln County, North Carolina, United States of America
+
+1946
+Age
+60
+
+Death of sister Mary Ida Lineberger (1869–1946)
+
+10 July 1946 • Charlotte, Mecklenburg County, North Carolina, United States of America
+
+1952
+Age
+66
+
+Death of brother Daniel Edgar Linebarger (1870–1952)
+
+8 July 1952 • Greenville, Greenville, South Carolina, USA
+
+1954
+Age
+68
+
+Death of brother Samuel Linebarger (1873–1954)
+
+15 February 1954 • Richland County, South Carolina, United States of America
+
+1958
+Age
+72
+
+Select fact
+Death
+
+1 May 1958
+
+1 source
+Select fact
+Burial
+
+Alexis, Gaston County, North Carolina, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Adolphus Coleman Lineberger
+
+1851–1940
+
+Margaret Gabriella Lineberger
+
+1849–1906
+
+Siblings
+Spouse and children
+Lula Lineberger
+
+1887–1968
+
+Mary Lena Beacham
+
+1908–2006
+
+Maude Esther Fallon
+
+1915–1990
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Coleman Avery /Lineberger/
+    GIVN: Coleman Avery
+    SURN: Lineberger
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/95369397/coleman-avery-lineberger
+      _APID: 1,60525::50352058
+  SEX: M
+  FAMC: @F45@
+  FAMS: @F33@
+  BIRT: 
+    DATE: 29 August 1885
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/95369397/coleman-avery-lineberger
+      _APID: 1,60525::50352058
+  DEAT: 
+    DATE: 1 May 1958
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/95369397/coleman-avery-lineberger
+      _APID: 1,60525::50352058
+  BURI: 
+    PLAC: Alexis, Gaston County, North Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/95369397/coleman-avery-lineberger
+      _APID: 1,60525::50352058
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    DATA: 
+      WWW: https://www.findagrave.com/memorial/95369397/coleman-avery-lineberger
+    _APID: 1,60525::50352058
+  OBJE: @O171@ (Coleman Lineberger  18 yrs.)
+    _PRIM: Y

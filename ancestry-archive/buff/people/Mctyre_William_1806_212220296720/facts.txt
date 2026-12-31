@@ -1,0 +1,102 @@
+Name: William Mctyre
+Person ID: 212220296720
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212220296720/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+William Mctyre
+
+BIRTH 26 FEB 1806 • Marlboro County, South Carolina, USA
+
+DEATH MAR 1854 • Bibb County, Alabama, USA
+
+3rd great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1806
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+26 Feb 1806 • Marlboro County, South Carolina, USA
+
+1817
+Age
+11
+
+Death of father William Andrew McTyer Jr (1760–1817)
+
+1817 • Marlboro, South Carolina, United States
+
+Possible marriage records
+Search
+Close
+
+1835
+Age
+29
+
+Death of sister Hezikiah Allison (1760–1835)
+
+1835
+
+1854
+Age
+48
+
+Select fact
+Death
+
+Mar 1854 • Bibb County, Alabama, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+William Andrew McTyer Jr
+
+1760–1817
+
+Elizabeth Whittington
+
+1780–1862
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: William /Mctyre/
+    GIVN: William
+    SURN: Mctyre
+  SEX: M
+  FAMC: @F55@
+  BIRT: 
+    DATE: 26 Feb 1806
+    PLAC: Marlboro County, South Carolina, USA
+  DEAT: 
+    DATE: Mar 1854
+    PLAC: Bibb County, Alabama, USA
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 42405617858:1030:75927616

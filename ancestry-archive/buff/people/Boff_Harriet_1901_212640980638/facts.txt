@@ -1,0 +1,134 @@
+Name: Harriet Boff
+Person ID: 212640980638
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212640980638/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Harriet Boff
+
+BIRTH 1901 • Utica, Oneida, New York
+
+DEATH 1971 • Burlington, Chittenden, Vermont
+
+1st cousin 3x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1901
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1901 • Utica, Oneida, New York
+
+1905
+Age
+4
+
+Birth of brother Joseph Buff (1905–1982)
+
+1905 • Utica, Oneida, New York
+
+1923
+Age
+22
+
+Death of mother Ruth Lena Boff (1855–1923)
+
+26 June 1923 • Utica, Oneida County, New York, United States of America
+
+Possible marriage records
+Search
+Close
+
+1925
+Age
+24
+
+Death of sister Sadie Ellis (1882–1925)
+
+12 May 1925 • Utica, Oneida County, New York, United States of America
+
+1925
+Age
+24
+
+Death of sister Anna Boff (1889–1925)
+
+1925 • Saranac Lake, New York
+
+1938
+Age
+37
+
+Death of father William "Movsha Vulf" Boff (1862–1938)
+
+13 October 1938 • Utica, Oneida County, New York, United States of America
+
+1959
+Age
+58
+
+Death of brother Arthur Boff (1886–1959)
+
+14 November 1959 • Syracuse, Onondaga County, New York, United States of America
+
+1971
+Age
+70
+
+Select fact
+Death
+
+1971 • Burlington, Chittenden, Vermont
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+William "Movsha Vulf" Boff
+
+1862–1938
+
+Ruth Lena Boff
+
+1855–1923
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Harriet /Boff/
+    GIVN: Harriet
+    SURN: Boff
+  SEX: F
+  FAMC: @F14@
+  BIRT: 
+    DATE: 1901
+    PLAC: Utica, Oneida, New York
+  DEAT: 
+    DATE: 1971
+    PLAC: Burlington, Chittenden, Vermont
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 242628951367:1030:201837478

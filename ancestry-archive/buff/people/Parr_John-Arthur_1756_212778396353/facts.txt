@@ -1,0 +1,107 @@
+Name: John Arthur Parr Sr
+Person ID: 212778396353
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212778396353/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+John Arthur Parr Sr
+
+BIRTH 1756 • Essex County, Virginia, British Colonial America
+
+DEATH 1825/1826 • Lincoln County, Tennessee, USA
+
+5th great-grandfatherAdd tags
+Hints13Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1756
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1756 • Essex County, Virginia, British Colonial America
+
+Possible marriage records
+Search
+Close
+
+1788
+Age
+32
+
+Death of father Capt William Parr (1707–1788)
+
+Oct 1788 • , Caswell, North Carolina, USA
+
+1789
+Age
+33
+
+Birth of daughter Susannah Parr (1789–1846)
+
+28 May 1789 • Lincoln, North Carolina, USA
+
+1793
+Age
+37
+
+Death of mother Mary Agnes Bush (1724–1793)
+
+1793 • Caswell, North Carolina, United States
+
+1825
+Age
+69
+
+Select fact
+Death
+
+1825/1826 • Lincoln County, Tennessee, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Capt William Parr
+
+1707–1788
+
+Mary Agnes Bush
+
+1724–1793
+
+Spouse and children
+Add spouse
+Susannah Parr
+
+1789–1846
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: John Arthur /Parr/ Sr
+    GIVN: John Arthur
+    SURN: Parr
+    NSFX: Sr
+  SEX: M
+  FAMC: @F53@
+  FAMS: @F92@
+  BIRT: 
+    DATE: 1756
+    PLAC: Essex County, Virginia, British Colonial America
+  DEAT: 
+    DATE: 1825/1826
+    PLAC: Lincoln County, Tennessee, USA

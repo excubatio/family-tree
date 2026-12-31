@@ -1,0 +1,129 @@
+Name: Mary Alice Estes
+Person ID: 212221824383
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212221824383/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Mary Alice Estes
+
+BIRTH 3 APR 1862 • , , Alabama, USA
+
+DEATH 16 APR 1920 • , , Alabama, USA
+
+2nd great-grandauntAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1862
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+3 Apr 1862 • , , Alabama, USA
+
+1864
+Age
+2
+
+Birth of sister Joanna Florence Estes (1864–1911)
+
+28 May 1864 • , , Alabama, USA
+
+Possible marriage records
+Search
+Close
+
+1886
+Age
+24
+
+Death of brother Thomas Estes (1854–1886)
+
+23 Nov 1886
+
+1889
+Age
+27
+
+Death of mother Harriet Martha Holmes (1825–1889)
+
+29 Oct 1889 • ,Cherokee County,Alabama,United States (?)
+
+1893
+Age
+30
+
+Death of father James Arthur Estes (1821–1893)
+
+4 January 1893 • Cherokee County,Alabama,United States (?)
+
+1911
+Age
+49
+
+Death of sister Joanna Florence Estes (1864–1911)
+
+27 Jun 1911 • , , Alabama, USA
+
+1920
+Age
+58
+
+Select fact
+Death
+
+16 Apr 1920 • , , Alabama, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+James Arthur Estes
+
+1821–1893
+
+Harriet Martha Holmes
+
+1825–1889
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Mary Alice /Estes/
+    GIVN: Mary Alice
+    SURN: Estes
+  SEX: F
+  FAMC: @F72@
+  BIRT: 
+    DATE: 3 Apr 1862
+    PLAC: , , Alabama, USA
+  DEAT: 
+    DATE: 16 Apr 1920
+    PLAC: , , Alabama, USA
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 382094844457:1030:49054888
+  OBJE: @O103@ (Mary Alice Penny)
+    _PRIM: Y
+  OBJE: @O111@ (Mary Alice Penny)

@@ -1,0 +1,113 @@
+Name: Susie Wiebelhaus
+Person ID: 162221343790
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162221343790/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Susie Wiebelhaus
+
+BIRTH 25 FEB 1883 • Bow Valley, Cedar County, Nebraska, USA
+
+DEATH 25 FEB 1883 • Bow Valley, Cedar County, Nebraska, USA
+
+2nd great-grandauntAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1883
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+25 Feb 1883 • Bow Valley, Cedar County, Nebraska, USA
+
+Description
+1 source
+
+1883
+
+Select fact
+Death
+
+25 Feb 1883 • Bow Valley, Cedar County, Nebraska, USA
+
+1910
+
+Select fact
+Residence
+
+1910 • Wynot, Cedar, Nebraska, USA
+
+Marital Status: Single; Relation to Head of House: Daughter
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Herman Wiebelhaus
+
+1826–1893
+
+Ann Marie Pietz
+
+1843–1922
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Susie /Wiebelhaus/
+  2 GIVN Susie
+  2 SURN Wiebelhaus
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Wynot, Cedar, Nebraska; Roll: T624_840; Page: 11A; Enumeration District: 0036; FHL microfilm: 1374853
+  3 _APID 1,7884::160739091
+  1 SEX F
+  1 FAMC @F9@
+  1 BIRT
+  2 DATE 25 Feb 1883
+  2 PLAC Bow Valley, Cedar County, Nebraska, USA
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Wynot, Cedar, Nebraska; Roll: T624_840; Page: 11A; Enumeration District: 0036; FHL microfilm: 1374853
+  3 _APID 1,7884::160739091
+  1 RESI
+  2 DATE 1910
+  2 PLAC Wynot, Cedar, Nebraska, USA
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Wynot, Cedar, Nebraska; Roll: T624_840; Page: 11A; Enumeration District: 0036; FHL microfilm: 1374853
+  3 _APID 1,7884::160739091
+  2 NOTE Marital Status: Single; Relation to Head of House: Daughter
+  1 DEAT
+  2 DATE 25 Feb 1883
+  2 PLAC Bow Valley, Cedar County, Nebraska, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 192042327530:1030:69858823
+  1 SOUR @S_2081925528@
+  2 PAGE Year: 1910; Census Place: Wynot, Cedar, Nebraska; Roll: T624_840; Page: 11A; Enumeration District: 0036; FHL microfilm: 1374853
+  2 _APID 1,7884::160739091

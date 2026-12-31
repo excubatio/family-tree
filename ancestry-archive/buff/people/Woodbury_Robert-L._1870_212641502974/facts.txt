@@ -1,0 +1,157 @@
+Name: Robert L. Woodbury
+Person ID: 212641502974
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212641502974/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Robert L. Woodbury
+
+BIRTH ABT 1870 • Gadsden County, Florida, USA
+
+DEATH Unknown
+
+great-granduncleAdd tags
+Hints3Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1870
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+abt 1870 • Gadsden County, Florida, USA
+
+1882
+Age
+12
+
+Birth of brother Thomas Dee Woodbery (1882–1953)
+
+30 Aug 1882 • Florida, USA
+
+1882
+Age
+12
+
+Birth of brother Richard Collins Woodbery Sr (1882–1956)
+
+23 November 1882 • Quincy, Gadsden, Florida, USA
+
+1888
+Age
+18
+
+Birth of brother Raymond Jones Woodberry (1888–1927)
+
+17 January 1888 • Quincy, Gadsden, Florida, United States
+
+1892
+Age
+22
+
+Death of father Edward Benson Woodbery (1846–1892)
+
+24 October 1892 • Thomas, Georgia
+
+Possible marriage records
+Search
+Close
+
+1918
+Age
+48
+
+Death of mother Mary Eugenia Jones (1847–1918)
+
+18 June 1918
+
+1927
+Age
+57
+
+Death of brother Raymond Jones Woodberry (1888–1927)
+
+3 February 1927 • Orange, Florida, United States
+
+1937
+Age
+67
+
+Death of brother Edward Banks Woodbery (1870–1937)
+
+28 January 1937 • Thomasville, Thomas, Georgia, USA
+
+1949
+Age
+79
+
+Death of brother Samuel R Woodberry (1868–1949)
+
+1949 • Gadsden, Florida, United States
+
+1953
+Age
+83
+
+Death of brother Thomas Dee Woodbery (1882–1953)
+
+20 June 1953 • Hillsborough, Florida, United States
+
+1956
+Age
+86
+
+Death of brother Richard Collins Woodbery Sr (1882–1956)
+
+13 November 1956 • Orlando, Orange, Florida, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Edward Benson Woodbery
+
+1846–1892
+
+Mary Eugenia Jones
+
+1847–1918
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Robert L. /Woodbury/
+    GIVN: Robert L.
+    SURN: Woodbury
+  SEX: M
+  FAMC: @F81@
+  BIRT: 
+    DATE: abt 1870
+    PLAC: Gadsden County, Florida, USA
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 6021336728:1030:6220653
+    _APID: 18016112973:1030:22731763
+    _APID: 42426144284:1030:80692456
+    _APID: 272396293784:1030:12249571

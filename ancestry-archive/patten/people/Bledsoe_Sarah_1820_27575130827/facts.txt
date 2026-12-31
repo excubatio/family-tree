@@ -1,0 +1,121 @@
+Name: Sarah Bledsoe
+Person ID: 27575130827
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27575130827/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Sarah Bledsoe
+
+BIRTH 1820
+
+DEATH Unknown
+
+wife of 5th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1820
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1820
+
+1838
+Age
+18
+
+Select fact
+Marriage
+
+1838
+
+Hanon David Bray
+
+1779–1850
+
+1845
+Age
+25
+
+Select fact
+Marriage
+
+18 Aug 1845 • Surry, North Carolina, USA
+
+Hanon David Bray
+
+1779–1850
+
+1 source
+
+1850
+Age
+30
+
+Death of husband Hanon David Bray (1779–1850)
+
+18 Jul 1850 • Eldora, Surry, North Carolina, United States
+
+Possible death records
+Search
+Close
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+North Carolina, Index to Marriage Bonds, 1741-1868
+
+Select source
+
+North Carolina, Marriage Records, 1741-2011
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse
+Hanon David Bray
+
+1779–1850
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Sarah /Bledsoe/
+  2 GIVN Sarah
+  2 SURN Bledsoe
+  2 SOUR @S306576377@
+  3 _APID 1,4802::1013641
+  2 SOUR @S306588341@
+  3 _APID 1,60548::13765074
+  1 SEX F
+  1 FAMS @F124@
+  1 BIRT
+  2 DATE 1820
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 1820817613:1030:26319329
+  2 _APID 2016106178:1030:26541412
+  1 SOUR @S306576377@
+  2 _APID 1,4802::1013641
+  1 SOUR @S306588341@
+  2 _APID 1,60548::13765074

@@ -1,0 +1,194 @@
+Name: Robert Patton
+Person ID: 162691328111
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162691328111/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Robert Patton
+
+BIRTH 3 NOV 1748 • Chester, Pennsylvania, United States
+
+DEATH 11 MAR 1813 • Dysartville, McDowell, North Carolina, United States
+
+6th great-granduncleAdd tags
+Hints3Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1748
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+3 Nov 1748 • Chester, Pennsylvania, United States
+
+1749
+Age
+1
+
+Birth of sister Margaret Patton (1749–1814)
+
+1749 • Rowan, North Carolina, United States
+
+1752
+Age
+4
+
+Birth of sibling William Patton (1752–1828)
+
+1752 • Lancaster County, Pennsylvania, United States of America
+
+1753
+Age
+4
+
+Birth of sister Mary Martha Patton (1753–1800)
+
+4 Apr 1753 • Rowan, Bladen, North Carolina, United States
+
+1761
+Age
+13
+
+Birth of brother Samuel Patton Sr (1761–1810)
+
+1761 • Rowan County, North Carolina, United States of America
+
+Possible marriage records
+Search
+Close
+
+1772
+Age
+23
+
+Death of father Capt. Robert Patton (1715–1772)
+
+6 May 1772 • Hiwassee Reservoir, Cherokee, North Carolina, United States
+
+1795
+Age
+47
+
+Death of brother Francis Patton (1746–1795)
+
+1795 • Morgantown, Alamance, North Carolina, United States
+
+1800
+Age
+52
+
+Death of sister Mary Martha Patton (1753–1800)
+
+1800 • Burke County, , North Carolina Buried at Drucilla Presbyterian Cemetery, Dysartsville, N
+
+1803
+Age
+54
+
+Death of mother Charity Isabella Leyestisky 'Lightsky' (Cherokee-"Appearing Day") (1724–1803)
+
+29 May 1803 • Newtown, Madison County, Georgia, United States of America
+
+1810
+Age
+61
+
+Death of brother Samuel Patton Sr (1761–1810)
+
+10 July 1810 • Elbert Co, GA, Georgia, USA
+
+1813
+Age
+64
+
+Select fact
+Death
+
+11 Mar 1813 • Dysartville, McDowell, North Carolina, United States
+
+1 source
+Select fact
+Burial
+
+Dysartsville, McDowell County, North Carolina, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Capt. Robert Patton
+
+1715–1772
+
+Charity Isabella Leyestisky 'Lightsky' (Cherokee-"Appearing Day")
+
+1724–1803
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Robert /Patton/
+  2 GIVN Robert
+  2 SURN Patton
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/15177106/robert-patton
+  3 _APID 1,60525::86184419
+  1 SEX M
+  1 FAMC @F99@
+  1 BIRT
+  2 DATE 3 Nov 1748
+  2 PLAC Chester, Pennsylvania, United States
+  1 BIRT
+  2 DATE 3 February 1748
+  2 PLAC Chester, Pennsylvania, United States
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/15177106/robert-patton
+  3 _APID 1,60525::86184419
+  1 DEAT
+  2 DATE 11 Mar 1813
+  2 PLAC Dysartville, McDowell, North Carolina, United States
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/15177106/robert-patton
+  3 _APID 1,60525::86184419
+  1 BURI
+  2 PLAC Dysartsville, McDowell County, North Carolina, United States of America
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/15177106/robert-patton
+  3 _APID 1,60525::86184419
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 112141201270:1030:90494741
+  1 SOUR @S_964092360@
+  2 DATA
+  3 WWW https://www.findagrave.com/memorial/15177106/robert-patton
+  2 _APID 1,60525::86184419

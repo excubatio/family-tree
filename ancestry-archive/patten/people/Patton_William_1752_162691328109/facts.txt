@@ -1,0 +1,193 @@
+Name: William Patton
+Person ID: 162691328109
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162691328109/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+William Patton
+
+BIRTH 1752 • Lancaster County, Pennsylvania, United States of America
+
+DEATH AUGUST 1828 • Jackson County, Georgia, United States of America
+
+6th great-grandaunt/granduncleAdd tags
+Hints2Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1752
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1752 • Lancaster County, Pennsylvania, United States of America
+
+Description
+1 source
+
+1753
+Age
+1
+
+Birth of sister Mary Martha Patton (1753–1800)
+
+4 Apr 1753 • Rowan, Bladen, North Carolina, United States
+
+1761
+Age
+9
+
+Birth of brother Samuel Patton Sr (1761–1810)
+
+1761 • Rowan County, North Carolina, United States of America
+
+1772
+Age
+20
+
+Death of father Capt. Robert Patton (1715–1772)
+
+6 May 1772 • Hiwassee Reservoir, Cherokee, North Carolina, United States
+
+Possible marriage records
+Search
+Close
+
+1795
+Age
+43
+
+Death of brother Francis Patton (1746–1795)
+
+1795 • Morgantown, Alamance, North Carolina, United States
+
+1800
+Age
+48
+
+Death of sister Mary Martha Patton (1753–1800)
+
+1800 • Burke County, , North Carolina Buried at Drucilla Presbyterian Cemetery, Dysartsville, N
+
+1803
+Age
+51
+
+Death of mother Charity Isabella Leyestisky 'Lightsky' (Cherokee-"Appearing Day") (1724–1803)
+
+29 May 1803 • Newtown, Madison County, Georgia, United States of America
+
+1810
+Age
+58
+
+Death of brother Samuel Patton Sr (1761–1810)
+
+10 July 1810 • Elbert Co, GA, Georgia, USA
+
+1813
+Age
+61
+
+Death of brother Robert Patton (1748–1813)
+
+11 Mar 1813 • Dysartville, McDowell, North Carolina, United States
+
+1814
+Age
+62
+
+Death of sister Margaret Patton (1749–1814)
+
+27 Apr 1814 • Buncombe, North Carolina, United States
+
+1828
+Age
+76
+
+Select fact
+Death
+
+August 1828 • Jackson County, Georgia, United States of America
+
+1 source
+Select fact
+Burial
+
+Carlton, Madison County, Georgia, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Capt. Robert Patton
+
+1715–1772
+
+Charity Isabella Leyestisky 'Lightsky' (Cherokee-"Appearing Day")
+
+1724–1803
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME William /Patton/
+  2 GIVN William
+  2 SURN Patton
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/112629422/william-patton
+  3 _APID 1,60525::58016689
+  1 FAMC @F99@
+  1 BIRT
+  2 DATE 1752
+  2 PLAC Lancaster County, Pennsylvania, United States of America
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/112629422/william-patton
+  3 _APID 1,60525::58016689
+  1 DEAT
+  2 DATE August 1828
+  2 PLAC Jackson County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/112629422/william-patton
+  3 _APID 1,60525::58016689
+  1 BURI
+  2 PLAC Carlton, Madison County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/112629422/william-patton
+  3 _APID 1,60525::58016689
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 112148760433:1030:90494741
+  1 SOUR @S_964092360@
+  2 DATA
+  3 WWW https://www.findagrave.com/memorial/112629422/william-patton
+  2 _APID 1,60525::58016689

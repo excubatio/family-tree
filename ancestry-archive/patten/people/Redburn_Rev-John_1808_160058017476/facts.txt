@@ -1,0 +1,406 @@
+Name: Rev John Redburn
+Person ID: 160058017476
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/160058017476/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Rev John Redburn
+
+BIRTH 18 APR 1808 • Washington, Maryland, United States
+
+DEATH 25 APRIL 1898 • Appanoose, Iowa, United States
+
+4th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1808
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+18 Apr 1808 • Washington, Maryland, United States
+
+Description
+4 sources
+
+1834
+Age
+25
+
+Select fact
+Marriage
+
+19 Jan 1834 • Franklin, Illinois, United States
+
+Prudence Summers
+
+1811–1840
+
+1840
+Age
+32
+
+Death of wife Prudence Summers (1811–1840)
+
+23 Sep 1840
+
+1840
+Age
+32
+
+Select fact
+Residence
+
+1840 • Franklin, Illinois, USA
+
+Description
+1 source
+
+1841
+Age
+33
+
+Select fact
+Marriage
+
+29 Dec 1841 • Franklin, Illinois, USA
+
+Rachel Jane Sullivan
+
+1821–1900
+
+2 sources
+
+1841
+Age
+33
+
+Select fact
+Marriage
+
+29 Dec 1841 • Franklin, Illinois
+
+1 source
+
+1842
+Age
+34
+
+Birth of daughter Rebecca Susan Redburn (1842–1933)
+
+11 JUN 1842 • Franklin, Illinois, USA
+
+1850
+Age
+42
+
+Select fact
+Residence
+
+1850 • Franklin, Illinois, USA
+
+Description
+1 source
+
+1850
+Age
+42
+
+Death of father William Redburn (1775–1850)
+
+1850 • Gibson, Indiana, United States
+
+1850
+Age
+42
+
+Death of mother Catherine Barnhart (1780–1850)
+
+1850 • Gibson, Indiana, United States
+
+1860
+Age
+52
+
+Select fact
+Residence
+
+1860 • Mound, Livingston, Missouri, USA
+
+Description
+1 source
+
+1880
+Age
+72
+
+Select fact
+Residence
+
+1880 • Moulton, Appanoose, Iowa, USA
+
+Marital status: Married; Relation to Head of House: Self
+
+1 source
+
+1885
+Age
+77
+
+Select fact
+Residence
+
+1885 • Moulton, Appanoose, Iowa, USA
+
+Marital Status: Married
+
+1 source
+
+1898
+Age
+90
+
+Select fact
+Death
+
+25 April 1898 • Appanoose, Iowa, United States
+
+1 source
+Select fact
+Burial
+
+Moulton, Appanoose County, Iowa, USA
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1840 United States Federal Census
+
+Select source
+
+1850 United States Federal Census
+
+Select source
+
+1860 United States Federal Census
+
+Select source
+
+1880 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Illinois, Compiled Marriages, 1790-1860
+
+Select source
+
+Illinois, Compiled Marriages, 1790-1860
+
+Select source
+
+Illinois, Compiled Marriages, 1791-1850
+
+Select source
+
+Iowa, Marriage Records, 1880-1937
+
+Select source
+
+Iowa, Select Marriages, 1809-1992
+
+Select source
+
+Iowa, State Census Collection, 1836-1925
+
+Select source
+
+Montana, County Marriages, 1865-1950
+
+Select source
+
+U.S. General Land Office Records, 1796-1907
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+William Redburn
+
+1775–1850
+
+Catherine Barnhart
+
+1780–1850
+
+Spouse
+Prudence Summers
+
+1811–1840
+
+Spouse and children
+Rachel Jane Sullivan
+
+1821–1900
+
+Rebecca Susan Redburn
+
+1842–1933
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Rev John /Redburn/
+  2 GIVN Rev John
+  2 SURN Redburn
+  2 SOUR @S_964048589@
+  3 _APID 1,1084::7598913
+  2 SOUR @S306577300@
+  3 _APID 1,1246::488958
+  2 SOUR @S306577312@
+  3 _APID 1,2086::19044
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Moulton, Appanoose, Iowa; Roll: 326; Family History Film: 1254326; Page: 607A; Enumeration District: 022; Image: 0296
+  3 _APID 1,6742::32217381
+  2 SOUR @S_964048327@
+  3 PAGE Year: 1860; Census Place: Mound, Livingston, Missouri; Roll: M653_630; Page: 918; Image: 318; Family History Library Film: 803630
+  3 _APID 1,7667::40419152
+  2 SOUR @S306577257@
+  3 _APID 1,7851::119796
+  3 _APID 1,7851::141670
+  2 SOUR @S_964085763@
+  3 PAGE Year: 1850; Census Place: Franklin, Illinois; Roll: M432_106; Page: 26B; Image: 253
+  3 _APID 1,8054::19165488
+  2 SOUR @S_964048259@
+  3 PAGE Year: 1840; Census Place: Franklin, Illinois; Roll: 59; Page: 191; Image: 391; Family History Library Film: 0007642
+  3 _APID 1,8057::3077405
+  2 SOUR @S306577172@
+  3 _APID 1,8823::1353993857
+  2 SOUR @S_964048484@
+  3 _APID 1,60284::2609823
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::98194114
+  1 NAME John /Ridburne/
+  2 GIVN John
+  2 SURN Ridburne
+  2 SOUR @S306577188@
+  3 _APID 1,60062::424073
+  1 SEX M
+  1 FAMC @F1@
+  1 FAMS @F2@
+  1 FAMS @F91@
+  1 BIRT
+  2 DATE 18 Apr 1808
+  2 PLAC Washington, Maryland, United States
+  2 SOUR @S_964048589@
+  3 _APID 1,1084::7598913
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Moulton, Appanoose, Iowa; Roll: 326; Family History Film: 1254326; Page: 607A; Enumeration District: 022; Image: 0296
+  3 _APID 1,6742::32217381
+  2 SOUR @S_964048327@
+  3 PAGE Year: 1860; Census Place: Mound, Livingston, Missouri; Roll: M653_630; Page: 918; Image: 318; Family History Library Film: 803630
+  3 _APID 1,7667::40419152
+  2 SOUR @S_964085763@
+  3 PAGE Year: 1850; Census Place: Franklin, Illinois; Roll: M432_106; Page: 26B; Image: 253
+  3 _APID 1,8054::19165488
+  1 MARR
+  2 DATE 29 Dec 1841
+  2 PLAC Franklin, Illinois
+  2 SOUR @S306577257@
+  3 _APID 1,7851::141670
+  1 RESI
+  2 DATE 1840
+  2 PLAC Franklin, Illinois, USA
+  2 SOUR @S_964048259@
+  3 PAGE Year: 1840; Census Place: Franklin, Illinois; Roll: 59; Page: 191; Image: 391; Family History Library Film: 0007642
+  3 _APID 1,8057::3077405
+  1 RESI
+  2 DATE 1850
+  2 PLAC Franklin, Illinois, USA
+  2 SOUR @S_964085763@
+  3 PAGE Year: 1850; Census Place: Franklin, Illinois; Roll: M432_106; Page: 26B; Image: 253
+  3 _APID 1,8054::19165488
+  1 RESI
+  2 DATE 1860
+  2 PLAC Mound, Livingston, Missouri, USA
+  2 SOUR @S_964048327@
+  3 PAGE Year: 1860; Census Place: Mound, Livingston, Missouri; Roll: M653_630; Page: 918; Image: 318; Family History Library Film: 803630
+  3 _APID 1,7667::40419152
+  1 RESI
+  2 DATE 1880
+  2 PLAC Moulton, Appanoose, Iowa, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Moulton, Appanoose, Iowa; Roll: 326; Family History Film: 1254326; Page: 607A; Enumeration District: 022; Image: 0296
+  3 _APID 1,6742::32217381
+  2 NOTE Marital status: Married; Relation to Head of House: Self
+  1 RESI
+  2 DATE 1885
+  2 PLAC Moulton, Appanoose, Iowa, USA
+  2 SOUR @S_964048589@
+  3 _APID 1,1084::7598913
+  2 NOTE Marital Status: Married
+  1 DEAT
+  2 DATE 25 April 1898
+  2 PLAC Appanoose, Iowa, United States
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::98194114
+  1 BURI
+  2 PLAC Moulton, Appanoose County, Iowa, USA
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::98194114
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 1262281576:1030:22575998
+  1 SOUR @S_964048589@
+  2 _APID 1,1084::7598913
+  1 SOUR @S306577300@
+  2 _APID 1,1246::488958
+  1 SOUR @S306577312@
+  2 _APID 1,2086::19044
+  1 SOUR @S_2081925444@
+  2 PAGE Year: 1880; Census Place: Moulton, Appanoose, Iowa; Roll: 326; Family History Film: 1254326; Page: 607A; Enumeration District: 022; Image: 0296
+  2 _APID 1,6742::32217381
+  1 SOUR @S_964048327@
+  2 PAGE Year: 1860; Census Place: Mound, Livingston, Missouri; Roll: M653_630; Page: 918; Image: 318; Family History Library Film: 803630
+  2 _APID 1,7667::40419152
+  1 SOUR @S306577257@
+  2 _APID 1,7851::119796
+  2 _APID 1,7851::141670
+  1 SOUR @S_964085763@
+  2 PAGE Year: 1850; Census Place: Franklin, Illinois; Roll: M432_106; Page: 26B; Image: 253
+  2 _APID 1,8054::19165488
+  1 SOUR @S_964048259@
+  2 PAGE Year: 1840; Census Place: Franklin, Illinois; Roll: 59; Page: 191; Image: 391; Family History Library Film: 0007642
+  2 _APID 1,8057::3077405
+  1 SOUR @S306577172@
+  2 _APID 1,8823::1353993857
+  1 SOUR @S306577188@
+  2 _APID 1,60062::424073
+  1 SOUR @S_964048484@
+  2 _APID 1,60284::2609823
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::98194114
+  1 OBJE @O323@
+  2 _PRIM Y

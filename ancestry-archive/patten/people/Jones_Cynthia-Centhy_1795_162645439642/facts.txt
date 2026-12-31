@@ -1,0 +1,112 @@
+Name: Cynthia "Centhy" Jones
+Person ID: 162645439642
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162645439642/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Cynthia "Centhy" Jones
+
+BIRTH 1795 • Oglethorpe County, Georgia, USA
+
+DEATH 1850 • Madison County, Georgia, USA
+
+maternal grandmother of husband of 2nd cousin 4x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1795
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1795 • Oglethorpe County, Georgia, USA
+
+1813
+Age
+18
+
+Select fact
+Marriage
+
+23 Feb 1813 • Oglethorpe, Georgia, USA
+
+1823
+Age
+28
+
+Birth of daughter Catherine Cheatham (1823–1897)
+
+Mar 16 1823 • Oglethorpe County, Georgia, USA
+
+1850
+Age
+55
+
+Select fact
+Marriage
+
+Bet. 1850–1860 • Comer, Madison, Georgia, USA
+
+1850
+Age
+55
+
+Select fact
+Death
+
+1850 • Madison County, Georgia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Lucy Winneford Foster
+
+1770–1860
+
+Spouse and children
+Isham (Josiah) Cheatham
+
+1790–1882
+
+Catherine Cheatham
+
+1823–1897
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Cynthia "Centhy" /Jones/
+  2 GIVN Cynthia "Centhy"
+  2 SURN Jones
+  1 SEX F
+  1 FAMC @F161@
+  1 FAMS @F89@
+  1 BIRT
+  2 DATE 1795
+  2 PLAC Oglethorpe County, Georgia, USA
+  1 MARR
+  2 DATE 23 Feb 1813
+  2 PLAC Oglethorpe, Georgia, USA
+  1 MARR
+  2 DATE Bet. 1850–1860
+  2 PLAC Comer, Madison, Georgia, USA
+  1 DEAT
+  2 DATE 1850
+  2 PLAC Madison County, Georgia, USA
+  1 OBJE @O325@
+  2 _PRIM Y

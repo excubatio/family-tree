@@ -1,0 +1,490 @@
+Name: Henry Eldon Bray
+Person ID: 160058100111
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/160058100111/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Henry Eldon Bray
+
+BIRTH 26 JANUARY 1901 • Colorado
+
+DEATH 28 NOVEMBER 1988 • Napa
+
+great-granduncleAdd tags
+Hints9Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1901
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+26 January 1901 • Colorado
+
+Description
+13 sources
+
+1900
+
+Select fact
+Residence
+
+1900 • Precincts 1-6, Baca, Colorado, USA
+
+Marital Status: Single; Relation to Head of House: Son
+
+1 source
+
+1904
+Age
+3
+
+Birth of sister Hazel Ruth Bray (1904–1985)
+
+31 Oct 1904 • Colorado
+
+1907
+Age
+6
+
+Birth of sister Irma Fay Bray (1907–2002)
+
+16 June 1907 • Colorado
+
+1910
+Age
+9
+
+Select fact
+Residence
+
+1910 • Kinsley, Edwards, Kansas, USA
+
+Marital Status: Single; Relation to Head of House: Son
+
+1 source
+
+1918
+Age
+17
+
+Select fact
+Military
+
+17 Mar 1918
+
+Description
+1 source
+
+1918
+Age
+17
+
+Death of mother Artie Meatrice King (1880–1918)
+
+28 Dec 1918 • Missouri
+
+1920
+Age
+19
+
+Select fact
+Residence
+
+1920 • Fowler, Otero, Colorado, USA
+
+Marital Status: Single; Relation to Head of House: Roomer
+
+1 source
+Possible marriage records
+Search
+Close
+
+1930
+Age
+29
+
+Select fact
+Residence
+
+1930 • Boise City, Cimarron, Oklahoma
+
+Marital Status: Married; Relation to Head of House: Head
+
+1 source
+
+1935
+Age
+34
+
+Select fact
+Residence
+
+1935 • Rural, Crowley, Colorado
+
+Description
+1 source
+
+1940
+Age
+39
+
+Select fact
+Residence
+
+1 Apr 1940 • Otero, Colorado, USA
+
+Marital Status: Married; Relation to Head of House: Head
+
+1 source
+
+1942
+Age
+41
+
+Select fact
+Residence
+
+1942 • Manzanola, Otero, Colorado, USA
+
+Relation to Head: Self
+
+1 source
+
+1965
+Age
+64
+
+Death of father Dr William Henry Bray (1879–1965)
+
+14 Nov 1965 • Fowler, Otero, Colorado, USA
+
+1985
+Age
+84
+
+Death of sister Hazel Ruth Bray (1904–1985)
+
+10 Nov 1985 • Port Monmouth, Monmouth, New Jersey, United States of America
+
+1988
+Age
+87
+
+Select fact
+Death
+
+28 November 1988 • Napa
+
+6 sources
+Select fact
+Burial
+
+Covina, Los Angeles County, California, USA
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+1920 United States Federal Census
+
+Select source
+
+1930 United States Federal Census
+
+Select source
+
+1940 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Beta: Newspapers.com Obituary Index, 1940-1955
+
+Select source
+
+California, Death Index, 1940-1997
+
+Select source
+
+Colorado, County Marriages and State Indexes, 1862-2006
+
+Select source
+
+Geneanet Community Trees Index
+
+Select source
+
+Social Security Death Index
+
+Select source
+
+U.S. WWII Draft Cards Young Men, 1940-1947
+
+Select source
+
+U.S., Department of Veterans Affairs BIRLS Death File, 1850-2010
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Select source
+
+U.S., Social Security Applications and Claims Index, 1936-2007
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Dr William Henry Bray
+
+1879–1965
+
+Artie Meatrice King
+
+1880–1918
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Henry Eldon /Bray/
+  2 GIVN Henry Eldon
+  2 SURN Bray
+  2 SOUR @S305272065@
+  3 PAGE The National Archives in St. Louis, Missouri; St. Louis, Missouri; WWII Draft Registration Cards for Colorado, 10/16/1940-03/31/1947; Record Group: Records of the Selective Service System, 147; Box: 27
+  3 _APID 1,2238::5246091
+  2 SOUR @S306595832@
+  3 _APID 1,2441::13144193
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: Otero, Colorado; Roll: T627_473; Page: 1A; Enumeration District: 45-35
+  3 _APID 1,2442::40467639
+  2 SOUR @S_2081920567@
+  3 PAGE Number: 521-18-2137; Issue State: Colorado; Issue Date: Before 1951
+  3 _APID 1,3693::6601375
+  2 SOUR @S306595837@
+  3 PAGE Date: 1988-11-28
+  3 _APID 1,5180::815282
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Fowler, Otero, Colorado; Roll: T625_169; Page: 1B; Enumeration District: 174; Image: 449
+  3 _APID 1,6061::19453466
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: Boise City, Cimarron, Oklahoma; Roll: 1897; Page: 8A; Enumeration District: 0001; Image: 404.0; FHL microfilm: 2341631
+  3 _APID 1,6224::46757211
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Precincts 1-6, Baca, Colorado; Roll: 121; Page: 10A; Enumeration District: 0002; FHL microfilm: 1240121
+  3 _APID 1,7602::6692749
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Kinsley, Edwards, Kansas; Roll: T624_438; Page: 10B; Enumeration District: 0035; FHL microfilm: 1374451
+  3 _APID 1,7884::132812905
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::45630636
+  2 SOUR @S306590262@
+  3 _APID 1,61366::43519
+  2 SOUR @S340086946@
+  3 PAGE The Daily Register; Publication Date: 17/ Nov/ 1965; Publication Place: Red Bank, New Jersey, United States of America; URL: https://www.newspapers.com/image/516597636/?article=cbf5bc59-0a9d-4124-ba0e-6cda52d9e58c&focus=0.028361555,0.3978298,0.1502
+  4 CONC 0068,0.5
+  3 _APID 1,61843::122966215
+  2 SOUR @S401604776@
+  3 DATA
+  4 WWW https://gw.geneanet.org/flohunt?n=bray&oc=&p=henry+eldon
+  3 _APID 1,62476::5517178153
+  1 NAME Henry Eldon /Bray/
+  2 GIVN Henry Eldon
+  2 SURN Bray
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::54896089
+  1 SEX M
+  2 SOUR @S401604776@
+  3 DATA
+  4 WWW https://gw.geneanet.org/flohunt?n=bray&oc=&p=henry+eldon
+  3 _APID 1,62476::5517178153
+  1 FAMC @F125@
+  1 BIRT
+  2 DATE 26 January 1901
+  2 PLAC Colorado
+  2 SOUR @S305272065@
+  3 PAGE The National Archives in St. Louis, Missouri; St. Louis, Missouri; WWII Draft Registration Cards for Colorado, 10/16/1940-03/31/1947; Record Group: Records of the Selective Service System, 147; Box: 27
+  3 _APID 1,2238::5246091
+  2 SOUR @S306595832@
+  3 _APID 1,2441::13144193
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: Otero, Colorado; Roll: T627_473; Page: 1A; Enumeration District: 45-35
+  3 _APID 1,2442::40467639
+  2 SOUR @S_2081920567@
+  3 PAGE Number: 521-18-2137; Issue State: Colorado; Issue Date: Before 1951
+  3 _APID 1,3693::6601375
+  2 SOUR @S306595837@
+  3 PAGE Date: 1988-11-28
+  3 _APID 1,5180::815282
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Fowler, Otero, Colorado; Roll: T625_169; Page: 1B; Enumeration District: 174; Image: 449
+  3 _APID 1,6061::19453466
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: Boise City, Cimarron, Oklahoma; Roll: 1897; Page: 8A; Enumeration District: 0001; Image: 404.0; FHL microfilm: 2341631
+  3 _APID 1,6224::46757211
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Precincts 1-6, Baca, Colorado; Roll: 121; Page: 10A; Enumeration District: 0002; FHL microfilm: 1240121
+  3 _APID 1,7602::6692749
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Kinsley, Edwards, Kansas; Roll: T624_438; Page: 10B; Enumeration District: 0035; FHL microfilm: 1374451
+  3 _APID 1,7884::132812905
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::54896089
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::45630636
+  2 SOUR @S306590262@
+  3 _APID 1,61366::43519
+  2 SOUR @S401604776@
+  3 DATA
+  4 WWW https://gw.geneanet.org/flohunt?n=bray&oc=&p=henry+eldon
+  3 _APID 1,62476::5517178153
+  1 RESI
+  2 DATE 1900
+  2 PLAC Precincts 1-6, Baca, Colorado, USA
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Precincts 1-6, Baca, Colorado; Roll: 121; Page: 10A; Enumeration District: 0002; FHL microfilm: 1240121
+  3 _APID 1,7602::6692749
+  2 NOTE Marital Status: Single; Relation to Head of House: Son
+  1 RESI
+  2 DATE 1910
+  2 PLAC Kinsley, Edwards, Kansas, USA
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Kinsley, Edwards, Kansas; Roll: T624_438; Page: 10B; Enumeration District: 0035; FHL microfilm: 1374451
+  3 _APID 1,7884::132812905
+  2 NOTE Marital Status: Single; Relation to Head of House: Son
+  1 _MILT
+  2 DATE 17 Mar 1918
+  2 SOUR @S306595832@
+  3 _APID 1,2441::13144193
+  1 RESI
+  2 DATE 1920
+  2 PLAC Fowler, Otero, Colorado, USA
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Fowler, Otero, Colorado; Roll: T625_169; Page: 1B; Enumeration District: 174; Image: 449
+  3 _APID 1,6061::19453466
+  2 NOTE Marital Status: Single; Relation to Head of House: Roomer
+  1 RESI
+  2 DATE 1930
+  2 PLAC Boise City, Cimarron, Oklahoma
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: Boise City, Cimarron, Oklahoma; Roll: 1897; Page: 8A; Enumeration District: 0001; Image: 404.0; FHL microfilm: 2341631
+  3 _APID 1,6224::46757211
+  2 NOTE Marital Status: Married; Relation to Head of House: Head
+  1 RESI
+  2 DATE 1935
+  2 PLAC Rural, Crowley, Colorado
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: Otero, Colorado; Roll: T627_473; Page: 1A; Enumeration District: 45-35
+  3 _APID 1,2442::40467639
+  1 RESI
+  2 DATE 1 Apr 1940
+  2 PLAC Otero, Colorado, USA
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: Otero, Colorado; Roll: T627_473; Page: 1A; Enumeration District: 45-35
+  3 _APID 1,2442::40467639
+  2 NOTE Marital Status: Married; Relation to Head of House: Head
+  1 RESI
+  2 DATE 1942
+  2 PLAC Manzanola, Otero, Colorado, USA
+  2 SOUR @S305272065@
+  3 PAGE The National Archives in St. Louis, Missouri; St. Louis, Missouri; WWII Draft Registration Cards for Colorado, 10/16/1940-03/31/1947; Record Group: Records of the Selective Service System, 147; Box: 27
+  3 _APID 1,2238::5246091
+  2 NOTE Relation to Head: Self
+  1 DEAT
+  2 DATE 28 November 1988
+  2 PLAC Napa
+  2 SOUR @S306595832@
+  3 _APID 1,2441::13144193
+  2 SOUR @S_2081920567@
+  3 PAGE Number: 521-18-2137; Issue State: Colorado; Issue Date: Before 1951
+  3 _APID 1,3693::6601375
+  2 SOUR @S306595837@
+  3 PAGE Date: 1988-11-28
+  3 _APID 1,5180::815282
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::54896089
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::45630636
+  2 SOUR @S401604776@
+  3 DATA
+  4 WWW https://gw.geneanet.org/flohunt?n=bray&oc=&p=henry+eldon
+  3 _APID 1,62476::5517178153
+  1 BURI
+  2 PLAC Covina, Los Angeles County, California, USA
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::54896089
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 6918144870:1030:1039886
+  2 _APID 29354860424:1030:38055035
+  2 _APID 430096476656:1030:112271977
+  1 SOUR @S305272065@
+  2 PAGE The National Archives in St. Louis, Missouri; St. Louis, Missouri; WWII Draft Registration Cards for Colorado, 10/16/1940-03/31/1947; Record Group: Records of the Selective Service System, 147; Box: 27
+  2 _APID 1,2238::5246091
+  1 SOUR @S306595832@
+  2 _APID 1,2441::13144193
+  1 SOUR @S_964090994@
+  2 PAGE Year: 1940; Census Place: Otero, Colorado; Roll: T627_473; Page: 1A; Enumeration District: 45-35
+  2 _APID 1,2442::40467639
+  1 SOUR @S_2081920567@
+  2 PAGE Number: 521-18-2137; Issue State: Colorado; Issue Date: Before 1951
+  2 _APID 1,3693::6601375
+  1 SOUR @S306595837@
+  2 PAGE Date: 1988-11-28
+  2 _APID 1,5180::815282
+  1 SOUR @S_2082833031@
+  2 PAGE Year: 1920; Census Place: Fowler, Otero, Colorado; Roll: T625_169; Page: 1B; Enumeration District: 174; Image: 449
+  2 _APID 1,6061::19453466
+  1 SOUR @S_2081921299@
+  2 PAGE Year: 1930; Census Place: Boise City, Cimarron, Oklahoma; Roll: 1897; Page: 8A; Enumeration District: 0001; Image: 404.0; FHL microfilm: 2341631
+  2 _APID 1,6224::46757211
+  1 SOUR @S_2081936676@
+  2 PAGE Year: 1900; Census Place: Precincts 1-6, Baca, Colorado; Roll: 121; Page: 10A; Enumeration District: 0002; FHL microfilm: 1240121
+  2 _APID 1,7602::6692749
+  1 SOUR @S_2081925528@
+  2 PAGE Year: 1910; Census Place: Kinsley, Edwards, Kansas; Roll: T624_438; Page: 10B; Enumeration District: 0035; FHL microfilm: 1374451
+  2 _APID 1,7884::132812905
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::54896089
+  1 SOUR @S_964090844@
+  2 _APID 1,60901::45630636
+  1 SOUR @S306590262@
+  2 _APID 1,61366::43519
+  1 SOUR @S340086946@
+  2 PAGE The Daily Register; Publication Date: 17/ Nov/ 1965; Publication Place: Red Bank, New Jersey, United States of America; URL: https://www.newspapers.com/image/516597636/?article=cbf5bc59-0a9d-4124-ba0e-6cda52d9e58c&focus=0.028361555,0.3978298,0.1502
+  3 CONC 0068,0.5
+  2 _APID 1,61843::122966215
+  1 SOUR @S401604776@
+  2 DATA
+  3 WWW https://gw.geneanet.org/flohunt?n=bray&oc=&p=henry+eldon
+  2 _APID 1,62476::5517178153
+  1 OBJE @O472@
+  2 _PRIM Y

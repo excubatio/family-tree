@@ -1,0 +1,120 @@
+Name: Ann Pendarvis
+Person ID: 212220334065
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212220334065/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Ann Pendarvis
+
+BIRTH 24 JUN 1791 • Barnwell County, South Carolina, USA
+
+DEATH 7 DEC 1861 • Barnwell, Barnwell, South Carolina, United States
+
+5th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1791
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+24 Jun 1791 • Barnwell County, South Carolina, USA
+
+1805
+Age
+13
+
+Select fact
+Marriage
+
+6 Jan 1805
+
+Jacob Zeigler
+
+1782–1838
+
+1807
+Age
+15
+
+Birth of son Nathaniel Daniel Zeigler (1807–1876)
+
+21 May 1807 • Barnwell County, South Carolina, USA
+
+1838
+Age
+47
+
+Death of husband Jacob Zeigler (1782–1838)
+
+28 Aug 1838 • Barnwell, South Carolina
+
+1861
+Age
+70
+
+Select fact
+Death
+
+7 Dec 1861 • Barnwell, Barnwell, South Carolina, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Jacob Zeigler
+
+1782–1838
+
+Nathaniel Daniel Zeigler
+
+1807–1876
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Ann /Pendarvis/
+    GIVN: Ann
+    SURN: Pendarvis
+  SEX: F
+  FAMS: @F66@
+  BIRT: 
+    DATE: 24 Jun 1791
+    PLAC: Barnwell County, South Carolina, USA
+  DEAT: 
+    DATE: 7 Dec 1861
+    PLAC: Barnwell, Barnwell, South Carolina, United States
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 292066382071:1030:2496503
+  OBJE: @O88@ (Ann Daniel (Pendarvis) Zeigler)
+    _PRIM: Y
+    _CROP: 
+      _LEFT: 5
+      _TOP: 51
+      _WDTH: 595
+      _HGHT: 595
+      _TYPE: primary
+  OBJE: @O67@ (Ann Daniel (Pendarvis) Zeigler)

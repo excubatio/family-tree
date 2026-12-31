@@ -1,0 +1,106 @@
+Name: Sarah Nunn
+Person ID: 162785003971
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162785003971/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Sarah Nunn
+
+BIRTH 1763 • Hillsborough, Orange, North Carolina, United States,
+
+DEATH 1850 • ,,Georgia,USA
+
+6th great-grandmotherAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1763
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1763 • Hillsborough, Orange, North Carolina, United States,
+
+Possible marriage records
+Hints
+Close
+
+1790
+Age
+27
+
+Birth of son David Porterfield (1790–1860)
+
+1790 • Madison,GA
+
+1810
+Age
+47
+
+Death of mother Elizabeth Loftin (1725–1810)
+
+1810 • Chester, Dodge,Georgia, USA
+
+1835
+Age
+72
+
+Death of husband David Porterfield (1760–1835)
+
+1835 • Madison, Georgia, United States
+
+1850
+Age
+87
+
+Select fact
+Death
+
+1850 • ,,Georgia,USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Elizabeth Loftin
+
+1725–1810
+
+Spouse and children
+David Porterfield
+
+1760–1835
+
+David Porterfield
+
+1790–1860
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Sarah /Nunn/
+  2 GIVN Sarah
+  2 SURN Nunn
+  1 SEX F
+  1 FAMC @F171@
+  1 FAMS @F112@
+  1 BIRT
+  2 DATE 1763
+  2 PLAC Hillsborough, Orange, North Carolina, United States,
+  1 DEAT
+  2 DATE 1850
+  2 PLAC ,,Georgia,USA

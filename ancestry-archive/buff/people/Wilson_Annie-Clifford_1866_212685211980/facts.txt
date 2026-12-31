@@ -1,0 +1,155 @@
+Name: Annie Clifford Wilson
+Person ID: 212685211980
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212685211980/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Annie Clifford Wilson
+
+BIRTH 27 APRIL 1866 • Bainbridge, Decatur County, Georgia, United States of America
+
+DEATH 16 JULY 1916 • Bainbridge, Decatur County, Georgia, United States of America
+
+3rd great-grandauntAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1866
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+27 April 1866 • Bainbridge, Decatur County, Georgia, United States of America
+
+Description
+1 source
+
+1874
+Age
+8
+
+Death of sister Martha Isabella Bruton (1846–1874)
+
+11 August 1874
+
+1882
+Age
+16
+
+Death of mother Ann Beatrice Streeter Bird (1826–1882)
+
+30 July 1882 • Bainbridge, Decatur County, Georgia, United States of America
+
+Possible marriage records
+Search
+Close
+
+1895
+Age
+29
+
+Death of brother Charles Harrell (1852–1895)
+
+29 July 1895 • Bainbridge, Decatur County, Georgia, United States of America
+
+1905
+Age
+39
+
+Death of brother 2nd Lt. John Duke Harrell, CSA (1844–1905)
+
+10 Oct 1905 • Bainbridge, Decatur, Georgia, USA
+
+1913
+Age
+46
+
+Death of father Col. William Washington Harrell, CSA (1822–1913)
+
+13 January 1913 • Climax, Decatur County, Georgia, United States of America
+
+1916
+Age
+50
+
+Select fact
+Death
+
+16 July 1916 • Bainbridge, Decatur County, Georgia, United States of America
+
+1 source
+Select fact
+Burial
+
+Bainbridge, Decatur County, Georgia, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Col. William Washington Harrell, CSA
+
+1822–1913
+
+Ann Beatrice Streeter Bird
+
+1826–1882
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Annie Clifford /Wilson/
+    GIVN: Annie Clifford
+    SURN: Wilson
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/73141090/annie-clifford-wilson
+      _APID: 1,60525::41472606
+  SEX: F
+  FAMC: @F4@
+  BIRT: 
+    DATE: 27 April 1866
+    PLAC: Bainbridge, Decatur County, Georgia, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/73141090/annie-clifford-wilson
+      _APID: 1,60525::41472606
+  DEAT: 
+    DATE: 16 July 1916
+    PLAC: Bainbridge, Decatur County, Georgia, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/73141090/annie-clifford-wilson
+      _APID: 1,60525::41472606
+  BURI: 
+    PLAC: Bainbridge, Decatur County, Georgia, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/73141090/annie-clifford-wilson
+      _APID: 1,60525::41472606
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    DATA: 
+      WWW: https://www.findagrave.com/memorial/73141090/annie-clifford-wilson
+    _APID: 1,60525::41472606

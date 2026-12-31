@@ -1,0 +1,171 @@
+Name: Theo S Lineburger
+Person ID: 212778205500
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212778205500/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Theo S Lineburger
+
+BIRTH ABT 1913 • South Carolina
+
+DEATH 31 MARCH 2009 • Marietta, Greenville County, South Carolina, United States of America
+
+1st cousin 3x removedAdd tags
+Hints15Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1913
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+abt 1913 • South Carolina
+
+Description
+2 sources
+
+1930
+Age
+17
+
+Select fact
+Residence
+
+1930 • Greenville, Greenville, Greenville, South Carolina, USA
+
+Marital Status: Single; Relation to Head of House: Son
+
+1 source
+Possible marriage records
+Hints
+Close
+
+1949
+Age
+36
+
+Death of sibling Faye Wright (1910–1949)
+
+31 December 1949
+
+1951
+Age
+38
+
+Death of mother Garrie E Lineburger (1877–1951)
+
+12 October 1951 • Greenville, Greenville County, South Carolina, United States of America
+
+1954
+Age
+41
+
+Death of father Samuel Linebarger (1873–1954)
+
+15 February 1954 • Richland County, South Carolina, United States of America
+
+2009
+Age
+96
+
+Select fact
+Death
+
+31 March 2009 • Marietta, Greenville County, South Carolina, United States of America
+
+1 source
+Select fact
+Burial
+
+Greenville, Greenville County, South Carolina, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1930 United States Federal Census
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Samuel Linebarger
+
+1873–1954
+
+Garrie E Lineburger
+
+1877–1951
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Theo S /Lineburger/
+    GIVN: Theo S
+    SURN: Lineburger
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Greenville, Greenville, South Carolina; Page: 18A; Enumeration District: 0047; FHL microfilm: 2341933
+      _APID: 1,6224::96199523
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/109600413/samuel-theodore-lineberger
+      _APID: 1,60525::77358631
+  SEX: M
+  FAMC: @F49@
+  BIRT: 
+    DATE: abt 1913
+    PLAC: South Carolina
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Greenville, Greenville, South Carolina; Page: 18A; Enumeration District: 0047; FHL microfilm: 2341933
+      _APID: 1,6224::96199523
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/109600413/samuel-theodore-lineberger
+      _APID: 1,60525::77358631
+  RESI: 
+    DATE: 1930
+    PLAC: Greenville, Greenville, Greenville, South Carolina, USA
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Greenville, Greenville, South Carolina; Page: 18A; Enumeration District: 0047; FHL microfilm: 2341933
+      _APID: 1,6224::96199523
+    NOTE: Marital Status: Single; Relation to Head of House: Son
+  DEAT: 
+    DATE: 31 March 2009
+    PLAC: Marietta, Greenville County, South Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/109600413/samuel-theodore-lineberger
+      _APID: 1,60525::77358631
+  BURI: 
+    PLAC: Greenville, Greenville County, South Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/109600413/samuel-theodore-lineberger
+      _APID: 1,60525::77358631
+  SOUR: 1930 United States Federal Census @S598762654@
+    PAGE: Year: 1930; Census Place: Greenville, Greenville, South Carolina; Page: 18A; Enumeration District: 0047; FHL microfilm: 2341933
+    _APID: 1,6224::96199523
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    DATA: 
+      WWW: https://www.findagrave.com/memorial/109600413/samuel-theodore-lineberger
+    _APID: 1,60525::77358631

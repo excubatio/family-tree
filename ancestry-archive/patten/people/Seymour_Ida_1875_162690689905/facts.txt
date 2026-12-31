@@ -1,0 +1,171 @@
+Name: Ida Seymour
+Person ID: 162690689905
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162690689905/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Ida Seymour
+
+BIRTH 14 JUNE 1875
+
+DEATH 10 OCTOBER 1937
+
+1st cousin 5x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1875
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+14 June 1875
+
+Description
+1 source
+
+1877
+Age
+2
+
+Birth of brother William Columbus White (1877–1962)
+
+16 July 1877 • Elbert County, Georgia, United States of America
+
+1879
+Age
+3
+
+Birth of sister Esther Jane Webb (1879–1971)
+
+13 May 1879 • Elbert County, Georgia, United States of America
+
+1885
+Age
+10
+
+Birth of sister Zadie Jane Moore (1885–1922)
+
+1885 • Bowman, Elbert County, Georgia, United States of America
+
+Possible marriage records
+Search
+Close
+
+1905
+Age
+29
+
+Death of sister Sarah Anne E. Duncan (1866–1905)
+
+22 April 1905 • Elbert County, Georgia, United States of America
+
+1918
+Age
+43
+
+Death of mother Martha Henderson White (1842–1918)
+
+5 December 1918 • Elbert County, Georgia, United States of America
+
+1922
+Age
+46
+
+Death of sister Zadie Jane Moore (1885–1922)
+
+7 June 1922 • Hart County, Georgia, United States of America
+
+1922
+Age
+47
+
+Death of father Cpl. Archibald Lacy "Archie" White, CSA (1840–1922)
+
+27 June 1922 • Elbert County, Georgia, United States of America
+
+1937
+Age
+62
+
+Select fact
+Death
+
+10 October 1937
+
+1 source
+Select fact
+Burial
+
+Bowman, Elbert County, Georgia, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+SUGGESTED
+Hunt through the headlines—see if Ida's story awaits in Newspapers.com
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Cpl. Archibald Lacy "Archie" White, CSA
+
+1840–1922
+
+Martha Henderson White
+
+1842–1918
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Ida /Seymour/
+  2 GIVN Ida
+  2 SURN Seymour
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/181458974/ida-seymour
+  3 _APID 1,60525::145656921
+  1 SEX F
+  1 FAMC @F29@
+  1 BIRT
+  2 DATE 14 June 1875
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/181458974/ida-seymour
+  3 _APID 1,60525::145656921
+  1 DEAT
+  2 DATE 10 October 1937
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/181458974/ida-seymour
+  3 _APID 1,60525::145656921
+  1 BURI
+  2 PLAC Bowman, Elbert County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/181458974/ida-seymour
+  3 _APID 1,60525::145656921
+  1 SOUR @S_964092360@
+  2 DATA
+  3 WWW https://www.findagrave.com/memorial/181458974/ida-seymour
+  2 _APID 1,60525::145656921

@@ -1,0 +1,164 @@
+Name: Joseph Alexander Adair Sr
+Person ID: 212220318129
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212220318129/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Joseph Alexander Adair Sr
+
+BIRTH 1711 • Ireland
+
+DEATH 1789 • Laurens County, South Carolina, United States of America
+
+6th great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1711
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1711 • Ireland
+
+Description
+1 source
+
+1716
+Age
+5
+
+Birth of sister Mary Garner (1716–1786)
+
+1716 • North Carolina, United States of America
+
+1719
+Age
+8
+
+Birth of brother William Adair (1719–1812)
+
+1719 • County Antrim, Northern Ireland
+
+Possible marriage records
+Search
+Close
+
+1750
+Age
+39
+
+Death of mother Margaret Adair (1680–1750)
+
+1750 • Clinton, Laurens County, South Carolina, United States of America
+
+1755
+Age
+44
+
+Death of father Thomas Benjamin Adair (1680–1755)
+
+1755 • Laurens, Laurens County, South Carolina, United States of America
+
+1783
+Age
+72
+
+Death of brother Dr. James Robert Adair (1709–1783)
+
+Jan 1783 • Bladen later, Rowland, Robeson, North Carolina, United States
+
+1786
+Age
+75
+
+Death of sister Mary Garner (1716–1786)
+
+1786 • Montgomery, Montgomery County, Virginia, United States of America
+
+1789
+Age
+78
+
+Select fact
+Death
+
+1789 • Laurens County, South Carolina, United States of America
+
+1 source
+Select fact
+Burial
+
+Clinton, Laurens County, South Carolina, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Thomas Benjamin Adair
+
+1680–1755
+
+Margaret Adair
+
+1680–1750
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Joseph Alexander /Adair/ Sr
+    GIVN: Joseph Alexander
+    SURN: Adair
+    NSFX: Sr
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::102076456
+  SEX: M
+  FAMC: @F77@
+  BIRT: 
+    DATE: 1711
+    PLAC: Ireland
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::102076456
+  DEAT: 
+    DATE: 1789
+    PLAC: Laurens County, South Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::102076456
+  BURI: 
+    PLAC: Clinton, Laurens County, South Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::102076456
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    _APID: 1,60525::102076456
+  OBJE: @O208@ (Joseph Adair, Sr. and Sarah Laferty)
+    _PRIM: Y
+  OBJE: @O155@ (Joseph adair sr)
+  OBJE: @O21@ (Duncan creek cemetery adair pharr)
+  OBJE: @O10@ ( Joseph Alexander Adair, Sr)
+  OBJE: @O211@ (Joseph Adair, Sr)
+  OBJE: @O268@ (Adair history and genealogy_pg2)
+  OBJE: @O92@ (Adair history and genealogy_pg1)
+  OBJE: @O172@ (Joseph Adair, Sr. and Sarah Laferty)
+  OBJE: @O165@ (joseph_adair_large)

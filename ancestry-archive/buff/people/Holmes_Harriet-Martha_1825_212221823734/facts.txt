@@ -1,0 +1,302 @@
+Name: Harriet Martha Holmes
+Person ID: 212221823734
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212221823734/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Harriet Martha Holmes
+
+BIRTH ABT 1825 • North Carolina
+
+DEATH 29 OCT 1889 • ,Cherokee County,Alabama,United States (?)
+
+3rd great-grandmotherAdd tags
+Hints7Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1825
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Abt 1825 • North Carolina
+
+Description
+2 sources
+
+1848
+Age
+23
+
+Select fact
+Marriage
+
+17 Oct 1848 • Wake, North Carolina, USA
+
+James Arthur Estes
+
+1821–1893
+
+3 sources
+
+1849
+Age
+24
+
+Birth of daughter Virginia Blount Estes (1849–1932)
+
+13 July 1849 • Granville, North Carolina, USA
+
+1851
+Age
+26
+
+Birth of daughter Emily C. Estes (1851–1940)
+
+Abt 1851 • Alabama
+
+1853
+Age
+28
+
+Birth of son Sanders Eaton Estes (1853–1860)
+
+06 Jul 1853 • ,Cherokee County,Alabama,United States (?)
+
+1854
+Age
+29
+
+Birth of son Thomas Estes (1854–1886)
+
+abt 1854 • Alabama
+
+1857
+Age
+32
+
+Birth of son Irey Wythe Estes (1857–1937)
+
+Abt 1857 • Alabama
+
+1859
+Age
+34
+
+Birth of son Samuel Bumpus Estes (1859–1941)
+
+7 February 1859 • Centre, Cherokee County, Alabama, USA
+
+1860
+Age
+35
+
+Death of son Sanders Eaton Estes (1853–1860)
+
+Bef 1860 • Alabama
+
+1862
+Age
+37
+
+Birth of daughter Mary Alice Estes (1862–1920)
+
+3 Apr 1862 • , , Alabama, USA
+
+1864
+Age
+39
+
+Birth of daughter Joanna Florence Estes (1864–1911)
+
+28 May 1864 • , , Alabama, USA
+
+1870
+Age
+45
+
+Select fact
+Residence
+
+1870 • Township 12 Range 9, Cherokee, Alabama, USA
+
+Description
+1 source
+
+1880
+Age
+55
+
+Select fact
+Residence
+
+1880 • Cherokee, Alabama, USA
+
+Marital Status: Married; Relation to Head: Wife
+
+1 source
+
+1886
+Age
+61
+
+Death of son Thomas Estes (1854–1886)
+
+23 Nov 1886
+
+1889
+Age
+64
+
+Select fact
+Death
+
+29 Oct 1889 • ,Cherokee County,Alabama,United States (?)
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1870 United States Federal Census
+
+Select source
+
+1880 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+North Carolina, Index to Marriage Bonds, 1741-1868
+
+Select source
+
+North Carolina, Marriage Index, 1741-2004
+
+Select source
+
+North Carolina, Marriage Records, 1741-2011
+
+Select source
+
+North Carolina, Marriage Records, 1741-2011
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Spouse and children
+James Arthur Estes
+
+1821–1893
+
+Virginia Blount Estes
+
+1849–1932
+
+Emily C. Estes
+
+1851–1940
+
+Sanders Eaton Estes
+
+1853–1860
+
+Thomas Estes
+
+1854–1886
+
+Irey Wythe Estes
+
+1857–1937
+
+Samuel Bumpus Estes
+
+1859–1941
+
+Mary Alice Estes
+
+1862–1920
+
+Joanna Florence Estes
+
+1864–1911
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Harriet Martha /Holmes/
+    GIVN: Harriet Martha
+    SURN: Holmes
+    SOUR: North Carolina, Index to Marriage Bonds, 1741-1868 @S600649468@
+      _APID: 1,4802::1071900
+    SOUR: 1880 United States Federal Census @S598775828@
+      PAGE: Year: 1880; Census Place: Cherokee, Alabama; Roll: 6; Page: 442B; Enumeration District: 030
+      _APID: 1,6742::39814018
+    SOUR: 1870 United States Federal Census @S598775861@
+      PAGE: Year: 1870; Census Place: Township 12 Range 9, Cherokee, Alabama; Roll: M593_7; Page: 284B; Family History Library Film: 545506
+      _APID: 1,7163::12915746
+    SOUR: North Carolina, Marriage Index, 1741-2004 @S600649424@
+      PAGE: Data Source: County Court Records at Raleigh, NC and FHL # 0296867-0296870 and 0418152 item 2
+      _APID: 1,8909::2189873
+    SOUR: North Carolina, Marriage Records, 1741-2011 @S600649471@
+      _APID: 1,60548::9090489
+      _APID: 1,60548::11838867
+  SEX: F
+  FAMS: @F72@
+  BIRT: 
+    DATE: Abt 1825
+    PLAC: North Carolina
+    SOUR: 1880 United States Federal Census @S598775828@
+      PAGE: Year: 1880; Census Place: Cherokee, Alabama; Roll: 6; Page: 442B; Enumeration District: 030
+      _APID: 1,6742::39814018
+    SOUR: 1870 United States Federal Census @S598775861@
+      PAGE: Year: 1870; Census Place: Township 12 Range 9, Cherokee, Alabama; Roll: M593_7; Page: 284B; Family History Library Film: 545506
+      _APID: 1,7163::12915746
+  RESI: 
+    DATE: 1870
+    PLAC: Township 12 Range 9, Cherokee, Alabama, USA
+    SOUR: 1870 United States Federal Census @S598775861@
+      PAGE: Year: 1870; Census Place: Township 12 Range 9, Cherokee, Alabama; Roll: M593_7; Page: 284B; Family History Library Film: 545506
+      _APID: 1,7163::12915746
+  RESI: 
+    DATE: 1880
+    PLAC: Cherokee, Alabama, USA
+    SOUR: 1880 United States Federal Census @S598775828@
+      PAGE: Year: 1880; Census Place: Cherokee, Alabama; Roll: 6; Page: 442B; Enumeration District: 030
+      _APID: 1,6742::39814018
+    NOTE: Marital Status: Married; Relation to Head: Wife
+  DEAT: 
+    DATE: 29 Oct 1889
+    PLAC: ,Cherokee County,Alabama,United States (?)
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 382094815564:1030:49054888
+  SOUR: North Carolina, Index to Marriage Bonds, 1741-1868 @S600649468@
+    _APID: 1,4802::1071900
+  SOUR: 1880 United States Federal Census @S598775828@
+    PAGE: Year: 1880; Census Place: Cherokee, Alabama; Roll: 6; Page: 442B; Enumeration District: 030
+    _APID: 1,6742::39814018
+  SOUR: 1870 United States Federal Census @S598775861@
+    PAGE: Year: 1870; Census Place: Township 12 Range 9, Cherokee, Alabama; Roll: M593_7; Page: 284B; Family History Library Film: 545506
+    _APID: 1,7163::12915746
+  SOUR: North Carolina, Marriage Index, 1741-2004 @S600649424@
+    PAGE: Data Source: County Court Records at Raleigh, NC and FHL # 0296867-0296870 and 0418152 item 2
+    _APID: 1,8909::2189873
+  SOUR: North Carolina, Marriage Records, 1741-2011 @S600649471@
+    _APID: 1,60548::9090489
+    _APID: 1,60548::11838867

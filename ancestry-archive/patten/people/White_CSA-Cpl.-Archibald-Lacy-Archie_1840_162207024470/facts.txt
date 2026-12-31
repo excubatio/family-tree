@@ -1,0 +1,293 @@
+Name: CSA, Cpl. Archibald Lacy "Archie" White
+Person ID: 162207024470
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162207024470/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Cpl. Archibald Lacy "Archie" White, CSA
+
+BIRTH 28 AUGUST 1840 • Elbert County, Georgia, United States of America
+
+DEATH 27 JUNE 1922 • Elbert County, Georgia, United States of America
+
+4th great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1840
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+28 August 1840 • Elbert County, Georgia, United States of America
+
+Description
+1 source
+
+1860
+Age
+20
+
+Death of mother Ann "Anna" Burden (1804–1860)
+
+Aft 1860 • Elbert District, Georgia, United States
+
+1862
+Age
+21
+
+Death of brother Pvt. Steven Joshua White, CSA (1825–1862)
+
+23 May 1862 • Savannah, Chatham County, Georgia
+
+1862
+Age
+21
+
+Death of brother Pvt./Cpl. William B. White, CSA (1823–1862)
+
+12 August 1862 • Battles of Garnette's & Golding's Farms, Henrico County, Virginia
+
+Possible marriage records
+Search
+Close
+
+1863
+Age
+23
+
+Death of brother 5th Sgt. Luke Hiram White, CSA (1834–1863)
+
+19 Nov 1863 • Point Lookout, St. Mary's County, Maryland, United States of America
+
+1863
+Age
+23
+
+Death of brother Pvt. Nelson A. White, CSA (1835–1863)
+
+1863 • Elbert District, Georgia, United States
+
+1866
+Age
+25
+
+Birth of daughter Sarah Anne E. Duncan (1866–1905)
+
+26 June 1866 • Elbert County, Georgia, United States of America
+
+1871
+Age
+30
+
+Birth of daughter Mary Thetta Seymour (1871–1962)
+
+12 August 1871 • Elbert County, Georgia, United States of America
+
+1875
+Age
+34
+
+Birth of daughter Ida Seymour (1875–1937)
+
+14 June 1875
+
+1877
+Age
+36
+
+Birth of son William Columbus White (1877–1962)
+
+16 July 1877 • Elbert County, Georgia, United States of America
+
+1879
+Age
+38
+
+Birth of daughter Esther Jane Webb (1879–1971)
+
+13 May 1879 • Elbert County, Georgia, United States of America
+
+1885
+Age
+45
+
+Birth of daughter Zadie Jane Moore (1885–1922)
+
+1885 • Bowman, Elbert County, Georgia, United States of America
+
+1889
+Age
+49
+
+Death of father Martin V. White (1802–1889)
+
+1889 • Elberton, Elbert, Georgia, United States
+
+1905
+Age
+64
+
+Death of daughter Sarah Anne E. Duncan (1866–1905)
+
+22 April 1905 • Elbert County, Georgia, United States of America
+
+1918
+Age
+78
+
+Death of wife Martha Henderson White (1842–1918)
+
+5 December 1918 • Elbert County, Georgia, United States of America
+
+1922
+Age
+81
+
+Death of daughter Zadie Jane Moore (1885–1922)
+
+7 June 1922 • Hart County, Georgia, United States of America
+
+1922
+Age
+81
+
+Select fact
+Death
+
+27 June 1922 • Elbert County, Georgia, United States of America
+
+1 source
+Select fact
+Burial
+
+Bowman, Elbert County, Georgia, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Martin V. White
+
+1802–1889
+
+Ann "Anna" Burden
+
+1804–1860
+
+Siblings
+Spouse and children
+Martha Henderson White
+
+1842–1918
+
+Sarah Anne E. Duncan
+
+1866–1905
+
+Mary Thetta Seymour
+
+1871–1962
+
+Ida Seymour
+
+1875–1937
+
+William Columbus White
+
+1877–1962
+
+Esther Jane Webb
+
+1879–1971
+
+Zadie Jane Moore
+
+1885–1922
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Cpl. Archibald Lacy "Archie" /White, CSA/
+  2 GIVN Cpl. Archibald Lacy "Archie"
+  2 SURN White, CSA
+  1 NAME Archibald Lacie /White/
+  2 GIVN Archibald Lacie
+  2 SURN White
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/30822467/archibald-lacie-white
+  3 _APID 1,60525::89778027
+  1 SEX M
+  1 FAMC @F119@
+  1 FAMS @F29@
+  1 BIRT
+  2 DATE 28 August 1840
+  2 PLAC Elbert County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/30822467/archibald-lacie-white
+  3 _APID 1,60525::89778027
+  1 DEAT
+  2 DATE 27 June 1922
+  2 PLAC Elbert County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/30822467/archibald-lacie-white
+  3 _APID 1,60525::89778027
+  1 BURI
+  2 PLAC Bowman, Elbert County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/30822467/archibald-lacie-white
+  3 _APID 1,60525::89778027
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 24893483855:1030:5056939
+  2 _APID 232055995156:1030:100451823
+  2 _APID 272089742059:1030:104609177
+  2 _APID 300011662682:1030:101613372
+  2 _APID 412194912208:1030:106029099
+  1 SOUR @S_964092360@
+  2 DATA
+  3 WWW https://www.findagrave.com/memorial/30822467/archibald-lacie-white
+  2 _APID 1,60525::89778027
+  1 OBJE @O3@
+  2 _PRIM Y
+  1 OBJE @O236@
+  1 OBJE @O439@
+  1 OBJE @O352@
+  1 OBJE @O91@
+  1 OBJE @O214@
+  1 OBJE @O301@
+  1 OBJE @O78@
+  1 OBJE @O32@
+  1 OBJE @O140@
+  1 OBJE @O382@
+  1 OBJE @O326@
+  1 OBJE @O388@
+  1 OBJE @O356@
+  1 OBJE @O159@

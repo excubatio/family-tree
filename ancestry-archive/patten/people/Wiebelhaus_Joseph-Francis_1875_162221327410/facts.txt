@@ -1,0 +1,260 @@
+Name: Joseph Francis Wiebelhaus
+Person ID: 162221327410
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162221327410/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Joseph Francis Wiebelhaus
+
+BIRTH 12 DEC 1875 • Bow Valley, Cedar County, Nebraska, USA
+
+DEATH 6 NOVEMBER 1960 • Hartford, Washington County, Wisconsin, United States of America
+
+2nd great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1875
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+12 Dec 1875 • Bow Valley, Cedar County, Nebraska, USA
+
+Description
+2 sources
+
+1876
+
+Birth of sister Theresa Wiebelhaus (1876–1925)
+
+18 Sep 1876 • Bow Valley, Cedar County, Nebraska, United States of America
+
+1879
+Age
+3
+
+Birth of brother Ferdinand H. Wiebelhaus (1879–1966)
+
+25 July 1879 • Bow Valley, Cedar County, Nebraska, United States of America
+
+1880
+Age
+5
+
+Select fact
+Residence
+
+1880 • Precinct 5, Cedar, Nebraska, USA
+
+Marital Status: Single; Relation to Head: Son
+
+1 source
+
+1881
+Age
+5
+
+Birth of brother Fred Wiebelhaus (1881–1970)
+
+31 Jul 1881 • Bow Valley, Cedar County, Nebraska, United States of America
+
+1883
+Age
+7
+
+Birth and death of sister Susie Wiebelhaus (1883–1883)
+
+25 Feb 1883 • Bow Valley, Cedar County, Nebraska, USA
+
+1885
+Age
+10
+
+Birth of brother Henry Wiebelhaus (1885–)
+
+1885 • Bow Valley, Cedar County, Nebraska, United States of America
+
+1887
+Age
+11
+
+Birth of sister Mary Ann "Jenny" Wiebelhaus (1887–1887)
+
+28 Apr 1887 • Bow Valley, Cedar County, Nebraska, USA
+
+1887
+Age
+11
+
+Death of sister Mary Ann "Jenny" Wiebelhaus (1887–1887)
+
+9 Nov 1887 • Bow Valley, Cedar County, Nebraska, USA
+
+1888
+Age
+12
+
+Birth of sister Susanna C Wiebelhaus (1888–1963)
+
+13 Mar 1888 • Bow Valley , Cedar County, Nebraska, USA
+
+1892
+Age
+16
+
+Birth of sister Johanna Wiebelhaus (1892–1893)
+
+15 Jan 1892
+
+1893
+Age
+17
+
+Death of sister Johanna Wiebelhaus (1892–1893)
+
+25 Jan 1893
+
+1893
+Age
+17
+
+Death of father Herman Wiebelhaus (1826–1893)
+
+13 Aug 1893 • Bow Valley, Cedar, Nebraska, United States
+
+Possible marriage records
+Search
+Close
+
+1922
+Age
+46
+
+Death of mother Ann Marie Pietz (1843–1922)
+
+13 Apr 1922 • Bow Valley, Cedar, Nebraska, United States
+
+1925
+Age
+49
+
+Death of sister Theresa Wiebelhaus (1876–1925)
+
+02 Nov 1925 • Bow Valley, Cedar, Nebraska, USA,
+
+1960
+Age
+84
+
+Select fact
+Death
+
+6 November 1960 • Hartford, Washington County, Wisconsin, United States of America
+
+Select fact
+Burial
+
+Neosho, Dodge County, Wisconsin, United States of America
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1880 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Select source
+
+U.S., Social Security Applications and Claims Index, 1936-2007
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Herman Wiebelhaus
+
+1826–1893
+
+Ann Marie Pietz
+
+1843–1922
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Joseph Francis /Wiebelhaus/
+  2 GIVN Joseph Francis
+  2 SURN Wiebelhaus
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Precinct 5, Cedar, Nebraska; Roll: 744; Page: 303A; Enumeration District: 086
+  3 _APID 1,6742::33075670
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::10204992
+  1 NAME Joseph /Wiebelhaus/
+  2 GIVN Joseph
+  2 SURN Wiebelhaus
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Precinct 5, Cedar, Nebraska; Roll: 744; Page: 303A; Enumeration District: 086
+  3 _APID 1,6742::33075670
+  1 SEX M
+  1 FAMC @F9@
+  1 BIRT
+  2 DATE 12 Dec 1875
+  2 PLAC Bow Valley, Cedar County, Nebraska, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Precinct 5, Cedar, Nebraska; Roll: 744; Page: 303A; Enumeration District: 086
+  3 _APID 1,6742::33075670
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::10204992
+  1 BIRT
+  2 DATE 12 December 1875
+  2 PLAC Bow Valley, Cedar County, Nebraska, United States of America
+  1 RESI
+  2 DATE 1880
+  2 PLAC Precinct 5, Cedar, Nebraska, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Precinct 5, Cedar, Nebraska; Roll: 744; Page: 303A; Enumeration District: 086
+  3 _APID 1,6742::33075670
+  2 NOTE Marital Status: Single; Relation to Head: Son
+  1 DEAT
+  2 DATE 6 November 1960
+  2 PLAC Hartford, Washington County, Wisconsin, United States of America
+  1 DEAT
+  2 DATE 02 Nov 1960
+  2 PLAC Neosho, Waukesha, Wisconsin, USA
+  1 BURI
+  2 PLAC Neosho, Dodge County, Wisconsin, United States of America
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 192042330547:1030:69858823
+  2 _APID 200062260383:1030:107988056
+  1 SOUR @S_2081925444@
+  2 PAGE Year: 1880; Census Place: Precinct 5, Cedar, Nebraska; Roll: 744; Page: 303A; Enumeration District: 086
+  2 _APID 1,6742::33075670
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::97913929
+  1 SOUR @S_964090844@
+  2 _APID 1,60901::10204992

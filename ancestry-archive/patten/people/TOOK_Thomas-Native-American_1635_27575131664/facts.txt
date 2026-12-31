@@ -1,0 +1,95 @@
+Name: Thomas Native American TOOK
+Person ID: 27575131664
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27575131664/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Thomas Native American TOOK
+
+BIRTH 1635 • Henrico, Virginia, United States
+
+DEATH 1675 • Isle of Wight Co
+
+10th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1635
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1635 • Henrico, Virginia, United States
+
+1655
+Age
+20
+
+Birth of daughter JOAN TOOK (1655–)
+
+1655 • Henrico, Frederick, Virginia, United States
+
+Possible marriage records
+Search
+Close
+
+1675
+Age
+40
+
+Select fact
+Death
+
+1675 • Isle of Wight Co
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Native Amercan WOMAN
+
+1635–1676
+
+JOAN TOOK
+
+1655–
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Thomas Native American /TOOK/
+  2 GIVN Thomas Native American
+  2 SURN TOOK
+  1 SEX M
+  1 FAMS @F135@
+  1 BIRT
+  2 DATE 1635
+  2 PLAC Henrico, Virginia, United States
+  1 DEAT
+  2 DATE 1675
+  2 PLAC Isle of Wight Co
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 12463532618:1030:27123041
+  2 _APID 42290830805:1030:74234126

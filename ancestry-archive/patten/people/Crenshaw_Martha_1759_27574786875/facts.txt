@@ -1,0 +1,113 @@
+Name: Martha Crenshaw
+Person ID: 27574786875
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574786875/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Martha Crenshaw
+
+BIRTH 1759 • Prince George, Prince George, Virginia, United States
+
+DEATH 11 NOV 1841 • Troup, Georgia, United States
+
+6th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1759
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1759 • Prince George, Prince George, Virginia, United States
+
+1770
+Age
+11
+
+Select fact
+Marriage
+
+1770 • Prince George, Prince George, Virginia, United States
+
+Thomas Evans
+
+1750–1838
+
+1789
+Age
+30
+
+Birth of son DAVID EVANS (1789–1866)
+
+1789 • Wilkes, Georgia, United States
+
+1838
+Age
+79
+
+Death of husband Thomas Evans (1750–1838)
+
+1838 • Madison, Georgia, USA
+
+1841
+Age
+82
+
+Select fact
+Death
+
+11 Nov 1841 • Troup, Georgia, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Thomas Evans
+
+1750–1838
+
+DAVID EVANS
+
+1789–1866
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Martha /Crenshaw/
+  2 GIVN Martha
+  2 SURN Crenshaw
+  1 SEX F
+  1 FAMS @F73@
+  1 BIRT
+  2 DATE 1759
+  2 PLAC Prince George, Prince George, Virginia, United States
+  1 DEAT
+  2 DATE 11 Nov 1841
+  2 PLAC Troup, Georgia, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 19086535539:1030:37343632
+  2 _APID 24015910911:1030:10877271
+  2 _APID 24443810184:1030:65625

@@ -1,0 +1,197 @@
+Name: Berry T. CARITHERS
+Person ID: 162690690996
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162690690996/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Berry T. CARITHERS
+
+BIRTH 1821 • Madison County, Georgia USA
+
+DEATH Madison, Georgia
+
+4th great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1821
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1821 • Madison County, Georgia USA
+
+1825
+Age
+4
+
+Birth of brother John J. CARITHERS (1825–1897)
+
+1825 • Madison County, Georgia USA
+
+1826
+Age
+5
+
+Birth of sister Elizabeth Jane CARITHERS (1826–)
+
+1826 • Madison County, Georgia USA
+
+1827
+Age
+6
+
+Birth of brother Russell Jones CARITHERS (1827–1880)
+
+1827 • Madison County, Georgia USA
+
+1828
+Age
+7
+
+Birth of brother Hugh Matthew carithers (1828–1891)
+
+28 Apr 1828 • , Madison, Georgia, USA
+
+1830
+Age
+9
+
+Birth of sister Emerline CARITHERS (1830–)
+
+1830 • Madison County, Georgia USA
+
+1834
+Age
+13
+
+Birth of sister Nancy A. CARITHERS (1834–1918)
+
+1834 • Madison County, Georgia, USA
+
+1842
+Age
+21
+
+Death of father James Walton CARITHERS (1784–1842)
+
+29 Jan 1842 • Madison, Georgia, USA
+
+Possible marriage records
+Search
+Close
+
+1860
+Age
+39
+
+Death of brother William D. CARITHERS (1812–1860)
+
+1860 • Madison County, Georgia USA
+
+1868
+Age
+47
+
+Death of brother Amos Carithers (1814–1868)
+
+25 Mar 1868 • Madison County, Georgia, United States
+
+1872
+Age
+51
+
+Death of mother Penelope P Tillman (1782–1872)
+
+6 Aug 1872 • Madison County, GA
+
+1880
+Age
+59
+
+Death of brother Russell Jones CARITHERS (1827–1880)
+
+1880 • Madison County, Georgia USA
+
+1891
+Age
+70
+
+Death of brother Hugh Matthew carithers (1828–1891)
+
+21 Dec 1891 • Elberton, Elbert, Georgia, USA
+
+1897
+Age
+76
+
+Death of brother John J. CARITHERS (1825–1897)
+
+20 Jan 1897 • , Madison, Georgia, USA
+
+1918
+Age
+97
+
+Death of sister Nancy A. CARITHERS (1834–1918)
+
+5 September 1918
+
+Select fact
+Death
+
+Madison, Georgia
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+James Walton CARITHERS
+
+1784–1842
+
+Penelope P Tillman
+
+1782–1872
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Berry T. /CARITHERS/
+  2 GIVN Berry T.
+  2 SURN CARITHERS
+  1 SEX M
+  1 FAMC @F69@
+  1 BIRT
+  2 DATE 1821
+  2 PLAC Madison County, Georgia USA
+  1 DEAT
+  2 PLAC Madison, Georgia
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID -2101846017:1030:232563
+  2 _APID -1177797671:1030:3926812
+  2 _APID -1023204970:1030:7870580
+  2 _APID 270145207809:1030:101290913
+  2 _APID 352168933132:1030:164821927

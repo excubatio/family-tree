@@ -1,0 +1,192 @@
+Name: Alan Daniel [Sr] Patten
+Person ID: 1836718736
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/1836718736/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Alan Daniel [Sr] Patten
+
+BIRTH 15 FEB 1916 • Madison Co, GA
+
+DEATH 18 JUN 1963 • Greenville, SC
+
+great-granduncleAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1916
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+15 FEB 1916 • Madison Co, GA
+
+Description
+4 sources
+
+1918
+Age
+2
+
+Birth of brother Leroy Dalton Patten (1918–1997)
+
+28 FEB 1918 • Madison Co, GA
+
+1930
+Age
+14
+
+Select fact
+Residence
+
+1930 • Danielsville, Madison, Georgia, USA
+
+Marital Status: Single; Relation to Head: Son
+
+1 source
+Possible marriage records
+Hints
+Close
+
+1953
+Age
+36
+
+Death of father James David Patten Sr (1878–1953)
+
+6 Jan 1953 • Clarke, Georgia, USA
+
+1963
+Age
+47
+
+Select fact
+Death
+
+18 JUN 1963 • Greenville, SC
+
+3 sources
+Select fact
+Burial
+
+Greenville, Greenville County, South Carolina, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1930 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Geneanet Community Trees Index
+
+Select source
+
+South Carolina, Death Records, 1821-1965
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+James David Patten Sr
+
+1878–1953
+
+Amanda Evie Lelia Carithers
+
+1886–1977
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Alan Daniel [Sr] /Patten/
+  2 GIVN Alan Daniel [Sr]
+  2 SURN Patten
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: Danielsville, Madison, Georgia; Page: 20A; Enumeration District: 0004; FHL microfilm: 2340109
+  3 _APID 1,6224::19399896
+  2 SOUR @S340086313@
+  3 PAGE South Carolina Department of Archives and History; Columbia, South Carolina; South Carolina Death Records; Year Range: 1962-1965; Death County or Certificate Range: 013463 - 015067
+  3 _APID 1,8741::1689688
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::8482394
+  2 SOUR @S401604776@
+  3 _APID 1,62476::5595293582
+  1 SEX M
+  2 SOUR @S401604776@
+  3 _APID 1,62476::5595293582
+  1 FAMC @F20@
+  1 BIRT
+  2 DATE 15 FEB 1916
+  2 PLAC Madison Co, GA
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: Danielsville, Madison, Georgia; Page: 20A; Enumeration District: 0004; FHL microfilm: 2340109
+  3 _APID 1,6224::19399896
+  2 SOUR @S340086313@
+  3 PAGE South Carolina Department of Archives and History; Columbia, South Carolina; South Carolina Death Records; Year Range: 1962-1965; Death County or Certificate Range: 013463 - 015067
+  3 _APID 1,8741::1689688
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::8482394
+  2 SOUR @S401604776@
+  3 _APID 1,62476::5595293582
+  1 RESI
+  2 DATE 1930
+  2 PLAC Danielsville, Madison, Georgia, USA
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: Danielsville, Madison, Georgia; Page: 20A; Enumeration District: 0004; FHL microfilm: 2340109
+  3 _APID 1,6224::19399896
+  2 NOTE Marital Status: Single; Relation to Head: Son
+  1 DEAT
+  2 DATE 18 JUN 1963
+  2 PLAC Greenville, SC
+  2 SOUR @S340086313@
+  3 PAGE South Carolina Department of Archives and History; Columbia, South Carolina; South Carolina Death Records; Year Range: 1962-1965; Death County or Certificate Range: 013463 - 015067
+  3 _APID 1,8741::1689688
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::8482394
+  2 SOUR @S401604776@
+  3 _APID 1,62476::5595293582
+  1 BURI
+  2 PLAC Greenville, Greenville County, South Carolina, United States of America
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::8482394
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Trees
+  2 _APID 663121129:1030:18466835
+  2 _APID 352133883155:1030:163862549
+  2 _APID 420139579702:1030:67895244
+  1 SOUR @S_2081921299@
+  2 PAGE Year: 1930; Census Place: Danielsville, Madison, Georgia; Page: 20A; Enumeration District: 0004; FHL microfilm: 2340109
+  2 _APID 1,6224::19399896
+  1 SOUR @S340086313@
+  2 PAGE South Carolina Department of Archives and History; Columbia, South Carolina; South Carolina Death Records; Year Range: 1962-1965; Death County or Certificate Range: 013463 - 015067
+  2 _APID 1,8741::1689688
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::8482394
+  1 SOUR @S401604776@
+  2 _APID 1,62476::5595293582

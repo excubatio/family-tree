@@ -1,0 +1,179 @@
+Name: George Allen
+Person ID: 27574784807
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574784807/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+George Allen
+
+BIRTH 1760 • North Carolina, United States
+
+DEATH SEP 1806 • , Oglethorpe, Georgia, USA
+
+6th great-grandfatherAdd tags
+Hints14Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1760
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1760 • North Carolina, United States
+
+Description
+1 source
+
+1786
+Age
+26
+
+Death of father George Allen (1730–1786)
+
+1786 • , Warren, North Carolina, USA
+
+1787
+Age
+27
+
+Select fact
+Marriage
+
+1787 • , Wilkes, Georgia, USA
+
+Frances Bullock
+
+1770–1820
+
+1790
+Age
+30
+
+Select fact
+Marriage
+
+Abt 1790 • Wilkes Co., Georgia
+
+Frances Bullock
+
+1770–1820
+
+1793
+Age
+33
+
+Select fact
+Marriage
+
+24 Dec 1793 • Wilkes County, Georgia, USA
+
+Frances Bullock
+
+1770–1820
+
+1795
+Age
+35
+
+Birth of daughter MARY HAWKINS ALLEN (1795–1880)
+
+1795 • Oglethorpe, Macon, Georgia, USA
+
+1800
+Age
+40
+
+Death of mother Elizabeth Anderson (1735–1800)
+
+1800
+
+1806
+Age
+46
+
+Select fact
+Death
+
+Sep 1806 • , Oglethorpe, Georgia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+American Genealogical-Biographical Index (AGBI)
+
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+George Allen
+
+1730–1786
+
+Elizabeth Anderson
+
+1735–1800
+
+Spouse and children
+Frances Bullock
+
+1770–1820
+
+MARY HAWKINS ALLEN
+
+1795–1880
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME George /Allen/
+  2 GIVN George
+  2 SURN Allen
+  2 SOUR @S_964085755@
+  3 _APID 1,3599::63549
+  1 SEX M
+  1 FAMC @F129@
+  1 FAMS @F75@
+  1 BIRT
+  2 DATE 1760
+  2 PLAC North Carolina, United States
+  2 SOUR @S_964085755@
+  3 _APID 1,3599::63549
+  1 DEAT
+  2 DATE Sep 1806
+  2 PLAC , Oglethorpe, Georgia, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID -1272106394:1030:6483852
+  2 _APID -675170011:1030:9576075
+  2 _APID -595093706:1030:8122920
+  2 _APID -595050145:1030:8122920
+  2 _APID -595050134:1030:8122920
+  2 _APID 6159329949:1030:7383701
+  2 _APID 12523076930:1030:24209983
+  2 _APID 13895680062:1030:28874262
+  2 _APID 18566606744:1030:33996872
+  2 _APID 19086686908:1030:37343632
+  2 _APID 19783938821:1030:21920228
+  2 _APID 24072920311:1030:6503914
+  2 _APID 29784430673:1030:38722788
+  2 _APID 44096176389:1030:56440797
+  1 SOUR @S_964085755@
+  2 _APID 1,3599::63549
+  1 OBJE @O136@

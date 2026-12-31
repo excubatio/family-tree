@@ -1,0 +1,192 @@
+Name: William D. CARITHERS
+Person ID: 162690690999
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162690690999/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+William D. CARITHERS
+
+BIRTH 1812 • Madison County, Georgia USA
+
+DEATH 1860 • Madison County, Georgia USA
+
+4th great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1812
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1812 • Madison County, Georgia USA
+
+1814
+Age
+2
+
+Birth of brother Amos Carithers (1814–1868)
+
+17 Apr 1814 • Madison County, Georgia, United States
+
+1815
+Age
+3
+
+Birth of brother James Walton Carithers (1815–)
+
+29 Mar 1815 • Madison County, Georgia
+
+1816
+Age
+4
+
+Birth of brother Mary Frances carithers (1816–)
+
+21 Dec 1816
+
+1817
+Age
+5
+
+Birth of brother Augustus W. CARITHERS (1817–)
+
+1817 • Madison County, Georgia USA
+
+1819
+Age
+7
+
+Birth of brother Robert D. CARITHERS (1819–)
+
+1819 • Madison County, Georgia USA
+
+1821
+Age
+9
+
+Birth of brother Berry T. CARITHERS (1821–)
+
+1821 • Madison County, Georgia USA
+
+1825
+Age
+13
+
+Birth of brother John J. CARITHERS (1825–1897)
+
+1825 • Madison County, Georgia USA
+
+1826
+Age
+14
+
+Birth of sister Elizabeth Jane CARITHERS (1826–)
+
+1826 • Madison County, Georgia USA
+
+1827
+Age
+15
+
+Birth of brother Russell Jones CARITHERS (1827–1880)
+
+1827 • Madison County, Georgia USA
+
+1828
+Age
+16
+
+Birth of brother Hugh Matthew carithers (1828–1891)
+
+28 Apr 1828 • , Madison, Georgia, USA
+
+1830
+Age
+18
+
+Birth of sister Emerline CARITHERS (1830–)
+
+1830 • Madison County, Georgia USA
+
+1834
+Age
+22
+
+Birth of sister Nancy A. CARITHERS (1834–1918)
+
+1834 • Madison County, Georgia, USA
+
+Possible marriage records
+Search
+Close
+
+1842
+Age
+30
+
+Death of father James Walton CARITHERS (1784–1842)
+
+29 Jan 1842 • Madison, Georgia, USA
+
+1860
+Age
+48
+
+Select fact
+Death
+
+1860 • Madison County, Georgia USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+James Walton CARITHERS
+
+1784–1842
+
+Penelope P Tillman
+
+1782–1872
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME William D. /CARITHERS/
+  2 GIVN William D.
+  2 SURN CARITHERS
+  1 SEX M
+  1 FAMC @F69@
+  1 BIRT
+  2 DATE 1812
+  2 PLAC Madison County, Georgia USA
+  1 DEAT
+  2 DATE 1860
+  2 PLAC Madison County, Georgia USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID -2095827709:1030:232563
+  2 _APID -1177797678:1030:3926812
+  2 _APID -1023204982:1030:7870580

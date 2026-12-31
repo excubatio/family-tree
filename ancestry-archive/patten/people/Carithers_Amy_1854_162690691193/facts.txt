@@ -1,0 +1,115 @@
+Name: Amy Carithers
+Person ID: 162690691193
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162690691193/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Amy Carithers
+
+BIRTH ABT 1854 • Georgia, USA
+
+DEATH Unknown
+
+3rd great-grandauntAdd tags
+Hints2Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1854
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+abt 1854 • Georgia, USA
+
+1859
+Age
+5
+
+Birth of brother Cornelius CARITHERS (1859–)
+
+1859 • Madison County, Georgia USA
+
+Possible marriage records
+Search
+Close
+
+1878
+Age
+24
+
+Death of sister Elizabeth O. CARITHERS (1848–1878)
+
+1878 • , Madison, Georgia, USA
+
+1887
+Age
+33
+
+Death of sister Amanda Evelina "Pinkie" CARITHERS (1846–1887)
+
+11 Mar 1887 • Jackson County, Georgia, USA
+
+1897
+Age
+43
+
+Death of mother Mary Frances Thompson (1827–1897)
+
+03 Jun 1897 • Madison, Georgia, USA
+
+1924
+Age
+70
+
+Death of brother Walton "Walt" Monroe Carithers (1849–1924)
+
+7 Mar 1924 • Madison, Georgia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+James Walton Carithers
+
+1815–
+
+Mary Frances Thompson
+
+1827–1897
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Amy /Carithers/
+  2 GIVN Amy
+  2 SURN Carithers
+  1 SEX F
+  1 FAMC @F117@
+  1 BIRT
+  2 DATE abt 1854
+  2 PLAC Georgia, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 102142851134:1030:85551650
+  2 _APID 172564635889:1030:11289027

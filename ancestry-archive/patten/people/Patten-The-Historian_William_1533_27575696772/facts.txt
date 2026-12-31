@@ -1,0 +1,158 @@
+Name: William Patten (The Historian)
+Person ID: 27575696772
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27575696772/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+William Patten (The Historian)
+
+BIRTH 1533 • Stoke Newington, Middlesex, England
+
+DEATH 1571 • London, London, England
+
+13th great-grandfatherAdd tags
+Hints10Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1533
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1533 • Stoke Newington, Middlesex, England
+
+1536
+Age
+3
+
+Death of mother Grace Baskerville (1511–1536)
+
+1536 • Magdal, Goa, India
+
+1557
+Age
+24
+
+Death of sister Alice Patten (–1557)
+
+1557
+
+1565
+Age
+32
+
+Birth of son Gratian Patten (1565–1603)
+
+1565 • Holborn, Middlesex, England
+
+1571
+Age
+38
+
+Select fact
+Death
+
+1571 • London, London, England
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+British Chancery Records, 1386-1558
+
+Select source
+
+Dictionary of National Biography, Volumes 1-20, 22
+
+Search on Ancestry
+Add source
+Web links
+Select source
+
+William Patten (Wikipedia)
+
+https://en.wikipedia.org/wiki/William_Patten_(historian)
+
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Richard Patten III
+
+1507–1532
+
+Grace Baskerville
+
+1511–1536
+
+Siblings
+Spouse and children
+Anne Johnson
+
+1533–1571
+
+Gratian Patten
+
+1565–1603
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME William /Patten (The Historian)/
+  2 GIVN William
+  2 SURN Patten (The Historian)
+  2 SOUR @S_963980498@
+  3 _APID 1,1981::42395
+  1 NAME William /Patten/
+  2 GIVN William
+  2 SURN Patten
+  2 SOUR @S_963980500@
+  3 _APID 1,7919::231940
+  1 SEX M
+  1 FAMC @F43@
+  1 FAMS @F10@
+  1 BIRT
+  2 DATE 1533
+  2 PLAC Stoke Newington, Middlesex, England
+  1 _WLNK
+  2 TITL William Patten (Wikipedia)
+  2 NOTE https://en.wikipedia.org/wiki/William_Patten_(historian)
+  1 DEAT
+  2 DATE 1571
+  2 PLAC London, London, England
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 18223125700:1030:20238107
+  1 SOUR @S_963980498@
+  2 _APID 1,1981::42395
+  1 SOUR @S_963980500@
+  2 _APID 1,7919::231940
+  1 OBJE @O207@
+  2 _PRIM Y
+  2 _CROP
+  3 _LEFT 11
+  3 _TOP 31
+  3 _WDTH 517
+  3 _HGHT 518
+  3 _TYPE primary
+  1 OBJE @O238@
+  1 OBJE @O379@
+  1 OBJE @O109@
+  1 OBJE @O155@
+  1 OBJE @O286@
+  1 OBJE @O332@
+  1 OBJE @O471@

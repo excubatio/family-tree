@@ -1,0 +1,97 @@
+Name: Judith Elizabeth Fletcher
+Person ID: 212778396765
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212778396765/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Judith Elizabeth Fletcher
+
+BIRTH 1680 • Virgina, USA
+
+DEATH Virgina, USA
+
+7th great-grandmotherAdd tags
+Hints6Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1680
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1680 • Virgina, USA
+
+Possible marriage records
+Hints
+Close
+
+1707
+Age
+27
+
+Birth of son Capt William Parr (1707–1788)
+
+1707 • Migrated Caswell, Sussex, , England
+
+1759
+Age
+79
+
+Death of husband Richard Parr (1680–1759)
+
+11 Feb 1759 • Rattlesden, Suffolk, England
+
+1788
+Age
+108
+
+Death of son Capt William Parr (1707–1788)
+
+Oct 1788 • , Caswell, North Carolina, USA
+
+Select fact
+Death
+
+Virgina, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Richard Parr
+
+1680–1759
+
+Capt William Parr
+
+1707–1788
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Judith Elizabeth /Fletcher/
+    GIVN: Judith Elizabeth
+    SURN: Fletcher
+  SEX: F
+  FAMS: @F38@
+  BIRT: 
+    DATE: 1680
+    PLAC: Virgina, USA
+  DEAT: 
+    PLAC: Virgina, USA

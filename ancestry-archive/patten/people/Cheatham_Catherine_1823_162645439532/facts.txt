@@ -1,0 +1,194 @@
+Name: Catherine Cheatham
+Person ID: 162645439532
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162645439532/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Catherine Cheatham
+
+BIRTH MAR 16 1823 • Oglethorpe County, Georgia, USA
+
+DEATH JAN 20 1897 • Madison County, Georgia, USA
+
+mother-in-law of 2nd cousin 4x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1823
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Mar 16 1823 • Oglethorpe County, Georgia, USA
+
+0
+
+Select fact
+Marriage
+
+00
+
+1842
+Age
+19
+
+Select fact
+Marriage
+
+15 Sep 1842 • Madison, Georgia
+
+1842
+Age
+19
+
+Select fact
+Marriage
+
+15 SEP 1842 • Comer, Madison, Georgia, USA
+
+1842
+Age
+19
+
+Select fact
+Marriage
+
+15 Sep 15 1842 • Comer, Madison, Georgia, USA
+
+1850
+Age
+27
+
+Death of mother Cynthia "Centhy" Jones (1795–1850)
+
+1850 • Madison County, Georgia, USA
+
+1852
+Age
+29
+
+Select fact
+Marriage
+
+15 September 1852 • Madison County, Georgia, USA
+
+1858
+Age
+35
+
+Select fact
+Marriage
+
+Nov 16, 1858 • Madison, Georgia, USA
+
+1864
+Age
+41
+
+Death of husband James M Landers (1818–1864)
+
+8/24/1864 • Andersonville, Sumter, Georgia, USA
+
+1882
+Age
+59
+
+Death of father Isham (Josiah) Cheatham (1790–1882)
+
+03 Oct 1882 • Madison County, Georgia
+
+1897
+Age
+73
+
+Select fact
+Death
+
+Jan 20 1897 • Madison County, Georgia, USA
+
+Select fact
+Marriage
+
+USA
+
+Select fact
+Marriage
+
+USAUSA
+
+Birth of son George M Landers (1852–1935)
+
+22 September 1852 or 13 September 1860 • Comer, Madison, Georgia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Isham (Josiah) Cheatham
+
+1790–1882
+
+Cynthia "Centhy" Jones
+
+1795–1850
+
+Spouse and children
+James M Landers
+
+1818–1864
+
+George M Landers
+
+1852–1935
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Catherine /Cheatham/
+  2 GIVN Catherine
+  2 SURN Cheatham
+  1 SEX F
+  1 FAMC @F89@
+  1 FAMS @F42@
+  1 BIRT
+  2 DATE Mar 16 1823
+  2 PLAC Oglethorpe County, Georgia, USA
+  1 MARR
+  2 DATE 00
+  1 MARR
+  2 DATE 15 Sep 15 1842
+  2 PLAC Comer, Madison, Georgia, USA
+  1 MARR
+  2 DATE 15 SEP 1842
+  2 PLAC Comer, Madison, Georgia, USA
+  1 MARR
+  2 DATE 15 Sep 1842
+  2 PLAC Madison, Georgia
+  1 MARR
+  2 DATE 15 September 1852
+  2 PLAC Madison County, Georgia, USA
+  1 MARR
+  2 DATE Nov 16, 1858
+  2 PLAC Madison, Georgia, USA
+  1 MARR
+  2 PLAC USA
+  1 MARR
+  2 PLAC USAUSA
+  1 DEAT
+  2 DATE Jan 20 1897
+  2 PLAC Madison County, Georgia, USA
+  1 OBJE @O470@
+  2 _PRIM Y

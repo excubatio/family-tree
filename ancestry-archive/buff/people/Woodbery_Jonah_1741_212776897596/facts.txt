@@ -1,0 +1,110 @@
+Name: Jonah Woodbery Sr
+Person ID: 212776897596
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212776897596/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Jonah Woodbery Sr
+
+BIRTH 16 JUL 1741 • Socastee, Horry, South Carolina, United States
+
+DEATH 1800 • Brittons Neck, Marion, South Carolina, United States
+
+5th great-grandfatherAdd tags
+Hints12Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1741
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+16 Jul 1741 • Socastee, Horry, South Carolina, United States
+
+1753
+Age
+12
+
+Death of mother Margaret Collins (1725–1753)
+
+1753 • South Carolina, USA
+
+Possible marriage records
+Search
+Close
+
+1765
+Age
+24
+
+Death of father John A Woodbery (1717–1765)
+
+1765 • Mullins, Marion, South Carolina, USA
+
+1785
+Age
+44
+
+Birth of son Collin Woodbery Jr. (1785–1856)
+
+1785 • Georgetown, South Carolina
+
+1800
+Age
+59
+
+Select fact
+Death
+
+1800 • Brittons Neck, Marion, South Carolina, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+John A Woodbery
+
+1717–1765
+
+Margaret Collins
+
+1725–1753
+
+Spouse and children
+Elizabeth Dunham/Dunnam
+
+1748–1831
+
+Collin Woodbery Jr.
+
+1785–1856
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Jonah /Woodbery/ Sr
+    GIVN: Jonah
+    SURN: Woodbery
+    NSFX: Sr
+  SEX: M
+  FAMC: @F15@
+  FAMS: @F5@
+  BIRT: 
+    DATE: 16 Jul 1741
+    PLAC: Socastee, Horry, South Carolina, United States
+  DEAT: 
+    DATE: 1800
+    PLAC: Brittons Neck, Marion, South Carolina, United States

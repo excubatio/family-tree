@@ -1,0 +1,120 @@
+Name: Helen S Estes
+Person ID: 212778203765
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212778203765/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Helen S Estes
+
+BIRTH ABT 1911 • Florida
+
+DEATH Unknown
+
+wife of great-grandfatherAdd tags
+Hints6Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1911
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+abt 1911 • Florida
+
+Description
+1 source
+Possible marriage records
+Search
+Close
+
+1950
+Age
+39
+
+Select fact
+Residence
+
+1950 • Jacksonville, Duval, Florida, USA
+
+Relation to Head of House: Wife; Marital Status: Married
+
+1 source
+
+1960
+Age
+49
+
+Select fact
+Divorce
+
+Dec 1960 • Duval, Florida, USA
+
+Samuel Jacob B Estes Jr.
+
+1902–1986
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1950 United States Federal Census
+
+Select source
+
+Florida, Divorce Index, 1927-2001
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse
+Samuel Jacob B Estes Jr.
+
+1902–1986
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Helen S /Estes/
+    GIVN: Helen S
+    SURN: Estes
+    SOUR: Florida, Divorce Index, 1927-2001 @S600529439@
+      _APID: 1,8837::1060944
+    SOUR: 1950 United States Federal Census @S647630244@
+      PAGE: National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Jacksonville, Duval, Florida; Roll: 5756; Page: 75; Enumeration District: 68-225
+      _APID: 1,62308::80657221
+  SEX: F
+  FAMS: @F28@
+  BIRT: 
+    DATE: abt 1911
+    PLAC: Florida
+    SOUR: 1950 United States Federal Census @S647630244@
+      PAGE: National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Jacksonville, Duval, Florida; Roll: 5756; Page: 75; Enumeration District: 68-225
+      _APID: 1,62308::80657221
+  RESI: 
+    DATE: 1950
+    PLAC: Jacksonville, Duval, Florida, USA
+    SOUR: 1950 United States Federal Census @S647630244@
+      PAGE: National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Jacksonville, Duval, Florida; Roll: 5756; Page: 75; Enumeration District: 68-225
+      _APID: 1,62308::80657221
+    NOTE: Relation to Head of House: Wife; Marital Status: Married
+  SOUR: Florida, Divorce Index, 1927-2001 @S600529439@
+    _APID: 1,8837::1060944
+  SOUR: 1950 United States Federal Census @S647630244@
+    PAGE: National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Jacksonville, Duval, Florida; Roll: 5756; Page: 75; Enumeration District: 68-225
+    _APID: 1,62308::80657221

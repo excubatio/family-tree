@@ -1,0 +1,259 @@
+Name: Margaret Gabriella Lineberger
+Person ID: 212261358499
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212261358499/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Margaret Gabriella Lineberger
+
+BIRTH 1 AUGUST 1849
+
+DEATH 23 DECEMBER 1906
+
+3rd great-grandmotherAdd tags
+Hints1Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1849
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1 August 1849
+
+Description
+1 source
+
+1869
+Age
+19
+
+Birth of daughter Mary Ida Lineberger (1869–1946)
+
+16 April 1869 • North Carolina, USA
+
+1870
+Age
+20
+
+Birth of son Daniel Edgar Linebarger (1870–1952)
+
+22 July 1870 • North Carolina, USA
+
+Possible marriage records
+Search
+Close
+
+1872
+Age
+23
+
+Birth of daughter Minnie Linebarger (1872–)
+
+Abt 1872 • North Carolina
+
+1873
+Age
+24
+
+Birth of son Samuel Linebarger (1873–1954)
+
+Abt 1873 • North Carolina
+
+1875
+Age
+26
+
+Birth of son Alfred Linebarger (1875–)
+
+Abt 1875 • North Carolina
+
+1876
+Age
+27
+
+Birth of daughter Addie Linebarger (1876–1926)
+
+Abt 1876 • North Carolina
+
+1877
+Age
+28
+
+Birth of daughter Laura Eva Linebarger (1877–1913)
+
+30 Dec 1877 • North Carolina
+
+1879
+Age
+30
+
+Birth of daughter Bessie Susan Dellinger (1879–1963)
+
+23 August 1879 • North Carolina
+
+1880
+Age
+31
+
+Select fact
+Residence
+
+1880 • Ironton, Lincoln, North Carolina, USA
+
+Marital Status: Married; Relation to Head: Wife
+
+1 source
+
+1883
+Age
+34
+
+Birth of son Robert Lee Lineberger (1883–1967)
+
+1883
+
+1885
+Age
+36
+
+Birth of son Coleman Avery Lineberger (1885–1958)
+
+29 August 1885
+
+1906
+Age
+57
+
+Select fact
+Death
+
+23 December 1906
+
+1 source
+Select fact
+Burial
+
+Lincolnton, Lincoln County, North Carolina, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1880 United States Federal Census
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Spouse and children
+Adolphus Coleman Lineberger
+
+1851–1940
+
+Mary Ida Lineberger
+
+1869–1946
+
+Daniel Edgar Linebarger
+
+1870–1952
+
+Minnie Linebarger
+
+1872–
+
+Samuel Linebarger
+
+1873–1954
+
+Alfred Linebarger
+
+1875–
+
+Addie Linebarger
+
+1876–1926
+
+Laura Eva Linebarger
+
+1877–1913
+
+Bessie Susan Dellinger
+
+1879–1963
+
+Robert Lee Lineberger
+
+1883–1967
+
+Coleman Avery Lineberger
+
+1885–1958
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Margaret Gabriella /Lineberger/
+    GIVN: Margaret Gabriella
+    SURN: Lineberger
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::91829298
+  NAME: Margaret /Linebarger/
+    GIVN: Margaret
+    SURN: Linebarger
+    SOUR: 1880 United States Federal Census @S598775828@
+      PAGE: Year: 1880; Census Place: Ironton, Lincoln, North Carolina; Roll: 970; Page: 285A; Enumeration District: 101
+      _APID: 1,6742::19626708
+  SEX: F
+  FAMS: @F45@
+  BIRT: 
+    DATE: 1 August 1849
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::91829298
+  BIRT: 
+    DATE: Abt 1850
+    PLAC: North Carolina
+    SOUR: 1880 United States Federal Census @S598775828@
+      PAGE: Year: 1880; Census Place: Ironton, Lincoln, North Carolina; Roll: 970; Page: 285A; Enumeration District: 101
+      _APID: 1,6742::19626708
+  RESI: 
+    DATE: 1880
+    PLAC: Ironton, Lincoln, North Carolina, USA
+    SOUR: 1880 United States Federal Census @S598775828@
+      PAGE: Year: 1880; Census Place: Ironton, Lincoln, North Carolina; Roll: 970; Page: 285A; Enumeration District: 101
+      _APID: 1,6742::19626708
+    NOTE: Marital Status: Married; Relation to Head: Wife
+  DEAT: 
+    DATE: 23 December 1906
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::91829298
+  BURI: 
+    PLAC: Lincolnton, Lincoln County, North Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::91829298
+  SOUR: 1880 United States Federal Census @S598775828@
+    PAGE: Year: 1880; Census Place: Ironton, Lincoln, North Carolina; Roll: 970; Page: 285A; Enumeration District: 101
+    _APID: 1,6742::19626708
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    _APID: 1,60525::91829298
+  OBJE: @O62@ (Margaret Gabrilla Dellinger)
+    _PRIM: Y

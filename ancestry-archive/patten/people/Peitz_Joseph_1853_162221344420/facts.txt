@@ -1,0 +1,126 @@
+Name: Joseph Peitz
+Person ID: 162221344420
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162221344420/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Joseph Peitz
+
+BIRTH 14 AUG 1853 • Germany
+
+DEATH 31 DEC 1904 • Detroit, Wayne, Michigan, USA
+
+3rd great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1853
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+14 Aug 1853 • Germany
+
+1861
+Age
+8
+
+Birth of brother Ferdinand Peitz (1861–1915)
+
+28 Aug. 1861 • Germany
+
+1863
+Age
+10
+
+Birth of sister Josephine Peitz (1863–)
+
+1863
+
+1874
+Age
+21
+
+Death of father Johannes Ferdinand Peitz "Oberste" (1814–1874)
+
+12 October 1874 • 6th Ward Detroit, Wayne, Michigan, USA
+
+Possible marriage records
+Search
+Close
+
+1886
+Age
+32
+
+Death of mother Maria Theresa Roehrig (1822–1886)
+
+24 May 1886 • Bow Valley, Cedar, Nebraska, USA
+
+1899
+Age
+46
+
+Death of brother William C Peitz (1847–1899)
+
+23 Oct 1899 • Detroit, Wayne, Michigan, USA
+
+1904
+Age
+51
+
+Select fact
+Death
+
+31 Dec 1904 • Detroit, Wayne, Michigan, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Johannes Ferdinand Peitz "Oberste"
+
+1814–1874
+
+Maria Theresa Roehrig
+
+1822–1886
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Joseph /Peitz/
+  2 GIVN Joseph
+  2 SURN Peitz
+  1 SEX M
+  1 FAMC @F64@
+  1 BIRT
+  2 DATE 14 Aug 1853
+  2 PLAC Germany
+  1 DEAT
+  2 DATE 31 Dec 1904
+  2 PLAC Detroit, Wayne, Michigan, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 192042330532:1030:69858823

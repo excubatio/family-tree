@@ -1,0 +1,100 @@
+Name: Martha F Patton
+Person ID: 162645438013
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162645438013/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Martha F Patton
+
+BIRTH ABT 1842 • Georgia
+
+DEATH Unknown
+
+wife of 4th great-granduncleAdd tags
+Hints9Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1842
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+abt 1842 • Georgia
+
+Description
+1 source
+
+1860
+Age
+18
+
+Select fact
+Residence
+
+1860 • Danielsville, Madison, Georgia, USA
+
+Description
+1 source
+
+1864
+Age
+22
+
+Death of husband HENRY R. PATTEN (1839–1864)
+
+18 Aug 1864 • CSA Hosp, Macon, Bibb Co., GA
+
+Possible death records
+Hints
+Close
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1860 United States Federal Census
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Spouse
+HENRY R. PATTEN
+
+1839–1864
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Martha F /Patton/
+  2 GIVN Martha F
+  2 SURN Patton
+  2 SOUR @S_964048327@
+  3 _APID 1,7667::11435262
+  1 SEX F
+  2 SOUR @S_964048327@
+  3 _APID 1,7667::11435262
+  1 FAMS @F44@
+  1 BIRT
+  2 DATE abt 1842
+  2 PLAC Georgia
+  2 SOUR @S_964048327@
+  3 _APID 1,7667::11435262
+  1 RESI
+  2 DATE 1860
+  2 PLAC Danielsville, Madison, Georgia, USA
+  2 SOUR @S_964048327@
+  3 _APID 1,7667::11435262
+  1 SOUR @S_964048327@
+  2 _APID 1,7667::11435262

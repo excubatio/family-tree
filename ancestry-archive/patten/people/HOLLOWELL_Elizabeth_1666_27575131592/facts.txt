@@ -1,0 +1,101 @@
+Name: Elizabeth HOLLOWELL
+Person ID: 27575131592
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27575131592/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Elizabeth HOLLOWELL
+
+BIRTH JUN/30/1666 • Chuckatuck, Nansemond, Virginia, United States
+
+DEATH SEP/25/1717 • Isle of Wight, Isle of Wight, Virginia, United States
+
+10th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1666
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Jun/30/1666 • Chuckatuck, Nansemond, Virginia, United States
+
+1680
+Age
+14
+
+Birth of son FRANCIS SCOTT (1680–)
+
+1680 • Henrico, Virginia, USA
+
+1682
+Age
+16
+
+Select fact
+Marriage
+
+Aug/19/1682 • Chuckatuck, Nansemond, Virginia, United States
+
+John SCOTT
+
+1660–1707
+
+Death of husband John SCOTT (1660–1707)
+
+Aug/28/1707 • Nansemond, Virginia, USA
+
+1717
+Age
+51
+
+Select fact
+Death
+
+Sep/25/1717 • Isle of Wight, Isle of Wight, Virginia, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+John SCOTT
+
+1660–1707
+
+FRANCIS SCOTT
+
+1680–
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Elizabeth /HOLLOWELL/
+  2 GIVN Elizabeth
+  2 SURN HOLLOWELL
+  1 SEX F
+  1 FAMS @F36@
+  1 BIRT
+  2 DATE Jun/30/1666
+  2 PLAC Chuckatuck, Nansemond, Virginia, United States
+  1 DEAT
+  2 DATE Sep/25/1717
+  2 PLAC Isle of Wight, Isle of Wight, Virginia, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree

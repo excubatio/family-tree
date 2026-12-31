@@ -1,0 +1,104 @@
+Name: Philey Malinda Wilson
+Person ID: 162201489940
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162201489940/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Philey Malinda Wilson
+
+BIRTH OCT 13, 1804 • Jackson County, Georgia
+
+DEATH SEP 2, 1847 • Jackson County, Georgia
+
+5th great-grandmotherAdd tags
+Hints6Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1804
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Oct 13, 1804 • Jackson County, Georgia
+
+1826
+Age
+21
+
+Select fact
+Marriage
+
+28 Jan 1826 • Jackson, Georgia
+
+William Wilson Benton
+
+1801–1887
+
+1826
+Age
+22
+
+Birth of son Pvt. Willis R Benton, CSA Sr (1826–1910)
+
+1826 • Danielsville, Madison, Georgia, USA
+
+1847
+Age
+42
+
+Select fact
+Death
+
+Sep 2, 1847 • Jackson County, Georgia
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add mother
+Spouse and children
+William Wilson Benton
+
+1801–1887
+
+Pvt. Willis R Benton, CSA Sr
+
+1826–1910
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Philey Malinda /Wilson/
+  2 GIVN Philey Malinda
+  2 SURN Wilson
+  1 SEX F
+  1 FAMS @F143@
+  1 BIRT
+  2 DATE Oct 13, 1804
+  2 PLAC Jackson County, Georgia
+  1 DEAT
+  2 DATE Sep 2, 1847
+  2 PLAC Jackson County, Georgia
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 44283449064:1030:70479527
+  2 _APID 200187510070:1030:54046546
+  2 _APID 380053911130:1030:61098504

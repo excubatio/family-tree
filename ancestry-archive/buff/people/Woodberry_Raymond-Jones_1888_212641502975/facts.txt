@@ -1,0 +1,105 @@
+Name: Raymond Jones Woodberry
+Person ID: 212641502975
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212641502975/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Raymond Jones Woodberry
+
+BIRTH 17 JANUARY 1888 • Quincy, Gadsden, Florida, United States
+
+DEATH 3 FEBRUARY 1927 • Orange, Florida, United States
+
+great-granduncleAdd tags
+Hints12Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1888
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+17 January 1888 • Quincy, Gadsden, Florida, United States
+
+1892
+Age
+4
+
+Death of father Edward Benson Woodbery (1846–1892)
+
+24 October 1892 • Thomas, Georgia
+
+Possible marriage records
+Hints
+Close
+
+1918
+Age
+30
+
+Death of mother Mary Eugenia Jones (1847–1918)
+
+18 June 1918
+
+1927
+Age
+39
+
+Select fact
+Death
+
+3 February 1927 • Orange, Florida, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Edward Benson Woodbery
+
+1846–1892
+
+Mary Eugenia Jones
+
+1847–1918
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Raymond Jones /Woodberry/
+    GIVN: Raymond Jones
+    SURN: Woodberry
+  SEX: M
+  FAMC: @F81@
+  BIRT: 
+    DATE: 17 January 1888
+    PLAC: Quincy, Gadsden, Florida, United States
+  DEAT: 
+    DATE: 3 February 1927
+    PLAC: Orange, Florida, United States
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 6021340698:1030:6220653
+    _APID: 42426152017:1030:80692456
+    _APID: 192096443772:1030:22731763
+    _APID: 272396293790:1030:12249571

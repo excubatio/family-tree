@@ -1,0 +1,306 @@
+Name: William Patton
+Person ID: 27575688450
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27575688450/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+William Patton
+
+BIRTH 1691 • Limavady, Londonderry, Northern Ireland
+
+DEATH 5 SEP 1742 • West Marlborough Township, Chester County, Pennsylvania, United States
+
+8th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1691
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1691 • Limavady, Londonderry, Northern Ireland
+
+Description
+2 sources
+
+1706
+Age
+15
+
+Birth of daughter Prudence Hathaway Patton (1706–1771)
+
+1706 • of Washington, Pennsylvania, USA
+
+1710
+Age
+19
+
+Select fact
+Marriage
+
+1710 • Ireland
+
+Mary Byrne
+
+1692–1730
+
+1710
+Age
+19
+
+Birth of daughter Mary Elizabeth Patton (1710–1760)
+
+1710 • Londonderry, Donegal, Northern Ireland
+
+1711
+Age
+20
+
+Birth of daughter Jane Patton (1711–1753)
+
+1711 • Chester, Pennsylvania, United States
+
+1713
+Age
+22
+
+Birth of son James PATTON (1713–1755)
+
+1713 • Ulster, Ireland
+
+1715
+Age
+24
+
+Birth of son Capt. Robert Patton (1715–1772)
+
+1715 • Londonderry, Derry, Ulster, Ireland
+
+1716
+Age
+25
+
+Birth of son William Patton (1716–1780)
+
+1716 • Londonderry, Donegal, Ireland
+
+1718
+Age
+27
+
+Birth of son John Logan PATTON (1718–1770)
+
+1718 • Newton, Limavady Co., Londonderry, Ulster, Ireland
+
+1721
+Age
+30
+
+Birth of son David Patton (1721–1784)
+
+1721 • Londonderry, Northern Ireland
+
+1725
+Age
+34
+
+Birth of son Captain Henry Patton (1725–)
+
+abt 1725 • Virginia
+
+1727
+Age
+36
+
+Birth of daughter Elizabeth Patton (1727–1818)
+
+1727 • Chester County, Pennsylvania, USA
+
+1730
+Age
+39
+
+Death of wife Mary Byrne (1692–1730)
+
+09 Jan 1730 • Marlboro, Chester County, Pennsylvania, USA
+
+1730
+Age
+39
+
+Birth of son James Peyton/Patton (1730–1803)
+
+1730 • Londonderry, County Londonderry, Ireland
+
+1730
+Age
+39
+
+Birth of son Matthew Patton (1730–1772)
+
+ABT 1730 • Londonderry, County Londonderry, Ireland
+
+1731
+Age
+40
+
+Birth of son Hugh Patton (1731–1795)
+
+1731 • Chester County, Pennsylvania, USA
+
+1742
+Age
+51
+
+Select fact
+Death
+
+5 Sep 1742 • West Marlborough Township, Chester County, Pennsylvania, United States
+
+3 sources
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Global, Find A Grave Index for Burials at Sea and other Select Burial Locations, 1300s-Current
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Web links
+Select source
+
+Find a Grave
+
+http://www.findagrave.com/cgi-bin/fg.cgi?page=gr&GRid=61080327
+
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Henry Patton Jr
+
+1663–1743
+
+Sarah Lynn
+
+1668–1757
+
+Spouse and children
+Mary Byrne
+
+1692–1730
+
+Prudence Hathaway Patton
+
+1706–1771
+
+Mary Elizabeth Patton
+
+1710–1760
+
+Jane Patton
+
+1711–1753
+
+James PATTON
+
+1713–1755
+
+Capt. Robert Patton
+
+1715–1772
+
+William Patton
+
+1716–1780
+
+John Logan PATTON
+
+1718–1770
+
+David Patton
+
+1721–1784
+
+Captain Henry Patton
+
+1725–
+
+James Peyton/Patton
+
+1730–1803
+
+Matthew Patton
+
+1730–1772
+
+Add spouse
+Elizabeth Patton
+
+1727–1818
+
+Hugh Patton
+
+1731–1795
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME William /Patton/
+  2 GIVN William
+  2 SURN Patton
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::118241245
+  2 SOUR @S_963981410@
+  3 _APID 1,60541::548310
+  1 SEX M
+  1 FAMC @F145@
+  1 FAMS @F72@
+  1 FAMS @F170@
+  1 BIRT
+  2 DATE 1691
+  2 PLAC Limavady, Londonderry, Northern Ireland
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::118241245
+  2 SOUR @S_963981410@
+  3 _APID 1,60541::548310
+  1 _WLNK
+  2 TITL Find a Grave
+  2 NOTE http://www.findagrave.com/cgi-bin/fg.cgi?page=gr&GRid=61080327
+  1 DEAT
+  2 DATE 5 Sep 1742
+  2 PLAC West Marlborough Township, Chester County, Pennsylvania, United States
+  2 SOUR @S_2081920136@
+  3 PAGE Ancestry Family Tree
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::118241245
+  2 SOUR @S_963981410@
+  3 _APID 1,60541::548310
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 112175947462:1030:90494741
+  2 _APID 222126831424:1030:49756734
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::118241245
+  1 SOUR @S_963981410@
+  2 _APID 1,60541::548310
+  1 OBJE @O434@

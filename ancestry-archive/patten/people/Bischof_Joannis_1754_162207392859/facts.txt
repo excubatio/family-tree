@@ -1,0 +1,169 @@
+Name: Joannis Bischof
+Person ID: 162207392859
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162207392859/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Joannis Bischof
+
+BIRTH 22 NOV 1754 • Hambrücken, Karlsruhe, Baden-Württemberg, Deutschland
+
+DEATH 15 MAI 1806 • Hambrücken, Karlsruhe, Baden-Württemberg, Deutschland
+
+5th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1754
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+22 NOV 1754 • Hambrücken, Karlsruhe, Baden-Württemberg, Deutschland
+
+1763
+Age
+8
+
+Death of father Joannis Adami Bischof (1713–1763)
+
+20 MAY 1763 • Hambrücken, Baden-Württemberg, Deutschland
+
+1768
+Age
+13
+
+Death of mother Catarina Bohn (1722–1768)
+
+13 JAN 1768 • Hambrücken, Baden-Württemberg, Deutschland
+
+1783
+Age
+28
+
+Select fact
+Marriage
+
+4 Mär 1783 • Hambrücken, Baden-Württemberg, Deutschland
+
+Anna Margaretha Henckes
+
+1766–1803
+
+1792
+Age
+38
+
+Birth of son Johann Ludwig Bischof (1792–1836)
+
+1792 • Hambrücken, Baden-Württemberg, Deutschland
+
+1803
+Age
+48
+
+Death of wife Anna Margaretha Henckes (1766–1803)
+
+16 Jul 1803 • Hambrucken, Karlsruhe, Baden-Württemberg, Germany
+
+1806
+Age
+51
+
+Select fact
+Death
+
+15 Mai 1806 • Hambrücken, Karlsruhe, Baden-Württemberg, Deutschland
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Germany, Lutheran Baptisms, Marriages, and Burials, 1518-1921
+
+Select source
+
+Germany, Select Births and Baptisms, 1558-1898
+
+Select source
+
+Germany, Select Deaths and Burials, 1582-1958
+
+Select source
+
+Germany, Select Marriages, 1558-1929
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Joannis Adami Bischof
+
+1713–1763
+
+Catarina Bohn
+
+1722–1768
+
+Spouse and children
+Anna Margaretha Henckes
+
+1766–1803
+
+Johann Ludwig Bischof
+
+1792–1836
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Joannis /Bischof/
+  2 GIVN Joannis
+  2 SURN Bischof
+  2 SOUR @S_964091564@
+  3 _APID 1,9866::107467877
+  2 SOUR @S348475036@
+  3 _APID 1,9868::5468512
+  2 SOUR @S_964091720@
+  3 _APID 1,9870::20964486
+  2 SOUR @S348475062@
+  3 _APID 1,61456::160356668
+  1 NAME Johann /Bischof/
+  2 GIVN Johann
+  2 SURN Bischof
+  1 SEX M
+  1 FAMC @F142@
+  1 FAMS @F3@
+  1 BIRT
+  2 DATE 22 NOV 1754
+  2 PLAC Hambrücken, Karlsruhe, Baden-Württemberg, Deutschland
+  1 DEAT
+  2 DATE 15 Mai 1806
+  2 PLAC Hambrücken, Karlsruhe, Baden-Württemberg, Deutschland
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 210173502892:1030:119208873
+  1 SOUR @S_964091564@
+  2 _APID 1,9866::107467877
+  1 SOUR @S348475036@
+  2 _APID 1,9868::5468512
+  1 SOUR @S_964091720@
+  2 _APID 1,9870::20964486
+  1 SOUR @S348475062@
+  2 _APID 1,61456::160356668

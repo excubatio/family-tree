@@ -1,0 +1,116 @@
+Name: George Washington Key
+Person ID: 162645439777
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162645439777/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+George Washington Key
+
+BIRTH 1791-1800 • Franklin, Georgia, USA
+
+DEATH Unknown
+
+father-in-law of 1st cousin 5x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1791
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1791-1800 • Franklin, Georgia, USA
+
+1830: 1791-1800
+
+1817
+Age
+26
+
+Select fact
+Marriage
+
+13 Jul 1817 • Jackson, Georgia, United States
+
+1835
+Age
+44
+
+Death of mother Virginia Jenny Wade (1755–1835)
+
+1835 • Franklin, Georgia, USA
+
+1837
+Age
+46
+
+Birth of son Joseph Judson Key (1837–1863)
+
+20 Jan 1837 • , Meriwether, Georgia, USA
+
+1863
+Age
+72
+
+Death of son Joseph Judson Key (1837–1863)
+
+29 Nov 1863 • Knoxville, Knox, Tennessee, USA
+
+1869
+Age
+78
+
+Death of wife Delilah Embry (1795–1869)
+
+1869 • Madison, Georgia
+
+Possible death records
+Search
+Close
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Virginia Jenny Wade
+
+1755–1835
+
+Spouse and children
+Delilah Embry
+
+1795–1869
+
+Joseph Judson Key
+
+1837–1863
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME George Washington  /Key/
+  2 GIVN George Washington 
+  2 SURN Key
+  1 SEX M
+  1 FAMC @F172@
+  1 FAMS @F132@
+  1 BIRT
+  2 DATE 1791-1800
+  2 PLAC Franklin, Georgia, USA
+  2 NOTE 1830: 1791-1800
+  1 MARR
+  2 DATE 13 Jul 1817
+  2 PLAC Jackson, Georgia, United States

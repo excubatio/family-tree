@@ -1,0 +1,100 @@
+Name: Mary M. White
+Person ID: 162690688347
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162690688347/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Mary M. White
+
+BIRTH 1826 • Elbert County, Georgia, United States of America
+
+DEATH United States of America
+
+wife of 4th great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1826
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1826 • Elbert County, Georgia, United States of America
+
+Description
+1 source
+Possible marriage records
+Search
+Close
+
+1862
+Age
+36
+
+Death of husband Pvt./Cpl. William B. White, CSA (1823–1862)
+
+12 August 1862 • Battles of Garnette's & Golding's Farms, Henrico County, Virginia
+
+Select fact
+Death
+
+United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Global, Find A Grave Index for Burials at Sea and other Select Burial Locations, 1300s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse
+Pvt./Cpl. William B. White, CSA
+
+1823–1862
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Mary M. /White/
+  2 GIVN Mary M.
+  2 SURN White
+  2 SOUR @S_963981410@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/32588138/mary-m.-white
+  3 _APID 1,60541::443266
+  1 FAMS @F38@
+  1 BIRT
+  2 DATE 1826
+  2 PLAC Elbert County, Georgia, United States of America
+  2 SOUR @S_963981410@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/32588138/mary-m.-white
+  3 _APID 1,60541::443266
+  1 DEAT
+  2 PLAC United States of America
+  2 SOUR @S_963981410@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/32588138/mary-m.-white
+  3 _APID 1,60541::443266
+  1 SOUR @S_963981410@
+  2 DATA
+  3 WWW https://www.findagrave.com/memorial/32588138/mary-m.-white
+  2 _APID 1,60541::443266

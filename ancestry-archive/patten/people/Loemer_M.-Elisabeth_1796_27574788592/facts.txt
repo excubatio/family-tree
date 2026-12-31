@@ -1,0 +1,115 @@
+Name: M. Elisabeth Loemer
+Person ID: 27574788592
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574788592/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+M. Elisabeth Loemer
+
+BIRTH 14 AUG 1796 • Elspe Germany
+
+DEATH 26 FEB. 1828 • Wiebelhausen Germany
+
+5th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1796
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+14 Aug 1796 • Elspe Germany
+
+1786
+
+Select fact
+Marriage
+
+11 Jul 1786 • Schönholthausen, Germany
+
+Jodocus Theodor Wiebelhaus
+
+1739–1803
+
+Birth of son Johannes Wibbelhaus (1799–1845)
+
+1799-Apr-07 • Nassau, Deggendorf, Bayern, Germany
+
+1803
+Age
+7
+
+Death of husband Jodocus Theodor Wiebelhaus (1739–1803)
+
+12 Dec. 1803 • Wiebelhausen, Germany
+
+1828
+Age
+31
+
+Select fact
+Death
+
+26 Feb. 1828 • Wiebelhausen Germany
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Germany, Select Marriages, 1558-1929
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Jodocus Theodor Wiebelhaus
+
+1739–1803
+
+Johannes Wibbelhaus
+
+1799–1845
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME M. Elisabeth /Loemer/
+  2 GIVN M. Elisabeth
+  2 SURN Loemer
+  2 SOUR @S_964091720@
+  3 _APID 1,9870::16666277
+  1 SEX F
+  1 FAMS @F40@
+  1 BIRT
+  2 DATE 14 Aug 1796
+  2 PLAC Elspe Germany
+  1 BIRT
+  2 DATE 26 Nov 1742
+  1 DEAT
+  2 DATE 26 Feb. 1828
+  2 PLAC Wiebelhausen Germany
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 1527094672:1030:16825401
+  1 SOUR @S_964091720@
+  2 _APID 1,9870::16666277

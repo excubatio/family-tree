@@ -1,0 +1,145 @@
+Name: Mary (Pride) Cheatham
+Person ID: 162645439696
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162645439696/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Mary (Pride) Cheatham
+
+BIRTH 1708 OR 1712 • Henrico, Virginia, United States
+
+DEATH 1771 OR 1755 • , Chesterfield, Virginia, USA
+
+2nd great-grandmother of husband of 2nd cousin 4x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1708
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1708 or 1712 • Henrico, Virginia, United States
+
+1733
+Age
+25
+
+Select fact
+Marriage
+
+1733 • Henrico, Virginia, United States
+
+1735
+Age
+27
+
+Birth of son Josiah Cheatham Sgt. Sr. * Rev War Soldier; of Thomas Cheatham and Ann Pride (1735–1793)
+
+Abt. 1735 • Trellises Plantation, Chesterfield, Chesterfield, Virginia, USA
+
+1740
+Age
+32
+
+Select fact
+Marriage
+
+1740 • VA
+
+1755
+Age
+47
+
+Select fact
+Marriage
+
+p. March 1755 • Virginia, USA
+
+1755
+Age
+47
+
+Select fact
+Death
+
+1771 or 1755 • , Chesterfield, Virginia, USA
+
+1772
+
+Select fact
+Marriage
+
+1772-10-09 • Chesterfield,,Virginia,USA
+
+Select fact
+Marriage
+
+Chesterfield, Virginia, USA
+
+Select fact
+Marriage
+
+Cumberland County, Virginia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Add spouse
+Josiah Cheatham Sgt. Sr. * Rev War Soldier; of Thomas Cheatham and Ann Pride
+
+1735–1793
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Mary /(Pride) Cheatham/
+  2 GIVN Mary
+  2 SURN (Pride) Cheatham
+  1 SEX F
+  1 FAMS @F162@
+  1 BIRT
+  2 DATE 1708 or  1712
+  2 PLAC Henrico, Virginia, United States
+  1 BIRT
+  2 DATE 1717
+  2 PLAC Henrico, Virginia, United States
+  1 MARR
+  2 DATE 1733
+  2 PLAC Henrico, Virginia, United States
+  1 MARR
+  2 DATE 1740
+  2 PLAC VA
+  1 MARR
+  2 DATE p. March 1755
+  2 PLAC Virginia, USA
+  1 MARR
+  2 DATE 1772-10-09
+  2 PLAC Chesterfield,,Virginia,USA
+  1 MARR
+  2 PLAC Chesterfield, Virginia, USA
+  1 MARR
+  2 PLAC Cumberland County, Virginia, USA
+  1 DEAT
+  2 DATE 1771 or 1755
+  2 PLAC , Chesterfield, Virginia, USA
+  1 DEAT
+  2 DATE Mar 1755
+  2 PLAC Chesterfield, Virginia, United States

@@ -1,0 +1,182 @@
+Name: Catherine King
+Person ID: 162223104757
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162223104757/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Catherine King
+
+BIRTH ABT 1800 • Maryland
+
+DEATH Unknown
+
+5th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1800
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Abt 1800 • Maryland
+
+Description
+2 sources
+
+1824
+Age
+24
+
+Select fact
+Marriage
+
+10 Feb 1824 • Elbert, Georgia
+
+William Loftis
+
+1800–
+
+2 sources
+
+1828
+Age
+28
+
+Birth of son William F. Loftis (1828–1912)
+
+12 February 1828 • Georgia
+
+1870
+Age
+70
+
+Select fact
+Residence
+
+1870 • Centerville, Elbert, Georgia, USA
+
+Residence Post Office: Elberton
+
+1 source
+
+1880
+Age
+80
+
+Select fact
+Residence
+
+1880 • Brookline, Madison, Georgia, USA
+
+Marital Status: Widowed; Relation to Head: Mother
+
+1 source
+
+1912
+Age
+112
+
+Death of son William F. Loftis (1828–1912)
+
+17 January 1912 • Georgia, USA
+
+Possible death records
+Search
+Close
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1870 United States Federal Census
+
+Select source
+
+1880 United States Federal Census
+
+Select source
+
+Georgia Marriages to 1850
+
+Select source
+
+Georgia Marriages, 1699-1944
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+William Loftis
+
+1800–
+
+William F. Loftis
+
+1828–1912
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Catherine /King/
+  2 GIVN Catherine
+  2 SURN King
+  2 SOUR @S_964092069@
+  3 _APID 1,2085::18640
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Brookline, Madison, Georgia; Roll: 157; Page: 13B; Enumeration District: 071
+  3 _APID 1,6742::12850353
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Centerville, Elbert, Georgia; Roll: M593_148; Page: 197A; Family History Library Film: 545647
+  3 _APID 1,7163::14122796
+  2 SOUR @S_964089666@
+  3 _APID 1,7839::109746
+  1 SEX F
+  1 FAMS @F105@
+  1 BIRT
+  2 DATE Abt 1800
+  2 PLAC Maryland
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Brookline, Madison, Georgia; Roll: 157; Page: 13B; Enumeration District: 071
+  3 _APID 1,6742::12850353
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Centerville, Elbert, Georgia; Roll: M593_148; Page: 197A; Family History Library Film: 545647
+  3 _APID 1,7163::14122796
+  1 RESI
+  2 DATE 1870
+  2 PLAC Centerville, Elbert, Georgia, USA
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Centerville, Elbert, Georgia; Roll: M593_148; Page: 197A; Family History Library Film: 545647
+  3 _APID 1,7163::14122796
+  2 NOTE Residence Post Office: Elberton
+  1 RESI
+  2 DATE 1880
+  2 PLAC Brookline, Madison, Georgia, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Brookline, Madison, Georgia; Roll: 157; Page: 13B; Enumeration District: 071
+  3 _APID 1,6742::12850353
+  2 NOTE Marital Status: Widowed; Relation to Head: Mother
+  1 SOUR @S_964092069@
+  2 _APID 1,2085::18640
+  1 SOUR @S_2081925444@
+  2 PAGE Year: 1880; Census Place: Brookline, Madison, Georgia; Roll: 157; Page: 13B; Enumeration District: 071
+  2 _APID 1,6742::12850353
+  1 SOUR @S_964072434@
+  2 PAGE Year: 1870; Census Place: Centerville, Elbert, Georgia; Roll: M593_148; Page: 197A; Family History Library Film: 545647
+  2 _APID 1,7163::14122796
+  1 SOUR @S_964089666@
+  2 _APID 1,7839::109746

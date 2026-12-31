@@ -1,0 +1,420 @@
+Name: Evelyn Haynes Harrell
+Person ID: 212219755670
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212219755670/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Evelyn Haynes Harrell
+
+BIRTH 21 JULY 1869 • Georgia, USA
+
+DEATH 22 JANUARY 1953 • Orange, Florida, United States
+
+2nd great-grandmotherAdd tags
+Hints4Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1869
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+21 July 1869 • Georgia, USA
+
+Description
+6 sources
+
+1870
+Age
+1
+
+Select fact
+Residence
+
+1870 • Bainbridge, Decatur, Georgia, USA
+
+Residence Post Office: Bainbridge
+
+1 source
+
+1880
+Age
+11
+
+Select fact
+Residence
+
+1880 • Bainbridge, Decatur, Georgia, USA
+
+Marital Status: Single; Relation to Head: Daughter
+
+1 source
+
+1886
+Age
+16
+
+Select fact
+Marriage
+
+13 Apr 1886 • Decatur, Georgia, USA
+
+Robert McTyre
+
+1858–1926
+
+3 sources
+
+1887
+Age
+18
+
+Birth of daughter Evelyn Adair McTyer (1887–1973)
+
+19 October 1887 • Bainbridge, Decatur, Georgia, USA
+
+1892
+Age
+23
+
+Birth of daughter Merrell Mctyer (1892–)
+
+Oct 1892 • Georgia, USA
+
+1900
+Age
+31
+
+Select fact
+Residence
+
+1900 • Bainbridge, Decatur, Georgia, USA
+
+Marital Status: Married; Relation to Head: Wife
+
+1 source
+
+1905
+Age
+36
+
+Death of father 2nd Lt. John Duke Harrell, CSA (1844–1905)
+
+10 Oct 1905 • Bainbridge, Decatur, Georgia, USA
+
+1920
+Age
+51
+
+Select fact
+Residence
+
+1920 • Orlando, Orange, Florida, USA
+
+Marital Status: Married; Relation to Head: Wife
+
+1 source
+
+1920
+Age
+51
+
+Select fact
+STORYSCOUT™
+Winning the Right to Vote
+
+Your 2nd great-grandmother’s right to vote was recognized nationally with the passage of the 19th Amendment in 1920.
+
+1925
+Age
+56
+
+Select fact
+Residence
+
+1925 • Orlando, Florida, USA
+
+Description
+1 source
+
+1926
+Age
+57
+
+Death of husband Robert McTyre (1858–1926)
+
+26 December 1926 • Orlando, Orange, Florida, USA
+
+1927
+Age
+58
+
+Death of mother Annie E Owens (1845–1927)
+
+16 Oct 1927 • Bainbridge, Decatur, Georgia, USA
+
+1935
+Age
+66
+
+Death of brother Frank Owens Harrell (1866–1935)
+
+1935 • Massachusetts, United States of America
+
+1945
+Age
+76
+
+Death of sister Annie Rossie Harrell (1864–1945)
+
+9 November 1945
+
+1953
+Age
+83
+
+Select fact
+Death
+
+22 January 1953 • Orange, Florida, United States
+
+3 sources
+Select fact
+Burial
+
+Bainbridge, Decatur County, Georgia, United States of America
+
+1 source
+Select fact
+Residence
+
+1502 Oakley St.
+
+Description
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1870 United States Federal Census
+
+Select source
+
+1880 United States Federal Census
+
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+1920 United States Federal Census
+
+Select source
+
+Alabama, Surname Files Expanded, 1702–1981
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Florida Death Index, 1877-1998
+
+Select source
+
+Georgia, Marriage Records From Select Counties, 1828-1978
+
+Select source
+
+Newspapers.com Obituary Index, 1800s-current
+
+Select source
+
+U.S. City Directories, 1822-1995
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+SUGGESTED
+Hunt through the headlines—see if Evelyn's story awaits in Newspapers.com
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+2nd Lt. John Duke Harrell, CSA
+
+1844–1905
+
+Annie E Owens
+
+1845–1927
+
+Siblings
+Spouse and children
+Robert McTyre
+
+1858–1926
+
+Evelyn Adair McTyer
+
+1887–1973
+
+Merrell Mctyer
+
+1892–
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Evelyn Haynes /Harrell/
+    GIVN: Evelyn Haynes
+    SURN: Harrell
+    SOUR: U.S. City Directories, 1822-1995 @S598762372@
+      _APID: 1,2469::1090413499
+    SOUR: Georgia, Marriage Records From Select Counties, 1828-1978 @S600470954@
+      _APID: 1,4766::20289152
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Orlando, Orange, Florida; Roll: T625_228; Page: 6B; Enumeration District: 114
+      _APID: 1,6061::7227126
+    SOUR: 1880 United States Federal Census @S598775828@
+      PAGE: Year: 1880; Census Place: Bainbridge, Decatur, Georgia; Roll: 143; Page: 118B; Enumeration District: 015
+      _APID: 1,6742::7639358
+    SOUR: 1870 United States Federal Census @S598775861@
+      PAGE: Year: 1870; Census Place: Bainbridge, Decatur, Georgia; Roll: M593_146; Page: 5A; Family History Library Film: 545645
+      _APID: 1,7163::907184
+    SOUR: Florida Death Index, 1877-1998 @S598775692@
+      _APID: 1,7338::472569
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Bainbridge, Decatur, Georgia; Page: 5; Enumeration District: 0029; FHL microfilm: 1240191
+      _APID: 1,7602::8636179
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::58440958
+    SOUR: Alabama, Surname Files Expanded, 1702–1981 @S600525054@
+      PAGE: Alabama Department of Archives and History; Montgomery, AL; Alabama Surname Files; Box or Film Number: M85.1554
+      _APID: 1,61266::90032060
+    SOUR: Newspapers.com Obituary Index, 1800s-current @S598775754@
+      PAGE: The Orlando Sentinel; Publication Date: 23/ Jan/ 1953; Publication Place: Orlando, Florida, USA; URL: https://www.newspapers.com/image/221228447/?article=d407d1a2-b230-48df-aca6-9cf1a8695016&focus=0.5935497,0.6274635,0.7118036,0.764389&xid=2378
+      _APID: 1,61843::7859526
+  SEX: F
+  FAMC: @F11@
+  FAMS: @F78@
+  BIRT: 
+    DATE: 21 July 1869
+    PLAC: Georgia, USA
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Orlando, Orange, Florida; Roll: T625_228; Page: 6B; Enumeration District: 114
+      _APID: 1,6061::7227126
+    SOUR: 1880 United States Federal Census @S598775828@
+      PAGE: Year: 1880; Census Place: Bainbridge, Decatur, Georgia; Roll: 143; Page: 118B; Enumeration District: 015
+      _APID: 1,6742::7639358
+    SOUR: 1870 United States Federal Census @S598775861@
+      PAGE: Year: 1870; Census Place: Bainbridge, Decatur, Georgia; Roll: M593_146; Page: 5A; Family History Library Film: 545645
+      _APID: 1,7163::907184
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Bainbridge, Decatur, Georgia; Page: 5; Enumeration District: 0029; FHL microfilm: 1240191
+      _APID: 1,7602::8636179
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::58440958
+    SOUR: Newspapers.com Obituary Index, 1800s-current @S598775754@
+      PAGE: The Orlando Sentinel; Publication Date: 23/ Jan/ 1953; Publication Place: Orlando, Florida, USA; URL: https://www.newspapers.com/image/221228447/?article=d407d1a2-b230-48df-aca6-9cf1a8695016&focus=0.5935497,0.6274635,0.7118036,0.764389&xid=2378
+      _APID: 1,61843::7859526
+  RESI: 
+    DATE: 1870
+    PLAC: Bainbridge, Decatur, Georgia, USA
+    SOUR: 1870 United States Federal Census @S598775861@
+      PAGE: Year: 1870; Census Place: Bainbridge, Decatur, Georgia; Roll: M593_146; Page: 5A; Family History Library Film: 545645
+      _APID: 1,7163::907184
+    NOTE: Residence Post Office: Bainbridge
+  RESI: 
+    DATE: 1880
+    PLAC: Bainbridge, Decatur, Georgia, USA
+    SOUR: 1880 United States Federal Census @S598775828@
+      PAGE: Year: 1880; Census Place: Bainbridge, Decatur, Georgia; Roll: 143; Page: 118B; Enumeration District: 015
+      _APID: 1,6742::7639358
+    NOTE: Marital Status: Single; Relation to Head: Daughter
+  RESI: 
+    DATE: 1900
+    PLAC: Bainbridge, Decatur, Georgia, USA
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Bainbridge, Decatur, Georgia; Page: 5; Enumeration District: 0029; FHL microfilm: 1240191
+      _APID: 1,7602::8636179
+    NOTE: Marital Status: Married; Relation to Head: Wife
+  RESI: 
+    DATE: 1920
+    PLAC: Orlando, Orange, Florida, USA
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Orlando, Orange, Florida; Roll: T625_228; Page: 6B; Enumeration District: 114
+      _APID: 1,6061::7227126
+    NOTE: Marital Status: Married; Relation to Head: Wife
+  RESI: 
+    DATE: 1925
+    PLAC: Orlando, Florida, USA
+    SOUR: U.S. City Directories, 1822-1995 @S598762372@
+      _APID: 1,2469::1090413499
+  RESI: 
+    PLAC: 1502 Oakley St.
+    SOUR: Newspapers.com Obituary Index, 1800s-current @S598775754@
+      PAGE: The Orlando Sentinel; Publication Date: 23/ Jan/ 1953; Publication Place: Orlando, Florida, USA; URL: https://www.newspapers.com/image/221228447/?article=d407d1a2-b230-48df-aca6-9cf1a8695016&focus=0.5935497,0.6274635,0.7118036,0.764389&xid=2378
+      _APID: 1,61843::7859526
+  DEAT: 
+    DATE: 22 January 1953
+    PLAC: Orange, Florida, United States
+    SOUR: Florida Death Index, 1877-1998 @S598775692@
+      _APID: 1,7338::472569
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::58440958
+    SOUR: Newspapers.com Obituary Index, 1800s-current @S598775754@
+      PAGE: The Orlando Sentinel; Publication Date: 23/ Jan/ 1953; Publication Place: Orlando, Florida, USA; URL: https://www.newspapers.com/image/221228447/?article=d407d1a2-b230-48df-aca6-9cf1a8695016&focus=0.5935497,0.6274635,0.7118036,0.764389&xid=2378
+      _APID: 1,61843::7859526
+  BURI: 
+    PLAC: Bainbridge, Decatur County, Georgia, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::58440958
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 160093877947:1030:111895332
+  SOUR: U.S. City Directories, 1822-1995 @S598762372@
+    _APID: 1,2469::1090413499
+  SOUR: Georgia, Marriage Records From Select Counties, 1828-1978 @S600470954@
+    _APID: 1,4766::20289152
+  SOUR: 1920 United States Federal Census @S598762338@
+    PAGE: Year: 1920; Census Place: Orlando, Orange, Florida; Roll: T625_228; Page: 6B; Enumeration District: 114
+    _APID: 1,6061::7227126
+  SOUR: 1880 United States Federal Census @S598775828@
+    PAGE: Year: 1880; Census Place: Bainbridge, Decatur, Georgia; Roll: 143; Page: 118B; Enumeration District: 015
+    _APID: 1,6742::7639358
+  SOUR: 1870 United States Federal Census @S598775861@
+    PAGE: Year: 1870; Census Place: Bainbridge, Decatur, Georgia; Roll: M593_146; Page: 5A; Family History Library Film: 545645
+    _APID: 1,7163::907184
+  SOUR: Florida Death Index, 1877-1998 @S598775692@
+    _APID: 1,7338::472569
+  SOUR: 1900 United States Federal Census @S598775819@
+    PAGE: Year: 1900; Census Place: Bainbridge, Decatur, Georgia; Page: 5; Enumeration District: 0029; FHL microfilm: 1240191
+    _APID: 1,7602::8636179
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    _APID: 1,60525::58440958
+  SOUR: Alabama, Surname Files Expanded, 1702–1981 @S600525054@
+    PAGE: Alabama Department of Archives and History; Montgomery, AL; Alabama Surname Files; Box or Film Number: M85.1554
+    _APID: 1,61266::90032060
+  SOUR: Newspapers.com Obituary Index, 1800s-current @S598775754@
+    PAGE: The Orlando Sentinel; Publication Date: 23/ Jan/ 1953; Publication Place: Orlando, Florida, USA; URL: https://www.newspapers.com/image/221228447/?article=d407d1a2-b230-48df-aca6-9cf1a8695016&focus=0.5935497,0.6274635,0.7118036,0.764389&xid=2378
+    _APID: 1,61843::7859526
+  OBJE: @O259@ (EVELYN)
+    _PRIM: Y
+  OBJE: @O28@ (EVELYN2)
+  OBJE: @O51@ (EVELYN3)

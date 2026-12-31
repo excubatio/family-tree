@@ -1,0 +1,80 @@
+Name: Chief/ Medicine Man Cherokee*
+Person ID: 160058050421
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/160058050421/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Chief/ Medicine Man Cherokee*
+
+BIRTH ABOUT 1680
+
+DEATH Unknown
+
+9th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1680
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+about 1680
+
+1700
+Age
+20
+
+Birth of son George Robert Light Sky (1700–)
+
+1700 • Virginia, USA
+
+Possible marriage records
+Search
+Close
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Appearing Day Lightsky*
+
+1680–
+
+George Robert Light Sky
+
+1700–
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Chief\ Medicine Man /Cherokee*/
+  2 GIVN Chief\ Medicine Man
+  2 SURN Cherokee*
+  1 SEX M
+  1 FAMS @F130@
+  1 BIRT
+  2 DATE about 1680
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 210027197293:1030:90080869

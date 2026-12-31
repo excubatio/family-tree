@@ -1,0 +1,217 @@
+Name: Addie C Letha Bolan
+Person ID: 212201944135
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212201944135/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Addie C Letha Bolan
+
+BIRTH 19 APRIL 1880 • South Carolina, USA
+
+DEATH 1950 • Greenville, Greenville, South Carolina, USA
+
+2nd great-grandmotherAdd tags
+Hints12Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1880
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+19 April 1880 • South Carolina, USA
+
+Description
+3 sources
+
+1900
+Age
+20
+
+Birth of daughter Virginia Lillian Jennie (Lineberger) Abernathy (1900–1947)
+
+21 December 1900 • Greenville, Greenville, South Carolina, USA
+
+Possible marriage records
+Hints
+Close
+
+1910
+Age
+30
+
+Select fact
+Residence
+
+1910 • Greenville Ward 1, Greenville, South Carolina, USA
+
+Marital Status: Married; Relation to Head of House: Wife
+
+1 source
+
+1913
+Age
+33
+
+Death of father Stephen C Bowling (1845–1913)
+
+30 Dec 1913 • Greenville County, South Carolina, USA
+
+1917
+Age
+37
+
+Death of mother Lydia 'Lidda' (Altom) Bolling (1847–1917)
+
+4 Jul 1917 • Greenville, South Carolina, USA
+
+1920
+Age
+40
+
+Select fact
+Residence
+
+1920 • Greenville Ward 1, Greenville, South Carolina, USA
+
+Marital Status: Married; Relation to Head: Wife
+
+1 source
+
+1947
+Age
+67
+
+Death of daughter Virginia Lillian Jennie (Lineberger) Abernathy (1900–1947)
+
+1947 • Jacksonville, Duval, Florida, USA
+
+1950
+Age
+70
+
+Select fact
+Death
+
+1950 • Greenville, Greenville, South Carolina, USA
+
+1 source
+Select fact
+Burial
+
+Greenville, Greenville County, South Carolina, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+1920 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Stephen C Bowling
+
+1845–1913
+
+Lydia 'Lidda' (Altom) Bolling
+
+1847–1917
+
+Spouse and children
+Daniel Edgar Linebarger
+
+1870–1952
+
+Virginia Lillian Jennie (Lineberger) Abernathy
+
+1900–1947
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Addie C Letha /Bolan/
+    GIVN: Addie C Letha
+    SURN: Bolan
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Greenville Ward 1, Greenville, South Carolina; Roll: T625_1698; Page: 2B; Enumeration District: 26
+      _APID: 1,6061::92702470
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Greenville Ward 1, Greenville, South Carolina; Roll: T624_1461; Page: 14B; Enumeration District: 0022; FHL microfilm: 1375474
+      _APID: 1,7884::164783323
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::89151727
+  SEX: F
+  FAMC: @F57@
+  FAMS: @F21@
+  BIRT: 
+    DATE: 19 April 1880
+    PLAC: South Carolina, USA
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Greenville Ward 1, Greenville, South Carolina; Roll: T625_1698; Page: 2B; Enumeration District: 26
+      _APID: 1,6061::92702470
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Greenville Ward 1, Greenville, South Carolina; Roll: T624_1461; Page: 14B; Enumeration District: 0022; FHL microfilm: 1375474
+      _APID: 1,7884::164783323
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::89151727
+  RESI: 
+    DATE: 1910
+    PLAC: Greenville Ward 1, Greenville, South Carolina, USA
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Greenville Ward 1, Greenville, South Carolina; Roll: T624_1461; Page: 14B; Enumeration District: 0022; FHL microfilm: 1375474
+      _APID: 1,7884::164783323
+    NOTE: Marital Status: Married; Relation to Head of House: Wife
+  RESI: 
+    DATE: 1920
+    PLAC: Greenville Ward 1, Greenville, South Carolina, USA
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Greenville Ward 1, Greenville, South Carolina; Roll: T625_1698; Page: 2B; Enumeration District: 26
+      _APID: 1,6061::92702470
+    NOTE: Marital Status: Married; Relation to Head: Wife
+  DEAT: 
+    DATE: 1950
+    PLAC: Greenville, Greenville, South Carolina, USA
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::89151727
+  BURI: 
+    PLAC: Greenville, Greenville County, South Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::89151727
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 1350385165:1030:16043763
+  SOUR: 1920 United States Federal Census @S598762338@
+    PAGE: Year: 1920; Census Place: Greenville Ward 1, Greenville, South Carolina; Roll: T625_1698; Page: 2B; Enumeration District: 26
+    _APID: 1,6061::92702470
+  SOUR: 1910 United States Federal Census @S598763223@
+    PAGE: Year: 1910; Census Place: Greenville Ward 1, Greenville, South Carolina; Roll: T624_1461; Page: 14B; Enumeration District: 0022; FHL microfilm: 1375474
+    _APID: 1,7884::164783323
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    _APID: 1,60525::89151727

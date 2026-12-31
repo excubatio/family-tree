@@ -1,0 +1,101 @@
+Name: Winnifred "Winney" King
+Person ID: 162785004103
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162785004103/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Winnifred "Winney" King
+
+BIRTH 16JUL1758 • VA
+
+DEATH 22OCT1852 • Coweta County, Georgia
+
+6th great-grandmotherAdd tags
+Hints8Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1758
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+16Jul1758 • VA
+
+Possible marriage records
+Hints
+Close
+
+1786
+Age
+28
+
+Birth of son Osborn Carrington (1786–1840)
+
+28 September 1786 • Wilkes Co., Georgia, USA
+
+1822
+Age
+64
+
+Death of husband Timothy Reverend CARRINGTON (1750–1822)
+
+Sep 1822 • Comer, Madison, Georgia, USA
+
+1840
+Age
+82
+
+Death of son Osborn Carrington (1786–1840)
+
+Bef. 1840 • Madison Co., GA
+
+1852
+Age
+94
+
+Select fact
+Death
+
+22Oct1852 • Coweta County, Georgia
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add mother
+Spouse and children
+Timothy Reverend CARRINGTON
+
+1750–1822
+
+Osborn Carrington
+
+1786–1840
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Winnifred "Winney" /King/
+  2 GIVN Winnifred "Winney"
+  2 SURN King
+  1 SEX F
+  1 FAMS @F78@
+  1 BIRT
+  2 DATE 16Jul1758
+  2 PLAC VA
+  1 DEAT
+  2 DATE 22Oct1852
+  2 PLAC Coweta County, Georgia

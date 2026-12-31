@@ -1,0 +1,107 @@
+Name: Ida Lou Lineberger
+Person ID: 212778392101
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212778392101/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Ida Lou Lineberger
+
+BIRTH 16 APRIL 1869
+
+DEATH 10 JULY 1946 • Alexis, North Carolina, USA
+
+wife of 2nd great-grandfatherAdd tags
+Hints13Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1869
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+16 April 1869
+
+Description
+1 source
+
+1888
+Age
+18
+
+Select fact
+Marriage
+
+17 January 1888 • Lincoln County, NC, North Carolina, USA
+
+Elijah Hill Abernethy
+
+1865–1902
+
+1 source
+
+1946
+Age
+77
+
+Select fact
+Death
+
+10 July 1946 • Alexis, North Carolina, USA
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Geneanet Community Trees Index
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Spouse
+Elijah Hill Abernethy
+
+1865–1902
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Ida Lou /Lineberger/
+    GIVN: Ida Lou
+    SURN: Lineberger
+    SOUR: Geneanet Community Trees Index @S680867783@
+      DATA: 
+        WWW: https://gw.geneanet.org/pattycate2022?n=lineberger&oc=&p=ida+lou
+      _APID: 1,62476::6865267048
+  SEX: F
+  FAMS: @F41@
+  BIRT: 
+    DATE: 16 April 1869
+    SOUR: Geneanet Community Trees Index @S680867783@
+      DATA: 
+        WWW: https://gw.geneanet.org/pattycate2022?n=lineberger&oc=&p=ida+lou
+      _APID: 1,62476::6865267048
+  DEAT: 
+    DATE: 10 July 1946
+    PLAC: Alexis, North Carolina, USA
+    SOUR: Geneanet Community Trees Index @S680867783@
+      DATA: 
+        WWW: https://gw.geneanet.org/pattycate2022?n=lineberger&oc=&p=ida+lou
+      _APID: 1,62476::6865267048
+  SOUR: Geneanet Community Trees Index @S680867783@
+    DATA: 
+      WWW: https://gw.geneanet.org/pattycate2022?n=lineberger&oc=&p=ida+lou
+    _APID: 1,62476::6865267048

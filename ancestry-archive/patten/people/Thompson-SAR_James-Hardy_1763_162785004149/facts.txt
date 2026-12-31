@@ -1,0 +1,116 @@
+Name: James Hardy Thompson SAR
+Person ID: 162785004149
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162785004149/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+James Hardy Thompson SAR
+
+BIRTH 18 DEC 1763 • , Burke, North Carolina, USA
+
+DEATH 29 JUN 1851 • , Madison, Georgia, USA
+
+6th great-grandfatherAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1763
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+18 Dec 1763 • , Burke, North Carolina, USA
+
+Possible marriage records
+Search
+Close
+
+1790
+Age
+27
+
+Birth of daughter Mary "Polly" Thompson (1790–1845)
+
+1790 • North Carolina
+
+1815
+Age
+51
+
+Death of father Alexander Thompson SAR NSDAR # 470146 (Pearle Walton) (1739–1815)
+
+Nov 1815 • Madison, Georgia, United States
+
+1840
+Age
+77
+
+Death of wife Sarah Hodge Saye Thompson (1767–1840)
+
+1840 • Madison, Morgan, Georgia
+
+1845
+Age
+82
+
+Death of daughter Mary "Polly" Thompson (1790–1845)
+
+1845 • Madison, Georgia
+
+1851
+Age
+87
+
+Select fact
+Death
+
+29 Jun 1851 • , Madison, Georgia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Alexander Thompson SAR NSDAR # 470146 (Pearle Walton)
+
+1739–1815
+
+Add mother
+Spouse and children
+Sarah Hodge Saye Thompson
+
+1767–1840
+
+Mary "Polly" Thompson
+
+1790–1845
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME James Hardy /Thompson SAR/
+  2 GIVN James Hardy
+  2 SURN Thompson SAR
+  1 SEX M
+  1 FAMC @F164@
+  1 FAMS @F94@
+  1 BIRT
+  2 DATE 18 Dec 1763
+  2 PLAC , Burke, North Carolina, USA
+  1 DEAT
+  2 DATE 29 Jun 1851
+  2 PLAC , Madison, Georgia, USA
+  1 OBJE @O315@
+  2 _PRIM Y

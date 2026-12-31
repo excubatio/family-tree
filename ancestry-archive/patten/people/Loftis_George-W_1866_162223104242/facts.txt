@@ -1,0 +1,245 @@
+Name: George W Loftis
+Person ID: 162223104242
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162223104242/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+George W Loftis
+
+BIRTH 25 DECEMBER 1866 • Madison County, Georgia, United States of America
+
+DEATH 8 SEPTEMBER 1944 • Anderson, Anderson County, South Carolina, United States of America
+
+3rd great-granduncleAdd tags
+Hints12Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1866
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+25 December 1866 • Madison County, Georgia, United States of America
+
+Description
+3 sources
+
+1869
+Age
+3
+
+Birth of sister Mary E. Loftis (1869–)
+
+Abt 1869 • Georgia
+
+1872
+Age
+6
+
+Birth of brother James W. Loftis (1872–)
+
+Abt 1872 • Georgia
+
+1873
+Age
+6
+
+Birth of sister Mollie Loftis (1873–)
+
+Nov 1873 • Georgia, USA
+
+1875
+Age
+8
+
+Birth of brother Thomas E. Loftis (1875–)
+
+Sep 1875 • Georgia, USA
+
+1877
+Age
+10
+
+Birth of brother John A. Loftis (1877–)
+
+Nov 1877 • Georgia, USA
+
+1880
+Age
+14
+
+Select fact
+Residence
+
+1880 • Brookline, Madison, Georgia, USA
+
+Marital Status: Single; Relation to Head: Son
+
+1 source
+Possible marriage records
+Hints
+Close
+
+1910
+Age
+44
+
+Select fact
+Residence
+
+1910 • Danielsville, Madison, Georgia, USA
+
+Marital Status: Married; Relation to Head of House: Head
+
+1 source
+
+1912
+Age
+45
+
+Death of father William F. Loftis (1828–1912)
+
+17 January 1912 • Georgia, USA
+
+1913
+Age
+46
+
+Death of mother Elizabeth Satterwhite Hall (1834–1913)
+
+14 July 1913
+
+1928
+Age
+61
+
+Death of sibling Sarah Ann Amanda Loftis (1858–1928)
+
+12 January 1928 • Carlton, Madison County, Georgia, United States of America
+
+1928
+Age
+61
+
+Death of sister Emily Frances Loftis (1853–1928)
+
+10 May 1928 • ,Madison,Georgia,USA
+
+1944
+Age
+77
+
+Select fact
+Death
+
+8 September 1944 • Anderson, Anderson County, South Carolina, United States of America
+
+1 source
+Select fact
+Burial
+
+Colbert, Madison County, Georgia, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1880 United States Federal Census
+
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+William F. Loftis
+
+1828–1912
+
+Elizabeth Satterwhite Hall
+
+1834–1913
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME George W /Loftis/
+  2 GIVN George W
+  2 SURN Loftis
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Brookline, Madison, Georgia; Roll: 157; Page: 13B; Enumeration District: 071
+  3 _APID 1,6742::7949576
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Danielsville, Madison, Georgia; Roll: T624_203; Page: 2A; Enumeration District: 0091; FHL microfilm: 1374216
+  3 _APID 1,7884::3635485
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::23305644
+  1 SEX M
+  1 FAMC @F138@
+  1 BIRT
+  2 DATE 25 December 1866
+  2 PLAC Madison County, Georgia, United States of America
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Brookline, Madison, Georgia; Roll: 157; Page: 13B; Enumeration District: 071
+  3 _APID 1,6742::7949576
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Danielsville, Madison, Georgia; Roll: T624_203; Page: 2A; Enumeration District: 0091; FHL microfilm: 1374216
+  3 _APID 1,7884::3635485
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::23305644
+  1 RESI
+  2 DATE 1880
+  2 PLAC Brookline, Madison, Georgia, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Brookline, Madison, Georgia; Roll: 157; Page: 13B; Enumeration District: 071
+  3 _APID 1,6742::7949576
+  2 NOTE Marital Status: Single; Relation to Head: Son
+  1 RESI
+  2 DATE 1910
+  2 PLAC Danielsville, Madison, Georgia, USA
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Danielsville, Madison, Georgia; Roll: T624_203; Page: 2A; Enumeration District: 0091; FHL microfilm: 1374216
+  3 _APID 1,7884::3635485
+  2 NOTE Marital Status: Married; Relation to Head of House: Head
+  1 DEAT
+  2 DATE 8 September 1944
+  2 PLAC Anderson, Anderson County, South Carolina, United States of America
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::23305644
+  1 BURI
+  2 PLAC Colbert, Madison County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::23305644
+  1 SOUR @S_2081925444@
+  2 PAGE Year: 1880; Census Place: Brookline, Madison, Georgia; Roll: 157; Page: 13B; Enumeration District: 071
+  2 _APID 1,6742::7949576
+  1 SOUR @S_2081925528@
+  2 PAGE Year: 1910; Census Place: Danielsville, Madison, Georgia; Roll: T624_203; Page: 2A; Enumeration District: 0091; FHL microfilm: 1374216
+  2 _APID 1,7884::3635485
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::23305644
+  1 OBJE @O476@
+  2 _PRIM Y
+  1 OBJE @O39@

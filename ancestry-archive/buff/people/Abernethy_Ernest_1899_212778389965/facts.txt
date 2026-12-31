@@ -1,0 +1,155 @@
+Name: Ernest Abernethy
+Person ID: 212778389965
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212778389965/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Ernest Abernethy
+
+BIRTH MAR 1899 • North Carolina, USA
+
+DEATH 16 AUGUST 1906
+
+great-granduncleAdd tags
+Hints7Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1899
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Mar 1899 • North Carolina, USA
+
+Description
+2 sources
+
+1900
+Age
+1
+
+Birth of sister Virginia Lillian Jennie (Lineberger) Abernathy (1900–1947)
+
+21 December 1900 • Greenville, Greenville, South Carolina, USA
+
+1900
+Age
+1
+
+Select fact
+Residence
+
+1900 • Stanley, Gaston, North Carolina, USA
+
+Marital Status: Single; Relation to Head of House: Son
+
+1 source
+
+1902
+Age
+3
+
+Death of father Elijah Hill Abernethy (1865–1902)
+
+11 May 1902
+
+1903
+Age
+3
+
+Birth of sister Ruby Hill Abernathy (1903–1955)
+
+6 Jan 1903 • Lincoln, North Carolina, United States
+
+1906
+Age
+7
+
+Select fact
+Death
+
+16 August 1906
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+Geneanet Community Trees Index
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Elijah Hill Abernethy
+
+1865–1902
+
+Mary Ida Lineberger
+
+1869–1946
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Ernest /Abernethy/
+    GIVN: Ernest
+    SURN: Abernethy
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Stanley, Gaston, North Carolina; Roll: 1196; Page: 7; Enumeration District: 0081
+      _APID: 1,7602::57085142
+    SOUR: Geneanet Community Trees Index @S680867783@
+      DATA: 
+        WWW: https://gw.geneanet.org/pattycate2022?n=abernathy&oc=1&p=earnest+w
+      _APID: 1,62476::7258321577
+  SEX: M
+  FAMC: @F40@
+  BIRT: 
+    DATE: Mar 1899
+    PLAC: North Carolina, USA
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Stanley, Gaston, North Carolina; Roll: 1196; Page: 7; Enumeration District: 0081
+      _APID: 1,7602::57085142
+    SOUR: Geneanet Community Trees Index @S680867783@
+      DATA: 
+        WWW: https://gw.geneanet.org/pattycate2022?n=abernathy&oc=1&p=earnest+w
+      _APID: 1,62476::7258321577
+  RESI: 
+    DATE: 1900
+    PLAC: Stanley, Gaston, North Carolina, USA
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Stanley, Gaston, North Carolina; Roll: 1196; Page: 7; Enumeration District: 0081
+      _APID: 1,7602::57085142
+    NOTE: Marital Status: Single; Relation to Head of House: Son
+  DEAT: 
+    DATE: 16 August 1906
+    SOUR: Geneanet Community Trees Index @S680867783@
+      DATA: 
+        WWW: https://gw.geneanet.org/pattycate2022?n=abernathy&oc=1&p=earnest+w
+      _APID: 1,62476::7258321577
+  SOUR: 1900 United States Federal Census @S598775819@
+    PAGE: Year: 1900; Census Place: Stanley, Gaston, North Carolina; Roll: 1196; Page: 7; Enumeration District: 0081
+    _APID: 1,7602::57085142
+  SOUR: Geneanet Community Trees Index @S680867783@
+    DATA: 
+      WWW: https://gw.geneanet.org/pattycate2022?n=abernathy&oc=1&p=earnest+w
+    _APID: 1,62476::7258321577

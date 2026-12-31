@@ -1,0 +1,142 @@
+Name: Matthew Patton
+Person ID: 162691328100
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162691328100/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Matthew Patton
+
+BIRTH ABT 1730 • Londonderry, County Londonderry, Ireland
+
+DEATH 1772 • , Rowan, North Carolina, USA
+
+7th great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1730
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+ABT 1730 • Londonderry, County Londonderry, Ireland
+
+1731
+Age
+1
+
+Birth of half-brother Hugh Patton (1731–1795)
+
+1731 • Chester County, Pennsylvania, USA
+
+1742
+Age
+12
+
+Death of father William Patton (1691–1742)
+
+5 Sep 1742 • West Marlborough Township, Chester County, Pennsylvania, United States
+
+Possible marriage records
+Search
+Close
+
+1753
+Age
+23
+
+Death of sister Jane Patton (1711–1753)
+
+1753 • Rowan County, North Carolina, United States
+
+1755
+Age
+25
+
+Death of brother James PATTON (1713–1755)
+
+08 JUL 1755 • Virginia, USA
+
+1760
+Age
+30
+
+Death of sister Mary Elizabeth Patton (1710–1760)
+
+10 Aug 1760 • Rowan County, North Carolina USA
+
+1770
+Age
+40
+
+Death of brother John Logan PATTON (1718–1770)
+
+1770 • Rowan County, North Carolina, United States
+
+1771
+Age
+41
+
+Death of sister Prudence Hathaway Patton (1706–1771)
+
+1771 • Fayette City, Fayette, Pennsylvania, United States
+
+1772
+Age
+42
+
+Select fact
+Death
+
+1772 • , Rowan, North Carolina, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+William Patton
+
+1691–1742
+
+Mary Byrne
+
+1692–1730
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Matthew /Patton/
+  2 GIVN Matthew
+  2 SURN Patton
+  1 SEX M
+  1 FAMC @F72@
+  1 BIRT
+  2 DATE ABT 1730
+  2 PLAC Londonderry, County Londonderry, Ireland
+  1 DEAT
+  2 DATE 1772
+  2 PLAC , Rowan, North Carolina, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 112175947483:1030:90494741

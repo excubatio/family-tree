@@ -1,0 +1,121 @@
+Name: Jacob Aquilla Zeigler
+Person ID: 212220333620
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212220333620/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Jacob Aquilla Zeigler
+
+BIRTH 24 APRIL 1832 • Barnwell County, South Carolina, USA
+
+DEATH 31 OCTOBER 1873 • Gadsden County, Florida, USA
+
+3rd great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1832
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+24 April 1832 • Barnwell County, South Carolina, USA
+
+Description
+1 source
+Possible marriage records
+Search
+Close
+
+1859
+Age
+26
+
+Death of mother Mary Elizabeth Burton (1807–1859)
+
+19 Jan 1859 • Quincy, Florida
+
+1873
+Age
+41
+
+Select fact
+Death
+
+31 October 1873 • Gadsden County, Florida, USA
+
+1 source
+Select fact
+Burial
+
+Bainbridge, Decatur County, Georgia, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Nathaniel Daniel Zeigler
+
+1807–1876
+
+Mary Elizabeth Burton
+
+1807–1859
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Jacob Aquilla /Zeigler/
+    GIVN: Jacob Aquilla
+    SURN: Zeigler
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::52124569
+  SEX: M
+  FAMC: @F9@
+  BIRT: 
+    DATE: 24 April 1832
+    PLAC: Barnwell County, South Carolina, USA
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::52124569
+  DEAT: 
+    DATE: 31 October 1873
+    PLAC: Gadsden County, Florida, USA
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::52124569
+  BURI: 
+    PLAC: Bainbridge, Decatur County, Georgia, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::52124569
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 292066379132:1030:2496503
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    _APID: 1,60525::52124569
+  OBJE: @O82@ (Jacob Zeigler)
+    _PRIM: Y

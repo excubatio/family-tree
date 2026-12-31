@@ -1,0 +1,103 @@
+Name: Catherine Barnhart
+Person ID: 160058020374
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/160058020374/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Catherine Barnhart
+
+BIRTH 1780 • Washington, Maryland, United States
+
+DEATH 1850 • Gibson, Indiana, United States
+
+5th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1780
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1780 • Washington, Maryland, United States
+
+1800
+Age
+20
+
+Select fact
+Marriage
+
+1800 • Maryland, United States
+
+William Redburn
+
+1775–1850
+
+1808
+Age
+28
+
+Birth of son Rev John Redburn (1808–1898)
+
+18 Apr 1808 • Washington, Maryland, United States
+
+1850
+Age
+70
+
+Select fact
+Death
+
+1850 • Gibson, Indiana, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+William Redburn
+
+1775–1850
+
+Rev John Redburn
+
+1808–1898
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Catherine /Barnhart/
+  2 GIVN Catherine
+  2 SURN Barnhart
+  1 SEX F
+  1 FAMS @F1@
+  1 BIRT
+  2 DATE 1780
+  2 PLAC Washington, Maryland, United States
+  1 DEAT
+  2 DATE 1850
+  2 PLAC Gibson, Indiana, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 1262601819:1030:22575998

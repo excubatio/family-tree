@@ -1,0 +1,306 @@
+Name: Lawrence Coleman Abernathy
+Person ID: 212778374107
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212778374107/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Lawrence Coleman Abernathy
+
+BIRTH 29 MAY 1896 • Gaston Co
+
+DEATH 13 OCT 1919 • Dallas, Gaston, North Carolina
+
+great-granduncleAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1896
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+29 May 1896 • Gaston Co
+
+Description
+5 sources
+
+1897
+Age
+1
+
+Birth of sister Annie Bernice Abernathy (1897–1942)
+
+29 September 1897
+
+1898
+Age
+2
+
+Birth of half-sister Burnice Abernethy (1898–)
+
+1898 • North Carolina
+
+1899
+Age
+2
+
+Birth of brother Ernest Abernethy (1899–1906)
+
+Mar 1899 • North Carolina, USA
+
+1900
+Age
+4
+
+Birth of sister Virginia Lillian Jennie (Lineberger) Abernathy (1900–1947)
+
+21 December 1900 • Greenville, Greenville, South Carolina, USA
+
+1900
+Age
+4
+
+Select fact
+Residence
+
+1900 • Stanley, Gaston, North Carolina, USA
+
+Marital Status: Single; Relation to Head of House: Son
+
+1 source
+
+1902
+Age
+5
+
+Death of father Elijah Hill Abernethy (1865–1902)
+
+11 May 1902
+
+1903
+Age
+6
+
+Birth of sister Ruby Hill Abernathy (1903–1955)
+
+6 Jan 1903 • Lincoln, North Carolina, United States
+
+1906
+Age
+10
+
+Death of brother Ernest Abernethy (1899–1906)
+
+16 August 1906
+
+1910
+Age
+14
+
+Select fact
+Residence
+
+1910 • Dallas, Gaston, North Carolina, USA
+
+Occupation: Dauffer; Marital Status: Single; Relation to Head of House: Son
+
+1 source
+Possible marriage records
+Search
+Close
+
+1919
+Age
+23
+
+Select fact
+Death
+
+13 Oct 1919 • Dallas, Gaston, North Carolina
+
+4 sources
+
+1919
+
+Select fact
+Burial
+
+14 Oct 1919 • Alexis, Lincoln County, North Carolina, United States of America
+
+2 sources
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+Geneanet Community Trees Index
+
+Select source
+
+North Carolina, U.S., Deaths, 1906-1930
+
+Select source
+
+U.S., Family History Books
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Elijah Hill Abernethy
+
+1865–1902
+
+Mary Ida Lineberger
+
+1869–1946
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Lawrence Coleman /Abernathy/
+    GIVN: Lawrence Coleman
+    SURN: Abernathy
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Stanley, Gaston, North Carolina; Roll: 1196; Page: 7; Enumeration District: 0081
+      _APID: 1,7602::57085140
+    SOUR: North Carolina, U.S., Deaths, 1906-1930 @S670283295@
+      DATA: 
+        WWW: https://familysearch.org/ark:/61903/1:1:F3H6-PLN
+      _APID: 1,60090::352910
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/130771394/lawrence-coleman-abernathy
+      _APID: 1,60525::108880717
+    SOUR: U.S., Family History Books @S680876984@
+      PAGE: Abernethy or Abernathy Family Records; Author: Urbahns, Mary Frances Klipsch
+      _APID: 1,62282::4491451007
+    SOUR: Geneanet Community Trees Index @S680867783@
+      DATA: 
+        WWW: https://gw.geneanet.org/pattycate2022?n=abernathy&oc=1&p=lawrence+coleman
+      _APID: 1,62476::7258322481
+  NAME: Larance /Abernethy/
+    GIVN: Larance
+    SURN: Abernethy
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Dallas, Gaston, North Carolina; Roll: T624_1112; Page: 18b; Enumeration District: 0055; FHL microfilm: 1375125
+      _APID: 1,7884::178779472
+  SEX: M
+  FAMC: @F40@
+  BIRT: 
+    DATE: 29 May 1896
+    PLAC: Gaston Co
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Stanley, Gaston, North Carolina; Roll: 1196; Page: 7; Enumeration District: 0081
+      _APID: 1,7602::57085140
+    SOUR: North Carolina, U.S., Deaths, 1906-1930 @S670283295@
+      DATA: 
+        WWW: https://familysearch.org/ark:/61903/1:1:F3H6-PLN
+      _APID: 1,60090::352910
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/130771394/lawrence-coleman-abernathy
+      _APID: 1,60525::108880717
+    SOUR: U.S., Family History Books @S680876984@
+      PAGE: Abernethy or Abernathy Family Records; Author: Urbahns, Mary Frances Klipsch
+      _APID: 1,62282::4491451007
+    SOUR: Geneanet Community Trees Index @S680867783@
+      DATA: 
+        WWW: https://gw.geneanet.org/pattycate2022?n=abernathy&oc=1&p=lawrence+coleman
+      _APID: 1,62476::7258322481
+  BIRT: 
+    DATE: 1896
+    PLAC: North Carolina
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Dallas, Gaston, North Carolina; Roll: T624_1112; Page: 18b; Enumeration District: 0055; FHL microfilm: 1375125
+      _APID: 1,7884::178779472
+  RESI: 
+    DATE: 1900
+    PLAC: Stanley, Gaston, North Carolina, USA
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Stanley, Gaston, North Carolina; Roll: 1196; Page: 7; Enumeration District: 0081
+      _APID: 1,7602::57085140
+    NOTE: Marital Status: Single; Relation to Head of House: Son
+  RESI: 
+    DATE: 1910
+    PLAC: Dallas, Gaston, North Carolina, USA
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Dallas, Gaston, North Carolina; Roll: T624_1112; Page: 18b; Enumeration District: 0055; FHL microfilm: 1375125
+      _APID: 1,7884::178779472
+    NOTE: Occupation: Dauffer; Marital Status: Single; Relation to Head of House: Son
+  DEAT: 
+    DATE: 13 Oct 1919
+    PLAC: Dallas, Gaston, North Carolina
+    SOUR: North Carolina, U.S., Deaths, 1906-1930 @S670283295@
+      DATA: 
+        WWW: https://familysearch.org/ark:/61903/1:1:F3H6-PLN
+      _APID: 1,60090::352910
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/130771394/lawrence-coleman-abernathy
+      _APID: 1,60525::108880717
+    SOUR: U.S., Family History Books @S680876984@
+      PAGE: Abernethy or Abernathy Family Records; Author: Urbahns, Mary Frances Klipsch
+      _APID: 1,62282::4491451007
+    SOUR: Geneanet Community Trees Index @S680867783@
+      DATA: 
+        WWW: https://gw.geneanet.org/pattycate2022?n=abernathy&oc=1&p=lawrence+coleman
+      _APID: 1,62476::7258322481
+  BURI: 
+    DATE: 14 Oct 1919
+    PLAC: Alexis, Lincoln County, North Carolina, United States of America
+    SOUR: North Carolina, U.S., Deaths, 1906-1930 @S670283295@
+      DATA: 
+        WWW: https://familysearch.org/ark:/61903/1:1:F3H6-PLN
+      _APID: 1,60090::352910
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/130771394/lawrence-coleman-abernathy
+      _APID: 1,60525::108880717
+  SOUR: 1900 United States Federal Census @S598775819@
+    PAGE: Year: 1900; Census Place: Stanley, Gaston, North Carolina; Roll: 1196; Page: 7; Enumeration District: 0081
+    _APID: 1,7602::57085140
+  SOUR: 1910 United States Federal Census @S598763223@
+    PAGE: Year: 1910; Census Place: Dallas, Gaston, North Carolina; Roll: T624_1112; Page: 18b; Enumeration District: 0055; FHL microfilm: 1375125
+    _APID: 1,7884::178779472
+  SOUR: North Carolina, U.S., Deaths, 1906-1930 @S670283295@
+    DATA: 
+      WWW: https://familysearch.org/ark:/61903/1:1:F3H6-PLN
+    _APID: 1,60090::352910
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    DATA: 
+      WWW: https://www.findagrave.com/memorial/130771394/lawrence-coleman-abernathy
+    _APID: 1,60525::108880717
+  SOUR: U.S., Family History Books @S680876984@
+    PAGE: Abernethy or Abernathy Family Records; Author: Urbahns, Mary Frances Klipsch
+    _APID: 1,62282::4491451007
+  SOUR: Geneanet Community Trees Index @S680867783@
+    DATA: 
+      WWW: https://gw.geneanet.org/pattycate2022?n=abernathy&oc=1&p=lawrence+coleman
+    _APID: 1,62476::7258322481

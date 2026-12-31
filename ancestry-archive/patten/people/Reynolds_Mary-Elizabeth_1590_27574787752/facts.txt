@@ -1,0 +1,97 @@
+Name: Mary Elizabeth Reynolds
+Person ID: 27574787752
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574787752/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Mary Elizabeth Reynolds
+
+BIRTH 1590 • Salford, Surrey, England
+
+DEATH England
+
+12th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1590
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1590 • Salford, Surrey, England
+
+Possible marriage records
+Search
+Close
+
+1617
+Age
+27
+
+Birth of daughter Elizabeth Reynolds (1617–1660)
+
+1617 • England
+
+1660
+Age
+70
+
+Death of daughter Elizabeth Reynolds (1617–1660)
+
+1660 • Middlesex, Virginia, United States
+
+Select fact
+Death
+
+England
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Elijah Reynolds
+
+1580–
+
+Elizabeth Reynolds
+
+1617–1660
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Mary Elizabeth  /Reynolds/
+  2 GIVN Mary Elizabeth 
+  2 SURN Reynolds
+  1 SEX F
+  1 FAMS @F116@
+  1 BIRT
+  2 DATE 1590
+  2 PLAC Salford, Surrey, England
+  1 DEAT
+  2 PLAC England
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 12581659470:1030:24121874

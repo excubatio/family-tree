@@ -1,0 +1,108 @@
+Name: Elizabeth Loftin
+Person ID: 162785003982
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162785003982/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Elizabeth Loftin
+
+BIRTH 17 DEC 1725 • Craven County, Province Of North Carolina
+
+DEATH 1810 • Chester, Dodge,Georgia, USA
+
+7th great-grandmotherAdd tags
+Hints18Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1725
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+17 Dec 1725 • Craven County, Province Of North Carolina
+
+Possible marriage records
+Hints
+Close
+
+1756
+Age
+31
+
+Death of mother Jemima West (1695–1756)
+
+1756 • Craven, North Carolina, United States
+
+1762
+Age
+36
+
+Death of father Cornelius Two Loftin (1695–1762)
+
+18 Jun 1762 • Chowan Precinct, Craven County, North Carolina Colony, Southern Colonies, Colonial America
+
+1763
+Age
+38
+
+Birth of daughter Sarah Nunn (1763–1850)
+
+1763 • Hillsborough, Orange, North Carolina, United States,
+
+1810
+Age
+85
+
+Select fact
+Death
+
+1810 • Chester, Dodge,Georgia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Cornelius Two Loftin
+
+1695–1762
+
+Jemima West
+
+1695–1756
+
+Spouse and children
+Add spouse
+Sarah Nunn
+
+1763–1850
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Elizabeth /Loftin/
+  2 GIVN Elizabeth
+  2 SURN Loftin
+  1 SEX F
+  1 FAMC @F84@
+  1 FAMS @F171@
+  1 BIRT
+  2 DATE 17 Dec 1725
+  2 PLAC Craven County, Province Of North Carolina
+  1 DEAT
+  2 DATE 1810
+  2 PLAC Chester, Dodge,Georgia, USA
+  1 OBJE @O110@
+  2 _PRIM Y

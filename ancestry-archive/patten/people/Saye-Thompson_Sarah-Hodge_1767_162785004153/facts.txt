@@ -1,0 +1,86 @@
+Name: Sarah Hodge Saye Thompson
+Person ID: 162785004153
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162785004153/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Sarah Hodge Saye Thompson
+
+BIRTH 1767 • Reading, Berks, Pennsylvania
+
+DEATH 1840 • Madison, Morgan, Georgia
+
+6th great-grandmotherAdd tags
+Hints7Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1767
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1767 • Reading, Berks, Pennsylvania
+
+Possible marriage records
+Hints
+Close
+
+1790
+Age
+23
+
+Birth of daughter Mary "Polly" Thompson (1790–1845)
+
+1790 • North Carolina
+
+1840
+Age
+73
+
+Select fact
+Death
+
+1840 • Madison, Morgan, Georgia
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Spouse and children
+James Hardy Thompson SAR
+
+1763–1851
+
+Mary "Polly" Thompson
+
+1790–1845
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Sarah Hodge /Saye Thompson/
+  2 GIVN Sarah Hodge
+  2 SURN Saye Thompson
+  1 SEX F
+  1 FAMS @F94@
+  1 BIRT
+  2 DATE 1767
+  2 PLAC Reading, Berks, Pennsylvania
+  1 DEAT
+  2 DATE 1840
+  2 PLAC Madison, Morgan, Georgia
+  1 OBJE @O355@
+  2 _PRIM Y

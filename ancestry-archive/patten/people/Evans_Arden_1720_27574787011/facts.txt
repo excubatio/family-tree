@@ -1,0 +1,126 @@
+Name: Arden Evans
+Person ID: 27574787011
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574787011/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Arden Evans
+
+BIRTH 15 MAR 1720 • Saint Barnabas Church, Queen Anne Parish, Prince Georges, Maryland
+
+DEATH 1784 • Pittsylvania, Virginia, United States
+
+7th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1720
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+15 Mar 1720 • Saint Barnabas Church, Queen Anne Parish, Prince Georges, Maryland
+
+1735
+Age
+15
+
+Death of father David Evans (1690–1735)
+
+Mar 1735 • Prince George's, Maryland, United States
+
+1735
+Age
+15
+
+Death of mother Anne Arden (1699–1735)
+
+Mar 1735 • Prince George's, Maryland, United States
+
+1746
+Age
+26
+
+Select fact
+Marriage
+
+1746 • Frederick, Frederick, Maryland, United States
+
+Susannah Ball
+
+1720–1784
+
+1750
+Age
+30
+
+Birth of son Thomas Evans (1750–1838)
+
+1750 • Prince George's Maryland, United States
+
+1784
+Age
+64
+
+Select fact
+Death
+
+1784 • Pittsylvania, Virginia, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+David Evans
+
+1690–1735
+
+Anne Arden
+
+1699–1735
+
+Spouse and children
+Susannah Ball
+
+1720–1784
+
+Thomas Evans
+
+1750–1838
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Arden /Evans/
+  2 GIVN Arden
+  2 SURN Evans
+  1 SEX M
+  1 FAMC @F47@
+  1 FAMS @F31@
+  1 BIRT
+  2 DATE 15 Mar 1720
+  2 PLAC Saint Barnabas Church, Queen Anne Parish, Prince Georges, Maryland
+  1 DEAT
+  2 DATE 1784
+  2 PLAC Pittsylvania, Virginia, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 19086544639:1030:37343632

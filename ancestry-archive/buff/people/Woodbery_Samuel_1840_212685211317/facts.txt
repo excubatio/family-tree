@@ -1,0 +1,239 @@
+Name: Samuel Woodbery
+Person ID: 212685211317
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212685211317/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Samuel Woodbery
+
+BIRTH ABT 1840 • Florida
+
+DEATH Unknown
+
+2nd great-granduncleAdd tags
+Hints4Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1840
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+ABT 1840 • Florida
+
+Description
+1 source
+
+1843
+Age
+3
+
+Birth of sister Florida Smith (1843–1895)
+
+1843 • Florida, United States of America
+
+1844
+Age
+4
+
+Birth of sister Margaret "Maggie" Florida Woodberry (1844–1915)
+
+16 Mar 1844 • Quincy, Gadsden, Florida, United States
+
+1846
+Age
+6
+
+Birth of brother Edward Benson Woodbery (1846–1892)
+
+10 FEB 1846 • Florida
+
+1846
+Age
+6
+
+Birth of brother Benjamin Woodberry (1846–)
+
+ABT 1846
+
+1848
+Age
+8
+
+Death of mother Polly Anna WILLIAMS (1819–1848)
+
+30 Aug 1848 • Attapulgus, Decatur, Georgia, United States
+
+1850
+Age
+10
+
+Select fact
+Residence
+
+1850 • Division 11, Madison, Florida, USA
+
+Description
+1 source
+
+1851
+Age
+11
+
+Birth of brother Edwin Welford Woodberry (1851–1878)
+
+29 MAY 1851 • Jefferson Co., FL
+
+1852
+Age
+12
+
+Birth of brother Aaron Smith Woodbery (1852–1921)
+
+4 June 1852 • Florida
+
+1854
+Age
+14
+
+Birth of brother Hunter Pope Woodbery (1854–1937)
+
+1854
+
+Possible marriage records
+Search
+Close
+
+1878
+Age
+38
+
+Death of brother Edwin Welford Woodberry (1851–1878)
+
+24 May 1878 • Tallahassee, FL
+
+1888
+Age
+48
+
+Death of mother Eleanor Matilda Welford/Smith (1821–1888)
+
+1888 • Mount Pleasant, Gadsden County, Florida, United States of America
+
+1892
+Age
+52
+
+Death of brother Edward Benson Woodbery (1846–1892)
+
+24 October 1892 • Thomas, Georgia
+
+1894
+Age
+54
+
+Death of father Samuel Collins Woodbery (1813–1894)
+
+20 Oct 1894 • Quincy, Gadsden, Florida, United States
+
+1895
+Age
+55
+
+Death of sister Florida Smith (1843–1895)
+
+18 January 1895
+
+1915
+Age
+75
+
+Death of sister Margaret "Maggie" Florida Woodberry (1844–1915)
+
+13 Jun 1915 • Jacksonville, Duval, Florida, United States
+
+1921
+Age
+81
+
+Death of brother Aaron Smith Woodbery (1852–1921)
+
+7 Aug 1921 • Gadsden, Florida, United States
+
+1937
+Age
+97
+
+Death of brother Hunter Pope Woodbery (1854–1937)
+
+1937
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1850 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Biological parents
+Samuel Collins Woodbery
+
+1813–1894
+
+Eleanor Matilda Welford/Smith
+
+1821–1888
+
+Additional parent relationships
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Samuel /Woodbery/
+    GIVN: Samuel
+    SURN: Woodbery
+    SOUR: 1850 United States Federal Census @S598775873@
+      PAGE: The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: Division 11, Madison, Florida; Roll: 59; Page: 116a
+      _APID: 1,8054::19394356
+  SEX: M
+  FAMC: @F79@
+  FAMC: @F83@
+  BIRT: 
+    DATE: ABT 1840
+    PLAC: Florida
+    SOUR: 1850 United States Federal Census @S598775873@
+      PAGE: The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: Division 11, Madison, Florida; Roll: 59; Page: 116a
+      _APID: 1,8054::19394356
+  RESI: 
+    DATE: 1850
+    PLAC: Division 11, Madison, Florida, USA
+    SOUR: 1850 United States Federal Census @S598775873@
+      PAGE: The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: Division 11, Madison, Florida; Roll: 59; Page: 116a
+      _APID: 1,8054::19394356
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 272396309910:1030:12249571
+    _APID: 192096487253:1030:22731763
+  SOUR: 1850 United States Federal Census @S598775873@
+    PAGE: The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: Division 11, Madison, Florida; Roll: 59; Page: 116a
+    _APID: 1,8054::19394356

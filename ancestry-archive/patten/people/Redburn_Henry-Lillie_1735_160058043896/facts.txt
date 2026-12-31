@@ -1,0 +1,281 @@
+Name: Henry Lillie Redburn
+Person ID: 160058043896
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/160058043896/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Henry Lillie Redburn
+
+BIRTH 7 APR 1735 • Newchurch, Lancashire, , England
+
+DEATH 1830 • Washington, Maryland, United States
+
+6th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1735
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+7 Apr 1735 • Newchurch, Lancashire, , England
+
+1770
+Age
+35
+
+Select fact
+Marriage
+
+1770
+
+Maryann Tully
+
+1750–1815
+
+1775
+Age
+40
+
+Birth of son William Redburn (1775–1850)
+
+1775 • Washington, Maryland, United States
+
+1790
+Age
+55
+
+Select fact
+Residence
+
+1790 • Frederick, Maryland, United States
+
+Description
+1 source
+
+1796
+Age
+61
+
+Select fact
+Residence
+
+1796 • Frederick Town, Frederick County, MD
+
+Description
+1 source
+
+1800
+Age
+65
+
+Select fact
+Residence
+
+1800 • District 3, Frederick, Maryland
+
+Description
+1 source
+
+1810
+Age
+75
+
+Select fact
+Residence
+
+1810 • Linton Hundred, Washington, Maryland, United States
+
+Description
+1 source
+
+1815
+Age
+80
+
+Death of wife Maryann Tully (1750–1815)
+
+1815 • Washington City, Maryland, United States
+
+1820
+Age
+85
+
+Select fact
+Residence
+
+1820 • Election District 5, Washington, Maryland, United States
+
+Description
+1 source
+
+1830
+Age
+95
+
+Select fact
+Residence
+
+1830 • District 5, Washington, Maryland, USA
+
+Description
+1 source
+
+1830
+Age
+95
+
+Select fact
+Death
+
+1830 • Washington, Maryland, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1790 United States Federal Census
+
+Select source
+
+1800 United States Federal Census
+
+Select source
+
+1810 United States Federal Census
+
+Select source
+
+1820 United States Federal Census
+
+Select source
+
+1830 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Maryland, Compiled Census and Census Substitutes Index, 1772-1890
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Maryann Tully
+
+1750–1815
+
+William Redburn
+
+1775–1850
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Henry Lillie /Redburn/
+  2 GIVN Henry Lillie
+  2 SURN Redburn
+  2 SOUR @S306577443@
+  3 _APID 1,3552::11462580
+  2 SOUR @S_964048177@
+  3 PAGE Year: 1790; Census Place: Frederick, Maryland; Series: M637; Roll: 3; Page: 223; Image: 496; Family History Library Film: 0568143
+  3 _APID 1,5058::119129
+  2 SOUR @S_964048196@
+  3 PAGE Year: 1800; Census Place: District 3, Frederick, Maryland; Series: M32; Roll: 10; Page: 119; Image: 125; Family History Library Film: 193663
+  3 _APID 1,7590::94177
+  2 SOUR @S_964048192@
+  3 PAGE Year: 1810; Census Place: Linton Hundred, Washington, Maryland; Roll: 16; Page: 521; Image: 00236; Family History Library Film: 0193669
+  3 _APID 1,7613::99042
+  2 SOUR @S306580068@
+  3 PAGE 1820 U S Census; Census Place: Election District 5, Washington, Maryland; Page: 148; NARA Roll: M33_46; Image: 143
+  3 _APID 1,7734::703039
+  2 SOUR @S_964048230@
+  3 PAGE 1830; Census Place: District 5, Washington, Maryland; Series: M19; Roll: 58; Page: 168; Family History Library Film: 0013181
+  3 _APID 1,8058::1938705
+  1 SEX M
+  1 FAMS @F147@
+  1 BIRT
+  2 DATE 7 Apr 1735
+  2 PLAC Newchurch, Lancashire, , England
+  1 RESI
+  2 DATE 1790
+  2 PLAC Frederick, Maryland, United States
+  2 SOUR @S_964048177@
+  3 PAGE Year: 1790; Census Place: Frederick, Maryland; Series: M637; Roll: 3; Page: 223; Image: 496; Family History Library Film: 0568143
+  3 _APID 1,5058::119129
+  1 RESI
+  2 DATE 1796
+  2 PLAC Frederick Town, Frederick County, MD
+  2 SOUR @S306577443@
+  3 _APID 1,3552::11462580
+  1 RESI
+  2 DATE 1800
+  2 PLAC District 3, Frederick, Maryland
+  2 SOUR @S_964048196@
+  3 PAGE Year: 1800; Census Place: District 3, Frederick, Maryland; Series: M32; Roll: 10; Page: 119; Image: 125; Family History Library Film: 193663
+  3 _APID 1,7590::94177
+  1 RESI
+  2 DATE 1810
+  2 PLAC Linton Hundred, Washington, Maryland, United States
+  2 SOUR @S_964048192@
+  3 PAGE Year: 1810; Census Place: Linton Hundred, Washington, Maryland; Roll: 16; Page: 521; Image: 00236; Family History Library Film: 0193669
+  3 _APID 1,7613::99042
+  1 RESI
+  2 DATE 1820
+  2 PLAC Election District 5, Washington, Maryland, United States
+  2 SOUR @S306580068@
+  3 PAGE 1820 U S Census; Census Place: Election District 5, Washington, Maryland; Page: 148; NARA Roll: M33_46; Image: 143
+  3 _APID 1,7734::703039
+  1 RESI
+  2 DATE 1830
+  2 PLAC District 5, Washington, Maryland, USA
+  2 SOUR @S_964048230@
+  3 PAGE 1830; Census Place: District 5, Washington, Maryland; Series: M19; Roll: 58; Page: 168; Family History Library Film: 0013181
+  3 _APID 1,8058::1938705
+  1 DEAT
+  2 DATE 1830
+  2 PLAC Washington, Maryland, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 1264387286:1030:22575998
+  1 SOUR @S306577443@
+  2 _APID 1,3552::11462580
+  1 SOUR @S_964048177@
+  2 PAGE Year: 1790; Census Place: Frederick, Maryland; Series: M637; Roll: 3; Page: 223; Image: 496; Family History Library Film: 0568143
+  2 _APID 1,5058::119129
+  1 SOUR @S_964048196@
+  2 PAGE Year: 1800; Census Place: District 3, Frederick, Maryland; Series: M32; Roll: 10; Page: 119; Image: 125; Family History Library Film: 193663
+  2 _APID 1,7590::94177
+  1 SOUR @S_964048192@
+  2 PAGE Year: 1810; Census Place: Linton Hundred, Washington, Maryland; Roll: 16; Page: 521; Image: 00236; Family History Library Film: 0193669
+  2 _APID 1,7613::99042
+  1 SOUR @S306580068@
+  2 PAGE 1820 U S Census; Census Place: Election District 5, Washington, Maryland; Page: 148; NARA Roll: M33_46; Image: 143
+  2 _APID 1,7734::703039
+  1 SOUR @S_964048230@
+  2 PAGE 1830; Census Place: District 5, Washington, Maryland; Series: M19; Roll: 58; Page: 168; Family History Library Film: 0013181
+  2 _APID 1,8058::1938705
+  1 OBJE @O8@
+  2 _PRIM Y
+  1 OBJE @O284@
+  1 OBJE @O342@
+  1 OBJE @O343@

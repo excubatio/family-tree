@@ -1,0 +1,119 @@
+Name: Korth Elizabeth Lineberger
+Person ID: 212641569589
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212641569589/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Korth Elizabeth Lineberger
+
+BIRTH 1828 • North Carolina, USA
+
+DEATH 22 AUGUST 1895 • Indiana, United States of America
+
+4th great-grandauntAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1828
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1828 • North Carolina, USA
+
+Possible marriage records
+Search
+Close
+
+1870
+Age
+42
+
+Birth of sister Saba S. Lineberger (1870–)
+
+abt 1870 • North Carolina
+
+1879
+Age
+51
+
+Death of sister Nancy Linebarger (1815–1879)
+
+25 Aug 1879 • Lincoln, North Carolina, United States
+
+1880
+Age
+52
+
+Death of sister Susanna 'Guss' Linebarger (1800–1880)
+
+11 Feb 1880 • Mt. Mourne, Iredell County, North Carolina, USA
+
+1883
+Age
+55
+
+Death of mother Mary 'Polly' Cook (1802–1883)
+
+25 Dec 1883 • Lincoln County, North Carolina
+
+1895
+Age
+67
+
+Select fact
+Death
+
+22 August 1895 • Indiana, United States of America
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Daniel Lineberger
+
+1775–1828
+
+Mary 'Polly' Cook
+
+1802–1883
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Korth Elizabeth /Lineberger/
+    GIVN: Korth Elizabeth
+    SURN: Lineberger
+  SEX: F
+  FAMC: @F71@
+  BIRT: 
+    DATE: 1828
+    PLAC: North Carolina, USA
+  DEAT: 
+    DATE: 22 August 1895
+    PLAC: Indiana, United States of America
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 120088233156:1030:111483044
+    _APID: 242005328760:1030:120556942

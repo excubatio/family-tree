@@ -1,0 +1,185 @@
+Name: Colonel or Corporal ISAAC A or Isaack 1680 HILL
+Person ID: 162645439976
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162645439976/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Colonel or Corporal ISAAC A or Isaack HILL 1680
+
+BIRTH JAN 1680 • King and Queen Cty, Virginia, United States
+
+DEATH FEB 1734 • Polecat Creek, Caroline, Virginia, United States
+
+3rd great-grandfather of husband of 1st cousin 5x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1680
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Jan 1680 • King and Queen Cty, Virginia, United States
+
+1686
+Age
+6
+
+Select fact
+Marriage
+
+WFT Est 1686-1729
+
+1700
+Age
+20
+
+Select fact
+Marriage
+
+28 Jul 1700 • , Middlesex, Virginia, USA
+
+1700
+Age
+20
+
+Select fact
+Marriage
+
+28 Jul 1700 • , Middlesex, Virginia, USA
+
+1705
+Age
+25
+
+Select fact
+Marriage
+
+ABT 1705 • Surry, Virginia
+
+1708
+Age
+28
+
+Select fact
+Marriage
+
+28 Jul 1708-13 • Christ Church Parish, Middlesex, Virginia, United States
+
+1708
+Age
+28
+
+Select fact
+Marriage
+
+28 Jul 1708 • Christchurch, Middlesex, Virginia
+
+1710
+Age
+30
+
+Birth of daughter Susannah Hill (1710–1782)
+
+November 1710 • Pittsylvania County, Virginia
+
+1713
+Age
+33
+
+Select fact
+Marriage
+
+ABT 1713
+
+1717
+Age
+37
+
+Select fact
+Marriage
+
+1 Oct 1717 • St Paul'S Parish,Stafford,Virginia
+
+1731
+Age
+51
+
+Select fact
+Marriage
+
+1731 • Spotsylvania, Virginia, United States
+
+1734
+Age
+54
+
+Select fact
+Death
+
+Feb 1734 • Polecat Creek, Caroline, Virginia, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Add spouse
+Susannah Hill
+
+1710–1782
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Colonel or Corporal  ISAAC A or Isaack /HILL/ 1680
+  2 GIVN Colonel or Corporal  ISAAC A or Isaack
+  2 SURN HILL
+  2 NSFX 1680
+  1 SEX M
+  1 FAMS @F173@
+  1 BIRT
+  2 DATE Jan 1680
+  2 PLAC King and Queen Cty, Virginia, United States
+  1 MARR
+  2 DATE 28 Jul 1708-13
+  2 PLAC Christ Church Parish, Middlesex, Virginia, United States
+  1 MARR
+  2 DATE WFT Est 1686-1729
+  1 MARR
+  2 DATE 28 Jul 1700
+  2 PLAC , Middlesex, Virginia, USA
+  1 MARR
+  2 DATE ABT 1705
+  2 PLAC Surry, Virginia
+  1 MARR
+  2 DATE 28 Jul 1708
+  2 PLAC Christchurch, Middlesex, Virginia
+  1 MARR
+  2 DATE ABT 1713
+  1 MARR
+  2 DATE 1 Oct 1717
+  2 PLAC St Paul'S Parish,Stafford,Virginia
+  1 MARR
+  2 DATE 1731
+  2 PLAC Spotsylvania, Virginia, United States
+  1 DEAT
+  2 DATE Feb 1734
+  2 PLAC Polecat Creek, Caroline, Virginia, United States
+  1 OBJE @O154@
+  2 _PRIM Y

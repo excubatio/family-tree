@@ -1,0 +1,419 @@
+Name: Agnes Mozelle Patten
+Person ID: 1836655956
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/1836655956/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Agnes Mozelle Patten
+
+BIRTH 8 SEP 1910 • Madison, Georgia, United States
+
+DEATH 8 JAN 2002 • Archer, Alachua, Florida, United States
+
+great-grandmotherAdd tags
+Hints1Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1910
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+8 Sep 1910 • Madison, Georgia, United States
+
+Description
+7 sources
+
+1925
+Age
+14
+
+Death of father Otha Thomas Bud Patten (1880–1925)
+
+26 Aug 1925 • Madison, Georgia, United States
+
+1930
+Age
+19
+
+Select fact
+Marriage
+
+18 Jan 1930 • Anderson, Anderson, South Carolina, USA
+
+James Quillan Patten
+
+1910–1989
+
+3 sources
+
+1930
+Age
+20
+
+Select fact
+Residence
+
+1930 • Danielsville, Madison, Georgia, USA
+
+Marital Status: Married; Relation to Head of House: Granddaughter
+
+1 source
+
+1931
+Age
+20
+
+Birth of son James Lerondo Patten (1931–1987)
+
+4 Jan 1931 • Athens, Georgia
+
+1935
+Age
+25
+
+Select fact
+Residence
+
+1935 • Commerce, Jackson, Georgia
+
+Description
+1 source
+
+1940
+Age
+29
+
+Select fact
+Residence
+
+1 Apr 1940 • Commerce, Jackson, Georgia, USA
+
+Marital Status: Married; Relation to Head of House: Wife
+
+1 source
+
+1950
+Age
+40
+
+Select fact
+Residence
+
+1950 • Savannah, Chatham, Georgia, USA
+
+Relation to Head of House: Wife; Marital Status: Married
+
+1 source
+
+1955
+Age
+45
+
+Select fact
+Residence
+
+1955 • Raleigh, North Carolina, USA
+
+Description
+1 source
+
+1980
+Age
+69
+
+Death of mother Gussie Belle White (1883–1980)
+
+9 Mar 1980 • Madison, Georgia, United States
+
+1987
+Age
+76
+
+Death of son James Lerondo Patten (1931–1987)
+
+30 Apr 1987 • Valrico, Hillsborough, Florida
+
+1989
+Age
+78
+
+Death of husband James Quillan Patten (1910–1989)
+
+5 May 1989 • Raleigh, Wake, North Carolina, United States
+
+2002
+Age
+91
+
+Select fact
+Death
+
+8 Jan 2002 • Archer, Alachua, Florida, United States
+
+3 sources
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1930 United States Federal Census
+
+Select source
+
+1940 United States Federal Census
+
+Select source
+
+1950 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Beta: Newspapers.com Obituary Index, 1940-1955
+
+Select source
+
+Geneanet Community Trees Index
+
+Select source
+
+Social Security Death Index
+
+Select source
+
+South Carolina, County Marriage Records, 1907-2000
+
+Select source
+
+U.S. City Directories, 1821-1989
+
+Select source
+
+U.S., Family History Books
+
+Select source
+
+U.S., Social Security Applications and Claims Index, 1936-2007
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Otha Thomas Bud Patten
+
+1880–1925
+
+Gussie Belle White
+
+1883–1980
+
+Spouse and children
+James Quillan Patten
+
+1910–1989
+
+James Lerondo Patten
+
+1931–1987
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Agnes Mozelle /Patten/
+  2 GIVN Agnes Mozelle
+  2 SURN Patten
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: Commerce, Jackson, Georgia; Roll: T627_686; Page: 5B; Enumeration District: 78-10A
+  3 _APID 1,2442::53921477
+  2 SOUR @S_964091527@
+  3 _APID 1,2469::724712563
+  2 SOUR @S_2081920567@
+  3 PAGE Number: 253-10-8058; Issue State: Georgia; Issue Date: Before 1951.
+  3 DATA
+  4 TEXT Birth date:  8 Sep 1910
+  5 CONT Birth place:  
+  5 CONT Death date:  8 Jan 2002
+  5 CONT Death place:  Archer, Alachua, Florida, United States of America
+  4 WWW http://search.ancestry.com/cgi-bin/sse.dll?db=ssdi&h=47619489&ti=0&indiv=try&gss=pt
+  3 _APID 1,3693::47619489
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: Danielsville, Madison, Georgia; Roll: 374; Page: 20A; Enumeration District: 0004; Image: 906.0; FHL microfilm: 2340109
+  3 _APID 1,6224::19399907
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::804367228
+  2 SOUR @S340085577@
+  3 PAGE South Carolina Department of Archives and History; Columbia, South Carolina, USA; Country Marriage Records; Roll: AN30
+  3 _APID 1,61450::90246102
+  2 SOUR @S340086946@
+  3 PAGE Anderson Independent; Publication Date: 10 Mar 1980; Publication Place: Anderson, South Carolina, USA; URL: https://www.newspapers.com/image/811717264/?article=56f3700f-de85-4294-9aa6-8e5cede78247&focus=0.39378205,0.42991576,0.5087506,0.6067874&xid
+  4 CONC =3355
+  3 DATA
+  4 WWW https://www.newspapers.com/image/811717264/?article=56f3700f-de85-4294-9aa6-8e5cede78247&focus=0.39378205,0.42991576,0.5087506,0.6067874&xid=3355
+  3 _APID 1,61843::928406740
+  2 SOUR @S429514315@
+  3 PAGE Our Kin Part 3; Author: Manning, William Harris, 1893-
+  3 _APID 1,62282::4402174095
+  2 SOUR @S388799399@
+  3 PAGE National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Savannah, Chatham, Georgia; Roll: 3286; Page: 13; Enumeration District: 164-206F
+  3 _APID 1,62308::124779149
+  2 SOUR @S401604776@
+  3 _APID 1,62476::5595293581
+  1 SEX F
+  2 SOUR @S340086946@
+  3 PAGE Anderson Independent; Publication Date: 10 Mar 1980; Publication Place: Anderson, South Carolina, USA; URL: https://www.newspapers.com/image/811717264/?article=56f3700f-de85-4294-9aa6-8e5cede78247&focus=0.39378205,0.42991576,0.5087506,0.6067874&xid
+  4 CONC =3355
+  3 DATA
+  4 WWW https://www.newspapers.com/image/811717264/?article=56f3700f-de85-4294-9aa6-8e5cede78247&focus=0.39378205,0.42991576,0.5087506,0.6067874&xid=3355
+  3 _APID 1,61843::928406740
+  2 SOUR @S388799399@
+  3 PAGE National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Savannah, Chatham, Georgia; Roll: 3286; Page: 13; Enumeration District: 164-206F
+  3 _APID 1,62308::124779149
+  2 SOUR @S401604776@
+  3 _APID 1,62476::5595293581
+  1 FAMC @F4@
+  1 FAMS @F15@
+  1 BIRT
+  2 DATE 8 Sep 1910
+  2 PLAC Madison, Georgia, United States
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: Commerce, Jackson, Georgia; Roll: T627_686; Page: 5B; Enumeration District: 78-10A
+  3 _APID 1,2442::53921477
+  2 SOUR @S_2081920567@
+  3 PAGE Number: 253-10-8058; Issue State: Georgia; Issue Date: Before 1951.
+  3 DATA
+  4 TEXT Birth date:  8 Sep 1910
+  5 CONT Birth place:  
+  5 CONT Death date:  8 Jan 2002
+  5 CONT Death place:  Archer, Alachua, Florida, United States of America
+  4 WWW http://search.ancestry.com/cgi-bin/sse.dll?db=ssdi&h=47619489&ti=0&indiv=try&gss=pt
+  3 _APID 1,3693::47619489
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: Danielsville, Madison, Georgia; Roll: 374; Page: 20A; Enumeration District: 0004; Image: 906.0; FHL microfilm: 2340109
+  3 _APID 1,6224::19399907
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::804367228
+  2 SOUR @S340085577@
+  3 PAGE South Carolina Department of Archives and History; Columbia, South Carolina, USA; Country Marriage Records; Roll: AN30
+  3 _APID 1,61450::90246102
+  2 SOUR @S388799399@
+  3 PAGE National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Savannah, Chatham, Georgia; Roll: 3286; Page: 13; Enumeration District: 164-206F
+  3 _APID 1,62308::124779149
+  2 SOUR @S401604776@
+  3 _APID 1,62476::5595293581
+  1 RESI
+  2 DATE 1930
+  2 PLAC Danielsville, Madison, Georgia, USA
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: Danielsville, Madison, Georgia; Roll: 374; Page: 20A; Enumeration District: 0004; Image: 906.0; FHL microfilm: 2340109
+  3 _APID 1,6224::19399907
+  2 NOTE Marital Status: Married; Relation to Head of House: Granddaughter
+  1 RESI
+  2 DATE 1935
+  2 PLAC Commerce, Jackson, Georgia
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: Commerce, Jackson, Georgia; Roll: T627_686; Page: 5B; Enumeration District: 78-10A
+  3 _APID 1,2442::53921477
+  1 RESI
+  2 DATE 1 Apr 1940
+  2 PLAC Commerce, Jackson, Georgia, USA
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: Commerce, Jackson, Georgia; Roll: T627_686; Page: 5B; Enumeration District: 78-10A
+  3 _APID 1,2442::53921477
+  2 NOTE Marital Status: Married; Relation to Head of House: Wife
+  1 RESI
+  2 DATE 1950
+  2 PLAC Savannah, Chatham, Georgia, USA
+  2 SOUR @S388799399@
+  3 PAGE National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Savannah, Chatham, Georgia; Roll: 3286; Page: 13; Enumeration District: 164-206F
+  3 _APID 1,62308::124779149
+  2 NOTE Relation to Head of House: Wife; Marital Status: Married
+  1 RESI
+  2 DATE 1955
+  2 PLAC Raleigh, North Carolina, USA
+  2 SOUR @S_964091527@
+  3 _APID 1,2469::724712563
+  1 DEAT
+  2 DATE 8 Jan 2002
+  2 PLAC Archer, Alachua, Florida, United States
+  2 SOUR @S_2081920567@
+  3 PAGE Number: 253-10-8058; Issue State: Georgia; Issue Date: Before 1951.
+  3 DATA
+  4 TEXT Birth date:  8 Sep 1910
+  5 CONT Birth place:  
+  5 CONT Death date:  8 Jan 2002
+  5 CONT Death place:  Archer, Alachua, Florida, United States of America
+  4 WWW http://search.ancestry.com/cgi-bin/sse.dll?db=ssdi&h=47619489&ti=0&indiv=try&gss=pt
+  3 _APID 1,3693::47619489
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::804367228
+  2 SOUR @S401604776@
+  3 _APID 1,62476::5595293581
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Trees
+  2 _APID -1079691002:1030:7517583
+  2 _APID -289561608:1030:12318925
+  2 _APID 663121128:1030:18466835
+  2 _APID 270145520617:1030:101290913
+  2 _APID 322196033274:1030:14838030
+  2 _APID -1079691002:1030:7517583
+  2 _APID -289561608:1030:12318925
+  2 _APID 663121128:1030:18466835
+  2 _APID 270145520617:1030:101290913
+  2 _APID 322196033274:1030:14838030
+  1 SOUR @S_964090994@
+  2 PAGE Year: 1940; Census Place: Commerce, Jackson, Georgia; Roll: T627_686; Page: 5B; Enumeration District: 78-10A
+  2 _APID 1,2442::53921477
+  1 SOUR @S_964091527@
+  2 _APID 1,2469::724712563
+  1 SOUR @S_2081920567@
+  2 PAGE Number: 253-10-8058; Issue State: Georgia; Issue Date: Before 1951.
+  2 DATA
+  3 TEXT Birth date:  8 Sep 1910
+  4 CONT Birth place:  
+  4 CONT Death date:  8 Jan 2002
+  4 CONT Death place:  Archer, Alachua, Florida, United States of America
+  3 WWW http://search.ancestry.com/cgi-bin/sse.dll?db=ssdi&h=47619489&ti=0&indiv=try&gss=pt
+  2 _APID 1,3693::47619489
+  1 SOUR @S_2081921299@
+  2 PAGE Year: 1930; Census Place: Danielsville, Madison, Georgia; Roll: 374; Page: 20A; Enumeration District: 0004; Image: 906.0; FHL microfilm: 2340109
+  2 _APID 1,6224::19399907
+  1 SOUR @S_964090844@
+  2 _APID 1,60901::804367228
+  1 SOUR @S340085577@
+  2 PAGE South Carolina Department of Archives and History; Columbia, South Carolina, USA; Country Marriage Records; Roll: AN30
+  2 _APID 1,61450::90246102
+  1 SOUR @S340086946@
+  2 PAGE Anderson Independent; Publication Date: 10 Mar 1980; Publication Place: Anderson, South Carolina, USA; URL: https://www.newspapers.com/image/811717264/?article=56f3700f-de85-4294-9aa6-8e5cede78247&focus=0.39378205,0.42991576,0.5087506,0.6067874&xid
+  3 CONC =3355
+  2 DATA
+  3 WWW https://www.newspapers.com/image/811717264/?article=56f3700f-de85-4294-9aa6-8e5cede78247&focus=0.39378205,0.42991576,0.5087506,0.6067874&xid=3355
+  2 _APID 1,61843::928406740
+  1 SOUR @S429514315@
+  2 PAGE Our Kin Part 3; Author: Manning, William Harris, 1893-
+  2 _APID 1,62282::4402174095
+  1 SOUR @S388799399@
+  2 PAGE National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Savannah, Chatham, Georgia; Roll: 3286; Page: 13; Enumeration District: 164-206F
+  2 _APID 1,62308::124779149
+  1 SOUR @S401604776@
+  2 _APID 1,62476::5595293581
+  1 OBJE @O353@
+  2 _PRIM Y

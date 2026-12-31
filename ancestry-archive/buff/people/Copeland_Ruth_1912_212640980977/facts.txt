@@ -1,0 +1,118 @@
+Name: Ruth Copeland
+Person ID: 212640980977
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212640980977/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Ruth Copeland
+
+BIRTH 1912 • Utica, Oneida, New York
+
+DEATH 2006 • Utica, Oneida, New York
+
+2nd cousin 2x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1912
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1912 • Utica, Oneida, New York
+
+1915
+Age
+3
+
+Birth of sister Harriet Copeland (1915–2008)
+
+1915 • Utica, Oneida, New York
+
+1919
+Age
+7
+
+Birth of sister Esther Copeland (1919–2016)
+
+1919 • Utica, Oneida, New York
+
+1925
+Age
+13
+
+Death of mother Anna Boff (1889–1925)
+
+1925 • Saranac Lake, New York
+
+Possible marriage records
+Search
+Close
+
+1949
+Age
+37
+
+Death of father David Copeland (1882–1949)
+
+1949 • Utica, Oneida, New York
+
+2006
+Age
+94
+
+Select fact
+Death
+
+2006 • Utica, Oneida, New York
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+David Copeland
+
+1882–1949
+
+Anna Boff
+
+1889–1925
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Ruth /Copeland/
+    GIVN: Ruth
+    SURN: Copeland
+  SEX: F
+  FAMC: @F74@
+  BIRT: 
+    DATE: 1912
+    PLAC: Utica, Oneida, New York
+  DEAT: 
+    DATE: 2006
+    PLAC: Utica, Oneida, New York
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 242629509095:1030:201837478

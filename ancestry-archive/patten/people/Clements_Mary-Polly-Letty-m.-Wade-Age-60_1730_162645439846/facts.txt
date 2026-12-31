@@ -1,0 +1,281 @@
+Name: Mary "Polly" "Letty" (m. Wade) ((Age 60)) Clements
+Person ID: 162645439846
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162645439846/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Mary "Polly" "Letty" Clements (m. Wade) ((Age 60))
+
+BIRTH 1730 • Manakintown, Henry County, Virginia Colony, Virginia, USA
+
+DEATH 1790 • Greene County, Georgia, USA
+
+great-grandmother of husband of 1st cousin 5x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1730
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1730 • Manakintown, Henry County, Virginia Colony, Virginia, USA
+
+1745
+Age
+15
+
+Select fact
+Marriage
+
+Bet. 1745–1747 • Pittsylvania County, Virginia
+
+1745
+Age
+15
+
+Select fact
+Marriage
+
+Between 1745–1747 • Pittsylvania County, Virginia, British America
+
+1745
+Age
+15
+
+Select fact
+Marriage
+
+bet.. 1745–1747 • _, Pittsylvania, VA
+
+1746
+Age
+16
+
+Select fact
+Marriage
+
+1746 • Virginia, USA
+
+1746
+Age
+16
+
+Select fact
+Marriage
+
+1746 • ,,Virginia,USA
+
+1747
+Age
+17
+
+Select fact
+Marriage
+
+1747 • Pittsylvania County, Virginia, USA
+
+1754
+Age
+24
+
+Select fact
+Marriage
+
+1754 • Pittsylvania, Virginia, British America
+
+1755
+Age
+25
+
+Birth of daughter Virginia Jenny Wade (1755–1835)
+
+1755 • Bedford, Bedford, Virginia, USA
+
+1768
+Age
+38
+
+Select fact
+Marriage
+
+15 October 1768 • Charlotte, Virginia, United States
+
+1773
+Age
+43
+
+Select fact
+Marriage
+
+1773-1865 • South Carolina, UniTeD StAteS Of AmeRiCa
+
+1780
+Age
+50
+
+Death of father Benjamin J. Clement Captian (1700–1780)
+
+18 April 1780 • Clement Hill - Hurt, Pittsylvania, Virginia, United States
+
+1782
+Age
+52
+
+Death of mother Susannah Hill (1710–1782)
+
+1782 • Lunenburg County, Virginia, USA
+
+1790
+Age
+60
+
+Select fact
+Marriage
+
+1790 • Pendleton County, South Carolina 96th District
+
+1790
+Age
+60
+
+Select fact
+Death
+
+1790 • Greene County, Georgia, USA
+
+Select fact
+Marriage
+
+Virginia
+
+Select fact
+Marriage
+
+Virginia, British America
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Benjamin J. Clement Captian
+
+1700–1780
+
+Susannah Hill
+
+1710–1782
+
+Spouse and children
+Add spouse
+Virginia Jenny Wade
+
+1755–1835
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Mary "Polly"  "Letty" /Clements/ (m. Wade) ((Age 60))
+  2 GIVN Mary "Polly"  "Letty"
+  2 SURN Clements
+  2 NSFX (m. Wade) ((Age 60))
+  1 NAME Mary /Clements/ (m. Wade)
+  2 GIVN Mary
+  2 SURN Clements
+  2 NSFX (m. Wade)
+  1 NAME Mary "Polly" /Clements/
+  2 GIVN Mary "Polly"
+  2 SURN Clements
+  1 NAME Mary /Clements/
+  2 GIVN Mary
+  2 SURN Clements
+  1 NAME Letty /Martin/
+  2 GIVN Letty
+  2 SURN Martin
+  1 NAME LeTtY Mary (Mollie) Josephine 'Polly' /MaRTiN CleMeNts-ClEmONs/
+  2 GIVN LeTtY Mary (Mollie) Josephine 'Polly'
+  2 SURN MaRTiN CleMeNts-ClEmONs
+  1 NAME Mary /Wade/
+  2 GIVN Mary
+  2 SURN Wade
+  1 NAME Mary /Wade/
+  2 GIVN Mary
+  2 SURN Wade
+  1 NAME Mary "Polly" /Clements/
+  2 GIVN Mary "Polly"
+  2 SURN Clements
+  1 NAME Mary //
+  2 GIVN Mary
+  1 SEX F
+  1 FAMC @F118@
+  1 FAMS @F165@
+  1 BIRT
+  2 DATE 1730
+  2 PLAC Manakintown, Henry County, Virginia Colony, Virginia, USA
+  1 BIRT
+  2 DATE 1723
+  2 PLAC Manakintown, Henry County, Pittsylvania County, Virginia, USA
+  1 BIRT
+  2 DATE 1734
+  2 PLAC Manakintown, Henry, Pittsylvania County, Virginia
+  1 BIRT
+  2 DATE 1723
+  2 PLAC Halifax County, Virginia, United States of America
+  1 MARR
+  2 DATE bet.. 1745–1747
+  2 PLAC _, Pittsylvania, VA
+  1 MARR
+  2 DATE Bet. 1745–1747
+  2 PLAC Pittsylvania County, Virginia
+  1 MARR
+  2 DATE Between 1745–1747
+  2 PLAC Pittsylvania County, Virginia, British America
+  1 MARR
+  2 DATE 1746
+  2 PLAC ,,Virginia,USA
+  1 MARR
+  2 DATE 1746
+  2 PLAC Virginia, USA
+  1 MARR
+  2 DATE 1747
+  2 PLAC Pittsylvania County, Virginia, USA
+  1 MARR
+  2 DATE 1754
+  2 PLAC Pittsylvania, Virginia, British America
+  1 MARR
+  2 DATE 15 October 1768
+  2 PLAC Charlotte, Virginia, United States
+  1 MARR
+  2 DATE 1773-1865
+  2 PLAC South Carolina, UniTeD StAteS Of AmeRiCa
+  1 MARR
+  2 DATE 1790
+  2 PLAC Pendleton County, South Carolina 96th District
+  1 MARR
+  2 PLAC Virginia
+  1 MARR
+  2 PLAC Virginia, British America
+  1 DEAT
+  2 DATE 1790
+  2 PLAC Greene County, Georgia, USA
+  1 DEAT
+  2 DATE November 1790
+  2 PLAC Greene County, Georgia, United States of America
+  1 DEAT
+  2 DATE 1792
+  2 PLAC Greene, Georgia, USA
+  1 OBJE @O398@
+  2 _PRIM Y

@@ -1,0 +1,213 @@
+Name: Henry Waitcel Bullock
+Person ID: 212777899168
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212777899168/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Henry Waitcel Bullock
+
+BIRTH ABT 1894 • Georgia
+
+DEATH Unknown
+
+husband of great-grandauntAdd tags
+Hints12Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1894
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+abt 1894 • Georgia
+
+Description
+3 sources
+
+1914
+Age
+20
+
+Select fact
+Marriage
+
+5 Jun 1914 • Paulding, Georgia, USA
+
+Jessie Abigail Estes
+
+1896–1990
+
+1 source
+
+1930
+Age
+36
+
+Select fact
+Residence
+
+1930 • Dallas, Dallas, Paulding, Georgia, USA
+
+Marital Status: Married; Relation to Head of House: Head; Occupation: Retail merchant
+
+1 source
+
+1935
+Age
+41
+
+Select fact
+Residence
+
+1935 • Dallas, Paulding, Georgia
+
+Description
+1 source
+
+1940
+Age
+46
+
+Select fact
+Residence
+
+1940 • MD 1080 Dallas, Dallas, Paulding, Georgia, USA
+
+Occupation: Farmer; Marital Status: Married; Relation to Head of House: Head
+
+1 source
+
+1950
+Age
+56
+
+Select fact
+Residence
+
+1950 • Pumpkin Vine, Paulding, Georgia, USA
+
+Occupation: Farmer; Relation to Head of House: Head; Marital Status: Married
+
+1 source
+
+1990
+Age
+96
+
+Death of wife Jessie Abigail Estes (1896–1990)
+
+20 Sep 1990
+
+Possible death records
+Hints
+Close
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1930 United States Federal Census
+
+Select source
+
+1940 United States Federal Census
+
+Select source
+
+1950 United States Federal Census
+
+Select source
+
+Georgia, Marriage Records From Select Counties, 1828-1978
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Spouse
+Jessie Abigail Estes
+
+1896–1990
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Henry Waitcel /Bullock/
+    GIVN: Henry Waitcel
+    SURN: Bullock
+    SOUR: 1940 United States Federal Census @S598775716@
+      PAGE: Year: 1940; Census Place: Dallas, Paulding, Georgia; Roll: m-t0627-00700; Page: 12A; Enumeration District: 110-8
+      _APID: 1,2442::53771957
+    SOUR: Georgia, Marriage Records From Select Counties, 1828-1978 @S600470954@
+      PAGE: Georgia Archives; Morrow, Georgia; County Marriage Records, 1828–1978
+      _APID: 1,4766::1060356
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Dallas, Paulding, Georgia; Page: 12A; Enumeration District: 0007; FHL microfilm: 2340114
+      _APID: 1,6224::17906459
+    SOUR: 1950 United States Federal Census @S647630244@
+      PAGE: National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Pumpkin Vine, Paulding, Georgia; Roll: 2242; Page: 9; Enumeration District: 110-13
+      _APID: 1,62308::127160102
+  SEX: M
+  FAMS: @F19@
+  BIRT: 
+    DATE: abt 1894
+    PLAC: Georgia
+    SOUR: 1940 United States Federal Census @S598775716@
+      PAGE: Year: 1940; Census Place: Dallas, Paulding, Georgia; Roll: m-t0627-00700; Page: 12A; Enumeration District: 110-8
+      _APID: 1,2442::53771957
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Dallas, Paulding, Georgia; Page: 12A; Enumeration District: 0007; FHL microfilm: 2340114
+      _APID: 1,6224::17906459
+    SOUR: 1950 United States Federal Census @S647630244@
+      PAGE: National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Pumpkin Vine, Paulding, Georgia; Roll: 2242; Page: 9; Enumeration District: 110-13
+      _APID: 1,62308::127160102
+  RESI: 
+    DATE: 1930
+    PLAC: Dallas, Dallas, Paulding, Georgia, USA
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Dallas, Paulding, Georgia; Page: 12A; Enumeration District: 0007; FHL microfilm: 2340114
+      _APID: 1,6224::17906459
+    NOTE: Marital Status: Married; Relation to Head of House: Head; Occupation: Retail merchant
+  RESI: 
+    DATE: 1935
+    PLAC: Dallas, Paulding, Georgia
+    SOUR: 1940 United States Federal Census @S598775716@
+      PAGE: Year: 1940; Census Place: Dallas, Paulding, Georgia; Roll: m-t0627-00700; Page: 12A; Enumeration District: 110-8
+      _APID: 1,2442::53771957
+  RESI: 
+    DATE: 1940
+    PLAC: MD 1080 Dallas, Dallas, Paulding, Georgia, USA
+    SOUR: 1940 United States Federal Census @S598775716@
+      PAGE: Year: 1940; Census Place: Dallas, Paulding, Georgia; Roll: m-t0627-00700; Page: 12A; Enumeration District: 110-8
+      _APID: 1,2442::53771957
+    NOTE: Occupation: Farmer; Marital Status: Married; Relation to Head of House: Head
+  RESI: 
+    DATE: 1950
+    PLAC: Pumpkin Vine, Paulding, Georgia, USA
+    SOUR: 1950 United States Federal Census @S647630244@
+      PAGE: National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Pumpkin Vine, Paulding, Georgia; Roll: 2242; Page: 9; Enumeration District: 110-13
+      _APID: 1,62308::127160102
+    NOTE: Occupation: Farmer; Relation to Head of House: Head; Marital Status: Married
+  SOUR: 1940 United States Federal Census @S598775716@
+    PAGE: Year: 1940; Census Place: Dallas, Paulding, Georgia; Roll: m-t0627-00700; Page: 12A; Enumeration District: 110-8
+    _APID: 1,2442::53771957
+  SOUR: Georgia, Marriage Records From Select Counties, 1828-1978 @S600470954@
+    PAGE: Georgia Archives; Morrow, Georgia; County Marriage Records, 1828–1978
+    _APID: 1,4766::1060356
+  SOUR: 1930 United States Federal Census @S598762654@
+    PAGE: Year: 1930; Census Place: Dallas, Paulding, Georgia; Page: 12A; Enumeration District: 0007; FHL microfilm: 2340114
+    _APID: 1,6224::17906459
+  SOUR: 1950 United States Federal Census @S647630244@
+    PAGE: National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Pumpkin Vine, Paulding, Georgia; Roll: 2242; Page: 9; Enumeration District: 110-13
+    _APID: 1,62308::127160102

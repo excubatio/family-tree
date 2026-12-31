@@ -1,0 +1,179 @@
+Name: Thomas Benjamin Adair
+Person ID: 212220317862
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212220317862/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Thomas Benjamin Adair
+
+BIRTH 1680 • Ireland
+
+DEATH 1755 • Laurens, Laurens County, South Carolina, United States of America
+
+7th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1680
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1680 • Ireland
+
+Description
+1 source
+Possible marriage records
+Search
+Close
+
+1709
+Age
+29
+
+Birth of son Dr. James Robert Adair (1709–1783)
+
+1709 • Genoch, Antrim, Ireland
+
+1711
+Age
+31
+
+Birth of son Joseph Alexander Adair Sr (1711–1789)
+
+1711 • Ireland
+
+1715
+Age
+35
+
+Death of father Alexander Adair (1658–1715)
+
+1715 • County Antrim, Northern Ireland
+
+1715
+Age
+35
+
+Death of mother Margaret Agnew (1657–1715)
+
+1715
+
+1716
+Age
+36
+
+Birth of daughter Mary Garner (1716–1786)
+
+1716 • North Carolina, United States of America
+
+1719
+Age
+39
+
+Birth of son William Adair (1719–1812)
+
+1719 • County Antrim, Northern Ireland
+
+1750
+Age
+70
+
+Death of wife Margaret Adair (1680–1750)
+
+1750 • Clinton, Laurens County, South Carolina, United States of America
+
+1755
+Age
+75
+
+Select fact
+Death
+
+1755 • Laurens, Laurens County, South Carolina, United States of America
+
+1 source
+Select fact
+Burial
+
+Clinton, Laurens County, South Carolina, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Alexander Adair
+
+1658–1715
+
+Margaret Agnew
+
+1657–1715
+
+Spouse and children
+Margaret Adair
+
+1680–1750
+
+Dr. James Robert Adair
+
+1709–1783
+
+Joseph Alexander Adair Sr
+
+1711–1789
+
+Mary Garner
+
+1716–1786
+
+William Adair
+
+1719–1812
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Thomas Benjamin /Adair/
+    GIVN: Thomas Benjamin
+    SURN: Adair
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::91016303
+  SEX: M
+  FAMC: @F63@
+  FAMS: @F77@
+  BIRT: 
+    DATE: 1680
+    PLAC: Ireland
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::91016303
+  DEAT: 
+    DATE: 1755
+    PLAC: Laurens, Laurens County, South Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::91016303
+  BURI: 
+    PLAC: Clinton, Laurens County, South Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::91016303
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    _APID: 1,60525::91016303

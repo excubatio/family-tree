@@ -1,0 +1,94 @@
+Name: David W Power
+Person ID: 162785004221
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162785004221/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+David W Power
+
+BIRTH 1780 • Elberton, Elbert, Georgia, USA
+
+DEATH 28 JUN 1840 • Danielsville, Madison, GA
+
+6th great-grandfatherAdd tags
+Hints22Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1780
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1780 • Elberton, Elbert, Georgia, USA
+
+Possible marriage records
+Hints
+Close
+
+1813
+Age
+33
+
+Birth of son Rev. JAMES Mankin Power (1813–1886)
+
+About 1813 • Madison County, Georgia
+
+1828
+Age
+48
+
+Death of wife Susannah Moon M=159034908 (1790–1828)
+
+1828 • Madison County, Georgia, USA
+
+1840
+Age
+60
+
+Select fact
+Death
+
+28 Jun 1840 • Danielsville, Madison, GA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Spouse and children
+Susannah Moon M=159034908
+
+1790–1828
+
+Rev. JAMES Mankin Power
+
+1813–1886
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME David W /Power/
+  2 GIVN David W
+  2 SURN Power
+  1 SEX M
+  1 FAMS @F14@
+  1 BIRT
+  2 DATE 1780
+  2 PLAC Elberton, Elbert, Georgia, USA
+  1 DEAT
+  2 DATE 28 Jun 1840
+  2 PLAC Danielsville, Madison, GA
+  1 OBJE @O160@
+  2 _PRIM Y

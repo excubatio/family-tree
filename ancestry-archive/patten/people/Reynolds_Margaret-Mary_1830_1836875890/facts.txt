@@ -1,0 +1,374 @@
+Name: Margaret Mary Reynolds
+Person ID: 1836875890
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/1836875890/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Margaret Mary Reynolds
+
+BIRTH JUN 1830 • Ireland
+
+DEATH 14 MARCH 1904 • Nebraska
+
+3rd great-grandmotherAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1830
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Jun 1830 • Ireland
+
+Description
+5 sources
+
+1852
+Age
+22
+
+Select fact
+Marriage
+
+1852 • Pottsville, Pennsylvania
+
+John Donlin
+
+1828–1924
+
+1852
+Age
+22
+
+Select fact
+Arrival
+
+1852
+
+Description
+1 source
+
+1858
+Age
+28
+
+Select fact
+Marriage
+
+1858
+
+John Donlin
+
+1828–1924
+
+1 source
+
+1858
+Age
+28
+
+Birth of son Michael Donlin (1858–)
+
+abt 1858 • Pennsylvania
+
+1860
+Age
+30
+
+Birth of son Stephen Donlin (1860–1933)
+
+abt 1860 • Pennsylvania
+
+1863
+Age
+33
+
+Birth of daughter Bridget Donlin (1863–)
+
+abt 1863 • Pennsylvania
+
+1867
+Age
+37
+
+Birth of son John Donlin (1867–)
+
+abt 1867 • Pennsylvania
+
+1868
+Age
+38
+
+Birth of daughter Mary Donlin (1868–1948)
+
+abt 1868 • Pennsylvania
+
+1869
+Age
+38
+
+Birth of son Thomas Donlin (1869–1954)
+
+6 May 1869 • Barnesville, Schuylkill, Pennsylvania, United States
+
+1870
+Age
+40
+
+Select fact
+Residence
+
+1870 • Rush, Schuylkill, Pennsylvania, USA
+
+Residence Post Office: Barnesville
+
+1 source
+
+1880
+Age
+50
+
+Select fact
+Residence
+
+1880 • Paddock and Steel Creek, Holt, Nebraska, USA
+
+Marital Status: Married; Relation to Head: Wife
+
+1 source
+
+1900
+Age
+70
+
+Select fact
+Residence
+
+1900 • Saratoga, Holt, Nebraska, USA
+
+Marital Status: Married; Relation to Head of House: Wife
+
+1 source
+
+1904
+Age
+73
+
+Select fact
+Death
+
+14 March 1904 • Nebraska
+
+2 sources
+Select fact
+Burial
+
+O'Neill, Holt County, Nebraska, USA
+
+1 source
+Select fact
+Residence
+
+615 University avenue S. E.
+
+Description
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1870 United States Federal Census
+
+Select source
+
+1880 United States Federal Census
+
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Beta: Newspapers.com Obituary Index, 1940-1955
+
+Select source
+
+Pennsylvania, Death Certificates, 1906-1967
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+John Donlin
+
+1828–1924
+
+Michael Donlin
+
+1858–
+
+Stephen Donlin
+
+1860–1933
+
+Bridget Donlin
+
+1863–
+
+John Donlin
+
+1867–
+
+Mary Donlin
+
+1868–1948
+
+Thomas Donlin
+
+1869–1954
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Margaret Mary /Reynolds/
+  2 GIVN Margaret Mary
+  2 SURN Reynolds
+  2 SOUR @S349946808@
+  3 PAGE Pennsylvania Historic and Museum Commission; Harrisburg, Pennsylvania; Pennsylvania (State). Death certificates, 1906–1967; Certificate Number Range: 112601-113984
+  3 _APID 1,5164::757262282
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Paddock and Steel Creek, Holt, Nebraska; Roll: 750; Page: 477D; Enumeration District: 147
+  3 _APID 1,6742::48201117
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Rush, Schuylkill, Pennsylvania; Roll: M593_1448; Page: 415A; Family History Library Film: 552947
+  3 _APID 1,7163::6457928
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Saratoga, Holt, Nebraska; Roll: 930; Page: 1A; Enumeration District: 0120; FHL microfilm: 1240930
+  3 _APID 1,7602::65200383
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::68887886
+  2 SOUR @S340086946@
+  3 PAGE The Minneapolis Star; Publication Date: 1/ Feb/ 1933; Publication Place: Minneapolis, Minnesota, United States of America; URL: https://www.newspapers.com/image/187275651/?article=7d33b420-6813-438f-9c2c-af9b8fa7a9d0&focus=0.2535036,0.6394537,0.373
+  4 CONC 80883,0.
+  3 _APID 1,61843::511776213
+  1 SEX F
+  1 FAMS @F109@
+  1 BIRT
+  2 DATE Jun 1830
+  2 PLAC Ireland
+  2 SOUR @S349946808@
+  3 PAGE Pennsylvania Historic and Museum Commission; Harrisburg, Pennsylvania; Pennsylvania (State). Death certificates, 1906–1967; Certificate Number Range: 112601-113984
+  3 _APID 1,5164::757262282
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Paddock and Steel Creek, Holt, Nebraska; Roll: 750; Page: 477D; Enumeration District: 147
+  3 _APID 1,6742::48201117
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Rush, Schuylkill, Pennsylvania; Roll: M593_1448; Page: 415A; Family History Library Film: 552947
+  3 _APID 1,7163::6457928
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Saratoga, Holt, Nebraska; Roll: 930; Page: 1A; Enumeration District: 0120; FHL microfilm: 1240930
+  3 _APID 1,7602::65200383
+  2 SOUR @S340086946@
+  3 PAGE The Minneapolis Star; Publication Date: 1/ Feb/ 1933; Publication Place: Minneapolis, Minnesota, United States of America; URL: https://www.newspapers.com/image/187275651/?article=7d33b420-6813-438f-9c2c-af9b8fa7a9d0&focus=0.2535036,0.6394537,0.373
+  4 CONC 80883,0.
+  3 _APID 1,61843::511776213
+  1 EVEN
+  2 TYPE Arrival
+  2 DATE 1852
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Saratoga, Holt, Nebraska; Roll: 930; Page: 1A; Enumeration District: 0120; FHL microfilm: 1240930
+  3 _APID 1,7602::65200383
+  1 RESI
+  2 DATE 1870
+  2 PLAC Rush, Schuylkill, Pennsylvania, USA
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Rush, Schuylkill, Pennsylvania; Roll: M593_1448; Page: 415A; Family History Library Film: 552947
+  3 _APID 1,7163::6457928
+  2 NOTE Residence Post Office: Barnesville
+  1 RESI
+  2 DATE 1880
+  2 PLAC Paddock and Steel Creek, Holt, Nebraska, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Paddock and Steel Creek, Holt, Nebraska; Roll: 750; Page: 477D; Enumeration District: 147
+  3 _APID 1,6742::48201117
+  2 NOTE Marital Status: Married; Relation to Head: Wife
+  1 RESI
+  2 DATE 1900
+  2 PLAC Saratoga, Holt, Nebraska, USA
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Saratoga, Holt, Nebraska; Roll: 930; Page: 1A; Enumeration District: 0120; FHL microfilm: 1240930
+  3 _APID 1,7602::65200383
+  2 NOTE Marital Status: Married; Relation to Head of House: Wife
+  1 RESI
+  2 PLAC 615 University avenue S. E.
+  2 SOUR @S340086946@
+  3 PAGE The Minneapolis Star; Publication Date: 1/ Feb/ 1933; Publication Place: Minneapolis, Minnesota, United States of America; URL: https://www.newspapers.com/image/187275651/?article=7d33b420-6813-438f-9c2c-af9b8fa7a9d0&focus=0.2535036,0.6394537,0.373
+  4 CONC 80883,0.
+  3 _APID 1,61843::511776213
+  1 DEAT
+  2 DATE 14 March 1904
+  2 PLAC Nebraska
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::68887886
+  2 SOUR @S340086946@
+  3 PAGE The Minneapolis Star; Publication Date: 1/ Feb/ 1933; Publication Place: Minneapolis, Minnesota, United States of America; URL: https://www.newspapers.com/image/187275651/?article=7d33b420-6813-438f-9c2c-af9b8fa7a9d0&focus=0.2535036,0.6394537,0.373
+  4 CONC 80883,0.
+  3 _APID 1,61843::511776213
+  1 BURI
+  2 PLAC O'Neill, Holt County, Nebraska, USA
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::68887886
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Trees
+  2 _APID 1494123949:1030:24241934
+  2 _APID 5014596553:1030:3150484
+  1 SOUR @S349946808@
+  2 PAGE Pennsylvania Historic and Museum Commission; Harrisburg, Pennsylvania; Pennsylvania (State). Death certificates, 1906–1967; Certificate Number Range: 112601-113984
+  2 _APID 1,5164::757262282
+  1 SOUR @S_2081925444@
+  2 PAGE Year: 1880; Census Place: Paddock and Steel Creek, Holt, Nebraska; Roll: 750; Page: 477D; Enumeration District: 147
+  2 _APID 1,6742::48201117
+  1 SOUR @S_964072434@
+  2 PAGE Year: 1870; Census Place: Rush, Schuylkill, Pennsylvania; Roll: M593_1448; Page: 415A; Family History Library Film: 552947
+  2 _APID 1,7163::6457928
+  1 SOUR @S_2081936676@
+  2 PAGE Year: 1900; Census Place: Saratoga, Holt, Nebraska; Roll: 930; Page: 1A; Enumeration District: 0120; FHL microfilm: 1240930
+  2 _APID 1,7602::65200383
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::68887886
+  1 SOUR @S340086946@
+  2 PAGE The Minneapolis Star; Publication Date: 1/ Feb/ 1933; Publication Place: Minneapolis, Minnesota, United States of America; URL: https://www.newspapers.com/image/187275651/?article=7d33b420-6813-438f-9c2c-af9b8fa7a9d0&focus=0.2535036,0.6394537,0.373
+  3 CONC 80883,0.
+  2 _APID 1,61843::511776213
+  1 OBJE @O401@
+  2 _PRIM Y
+  2 _CROP
+  3 _LEFT 1130
+  3 _TOP 100
+  3 _WDTH 747
+  3 _HGHT 747
+  3 _TYPE primary

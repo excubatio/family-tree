@@ -1,0 +1,101 @@
+Name: William Schwartz
+Person ID: 212548111673
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212548111673/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+William Schwartz
+
+BIRTH 29 NOV 1891 • New York
+
+DEATH JUN 1965
+
+1st cousin 3x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1891
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+29 Nov 1891 • New York
+
+1912
+Age
+20
+
+Death of father Louis (Leiba) Schwartzberg (1854–1912)
+
+10 Nov 1912 • Utica, Oneida, New York
+
+Possible marriage records
+Search
+Close
+
+1964
+Age
+72
+
+Death of sister Sadie Schwartzberg (1882–1964)
+
+3 Oct 1964 • New York, USA
+
+1965
+Age
+73
+
+Select fact
+Death
+
+Jun 1965
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Louis (Leiba) Schwartzberg
+
+1854–1912
+
+Ruth (Rachel) Buff
+
+1852–1891
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: William /Schwartz/
+    GIVN: William
+    SURN: Schwartz
+  SEX: M
+  FAMC: @F44@
+  BIRT: 
+    DATE: 29 Nov 1891
+    PLAC: New York
+  DEAT: 
+    DATE: Jun 1965
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 152184248813:1030:163403631

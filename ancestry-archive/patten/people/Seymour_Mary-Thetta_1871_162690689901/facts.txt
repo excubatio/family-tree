@@ -1,0 +1,194 @@
+Name: Mary Thetta Seymour
+Person ID: 162690689901
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162690689901/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Mary Thetta Seymour
+
+BIRTH 12 AUGUST 1871 • Elbert County, Georgia, United States of America
+
+DEATH 24 APRIL 1962
+
+1st cousin 5x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1871
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+12 August 1871 • Elbert County, Georgia, United States of America
+
+Description
+1 source
+
+1875
+Age
+3
+
+Birth of sister Ida Seymour (1875–1937)
+
+14 June 1875
+
+1877
+Age
+5
+
+Birth of brother William Columbus White (1877–1962)
+
+16 July 1877 • Elbert County, Georgia, United States of America
+
+1879
+Age
+7
+
+Birth of sister Esther Jane Webb (1879–1971)
+
+13 May 1879 • Elbert County, Georgia, United States of America
+
+1885
+Age
+14
+
+Birth of sister Zadie Jane Moore (1885–1922)
+
+1885 • Bowman, Elbert County, Georgia, United States of America
+
+Possible marriage records
+Search
+Close
+
+1905
+Age
+33
+
+Death of sister Sarah Anne E. Duncan (1866–1905)
+
+22 April 1905 • Elbert County, Georgia, United States of America
+
+1918
+Age
+47
+
+Death of mother Martha Henderson White (1842–1918)
+
+5 December 1918 • Elbert County, Georgia, United States of America
+
+1922
+Age
+50
+
+Death of sister Zadie Jane Moore (1885–1922)
+
+7 June 1922 • Hart County, Georgia, United States of America
+
+1922
+Age
+50
+
+Death of father Cpl. Archibald Lacy "Archie" White, CSA (1840–1922)
+
+27 June 1922 • Elbert County, Georgia, United States of America
+
+1937
+Age
+66
+
+Death of sister Ida Seymour (1875–1937)
+
+10 October 1937
+
+1962
+Age
+90
+
+Death of brother William Columbus White (1877–1962)
+
+28 January 1962
+
+1962
+Age
+90
+
+Select fact
+Death
+
+24 April 1962
+
+1 source
+Select fact
+Burial
+
+Bowman, Elbert County, Georgia, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Cpl. Archibald Lacy "Archie" White, CSA
+
+1840–1922
+
+Martha Henderson White
+
+1842–1918
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Mary Thetta /Seymour/
+  2 GIVN Mary Thetta
+  2 SURN Seymour
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/97814076/mary-thetta-seymour
+  3 _APID 1,60525::56598371
+  1 SEX F
+  1 FAMC @F29@
+  1 BIRT
+  2 DATE 12 August 1871
+  2 PLAC Elbert County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/97814076/mary-thetta-seymour
+  3 _APID 1,60525::56598371
+  1 DEAT
+  2 DATE 24 April 1962
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/97814076/mary-thetta-seymour
+  3 _APID 1,60525::56598371
+  1 BURI
+  2 PLAC Bowman, Elbert County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 DATA
+  4 WWW https://www.findagrave.com/memorial/97814076/mary-thetta-seymour
+  3 _APID 1,60525::56598371
+  1 SOUR @S_964092360@
+  2 DATA
+  3 WWW https://www.findagrave.com/memorial/97814076/mary-thetta-seymour
+  2 _APID 1,60525::56598371

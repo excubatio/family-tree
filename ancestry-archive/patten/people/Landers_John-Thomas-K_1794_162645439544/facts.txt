@@ -1,0 +1,96 @@
+Name: John Thomas K Landers
+Person ID: 162645439544
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162645439544/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+John Thomas K Landers
+
+BIRTH 1794 • Gwinnett, Elbert, Georgia, USA
+
+DEATH 23 DEC 1861 • Comer, Madison, Georgia, USA
+
+paternal grandfather of husband of 2nd cousin 4x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1794
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1794 • Gwinnett, Elbert, Georgia, USA
+
+1818
+Age
+24
+
+Birth of son James M Landers (1818–1864)
+
+2/21/1818 • Elbert, Georgia, USA
+
+1848
+Age
+54
+
+Select fact
+Marriage
+
+4 Jan 1848 • Lumpkin, Georgia
+
+1861
+Age
+67
+
+Select fact
+Death
+
+23 Dec 1861 • Comer, Madison, Georgia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Letty Merit
+
+1797–1870
+
+James M Landers
+
+1818–1864
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME John Thomas  K /Landers/
+  2 GIVN John Thomas  K
+  2 SURN Landers
+  1 SEX M
+  1 FAMS @F7@
+  1 BIRT
+  2 DATE 1794
+  2 PLAC Gwinnett, Elbert, Georgia, USA
+  1 MARR
+  2 DATE 4 Jan 1848
+  2 PLAC Lumpkin, Georgia
+  1 DEAT
+  2 DATE 23 Dec 1861
+  2 PLAC Comer, Madison, Georgia, USA
+  1 OBJE @O428@
+  2 _PRIM Y

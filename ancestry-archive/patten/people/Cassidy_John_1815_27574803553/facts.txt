@@ -1,0 +1,90 @@
+Name: John Cassidy
+Person ID: 27574803553
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574803553/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+John Cassidy
+
+BIRTH 1815
+
+DEATH 1869
+
+4th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1815
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1815
+
+Possible marriage records
+Search
+Close
+
+1840
+Age
+25
+
+Birth of son James Cassidy (1840–1921)
+
+16 November 1840 • Wicklow, Ireland
+
+1869
+Age
+54
+
+Select fact
+Death
+
+1869
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Betty Keating
+
+1799–1815
+
+James Cassidy
+
+1840–1921
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME John /Cassidy/
+  2 GIVN John
+  2 SURN Cassidy
+  1 SEX M
+  1 FAMS @F148@
+  1 BIRT
+  2 DATE 1815
+  1 DEAT
+  2 DATE 1869
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  1 OBJE @O466@
+  2 _PRIM Y
+  1 OBJE @O200@
+  1 OBJE @O421@

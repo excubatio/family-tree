@@ -1,0 +1,137 @@
+Name: Robert Max Lineberger
+Person ID: 212778205330
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212778205330/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Robert Max Lineberger
+
+BIRTH 15 AUGUST 1911 • Gaston County, North Carolina, United States of America
+
+DEATH 10 FEBRUARY 1996 • Burke County, North Carolina, United States of America
+
+1st cousin 3x removedAdd tags
+Hints15Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1911
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+15 August 1911 • Gaston County, North Carolina, United States of America
+
+Description
+1 source
+Possible marriage records
+Hints
+Close
+
+1967
+Age
+56
+
+Death of mother Mary Bland Lineberger (1880–1967)
+
+17 August 1967 • Morganton, Burke County, North Carolina, United States of America
+
+1967
+Age
+56
+
+Death of father Robert Lee Lineberger (1883–1967)
+
+1967
+
+1989
+Age
+77
+
+Death of sibling Ormand Reid Lineberger (1909–1989)
+
+21 May 1989 • Hickory, Catawba County, North Carolina, United States of America
+
+1996
+Age
+84
+
+Select fact
+Death
+
+10 February 1996 • Burke County, North Carolina, United States of America
+
+1 source
+Select fact
+Burial
+
+Morganton, Burke County, North Carolina, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Robert Lee Lineberger
+
+1883–1967
+
+Mary Bland Lineberger
+
+1880–1967
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Robert Max /Lineberger/
+    GIVN: Robert Max
+    SURN: Lineberger
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/127155029/robert-max-lineberger
+      _APID: 1,60525::87943370
+  FAMC: @F13@
+  BIRT: 
+    DATE: 15 August 1911
+    PLAC: Gaston County, North Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/127155029/robert-max-lineberger
+      _APID: 1,60525::87943370
+  DEAT: 
+    DATE: 10 February 1996
+    PLAC: Burke County, North Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/127155029/robert-max-lineberger
+      _APID: 1,60525::87943370
+  BURI: 
+    PLAC: Morganton, Burke County, North Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/127155029/robert-max-lineberger
+      _APID: 1,60525::87943370
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    DATA: 
+      WWW: https://www.findagrave.com/memorial/127155029/robert-max-lineberger
+    _APID: 1,60525::87943370

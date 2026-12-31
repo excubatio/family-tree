@@ -1,0 +1,253 @@
+Name: Charles (Ketcap) Buff
+Person ID: 212548113142
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212548113142/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Charles (Ketcap) Buff
+
+BIRTH 6 MAY 1888 • Ostryna, Grodno, Belarus
+
+DEATH 11 JUN 1980 • Miami Beach, Miami-Dade, Florida, USA
+
+1st cousin 3x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1888
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+6 May 1888 • Ostryna, Grodno, Belarus
+
+Description
+4 sources
+
+1898
+Age
+10
+
+Select fact
+Arrival
+
+1898
+
+Description
+2 sources
+
+1900
+Age
+12
+
+Select fact
+Residence
+
+1900 • Utica Ward 2, Oneida, New York, USA
+
+Description
+1 source
+
+1905
+Age
+17
+
+Select fact
+Residence
+
+1905 • Richfield, Otsego, New York, USA
+
+Description
+1 source
+
+1910
+Age
+22
+
+Select fact
+Residence
+
+1910 • Richfield, Otsego, New York, USA
+
+Description
+1 source
+Possible marriage records
+Search
+Close
+
+1928
+Age
+40
+
+Death of father Louis "Eliezer Chaim" Buff (1862–1928)
+
+1928 • Schenectady, Schenectady County, New York
+
+1935
+Age
+46
+
+Death of mother Dora (Tannie) Zashin Buff (1856–1935)
+
+13 April 1935 • Schenectady, Schenectady County, New York, United States of America
+
+1938
+Age
+50
+
+Death of brother Harry (Hany) Buff (1885–1938)
+
+13 OCT 1938 • Schenectady, New York, USA
+
+1944
+Age
+56
+
+Death of sister Sarah H Buff Gerzov (1881–1944)
+
+25 Jun 1944 • Schenectady, New York, USA
+
+1970
+Age
+82
+
+Death of sister Mary (Mollie) Buff (1880–1970)
+
+1970 • Schenectady, New York
+
+1980
+Age
+92
+
+Select fact
+Death
+
+11 Jun 1980 • Miami Beach, Miami-Dade, Florida, USA
+
+1 source
+Select fact
+Burial
+
+Rotterdam, Schenectady County, New York, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+New York, U.S., State Census, 1905
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Louis "Eliezer Chaim" Buff
+
+1862–1928
+
+Dora (Tannie) Zashin Buff
+
+1856–1935
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Charles (Ketcap) /Buff/
+    GIVN: Charles (Ketcap)
+    SURN: Buff
+    SOUR: New York, U.S., State Census, 1905 @S661350251@
+      _APID: 1,7364::3441556
+    SOUR: 1900 United States Federal Census @S598775819@
+      _APID: 1,7602::49791142
+    SOUR: 1910 United States Federal Census @S598763223@
+      _APID: 1,7884::111234214
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::79839536
+  SEX: M
+  FAMC: @F3@
+  BIRT: 
+    DATE: 6 May 1888
+    PLAC: Ostryna, Grodno, Belarus
+    SOUR: New York, U.S., State Census, 1905 @S661350251@
+      _APID: 1,7364::3441556
+    SOUR: 1900 United States Federal Census @S598775819@
+      _APID: 1,7602::49791142
+    SOUR: 1910 United States Federal Census @S598763223@
+      _APID: 1,7884::111234214
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::79839536
+  EVEN: 
+    TYPE: Arrival
+    DATE: 1898
+    SOUR: 1900 United States Federal Census @S598775819@
+      _APID: 1,7602::49791142
+    SOUR: 1910 United States Federal Census @S598763223@
+      _APID: 1,7884::111234214
+  RESI: 
+    DATE: 1900
+    PLAC: Utica Ward 2, Oneida, New York, USA
+    SOUR: 1900 United States Federal Census @S598775819@
+      _APID: 1,7602::49791142
+  RESI: 
+    DATE: 1905
+    PLAC: Richfield, Otsego, New York, USA
+    SOUR: New York, U.S., State Census, 1905 @S661350251@
+      _APID: 1,7364::3441556
+  RESI: 
+    DATE: 1910
+    PLAC: Richfield, Otsego, New York, USA
+    SOUR: 1910 United States Federal Census @S598763223@
+      _APID: 1,7884::111234214
+  DEAT: 
+    DATE: 11 Jun 1980
+    PLAC: Miami Beach, Miami-Dade, Florida, USA
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::79839536
+  BURI: 
+    PLAC: Rotterdam, Schenectady County, New York, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::79839536
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 40533455381:1030:85716845
+    _APID: 130173419493:1030:115875029
+    _APID: 142505786066:1030:187582696
+  SOUR: New York, U.S., State Census, 1905 @S661350251@
+    _APID: 1,7364::3441556
+  SOUR: 1900 United States Federal Census @S598775819@
+    _APID: 1,7602::49791142
+  SOUR: 1910 United States Federal Census @S598763223@
+    _APID: 1,7884::111234214
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    _APID: 1,60525::79839536

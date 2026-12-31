@@ -1,0 +1,87 @@
+Name: William Owens
+Person ID: 212685215786
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212685215786/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+William Owens
+
+BIRTH 1 APR 1810 • Barwell, South Carolina, USA
+
+DEATH 3 JUN 1854 • Burke County, GA
+
+4th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1810
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1 Apr 1810 • Barwell, South Carolina, USA
+
+Possible marriage records
+Search
+Close
+
+1845
+Age
+35
+
+Birth of daughter Annie E Owens (1845–1927)
+
+24 Oct 1845 • Georgia
+
+1854
+Age
+44
+
+Select fact
+Death
+
+3 Jun 1854 • Burke County, GA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Emily Owens
+
+1820–1893
+
+Annie E Owens
+
+1845–1927
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: William /Owens/
+    GIVN: William
+    SURN: Owens
+  SEX: M
+  FAMS: @F20@
+  BIRT: 
+    DATE: 1 Apr 1810
+    PLAC: Barwell, South Carolina, USA
+  DEAT: 
+    DATE: 3 Jun 1854
+    PLAC: Burke County, GA
+  OBJE: @O99@ (Death of William Owens)

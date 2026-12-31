@@ -1,0 +1,153 @@
+Name: Johann Ludwig Bischof
+Person ID: 162207392499
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162207392499/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Johann Ludwig Bischof
+
+BIRTH 1792 • Hambrücken, Baden-Württemberg, Deutschland
+
+DEATH 25 SEP 1836 • Hambrücken, Baden-Württemberg, Deutschland
+
+4th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1792
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1792 • Hambrücken, Baden-Württemberg, Deutschland
+
+Description
+1 source
+
+1803
+Age
+11
+
+Death of mother Anna Margaretha Henckes (1766–1803)
+
+16 Jul 1803 • Hambrucken, Karlsruhe, Baden-Württemberg, Germany
+
+1806
+Age
+14
+
+Death of father Joannis Bischof (1754–1806)
+
+15 Mai 1806 • Hambrücken, Karlsruhe, Baden-Württemberg, Deutschland
+
+1826
+Age
+34
+
+Select fact
+Marriage
+
+12 May 1826 • Hambrucken, Karlsruhe, Baden, Germany
+
+Barbara Boesser
+
+1794–
+
+1828
+Age
+36
+
+Birth of son Johann Georg Bischof (1828–1890)
+
+18 Jul 1828 • Bad Bruckenau, Bad Kissingen, Bavaria, Germany
+
+1836
+Age
+44
+
+Select fact
+Death
+
+25 SEP 1836 • Hambrücken, Baden-Württemberg, Deutschland
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Germany, Select Births and Baptisms, 1558-1898
+
+Select source
+
+Germany, Select Marriages, 1558-1929
+
+Select source
+
+Germany, Select Marriages, 1558-1929
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Joannis Bischof
+
+1754–1806
+
+Anna Margaretha Henckes
+
+1766–1803
+
+Spouse and children
+Barbara Boesser
+
+1794–
+
+Johann Georg Bischof
+
+1828–1890
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Johann Ludwig /Bischof/
+  2 GIVN Johann Ludwig
+  2 SURN Bischof
+  2 SOUR @S_964091564@
+  3 _APID 1,9866::12302648
+  2 SOUR @S_964091720@
+  3 _APID 1,9870::12047103
+  3 _APID 1,9870::20964488
+  1 SEX M
+  1 FAMC @F3@
+  1 FAMS @F30@
+  1 BIRT
+  2 DATE 1792
+  2 PLAC Hambrücken, Baden-Württemberg, Deutschland
+  2 SOUR @S_964091720@
+  3 _APID 1,9870::20964488
+  1 DEAT
+  2 DATE 25 SEP 1836
+  2 PLAC Hambrücken, Baden-Württemberg, Deutschland
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 210176800140:1030:119208873
+  1 SOUR @S_964091564@
+  2 _APID 1,9866::12302648
+  1 SOUR @S_964091720@
+  2 _APID 1,9870::12047103
+  2 _APID 1,9870::20964488

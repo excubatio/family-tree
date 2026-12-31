@@ -1,0 +1,126 @@
+Name: Thomas Henley
+Person ID: 27574787489
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574787489/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Thomas Henley
+
+BIRTH 1600 • Virginia, United States
+
+DEATH 1658 • USA, Virginia, United States
+
+11th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1600
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1600 • Virginia, United States
+
+1630
+Age
+30
+
+Select fact
+Marriage
+
+1630 • Virginia, USA
+
+Elizabeth Reynolds
+
+1617–1660
+
+1641
+Age
+41
+
+Birth of son Reynold Henley (1641–1694)
+
+1641 • USA, Lower, Virginia, United States
+
+1654
+Age
+54
+
+Select fact
+Marriage
+
+1654 • Isle of Wight County, VA
+
+Elizabeth Reynolds
+
+1617–1660
+
+1654
+Age
+54
+
+Select fact
+Marriage
+
+1654 • Isle of Wight County, VA
+
+1658
+Age
+58
+
+Select fact
+Death
+
+1658 • USA, Virginia, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Elizabeth Reynolds
+
+1617–1660
+
+Reynold Henley
+
+1641–1694
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Thomas /Henley/
+  2 GIVN Thomas
+  2 SURN Henley
+  1 SEX M
+  1 FAMS @F17@
+  1 BIRT
+  2 DATE 1600
+  2 PLAC Virginia, United States
+  1 DEAT
+  2 DATE 1658
+  2 PLAC USA, Virginia, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 1563767479:1030:24721572
+  2 _APID 30030541311:1030:56256130

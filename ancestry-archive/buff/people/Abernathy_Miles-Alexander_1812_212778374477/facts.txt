@@ -1,0 +1,148 @@
+Name: Miles Alexander Abernathy
+Person ID: 212778374477
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212778374477/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Miles Alexander Abernathy
+
+BIRTH 1812 • Lincolnton, Lincoln, North Carolina, USA
+
+DEATH 1869 • Gaston County, North Carolina, USA
+
+3rd great-grandfatherAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1812
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1812 • Lincolnton, Lincoln, North Carolina, USA
+
+Description
+1 source
+
+1846
+Age
+34
+
+Death of mother Susannah Parr (1789–1846)
+
+2 August 1846 • Gaston, North Carolina, USA
+
+1848
+Age
+36
+
+Select fact
+Marriage
+
+16 April 1848 • Lincoln, North Carolina, USA
+
+1 source
+
+1863
+Age
+51
+
+Death of father Miles David Abernathy (1774–1863)
+
+17 Aug 1863 • Lincoln, North Carolina, United States
+
+1865
+Age
+53
+
+Birth of son Elijah Hill Abernethy (1865–1902)
+
+Oct 1865 • North Carolina, USA
+
+1869
+Age
+57
+
+Select fact
+Death
+
+1869 • Gaston County, North Carolina, USA
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Geneanet Community Trees Index
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Miles David Abernathy
+
+1774–1863
+
+Susannah Parr
+
+1789–1846
+
+Spouse and children
+Mary Clanton Abernethy
+
+1824–
+
+Elijah Hill Abernethy
+
+1865–1902
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Miles Alexander /Abernathy/
+    GIVN: Miles Alexander
+    SURN: Abernathy
+    SOUR: Geneanet Community Trees Index @S680867783@
+      DATA: 
+        WWW: https://gw.geneanet.org/pattycate2022?n=abernathy&oc=3&p=miles+alexander
+      _APID: 1,62476::7258323171
+  SEX: M
+  FAMC: @F60@
+  FAMS: @F61@
+  BIRT: 
+    DATE: 1812
+    PLAC: Lincolnton, Lincoln, North Carolina, USA
+    SOUR: Geneanet Community Trees Index @S680867783@
+      DATA: 
+        WWW: https://gw.geneanet.org/pattycate2022?n=abernathy&oc=3&p=miles+alexander
+      _APID: 1,62476::7258323171
+  MARR: 
+    DATE: 16 April 1848
+    PLAC: Lincoln, North Carolina, USA
+    SOUR: Geneanet Community Trees Index @S680867783@
+      DATA: 
+        WWW: https://gw.geneanet.org/pattycate2022?n=abernathy&oc=3&p=miles+alexander
+      _APID: 1,62476::7258323171
+  DEAT: 
+    DATE: 1869
+    PLAC: Gaston County, North Carolina, USA
+    SOUR: Geneanet Community Trees Index @S680867783@
+      DATA: 
+        WWW: https://gw.geneanet.org/pattycate2022?n=abernathy&oc=3&p=miles+alexander
+      _APID: 1,62476::7258323171
+  SOUR: Geneanet Community Trees Index @S680867783@
+    DATA: 
+      WWW: https://gw.geneanet.org/pattycate2022?n=abernathy&oc=3&p=miles+alexander
+    _APID: 1,62476::7258323171

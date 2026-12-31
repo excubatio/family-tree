@@ -1,0 +1,95 @@
+Name: Itzko Berezovski
+Person ID: 212640980739
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212640980739/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Itzko Berezovski
+
+BIRTH 1800 • Ostryna, Grodno, Belarus
+
+DEATH Unknown
+
+5th great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1800
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1800 • Ostryna, Grodno, Belarus
+
+1804
+Age
+4
+
+Birth of half-brother Nochim Berezovski (1804–)
+
+1804 • Ostryna, Grodno, Belarus
+
+1807
+Age
+7
+
+Birth of half-brother Sholom Leyzer Berezovski (1807–)
+
+1807 • Ostryna, Grodno, Belarus
+
+Possible marriage records
+Search
+Close
+
+1837
+Age
+37
+
+Death of half-brother Benjamin Berezovski (1784–1837)
+
+1837
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Morduch Berezovski
+
+1765–
+
+Add mother
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Itzko /Berezovski/
+    GIVN: Itzko
+    SURN: Berezovski
+  SEX: M
+  FAMC: @F89@
+  BIRT: 
+    DATE: 1800
+    PLAC: Ostryna, Grodno, Belarus
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 242629490348:1030:201837478

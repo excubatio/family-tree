@@ -1,0 +1,89 @@
+Name: Prudence Summers
+Person ID: 160058020375
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/160058020375/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Prudence Summers
+
+BIRTH 1811
+
+DEATH 23 SEP 1840
+
+wife of 4th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1811
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1811
+
+1834
+Age
+23
+
+Select fact
+Marriage
+
+19 Jan 1834 • Franklin, Illinois, United States
+
+Rev John Redburn
+
+1808–1898
+
+1840
+Age
+29
+
+Select fact
+Death
+
+23 Sep 1840
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse
+Rev John Redburn
+
+1808–1898
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Prudence /Summers/
+  2 GIVN Prudence
+  2 SURN Summers
+  1 SEX F
+  1 FAMS @F2@
+  1 BIRT
+  2 DATE 1811
+  1 DEAT
+  2 DATE 23 Sep 1840
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 1262601578:1030:22575998

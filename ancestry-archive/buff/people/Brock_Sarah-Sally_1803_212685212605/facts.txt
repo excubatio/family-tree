@@ -1,0 +1,86 @@
+Name: Sarah "Sally" Brock
+Person ID: 212685212605
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212685212605/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Sarah "Sally" Brock
+
+BIRTH 5 JUN 1803 • Bainbridge, Decatur, Georgia
+
+DEATH 23 OCT 1857 • Decatur County, Georgia (Buried near old Harrell's Mill)
+
+5th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1803
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+5 Jun 1803 • Bainbridge, Decatur, Georgia
+
+1822
+Age
+19
+
+Birth of son Col. William Washington Harrell, CSA (1822–1913)
+
+17 October 1822 • Bainbridge, Decatur County, Georgia, United States of America
+
+Possible marriage records
+Search
+Close
+
+1857
+Age
+54
+
+Select fact
+Death
+
+23 Oct 1857 • Decatur County, Georgia (Buried near old Harrell's Mill)
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+John Honeywell Harrell (Sr .) (Reverend)
+
+1802–1876
+
+Col. William Washington Harrell, CSA
+
+1822–1913
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Sarah "Sally" /Brock/
+    GIVN: Sarah "Sally"
+    SURN: Brock
+  SEX: F
+  FAMS: @F59@
+  BIRT: 
+    DATE: 5 Jun 1803
+    PLAC: Bainbridge, Decatur, Georgia
+  DEAT: 
+    DATE: 23 Oct 1857
+    PLAC: Decatur County, Georgia (Buried near old Harrell's Mill)

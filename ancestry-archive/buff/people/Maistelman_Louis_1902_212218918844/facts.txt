@@ -1,0 +1,189 @@
+Name: Louis Maistelman
+Person ID: 212218918844
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212218918844/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Louis Maistelman
+
+BIRTH ABT 1902 • Russia
+
+DEATH 1931
+
+great-granduncleAdd tags
+Hints4Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1902
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+abt 1902 • Russia
+
+Description
+2 sources
+
+1903
+Age
+1
+
+Birth of brother Morris Maistelman (1903–1982)
+
+abt 1903 • Russia
+
+1906
+Age
+4
+
+Select fact
+Arrival
+
+1906
+
+Description
+1 source
+
+1910
+Age
+8
+
+Select fact
+Residence
+
+1910 • Albany Ward 4, Albany, New York, USA
+
+Marital Status: Single; Relation to Head of House: Son
+
+1 source
+
+1915
+Age
+13
+
+Select fact
+Residence
+
+1 June 1915 • Albany Ward 4, Albany, New York, United States
+
+Relation to Head of House: Son
+
+1 source
+Possible marriage records
+Search
+Close
+
+1928
+Age
+26
+
+Death of father Abram Maistelman (1869–1928)
+
+2 Sep 1928 • Albany, N.Y.
+
+1931
+Age
+29
+
+Select fact
+Death
+
+1931
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+New York, State Census, 1915
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Abram Maistelman
+
+1869–1928
+
+Chana Leah (Jennie) Stein
+
+1870–
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Louis /Maistelman/
+    GIVN: Louis
+    SURN: Maistelman
+    SOUR: New York, State Census, 1915 @S598762158@
+      PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1915; Election District: 03; Assembly District: 02; City: Albany Ward 4; County: Albany; Page: 03
+      _APID: 1,2703::156923
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Albany Ward 4, Albany, New York; Roll: T624_920; Page: 10B; Enumeration District: 0019; FHL microfilm: 1374933
+      _APID: 1,7884::103594464
+  SEX: M
+  FAMC: @F17@
+  BIRT: 
+    DATE: abt 1902
+    PLAC: Russia
+    SOUR: New York, State Census, 1915 @S598762158@
+      PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1915; Election District: 03; Assembly District: 02; City: Albany Ward 4; County: Albany; Page: 03
+      _APID: 1,2703::156923
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Albany Ward 4, Albany, New York; Roll: T624_920; Page: 10B; Enumeration District: 0019; FHL microfilm: 1374933
+      _APID: 1,7884::103594464
+  EVEN: 
+    TYPE: Arrival
+    DATE: 1906
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Albany Ward 4, Albany, New York; Roll: T624_920; Page: 10B; Enumeration District: 0019; FHL microfilm: 1374933
+      _APID: 1,7884::103594464
+  RESI: 
+    DATE: 1910
+    PLAC: Albany Ward 4, Albany, New York, USA
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Albany Ward 4, Albany, New York; Roll: T624_920; Page: 10B; Enumeration District: 0019; FHL microfilm: 1374933
+      _APID: 1,7884::103594464
+    NOTE: Marital Status: Single; Relation to Head of House: Son
+  RESI: 
+    DATE: 1 June 1915
+    PLAC: Albany Ward 4, Albany, New York, United States
+    SOUR: New York, State Census, 1915 @S598762158@
+      PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1915; Election District: 03; Assembly District: 02; City: Albany Ward 4; County: Albany; Page: 03
+      _APID: 1,2703::156923
+    NOTE: Relation to Head of House: Son
+  DEAT: 
+    DATE: 1931
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 48450417185:1030:82097079
+    _APID: 48592786379:1030:89262933
+    _APID: 282651239379:1030:202501366
+  SOUR: New York, State Census, 1915 @S598762158@
+    PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1915; Election District: 03; Assembly District: 02; City: Albany Ward 4; County: Albany; Page: 03
+    _APID: 1,2703::156923
+  SOUR: 1910 United States Federal Census @S598763223@
+    PAGE: Year: 1910; Census Place: Albany Ward 4, Albany, New York; Roll: T624_920; Page: 10B; Enumeration District: 0019; FHL microfilm: 1374933
+    _APID: 1,7884::103594464

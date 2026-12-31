@@ -1,0 +1,192 @@
+Name: Nathaniel Daniel Zeigler
+Person ID: 212220333170
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212220333170/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Nathaniel Daniel Zeigler
+
+BIRTH 21 MAY 1807 • Barnwell County, South Carolina, USA
+
+DEATH 26 DEC 1876 • Quincy, Gadsden County, Florida, USA
+
+4th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1807
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+21 May 1807 • Barnwell County, South Carolina, USA
+
+Description
+1 source
+
+1827
+Age
+20
+
+Select fact
+Marriage
+
+2 Nov 1827 • Barnwell County, South Carolina, USA
+
+Mary Elizabeth Burton
+
+1807–1859
+
+1828
+Age
+21
+
+Birth of daughter Rebecca Ann Zeigler (1828–1910)
+
+17 Aug 1828 • Quincy, Gadsden County, Florida, USA
+
+1832
+Age
+24
+
+Birth of son Jacob Aquilla Zeigler (1832–1873)
+
+24 April 1832 • Barnwell County, South Carolina, USA
+
+1838
+Age
+31
+
+Death of father Jacob Zeigler (1782–1838)
+
+28 Aug 1838 • Barnwell, South Carolina
+
+1859
+Age
+51
+
+Death of wife Mary Elizabeth Burton (1807–1859)
+
+19 Jan 1859 • Quincy, Florida
+
+1861
+Age
+54
+
+Death of mother Ann Pendarvis (1791–1861)
+
+7 Dec 1861 • Barnwell, Barnwell, South Carolina, United States
+
+1873
+Age
+66
+
+Death of son Jacob Aquilla Zeigler (1832–1873)
+
+31 October 1873 • Gadsden County, Florida, USA
+
+1876
+Age
+69
+
+Select fact
+Death
+
+26 Dec 1876 • Quincy, Gadsden County, Florida, USA
+
+1 source
+Select fact
+Burial
+
+Quincy, Gadsden County, Florida, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Jacob Zeigler
+
+1782–1838
+
+Ann Pendarvis
+
+1791–1861
+
+Spouse and children
+Mary Elizabeth Burton
+
+1807–1859
+
+Rebecca Ann Zeigler
+
+1828–1910
+
+Jacob Aquilla Zeigler
+
+1832–1873
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Nathaniel Daniel /Zeigler/
+    GIVN: Nathaniel Daniel
+    SURN: Zeigler
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::55962685
+  SEX: M
+  FAMC: @F66@
+  FAMS: @F9@
+  BIRT: 
+    DATE: 21 May 1807
+    PLAC: Barnwell County, South Carolina, USA
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::55962685
+  DEAT: 
+    DATE: 26 Dec 1876
+    PLAC: Quincy, Gadsden County, Florida, USA
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::55962685
+  BURI: 
+    PLAC: Quincy, Gadsden County, Florida, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::55962685
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 48578405492:1030:82023
+    _APID: 292008663497:1030:2496503
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    _APID: 1,60525::55962685
+  OBJE: @O59@ (nathanielZ)
+    _PRIM: Y
+    _CROP: 
+      _LEFT: 122
+      _TOP: 69
+      _WDTH: 445
+      _HGHT: 445
+      _TYPE: primary
+  OBJE: @O33@ (Nathaniel Daniel Zeigler 1)
+  OBJE: @O198@ (Nathaniel D. Zeigler Plantation Quincy Florida)
+  OBJE: @O158@ (Nathaniel Daniel Zeigler)

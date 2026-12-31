@@ -1,0 +1,532 @@
+Name: David Bray
+Person ID: 27575130820
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27575130820/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+David Bray
+
+BIRTH 1743 • Brunswick, Virginia, United States
+
+DEATH 6 JAN 1836 • Eldora, Surry, North Carolina, United States
+
+6th great-grandfatherAdd tags
+Hints7Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1743
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1743 • Brunswick, Virginia, United States
+
+Description
+2 sources
+
+1758
+Age
+15
+
+Death of mother Martha Scott (1730–1758)
+
+1758 • Surry County, North Carolina USA
+
+1765
+Age
+22
+
+Select fact
+Marriage
+
+1765 • Surry, North Carolina, United States
+
+Amy Pace
+
+1755–1832
+
+1772
+Age
+29
+
+Select fact
+Marriage
+
+1772 • Surry, North Carolina, United States
+
+Amy Pace
+
+1755–1832
+
+1775
+Age
+32
+
+Select fact
+Residence
+
+1775-1812 • North Carolina, USA
+
+Description
+1 source
+
+1779
+Age
+36
+
+Birth of son Hanon David Bray (1779–1850)
+
+22 Feb 1779 • Eldora, Surry, North Carolina, United States
+
+1780
+Age
+37
+
+Select fact
+Residence
+
+1780 • Rowan County, North Carolina, United States
+
+Description
+1 source
+
+1784
+Age
+41
+
+Select fact
+Residence
+
+1784 • Surry, North Carolina, United States
+
+Description
+1 source
+
+1786
+Age
+43
+
+Select fact
+Residence
+
+1786 • Willeses District, Surry County, NC
+
+Description
+1 source
+
+1800
+Age
+57
+
+Select fact
+Residence
+
+1800 • Salisbury, Surry, North Carolina
+
+Description
+1 source
+
+1810
+Age
+67
+
+Select fact
+Residence
+
+1810 • Surry, North Carolina, United States
+
+Description
+1 source
+
+1810
+Age
+67
+
+Death of father Peter Minister Bray (1718–1810)
+
+1810 • Surry Co, North Carolina
+
+1820
+Age
+77
+
+Select fact
+Residence
+
+1820 • Capt Winfreys District, Surry, North Carolina, United States
+
+Description
+1 source
+
+1830
+Age
+87
+
+Select fact
+Residence
+
+1830 • Surry, North Carolina, USA
+
+Description
+1 source
+
+1831
+Age
+88
+
+Select fact
+Residence
+
+4 Mar 1831 • Surry, North Carolina, USA
+
+Description
+1 source
+
+1832
+Age
+89
+
+Death of wife Amy Pace (1755–1832)
+
+1832 • Surry, Virginia, USA
+
+1833
+Age
+90
+
+Select fact
+Residence
+
+1833 • North Carolina
+
+Description
+1 source
+
+1836
+Age
+93
+
+Select fact
+Death
+
+6 Jan 1836 • Eldora, Surry, North Carolina, United States
+
+Select fact
+Marriage
+
+of NC
+
+1 source
+Select fact
+Military
+
+Virginia, USA
+
+Description
+1 source
+Select fact
+Residence
+
+Rowan, North Carolina, USA
+
+Description
+1 source
+Select fact
+Residence
+
+Surry, North Carolina, USA
+
+Description
+1 source
+Select fact
+Residence
+
+North Carolina, United States
+
+Description
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1800 United States Federal Census
+
+Select source
+
+1810 United States Federal Census
+
+Select source
+
+1820 United States Federal Census
+
+Select source
+
+1830 United States Federal Census
+
+Select source
+
+Abstract of pensions of North Carolina soldiers of the Revolution, War of 1812 & Indian Wars
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+List of taxable property in the county of Rowan, North Carolina, anno 1778
+
+Select source
+
+North Carolina, Compiled Census and Census Substitutes Index, 1790-1890
+
+Select source
+
+North Carolina, Land Grant Files, 1693-1960
+
+Select source
+
+North Carolina, Revolutionary War Soldiers, 1776-1783
+
+Select source
+
+North Carolina, State Census, 1784-1787
+
+Select source
+
+U.S. and International Marriage Records, 1560-1900
+
+Select source
+
+U.S. Census Reconstructed Records, 1660-1820
+
+Select source
+
+U.S., Revolutionary War Pension and Bounty-Land Warrant Application Files, 1800-1900
+
+Select source
+
+U.S., Revolutionary War Rolls, 1775-1783
+
+Select source
+
+U.S., The Pension Roll of 1835
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Peter Minister Bray
+
+1718–1810
+
+Martha Scott
+
+1730–1758
+
+Spouse and children
+Amy Pace
+
+1755–1832
+
+Hanon David Bray
+
+1779–1850
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME David /Bray/
+  2 GIVN David
+  2 SURN Bray
+  2 SOUR @S_964048214@
+  3 _APID 1,1995::7156
+  2 SOUR @S_964048199@
+  3 PAGE Document: Tax List - 1779 [NC State Archives]; Call Number: C.R. 085.701.5; Page Number: 63; Family Number: 12
+  3 _APID 1,2234::129083
+  2 SOUR @S348475789@
+  3 _APID 1,3005::10292
+  2 SOUR @S348475650@
+  3 _APID 1,3185::61866
+  2 SOUR @S_964048189@
+  3 _APID 1,3566::17341654
+  2 SOUR @S306574017@
+  3 _APID 1,4282::42982
+  2 SOUR @S_964048196@
+  3 PAGE Year: 1800; Census Place: Salisbury, Surry, North Carolina; Series: M32; Roll: 32; Page: 635; Image: 642; Family History Library Film: 337908
+  3 _APID 1,7590::340640
+  2 SOUR @S_964048192@
+  3 PAGE Year: 1810; Census Place: Surry, North Carolina; Roll: 43; Page: 637; Image: 00320; Family History Library Film: 0337916
+  3 _APID 1,7613::782925
+  2 SOUR @S306580068@
+  3 PAGE 1820 U S Census; Census Place: Capt Winfreys District, Surry, North Carolina; Page: 778; NARA Roll: M33_82; Image: 423
+  3 _APID 1,7734::351373
+  2 SOUR @S_964048191@
+  3 PAGE Source number: 5388.003; Source type: Family group sheet, FGSE, listed as parents; Number of Pages: 1
+  3 _APID 1,7836::144330
+  2 SOUR @S_964048230@
+  3 PAGE 1830; Census Place: Surry, North Carolina; Series: M19; Roll: 125; Page: 118; Family History Library Film: 0018091
+  3 _APID 1,8058::245513
+  2 SOUR @S348475784@
+  3 _APID 1,10158::22
+  2 SOUR @S348475824@
+  3 _APID 1,30057::6
+  2 SOUR @S348475673@
+  3 _APID 1,60514::46787
+  2 SOUR @S347889901@
+  3 _APID 1,60621::102490
+  1 SEX M
+  1 FAMC @F12@
+  1 FAMS @F126@
+  1 BIRT
+  2 DATE 1743
+  2 PLAC Brunswick, Virginia, United States
+  2 SOUR @S_964048191@
+  3 PAGE Source number: 5388.003; Source type: Family group sheet, FGSE, listed as parents; Number of Pages: 1
+  3 _APID 1,7836::144330
+  2 SOUR @S348475673@
+  3 _APID 1,60514::46787
+  1 MARR
+  2 PLAC of NC
+  2 SOUR @S_964048191@
+  3 PAGE Source number: 5388.003; Source type: Family group sheet, FGSE, listed as parents; Number of Pages: 1
+  3 _APID 1,7836::144330
+  1 RESI
+  2 DATE 1775-1812
+  2 PLAC North Carolina, USA
+  2 SOUR @S348475824@
+  3 _APID 1,30057::6
+  1 RESI
+  2 DATE 1780
+  2 PLAC Rowan County, North Carolina, United States
+  2 SOUR @S_964048199@
+  3 PAGE Document: Tax List - 1779 [NC State Archives]; Call Number: C.R. 085.701.5; Page Number: 63; Family Number: 12
+  3 _APID 1,2234::129083
+  1 RESI
+  2 DATE 1784
+  2 PLAC Surry, North Carolina, United States
+  2 SOUR @S348475789@
+  3 _APID 1,3005::10292
+  1 RESI
+  2 DATE 1786
+  2 PLAC Willeses District, Surry County, NC
+  2 SOUR @S_964048189@
+  3 _APID 1,3566::17341654
+  1 RESI
+  2 DATE 1800
+  2 PLAC Salisbury, Surry, North Carolina
+  2 SOUR @S_964048196@
+  3 PAGE Year: 1800; Census Place: Salisbury, Surry, North Carolina; Series: M32; Roll: 32; Page: 635; Image: 642; Family History Library Film: 337908
+  3 _APID 1,7590::340640
+  1 RESI
+  2 DATE 1810
+  2 PLAC Surry, North Carolina, United States
+  2 SOUR @S_964048192@
+  3 PAGE Year: 1810; Census Place: Surry, North Carolina; Roll: 43; Page: 637; Image: 00320; Family History Library Film: 0337916
+  3 _APID 1,7613::782925
+  1 RESI
+  2 DATE 1820
+  2 PLAC Capt Winfreys District, Surry, North Carolina, United States
+  2 SOUR @S306580068@
+  3 PAGE 1820 U S Census; Census Place: Capt Winfreys District, Surry, North Carolina; Page: 778; NARA Roll: M33_82; Image: 423
+  3 _APID 1,7734::351373
+  1 RESI
+  2 DATE 1830
+  2 PLAC Surry, North Carolina, USA
+  2 SOUR @S_964048230@
+  3 PAGE 1830; Census Place: Surry, North Carolina; Series: M19; Roll: 125; Page: 118; Family History Library Film: 0018091
+  3 _APID 1,8058::245513
+  1 RESI
+  2 DATE 4 Mar 1831
+  2 PLAC Surry, North Carolina, USA
+  2 SOUR @S348475673@
+  3 _APID 1,60514::46787
+  1 RESI
+  2 DATE 1833
+  2 PLAC North Carolina
+  2 SOUR @S_964048214@
+  3 _APID 1,1995::7156
+  1 _MILT
+  2 PLAC Virginia, USA
+  2 SOUR @S306574017@
+  3 _APID 1,4282::42982
+  1 RESI
+  2 PLAC North Carolina, United States
+  2 SOUR @S_964048214@
+  3 _APID 1,1995::7156
+  1 RESI
+  2 PLAC Rowan, North Carolina, USA
+  2 SOUR @S348475784@
+  3 _APID 1,10158::22
+  1 RESI
+  2 PLAC Surry, North Carolina, USA
+  2 SOUR @S347889901@
+  3 _APID 1,60621::102490
+  1 DEAT
+  2 DATE 6 Jan 1836
+  2 PLAC Eldora, Surry, North Carolina, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 1397667726:1030:23319295
+  2 _APID 1820814338:1030:26319329
+  2 _APID 2016105573:1030:26541412
+  2 _APID 6895251703:1030:6525812
+  1 SOUR @S_964048214@
+  2 _APID 1,1995::7156
+  1 SOUR @S_964048199@
+  2 PAGE Document: Tax List - 1779 [NC State Archives]; Call Number: C.R. 085.701.5; Page Number: 63; Family Number: 12
+  2 _APID 1,2234::129083
+  1 SOUR @S348475789@
+  2 _APID 1,3005::10292
+  1 SOUR @S348475650@
+  2 _APID 1,3185::61866
+  1 SOUR @S_964048189@
+  2 _APID 1,3566::17341654
+  1 SOUR @S306574017@
+  2 _APID 1,4282::42982
+  1 SOUR @S_964048196@
+  2 PAGE Year: 1800; Census Place: Salisbury, Surry, North Carolina; Series: M32; Roll: 32; Page: 635; Image: 642; Family History Library Film: 337908
+  2 _APID 1,7590::340640
+  1 SOUR @S_964048192@
+  2 PAGE Year: 1810; Census Place: Surry, North Carolina; Roll: 43; Page: 637; Image: 00320; Family History Library Film: 0337916
+  2 _APID 1,7613::782925
+  1 SOUR @S306580068@
+  2 PAGE 1820 U S Census; Census Place: Capt Winfreys District, Surry, North Carolina; Page: 778; NARA Roll: M33_82; Image: 423
+  2 _APID 1,7734::351373
+  1 SOUR @S_964048191@
+  2 PAGE Source number: 5388.003; Source type: Family group sheet, FGSE, listed as parents; Number of Pages: 1
+  2 _APID 1,7836::144330
+  1 SOUR @S_964048230@
+  2 PAGE 1830; Census Place: Surry, North Carolina; Series: M19; Roll: 125; Page: 118; Family History Library Film: 0018091
+  2 _APID 1,8058::245513
+  1 SOUR @S348475784@
+  2 _APID 1,10158::22
+  1 SOUR @S348475824@
+  2 _APID 1,30057::6
+  1 SOUR @S348475673@
+  2 _APID 1,60514::46787
+  1 SOUR @S347889901@
+  2 _APID 1,60621::102490
+  1 OBJE @O371@
+  2 _PRIM Y
+  1 OBJE @O147@
+  1 OBJE @O131@
+  1 OBJE @O389@
+  1 OBJE @O344@
+  1 OBJE @O82@
+  1 OBJE @O351@
+  1 OBJE @O449@
+  1 OBJE @O345@
+  1 OBJE @O318@
+  1 OBJE @O417@

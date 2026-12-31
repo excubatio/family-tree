@@ -1,0 +1,145 @@
+Name: Hugh Matthew carithers
+Person ID: 162690691066
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162690691066/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Hugh Matthew carithers
+
+BIRTH 28 APR 1828 • , Madison, Georgia, USA
+
+DEATH 21 DEC 1891 • Elberton, Elbert, Georgia, USA
+
+4th great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1828
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+28 Apr 1828 • , Madison, Georgia, USA
+
+1830
+Age
+2
+
+Birth of sister Emerline CARITHERS (1830–)
+
+1830 • Madison County, Georgia USA
+
+1834
+Age
+6
+
+Birth of sister Nancy A. CARITHERS (1834–1918)
+
+1834 • Madison County, Georgia, USA
+
+1842
+Age
+13
+
+Death of father James Walton CARITHERS (1784–1842)
+
+29 Jan 1842 • Madison, Georgia, USA
+
+Possible marriage records
+Search
+Close
+
+1860
+Age
+32
+
+Death of brother William D. CARITHERS (1812–1860)
+
+1860 • Madison County, Georgia USA
+
+1868
+Age
+39
+
+Death of brother Amos Carithers (1814–1868)
+
+25 Mar 1868 • Madison County, Georgia, United States
+
+1872
+Age
+44
+
+Death of mother Penelope P Tillman (1782–1872)
+
+6 Aug 1872 • Madison County, GA
+
+1880
+Age
+52
+
+Death of brother Russell Jones CARITHERS (1827–1880)
+
+1880 • Madison County, Georgia USA
+
+1891
+Age
+63
+
+Select fact
+Death
+
+21 Dec 1891 • Elberton, Elbert, Georgia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+James Walton CARITHERS
+
+1784–1842
+
+Penelope P Tillman
+
+1782–1872
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Hugh Matthew /carithers/
+  2 GIVN Hugh Matthew
+  2 SURN carithers
+  1 SEX M
+  1 FAMC @F69@
+  1 BIRT
+  2 DATE 28 Apr 1828
+  2 PLAC , Madison, Georgia, USA
+  1 DEAT
+  2 DATE 21 Dec 1891
+  2 PLAC Elberton, Elbert, Georgia, USA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID -1177797662:1030:3926812
+  2 _APID -1023204964:1030:7870580
+  2 _APID 270145207803:1030:101290913
+  2 _APID 352168933127:1030:164821927

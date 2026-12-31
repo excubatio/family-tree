@@ -1,0 +1,94 @@
+Name: Jane Guthrie Spears
+Person ID: 162778876965
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162778876965/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Jane Guthrie Spears
+
+BIRTH 1620 • Edinburgh, City of Edinburgh, Scotland
+
+DEATH 24 JULY 1710 • St.Dunstan, Stepney, Middlesex, London, England, United Kingdom
+
+10th great-grandmotherAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1620
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1620 • Edinburgh, City of Edinburgh, Scotland
+
+Possible marriage records
+Search
+Close
+
+1663
+Age
+43
+
+Birth of son Henry Patton Jr (1663–1743)
+
+1663 • Scotland
+
+1689
+Age
+69
+
+Death of husband Henry Patton (1626–1689)
+
+1689 • Donegal, Ireland
+
+1710
+Age
+90
+
+Select fact
+Death
+
+24 July 1710 • St.Dunstan, Stepney, Middlesex, London, England, United Kingdom
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Henry Patton
+
+1626–1689
+
+Henry Patton Jr
+
+1663–1743
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Jane Guthrie /Spears/
+  2 GIVN Jane Guthrie
+  2 SURN Spears
+  1 SEX F
+  1 FAMS @F39@
+  1 BIRT
+  2 DATE 1620
+  2 PLAC Edinburgh, City of Edinburgh, Scotland
+  1 DEAT
+  2 DATE 24 July 1710
+  2 PLAC St.Dunstan, Stepney, Middlesex, London, England, United Kingdom

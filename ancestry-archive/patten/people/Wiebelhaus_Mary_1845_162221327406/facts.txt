@@ -1,0 +1,93 @@
+Name: Mary Wiebelhaus
+Person ID: 162221327406
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162221327406/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Mary Wiebelhaus
+
+BIRTH ABT 1845 • Prussia
+
+DEATH Unknown
+
+Add tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1845
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Abt 1845 • Prussia
+
+Description
+1 source
+Possible marriage records
+Search
+Close
+
+1880
+Age
+35
+
+Select fact
+Residence
+
+1880 • Precinct 5, Cedar, Nebraska, USA
+
+Marital Status: Married; Relation to Head: Wife
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1880 United States Federal Census
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Mary /Wiebelhaus/
+  2 GIVN Mary
+  2 SURN Wiebelhaus
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Precinct 5, Cedar, Nebraska; Roll: 744; Page: 302D; Enumeration District: 086
+  3 _APID 1,6742::33413349
+  1 SEX F
+  1 BIRT
+  2 DATE Abt 1845
+  2 PLAC Prussia
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Precinct 5, Cedar, Nebraska; Roll: 744; Page: 302D; Enumeration District: 086
+  3 _APID 1,6742::33413349
+  1 RESI
+  2 DATE 1880
+  2 PLAC Precinct 5, Cedar, Nebraska, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Precinct 5, Cedar, Nebraska; Roll: 744; Page: 302D; Enumeration District: 086
+  3 _APID 1,6742::33413349
+  2 NOTE Marital Status: Married; Relation to Head: Wife
+  1 SOUR @S_2081925444@
+  2 PAGE Year: 1880; Census Place: Precinct 5, Cedar, Nebraska; Roll: 744; Page: 302D; Enumeration District: 086
+  2 _APID 1,6742::33413349

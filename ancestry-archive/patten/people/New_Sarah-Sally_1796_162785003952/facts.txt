@@ -1,0 +1,98 @@
+Name: Sarah "Sally" New
+Person ID: 162785003952
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162785003952/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Sarah "Sally" New
+
+BIRTH 1796 • Albemarle County, Virginia, USA
+
+DEATH 1860 • Madison County, Georgia, USA
+
+5th great-grandmotherAdd tags
+Hints8Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1796
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1796 • Albemarle County, Virginia, USA
+
+Possible marriage records
+Hints
+Close
+
+1827
+Age
+31
+
+Birth of daughter Sarah C Porterfield (1827–1885)
+
+1827 • Madison Co., Georgia, USA
+
+1850
+Age
+54
+
+Death of mother Mary White (1778–1850)
+
+Jun 1850 • Henrico, Virginia, USA
+
+1860
+Age
+64
+
+Select fact
+Death
+
+1860 • Madison County, Georgia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Mary White
+
+1778–1850
+
+Spouse and children
+David Porterfield
+
+1790–1860
+
+Sarah C Porterfield
+
+1827–1885
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Sarah "Sally" /New/
+  2 GIVN Sarah "Sally"
+  2 SURN New
+  1 SEX F
+  1 FAMC @F167@
+  1 FAMS @F114@
+  1 BIRT
+  2 DATE 1796
+  2 PLAC Albemarle County, Virginia, USA
+  1 DEAT
+  2 DATE 1860
+  2 PLAC Madison County, Georgia, USA

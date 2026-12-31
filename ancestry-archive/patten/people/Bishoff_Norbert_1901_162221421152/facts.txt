@@ -1,0 +1,208 @@
+Name: Norbert Bishoff
+Person ID: 162221421152
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162221421152/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Norbert Bishoff
+
+BIRTH 17 MAR 1901 • Tampa, Hillsborough County, Florida, USA
+
+DEATH Unknown
+
+great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1901
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+17 Mar 1901 • Tampa, Hillsborough County, Florida, USA
+
+Description
+3 sources
+
+1910
+Age
+9
+
+Select fact
+Residence
+
+1910 • Pueblo Ward 8, Pueblo, Colorado, USA
+
+Marital Status: Single; Relation to Head of House: Son
+
+1 source
+
+1919
+Age
+17
+
+Death of mother Harriet Mary Cantwell (1866–1919)
+
+28 Feb 1919 • Pueblo County, Colorado, USA
+
+1920
+Age
+19
+
+Select fact
+Residence
+
+1920 • Pueblo, Pueblo, Colorado, USA
+
+Marital Status: Single; Relation to Head: Son
+
+1 source
+Possible marriage records
+Search
+Close
+
+1930
+Age
+29
+
+Select fact
+Residence
+
+1930 • Newark, Essex, New Jersey, USA
+
+Marital Status: Single; Relation to Head: Son
+
+1 source
+
+1942
+Age
+41
+
+Death of father Nicholas Peter Bishoff (1858–1942)
+
+18 Dec 1942 • Pueblo, Colorado, USA
+
+1948
+Age
+46
+
+Death of brother Boniventure Liles Bishoff (1889–1948)
+
+16 March 1948 • Pueblo County, Colorado, United States of America
+
+1966
+Age
+65
+
+Death of brother Francis James Bishoff Sr. (1898–1966)
+
+19 Apr 1966 • Red Bank, Monmouth, New Jersey, USA
+
+1970
+Age
+69
+
+Death of sister Edna Bella Bishoff (1886–1970)
+
+Aug 1970 • Atlantic Highlands, New Jersey
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+1920 United States Federal Census
+
+Select source
+
+1930 United States Federal Census
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Nicholas Peter Bishoff
+
+1858–1942
+
+Harriet Mary Cantwell
+
+1866–1919
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Norbert /Bishoff/
+  2 GIVN Norbert
+  2 SURN Bishoff
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Pueblo, Pueblo, Colorado; Roll: T625_170; Page: 14B; Enumeration District: 237
+  3 _APID 1,6061::19532788
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: Newark, Essex, New Jersey; Page: 11B; Enumeration District: 0152; FHL microfilm: 2341072
+  3 _APID 1,6224::4398481
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Pueblo Ward 8, Pueblo, Colorado; Roll: T624_124; Page: 2B; Enumeration District: 0179; FHL microfilm: 1374137
+  3 _APID 1,7884::187379423
+  1 SEX M
+  1 FAMC @F101@
+  1 BIRT
+  2 DATE 17 Mar 1901
+  2 PLAC Tampa, Hillsborough County, Florida, USA
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Pueblo, Pueblo, Colorado; Roll: T625_170; Page: 14B; Enumeration District: 237
+  3 _APID 1,6061::19532788
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: Newark, Essex, New Jersey; Page: 11B; Enumeration District: 0152; FHL microfilm: 2341072
+  3 _APID 1,6224::4398481
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Pueblo Ward 8, Pueblo, Colorado; Roll: T624_124; Page: 2B; Enumeration District: 0179; FHL microfilm: 1374137
+  3 _APID 1,7884::187379423
+  1 RESI
+  2 DATE 1910
+  2 PLAC Pueblo Ward 8, Pueblo, Colorado, USA
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Pueblo Ward 8, Pueblo, Colorado; Roll: T624_124; Page: 2B; Enumeration District: 0179; FHL microfilm: 1374137
+  3 _APID 1,7884::187379423
+  2 NOTE Marital Status: Single; Relation to Head of House: Son
+  1 RESI
+  2 DATE 1920
+  2 PLAC Pueblo, Pueblo, Colorado, USA
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Pueblo, Pueblo, Colorado; Roll: T625_170; Page: 14B; Enumeration District: 237
+  3 _APID 1,6061::19532788
+  2 NOTE Marital Status: Single; Relation to Head: Son
+  1 RESI
+  2 DATE 1930
+  2 PLAC Newark, Essex, New Jersey, USA
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: Newark, Essex, New Jersey; Page: 11B; Enumeration District: 0152; FHL microfilm: 2341072
+  3 _APID 1,6224::4398481
+  2 NOTE Marital Status: Single; Relation to Head: Son
+  1 SOUR @S_2082833031@
+  2 PAGE Year: 1920; Census Place: Pueblo, Pueblo, Colorado; Roll: T625_170; Page: 14B; Enumeration District: 237
+  2 _APID 1,6061::19532788
+  1 SOUR @S_2081921299@
+  2 PAGE Year: 1930; Census Place: Newark, Essex, New Jersey; Page: 11B; Enumeration District: 0152; FHL microfilm: 2341072
+  2 _APID 1,6224::4398481
+  1 SOUR @S_2081925528@
+  2 PAGE Year: 1910; Census Place: Pueblo Ward 8, Pueblo, Colorado; Roll: T624_124; Page: 2B; Enumeration District: 0179; FHL microfilm: 1374137
+  2 _APID 1,7884::187379423

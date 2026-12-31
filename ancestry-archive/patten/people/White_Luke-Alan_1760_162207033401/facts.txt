@@ -1,0 +1,168 @@
+Name: Luke Alan White
+Person ID: 162207033401
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162207033401/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Luke Alan White
+
+BIRTH 1760 • Edgecombe, Edgecombe, North Carolina, USA
+
+DEATH 1837 • Elbert, Georgia, USA
+
+6th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1760
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1760 • Edgecombe, Edgecombe, North Carolina, USA
+
+Description
+1 source
+
+1784
+Age
+24
+
+Select fact
+Marriage
+
+1784 • Edgecombe, Edgecombe, North Carolina, USA
+
+Mary Penn Mewbourne/White
+
+1764–1851
+
+1802
+Age
+42
+
+Birth of son Martin V. White (1802–1889)
+
+27 Mar 1802 • Elberton, Elbert, Georgia, United States
+
+1803
+Age
+43
+
+Death of father John White (1730–1803)
+
+25 Aug 1803 • Edgecombe, Edgecombe, North Carolina, United States
+
+1805
+Age
+45
+
+Death of mother Anne Burgess (1735–1805)
+
+1805 • Edgecombe, Edgecombe, North Carolina, United States
+
+1823
+Age
+63
+
+Select fact
+Marriage
+
+27 Feb 1823 • Elbert, Georgia, United States
+
+Mary Penn Mewbourne/White
+
+1764–1851
+
+1837
+Age
+77
+
+Select fact
+Death
+
+1837 • Elbert, Georgia, USA
+
+1 source
+Select fact
+Burial
+
+Bowman, Elbert County, Georgia, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+John White
+
+1730–1803
+
+Anne Burgess
+
+1735–1805
+
+Spouse and children
+Mary Penn Mewbourne/White
+
+1764–1851
+
+Martin V. White
+
+1802–1889
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Luke Alan /White/
+  2 GIVN Luke Alan
+  2 SURN White
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::59648674
+  1 SEX M
+  1 FAMC @F110@
+  1 FAMS @F34@
+  1 BIRT
+  2 DATE 1760
+  2 PLAC Edgecombe, Edgecombe, North Carolina, USA
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::59648674
+  1 DEAT
+  2 DATE 1837
+  2 PLAC Elbert, Georgia, USA
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::59648674
+  1 BURI
+  2 PLAC Bowman, Elbert County, Georgia, United States of America
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::59648674
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 232055995125:1030:100451823
+  2 _APID 272089742014:1030:104609177
+  2 _APID 312189530602:1030:152779293
+  2 _APID 412194912178:1030:106029099
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::59648674

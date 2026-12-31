@@ -1,0 +1,95 @@
+Name: James M. Benton
+Person ID: 162201489943
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162201489943/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+James M. Benton
+
+BIRTH JUN 1848 • Madison Co., Georgia, United States
+
+DEATH 12 JUN 1862 • Madison, Georgia, United States
+
+3rd great-granduncleAdd tags
+Hints10Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1848
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Jun 1848 • Madison Co., Georgia, United States
+
+1857
+Age
+8
+
+Birth of sister Narcissus Dorcia Benton (1857–1922)
+
+06 Jun 1857 • Madison, Georgia, United States
+
+1862
+Age
+13
+
+Select fact
+Death
+
+12 Jun 1862 • Madison, Georgia, United States
+
+Possible marriage records
+Hints
+Close
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Pvt. Willis R Benton, CSA Sr
+
+1826–1910
+
+Sarah Susannah Wood
+
+1827–1920
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME James M. /Benton/
+  2 GIVN James M.
+  2 SURN Benton
+  1 SEX M
+  1 FAMC @F56@
+  1 BIRT
+  2 DATE Jun 1848
+  2 PLAC Madison Co., Georgia, United States
+  1 DEAT
+  2 DATE 12 Jun 1862
+  2 PLAC Madison, Georgia, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 44284325560:1030:70479527
+  2 _APID 200187511151:1030:54046546
+  2 _APID 380053909661:1030:61098504

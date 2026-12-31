@@ -1,0 +1,98 @@
+Name: Grace Baskerville
+Person ID: 27575696901
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27575696901/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Grace Baskerville
+
+BIRTH 1511 • London, London, England
+
+DEATH 1536 • Magdal, Goa, India
+
+14th great-grandmotherAdd tags
+Hints8Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1511
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1511 • London, London, England
+
+1532
+Age
+21
+
+Death of husband Richard Patten III (1507–1532)
+
+1532
+
+1533
+Age
+22
+
+Birth of son William Patten (The Historian) (1533–1571)
+
+1533 • Stoke Newington, Middlesex, England
+
+Possible marriage records
+Hints
+Close
+
+1536
+Age
+25
+
+Select fact
+Death
+
+1536 • Magdal, Goa, India
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Richard Patten III
+
+1507–1532
+
+William Patten (The Historian)
+
+1533–1571
+
+Alice Patten
+
+–1557
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Grace /Baskerville/
+  2 GIVN Grace
+  2 SURN Baskerville
+  1 SEX F
+  1 FAMS @F43@
+  1 BIRT
+  2 DATE 1511
+  2 PLAC London, London, England
+  1 DEAT
+  2 DATE 1536
+  2 PLAC Magdal, Goa, India

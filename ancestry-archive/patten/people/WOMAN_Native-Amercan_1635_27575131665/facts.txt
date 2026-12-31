@@ -1,0 +1,105 @@
+Name: Native Amercan WOMAN
+Person ID: 27575131665
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27575131665/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Native Amercan WOMAN
+
+BIRTH 1635 • Henrico, Virginia, United States
+
+DEATH 1676 • Varina, Henrico, Virginia, United States
+
+10th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1635
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1635 • Henrico, Virginia, United States
+
+1655
+Age
+20
+
+Birth of daughter JOAN TOOK (1655–)
+
+1655 • Henrico, Frederick, Virginia, United States
+
+Possible marriage records
+Search
+Close
+
+1675
+Age
+40
+
+Death of husband Thomas Native American TOOK (1635–1675)
+
+1675 • Isle of Wight Co
+
+1676
+Age
+41
+
+Select fact
+Death
+
+1676 • Varina, Henrico, Virginia, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Thomas Native American TOOK
+
+1635–1675
+
+JOAN TOOK
+
+1655–
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Native Amercan /WOMAN/
+  2 GIVN Native Amercan
+  2 SURN WOMAN
+  1 SEX F
+  1 FAMS @F135@
+  1 BIRT
+  2 DATE 1635
+  2 PLAC Henrico, Virginia, United States
+  1 DEAT
+  2 DATE 1676
+  2 PLAC Varina, Henrico, Virginia, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 12463547088:1030:27123041
+  2 _APID 42290830806:1030:74234126
+  1 OBJE @O310@
+  2 _PRIM Y

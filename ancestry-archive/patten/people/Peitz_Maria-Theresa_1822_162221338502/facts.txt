@@ -1,0 +1,105 @@
+Name: Maria Theresa Peitz
+Person ID: 162221338502
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162221338502/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Maria Theresa Peitz
+
+BIRTH 28 AUGUST 1822
+
+DEATH 24 MAY 1886
+
+Add tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1822
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+28 August 1822
+
+Description
+1 source
+Possible marriage records
+Search
+Close
+
+1874
+Age
+52
+
+Death of spouse Ferdinand Peitz (1814–1874)
+
+12 October 1874
+
+1886
+Age
+63
+
+Select fact
+Death
+
+24 May 1886
+
+1 source
+Select fact
+Burial
+
+Detroit, Wayne County, Michigan, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse
+Ferdinand Peitz
+
+1814–1874
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Maria Theresa /Peitz/
+  2 GIVN Maria Theresa
+  2 SURN Peitz
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::24036771
+  1 FAMS @F52@
+  1 BIRT
+  2 DATE 28 August 1822
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::24036771
+  1 DEAT
+  2 DATE 24 May 1886
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::24036771
+  1 BURI
+  2 PLAC Detroit, Wayne County, Michigan, United States of America
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::24036771
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::24036771

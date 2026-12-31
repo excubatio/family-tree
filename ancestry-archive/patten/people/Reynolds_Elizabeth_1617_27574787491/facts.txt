@@ -1,0 +1,133 @@
+Name: Elizabeth Reynolds
+Person ID: 27574787491
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574787491/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Elizabeth Reynolds
+
+BIRTH 1617 • England
+
+DEATH 1660 • Middlesex, Virginia, United States
+
+11th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1617
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1617 • England
+
+1630
+Age
+13
+
+Select fact
+Marriage
+
+1630 • Virginia, USA
+
+Thomas Henley
+
+1600–1658
+
+1641
+Age
+24
+
+Birth of son Reynold Henley (1641–1694)
+
+1641 • USA, Lower, Virginia, United States
+
+1654
+Age
+37
+
+Select fact
+Marriage
+
+1654 • Isle of Wight County, VA
+
+Thomas Henley
+
+1600–1658
+
+1658
+Age
+41
+
+Death of husband Thomas Henley (1600–1658)
+
+1658 • USA, Virginia, United States
+
+1660
+Age
+43
+
+Select fact
+Death
+
+1660 • Middlesex, Virginia, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Elijah Reynolds
+
+1580–
+
+Mary Elizabeth Reynolds
+
+1590–
+
+Spouse and children
+Thomas Henley
+
+1600–1658
+
+Reynold Henley
+
+1641–1694
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Elizabeth /Reynolds/
+  2 GIVN Elizabeth
+  2 SURN Reynolds
+  1 SEX F
+  1 FAMC @F116@
+  1 FAMS @F17@
+  1 BIRT
+  2 DATE 1617
+  2 PLAC England
+  1 DEAT
+  2 DATE 1660
+  2 PLAC Middlesex, Virginia, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 1563767482:1030:24721572
+  2 _APID 12581589107:1030:24121874
+  2 _APID 30030541312:1030:56256130

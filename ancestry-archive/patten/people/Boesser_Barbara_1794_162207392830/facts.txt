@@ -1,0 +1,122 @@
+Name: Barbara Boesser
+Person ID: 162207392830
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162207392830/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Barbara Boesser
+
+BIRTH 15 AUG 1794 • Hambrücken, Baden-Württemberg, Deutschland
+
+DEATH Unknown
+
+4th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1794
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+15 AUG 1794 • Hambrücken, Baden-Württemberg, Deutschland
+
+1826
+Age
+31
+
+Select fact
+Marriage
+
+12 May 1826 • Hambrucken, Karlsruhe, Baden, Germany
+
+Johann Ludwig Bischof
+
+1792–1836
+
+1828
+Age
+33
+
+Birth of son Johann Georg Bischof (1828–1890)
+
+18 Jul 1828 • Bad Bruckenau, Bad Kissingen, Bavaria, Germany
+
+1836
+Age
+42
+
+Death of husband Johann Ludwig Bischof (1792–1836)
+
+25 SEP 1836 • Hambrücken, Baden-Württemberg, Deutschland
+
+1890
+Age
+95
+
+Death of son Johann Georg Bischof (1828–1890)
+
+10 Mar 1890 • San Antonio, Pasco, Florida, USA
+
+Possible death records
+Search
+Close
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Germany, Select Births and Baptisms, 1558-1898
+
+Select source
+
+Germany, Select Marriages, 1558-1929
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Johann Ludwig Bischof
+
+1792–1836
+
+Johann Georg Bischof
+
+1828–1890
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Barbara /Boesser/
+  2 GIVN Barbara
+  2 SURN Boesser
+  1 SEX F
+  1 FAMS @F30@
+  1 BIRT
+  2 DATE 15 AUG 1794
+  2 PLAC Hambrücken, Baden-Württemberg, Deutschland
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 210176800202:1030:119208873
+  1 SOUR @S_964091564@
+  2 _APID 1,9866::12302647
+  1 SOUR @S_964091720@
+  2 _APID 1,9870::12047093

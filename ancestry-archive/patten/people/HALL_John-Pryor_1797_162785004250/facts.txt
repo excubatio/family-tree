@@ -1,0 +1,86 @@
+Name: John Pryor HALL
+Person ID: 162785004250
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162785004250/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+John Pryor HALL
+
+BIRTH 25 MAY 1797 • Elbert, Georgia
+
+DEATH APR 1838 • Elberton, Elbert, Georgia
+
+5th great-grandfatherAdd tags
+Hints13Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1797
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+25 May 1797 • Elbert, Georgia
+
+Possible marriage records
+Hints
+Close
+
+1834
+Age
+36
+
+Birth of daughter Elizabeth Satterwhite Hall (1834–1913)
+
+28 February 1834 • Georgia, USA
+
+1838
+Age
+40
+
+Select fact
+Death
+
+Apr 1838 • Elberton, Elbert, Georgia
+
+Add fact
+Skip to family
+Add
+Sources
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Spouse and children
+Mariah Louisa Turman
+
+1808–1881
+
+Elizabeth Satterwhite Hall
+
+1834–1913
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME John Pryor /HALL/
+  2 GIVN John Pryor
+  2 SURN HALL
+  1 SEX M
+  1 FAMS @F27@
+  1 BIRT
+  2 DATE 25 May 1797
+  2 PLAC Elbert, Georgia
+  1 DEAT
+  2 DATE Apr 1838
+  2 PLAC Elberton, Elbert, Georgia
+  1 OBJE @O6@
+  2 _PRIM Y

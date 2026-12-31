@@ -1,0 +1,209 @@
+Name: Mary Foley
+Person ID: 27575736220
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27575736220/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Mary Foley
+
+BIRTH ABT 1816 • Ireland
+
+DEATH Unknown
+
+4th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1816
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+abt 1816 • Ireland
+
+Description
+4 sources
+Possible marriage records
+Search
+Close
+
+1842
+Age
+26
+
+Birth of daughter Ann Foley (1842–1905)
+
+November 1842 • Ireland
+
+1851
+Age
+35
+
+Select fact
+Residence
+
+1851 • Stockton on Tees, Durham, England
+
+Relation to Head of House: Wife
+
+1 source
+
+1861
+Age
+45
+
+Select fact
+Residence
+
+1861 • Darlington St John, Durham, England
+
+Relation to Head of House: Wife
+
+1 source
+
+1871
+Age
+55
+
+Select fact
+Residence
+
+1871 • Stockton, Durham, England
+
+Relation to Head of House: Wife
+
+2 sources
+
+1876
+Age
+60
+
+Death of husband Owen Foley (1811–1876)
+
+22 Mar 1876 • Stockton-on-Tees, England
+
+1905
+Age
+89
+
+Death of daughter Ann Foley (1842–1905)
+
+22 May 1905 • Gross, Boyd, Nebraska, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1851 England Census
+
+Select source
+
+1861 England Census
+
+Select source
+
+1871 England Census
+
+Select source
+
+1871 England Census
+
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Owen Foley
+
+1811–1876
+
+Ann Foley
+
+1842–1905
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Mary /Foley/
+  2 GIVN Mary
+  2 SURN Foley
+  2 SOUR @S_963975347@
+  3 PAGE Class: RG10; Piece: 4902; Folio: 115; Page: 14; GSU roll: 848010
+  3 _APID 1,7619::10318683
+  3 _APID 1,7619::10318753
+  2 SOUR @S_963975335@
+  3 PAGE Class: RG 9; Piece: 3679; Folio: 32; Page: 6; GSU roll: 543171
+  3 _APID 1,8767::12253824
+  2 SOUR @S_963975333@
+  3 PAGE Class: HO107; Piece: 2383; Folio: 732; Page: 21; GSU roll: 87061
+  3 _APID 1,8860::14435979
+  1 SEX F
+  1 FAMS @F22@
+  1 BIRT
+  2 DATE abt 1816
+  2 PLAC Ireland
+  2 SOUR @S_963975347@
+  3 PAGE Class: RG10; Piece: 4902; Folio: 115; Page: 14; GSU roll: 848010
+  3 _APID 1,7619::10318683
+  3 _APID 1,7619::10318753
+  2 SOUR @S_963975335@
+  3 PAGE Class: RG 9; Piece: 3679; Folio: 32; Page: 6; GSU roll: 543171
+  3 _APID 1,8767::12253824
+  2 SOUR @S_963975333@
+  3 PAGE Class: HO107; Piece: 2383; Folio: 732; Page: 21; GSU roll: 87061
+  3 _APID 1,8860::14435979
+  1 RESI
+  2 DATE 1851
+  2 PLAC Stockton on Tees, Durham, England
+  2 SOUR @S_963975333@
+  3 PAGE Class: HO107; Piece: 2383; Folio: 732; Page: 21; GSU roll: 87061
+  3 _APID 1,8860::14435979
+  2 NOTE Relation to Head of House: Wife
+  1 RESI
+  2 DATE 1861
+  2 PLAC Darlington St John, Durham, England
+  2 SOUR @S_963975335@
+  3 PAGE Class: RG 9; Piece: 3679; Folio: 32; Page: 6; GSU roll: 543171
+  3 _APID 1,8767::12253824
+  2 NOTE Relation to Head of House: Wife
+  1 RESI
+  2 DATE 1871
+  2 PLAC Stockton, Durham, England
+  2 SOUR @S_963975347@
+  3 PAGE Class: RG10; Piece: 4902; Folio: 115; Page: 14; GSU roll: 848010
+  3 _APID 1,7619::10318683
+  3 _APID 1,7619::10318753
+  2 NOTE Relation to Head of House: Wife
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 7016499247:1030:4839172
+  1 SOUR @S_963975347@
+  2 PAGE Class: RG10; Piece: 4902; Folio: 115; Page: 14; GSU roll: 848010
+  2 _APID 1,7619::10318683
+  2 _APID 1,7619::10318753
+  1 SOUR @S_963975335@
+  2 PAGE Class: RG 9; Piece: 3679; Folio: 32; Page: 6; GSU roll: 543171
+  2 _APID 1,8767::12253824
+  1 SOUR @S_963975333@
+  2 PAGE Class: HO107; Piece: 2383; Folio: 732; Page: 21; GSU roll: 87061
+  2 _APID 1,8860::14435979
+  1 OBJE @O429@
+  2 _PRIM Y

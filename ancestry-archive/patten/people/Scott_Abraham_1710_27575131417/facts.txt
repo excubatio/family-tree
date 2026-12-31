@@ -1,0 +1,123 @@
+Name: Abraham Scott
+Person ID: 27575131417
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27575131417/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Abraham Scott
+
+BIRTH 1710 • Bertie, (now Northhampton Co.) North Carolina, USA
+
+DEATH 1750 • North Carolina, United States
+
+8th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1710
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1710 • Bertie, (now Northhampton Co.) North Carolina, USA
+
+1730
+Age
+20
+
+Select fact
+Marriage
+
+bef. 1730 • Northampton, North Carolina, United States
+
+Maria Elisabeth Reuter
+
+1715–1750
+
+1730
+Age
+20
+
+Birth of daughter Martha Scott (1730–1758)
+
+1730 • Craven, North Carolina
+
+1742
+Age
+32
+
+Select fact
+Marriage
+
+1742 • Northampton, North Carolina, United States
+
+Maria Elisabeth Reuter
+
+1715–1750
+
+1750
+Age
+40
+
+Select fact
+Death
+
+1750 • North Carolina, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+FRANCIS SCOTT
+
+1680–
+
+JOAN TOOK
+
+1655–
+
+Spouse and children
+Maria Elisabeth Reuter
+
+1715–1750
+
+Martha Scott
+
+1730–1758
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Abraham /Scott/
+  2 GIVN Abraham
+  2 SURN Scott
+  1 SEX M
+  1 FAMC @F92@
+  1 FAMS @F51@
+  1 BIRT
+  2 DATE 1710
+  2 PLAC Bertie, (now Northhampton Co.) North Carolina, USA
+  1 DEAT
+  2 DATE 1750
+  2 PLAC North Carolina, United States
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 20374966870:1030:18489365

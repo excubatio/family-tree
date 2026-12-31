@@ -1,0 +1,215 @@
+Name: Mary Woodbury
+Person ID: 212219754123
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212219754123/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Mary Woodbury
+
+BIRTH 9 JUN 1915 • GEORGIA
+
+DEATH 16 DEC 2016 • Tampa, Hillsborough, Florida, USA
+
+grandauntAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1915
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+9 Jun 1915 • GEORGIA
+
+Description
+3 sources
+
+1916
+Age
+1
+
+Birth of brother Richard Collins Woodbery Jr (1916–2005)
+
+14 Dec 1916 • Orlando Orange, Florida, USA
+
+1921
+Age
+6
+
+Birth of brother Edward Harrell Woodbery (1921–1994)
+
+7 October 1921 • Orlando, Orange, Florida, USA
+
+1930
+Age
+15
+
+Select fact
+Residence
+
+1930 • Orlando, Orange, Florida, USA
+
+Marital Status: Single; Relation to Head: Daughter
+
+1 source
+
+1935
+Age
+20
+
+Select fact
+Residence
+
+1935 • Precinct 13, Orange, Florida
+
+Relation to Head of House: Daughter
+
+1 source
+Possible marriage records
+Search
+Close
+
+1956
+Age
+41
+
+Death of father Richard Collins Woodbery Sr (1882–1956)
+
+13 November 1956 • Orlando, Orange, Florida, USA
+
+1973
+Age
+58
+
+Death of mother Evelyn Adair McTyer (1887–1973)
+
+8 December 1973 • Orlando, Orange, Florida, USA
+
+1982
+Age
+66
+
+Death of brother Robert McTyer Woodbery (1908–1982)
+
+18 Jan 1982 • Orlando, Orange, Florida, USA
+
+1994
+Age
+79
+
+Death of brother Edward Harrell Woodbery (1921–1994)
+
+16 July 1994 • Orlando, Orange, Florida, USA
+
+2005
+Age
+89
+
+Death of brother Richard Collins Woodbery Jr (1916–2005)
+
+21 May 2005
+
+2016
+Age
+101
+
+Select fact
+Death
+
+16 Dec 2016 • Tampa, Hillsborough, Florida, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1930 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Florida, State Census, 1867-1945
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Richard Collins Woodbery Sr
+
+1882–1956
+
+Evelyn Adair McTyer
+
+1887–1973
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Mary /Woodbury/
+    GIVN: Mary
+    SURN: Woodbury
+    SOUR: Florida, State Census, 1867-1945 @S598775823@
+      _APID: 1,1506::2050598
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Orlando, Orange, Florida; Page: 16A; Enumeration District: 0010; FHL microfilm: 2340061
+      _APID: 1,6224::103261842
+  SEX: F
+  FAMC: @F58@
+  BIRT: 
+    DATE: 9 Jun 1915
+    PLAC: GEORGIA
+    SOUR: Ancestry Family Trees @S598763379@
+      PAGE: Ancestry Family Tree
+    SOUR: Florida, State Census, 1867-1945 @S598775823@
+      _APID: 1,1506::2050598
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Orlando, Orange, Florida; Page: 16A; Enumeration District: 0010; FHL microfilm: 2340061
+      _APID: 1,6224::103261842
+  RESI: 
+    DATE: 1930
+    PLAC: Orlando, Orange, Florida, USA
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Orlando, Orange, Florida; Page: 16A; Enumeration District: 0010; FHL microfilm: 2340061
+      _APID: 1,6224::103261842
+    NOTE: Marital Status: Single; Relation to Head: Daughter
+  RESI: 
+    DATE: 1935
+    PLAC: Precinct 13, Orange, Florida
+    SOUR: Florida, State Census, 1867-1945 @S598775823@
+      _APID: 1,1506::2050598
+    NOTE: Relation to Head of House: Daughter
+  DEAT: 
+    DATE: 16 Dec 2016
+    PLAC: Tampa, Hillsborough, Florida, USA
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 6445316208:1030:45917274
+    _APID: 160093895304:1030:111895332
+    _APID: 242629749667:1030:201837478
+    _APID: 282651232080:1030:202501366
+    _APID: 310068651554:1030:56020461
+    _APID: 362115234623:1030:157494962
+    _APID: 380081172350:1030:60022812
+    _APID: 400071917777:1030:108680180
+  SOUR: Florida, State Census, 1867-1945 @S598775823@
+    _APID: 1,1506::2050598
+  SOUR: 1930 United States Federal Census @S598762654@
+    PAGE: Year: 1930; Census Place: Orlando, Orange, Florida; Page: 16A; Enumeration District: 0010; FHL microfilm: 2340061
+    _APID: 1,6224::103261842

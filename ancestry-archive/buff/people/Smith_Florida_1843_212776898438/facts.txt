@@ -1,0 +1,225 @@
+Name: Florida Smith
+Person ID: 212776898438
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212776898438/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Florida Smith
+
+BIRTH 1843 • Florida, United States of America
+
+DEATH 18 JANUARY 1895
+
+2nd great-grandauntAdd tags
+Hints18Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1843
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1843 • Florida, United States of America
+
+Description
+2 sources
+
+1844
+Age
+1
+
+Birth of sister Margaret "Maggie" Florida Woodberry (1844–1915)
+
+16 Mar 1844 • Quincy, Gadsden, Florida, United States
+
+1846
+Age
+3
+
+Birth of brother Edward Benson Woodbery (1846–1892)
+
+10 FEB 1846 • Florida
+
+1846
+Age
+3
+
+Birth of half-brother Benjamin Woodberry (1846–)
+
+ABT 1846
+
+1850
+Age
+7
+
+Select fact
+Residence
+
+1850 • Division 11, Madison, Florida, USA
+
+Description
+1 source
+
+1851
+Age
+8
+
+Birth of brother Edwin Welford Woodberry (1851–1878)
+
+29 MAY 1851 • Jefferson Co., FL
+
+1852
+Age
+9
+
+Birth of brother Aaron Smith Woodbery (1852–1921)
+
+4 June 1852 • Florida
+
+1854
+Age
+11
+
+Birth of brother Hunter Pope Woodbery (1854–1937)
+
+1854
+
+Possible marriage records
+Hints
+Close
+
+1878
+Age
+35
+
+Death of brother Edwin Welford Woodberry (1851–1878)
+
+24 May 1878 • Tallahassee, FL
+
+1888
+Age
+45
+
+Death of mother Eleanor Matilda Welford/Smith (1821–1888)
+
+1888 • Mount Pleasant, Gadsden County, Florida, United States of America
+
+1892
+Age
+49
+
+Death of brother Edward Benson Woodbery (1846–1892)
+
+24 October 1892 • Thomas, Georgia
+
+1894
+Age
+51
+
+Death of father Samuel Collins Woodbery (1813–1894)
+
+20 Oct 1894 • Quincy, Gadsden, Florida, United States
+
+1895
+Age
+52
+
+Select fact
+Death
+
+18 January 1895
+
+1 source
+Select fact
+Burial
+
+Quincy, Gadsden County, Florida, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1850 United States Federal Census
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Samuel Collins Woodbery
+
+1813–1894
+
+Eleanor Matilda Welford/Smith
+
+1821–1888
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Florida /Smith/
+    GIVN: Florida
+    SURN: Smith
+    SOUR: 1850 United States Federal Census @S598775873@
+      PAGE: The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: Division 11, Madison, Florida; Roll: 59; Page: 116a
+      _APID: 1,8054::19394355
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/33008587/florida-smith
+      _APID: 1,60525::84449961
+  SEX: F
+  FAMC: @F79@
+  BIRT: 
+    DATE: 1843
+    PLAC: Florida, United States of America
+    SOUR: 1850 United States Federal Census @S598775873@
+      PAGE: The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: Division 11, Madison, Florida; Roll: 59; Page: 116a
+      _APID: 1,8054::19394355
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/33008587/florida-smith
+      _APID: 1,60525::84449961
+  RESI: 
+    DATE: 1850
+    PLAC: Division 11, Madison, Florida, USA
+    SOUR: 1850 United States Federal Census @S598775873@
+      PAGE: The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: Division 11, Madison, Florida; Roll: 59; Page: 116a
+      _APID: 1,8054::19394355
+  DEAT: 
+    DATE: 18 January 1895
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/33008587/florida-smith
+      _APID: 1,60525::84449961
+  BURI: 
+    PLAC: Quincy, Gadsden County, Florida, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/33008587/florida-smith
+      _APID: 1,60525::84449961
+  SOUR: 1850 United States Federal Census @S598775873@
+    PAGE: The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: Division 11, Madison, Florida; Roll: 59; Page: 116a
+    _APID: 1,8054::19394355
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    DATA: 
+      WWW: https://www.findagrave.com/memorial/33008587/florida-smith
+    _APID: 1,60525::84449961

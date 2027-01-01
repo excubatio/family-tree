@@ -9299,6 +9299,13 @@
 2 SOUR @S_GEN_USCENS@
 3 PAGE 1920 US census, Danielsville District, Madison Co., GA, ED 81, dwelling 43: Patten J D, head, 41; Evie, wife, 33; Tulin, Son, 9; Carice, Son, 7; Allen, Son, 3; Lee Roy, Son, 2; archive
 4 CONC Patten_James-David-Sr_1878_1836664142/record-6061-71062966.jpg (image read)
+1 RESI
+2 DATE 1950
+2 PLAC Raleigh, Wake, North Carolina, USA
+2 SOUR @S_NARA_1950@
+3 PAGE 1950 United States Census, Raleigh, Wake County, NC, enumeration district 105-57, sheet 73, line 23; Leroy D. Patten, head, 32, married, born Georgia; wife Emogene P. Patten, 26, born Georgia, on line 24; house number 124. https://1950cen
+4 CONC sus.archives.gov/iiif/2/1950census%2F43290879-North_Carolina%2F43290879-North_Carolina-039378%2F43290879-North_Carolina-039378-0023.jpg/full/full/0/default.jpg (image read).
+2 NOTE Relation to Head of House: Head; Marital Status: Married
 0 @I_PATN_10@ INDI
 1 NAME Jim /Carithers/
 2 GIVN Jim

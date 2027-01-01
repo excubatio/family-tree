@@ -6122,6 +6122,13 @@
 1 OBJE @O_BUFJ_2@
 1 OBJE @O_BUFJ_3@
 1 OBJE @O_BUFJ_7@
+1 RESI
+2 DATE 1950
+2 PLAC 721 Albany St, Schenectady, Schenectady, New York, USA
+2 SOUR @S_NARA_1950@
+3 PAGE 1950 United States Census, Schenectady, Schenectady County, NY, enumeration district 70-40, sheet 19, line 6; Bessie F. Amazon, wife, 53, married, born Poland; husband Samuel Amazon, head, 58, born Poland, on line 5; 721 Albany St. https:
+4 CONC //1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-008209%2F43290879-New_York-008209-0020.jpg/full/full/0/default.jpg (image read).
+2 NOTE Relation to Head of House: Wife; Marital Status: Married
 0 @I_BUFJ_6@ INDI
 1 NAME David /Maistelman/
 2 GIVN David
@@ -8649,6 +8656,13 @@
 1 OBJE @O_ESTE_36@
 1 OBJE @O_ESTE_37@
 1 NOTE Added 2026-12-31 from the Ancestry Buff archive. Daughter of Samuel Jacob Estes and Jennie (Virginia L) Estes: the 1930 and 1940 censuses list her as daughter in their household. Details of her later marriage are omitted for privacy.
+1 RESI
+2 DATE 1950
+2 PLAC 637 Holt Ave, Winter Park, Orange, Florida, USA
+2 SOUR @S_NARA_1950@
+3 PAGE 1950 United States Census, Winter Park, Orange County, FL, enumeration district 48-42A, sheet 16, line 17; Virginia E. Walker, head, 22, married, born South Carolina; A. Margaret Estes, 24, born South Carolina, on line 18; 637 Holt Ave. h
+4 CONC ttps://1950census.archives.gov/iiif/2/1950census%2F43290879-Florida%2F43290879-Florida-126759%2F43290879-Florida-126759-0017.jpg/full/full/0/default.jpg (image read).
+2 NOTE Relation to Head of House: Head; Marital Status: Married
 0 @I_ESTE_5@ INDI
 1 NAME Samuel Bumpus /Estes/
 2 GIVN Samuel Bumpus
@@ -8861,6 +8875,13 @@
 1 OBJE @O_ESTE_71@
 1 NOTE Added 2026-12-31 from the Ancestry Buff archive. Daughter of Samuel Bumpus Estes and Ella M Williams: the 1900 and 1910 censuses list her as daughter in their household, and her SSA claims
 1 CONC index names father Sam B Estes and mother Ella M Williams. Married H W Bullock, 5 Jun 1914, Paulding County, Georgia; that family is not added.
+1 RESI
+2 DATE 1950
+2 PLAC Pumpkin Vine, Paulding, Georgia, USA
+2 SOUR @S_NARA_1950@
+3 PAGE 1950 United States Census, Pumpkin Vine, Paulding County, GA, enumeration district 110-13, sheet 9, line 2; Jessee Bulloch, wife, 53, married, born Alabama; husband H. Waitcel Bulloch, head, 56, born Georgia, on line 1; farm dwelling 63
+4 CONC . https://1950census.archives.gov/iiif/2/1950census%2F43290879-Georgia%2F43290879-Georgia-086586%2F43290879-Georgia-086586-0011.jpg/full/full/0/default.jpg (image read).
+2 NOTE Relation to Head of House: Wife; Marital Status: Married
 0 @I_ESTE_9@ INDI
 1 NAME Evelyn Haynes /Harrell/
 2 GIVN Evelyn Haynes

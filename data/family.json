@@ -9799,8 +9799,8 @@
   ],
   "meta": {
     "counts": {
-      "citations": 3001,
-      "events": 1076,
+      "citations": 3005,
+      "events": 1080,
       "families": 76,
       "living_placeholders": 52,
       "living_published": 0,
@@ -9818,13 +9818,13 @@
       {
         "file": "gedcom/Buff-verified.ged",
         "header_date": "2026-12-30",
-        "sha256": "e09aa5720fc6e7991902e16ee523555a85f5d29db831ff73c6fa8bcf01f78614",
+        "sha256": "2c03511fa96c3c42ca4a33d7f99556ae6875fe9595efe0f012599ff9a1cee0df",
         "tree": "buff"
       },
       {
         "file": "gedcom/Patten-verified.ged",
         "header_date": "2026-10-01",
-        "sha256": "66e4327b746a8fd2e5e331a4166c9e524637f701e464bc7e8d9a3448fd02dda2",
+        "sha256": "36694f94df579e8b3e53cb6cd91b7455919f25b91cfd382449fd648589b02779",
         "tree": "patten"
       }
     ]
@@ -31919,6 +31919,40 @@
           "address": null,
           "citations": [
             {
+              "external_refs": [
+                "https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-008209%2F43290879-New_York-008209-0020.jpg/full/full/0/default.jpg"
+              ],
+              "media_ids": [],
+              "page": "1950 United States Census, Schenectady, Schenectady County, NY, enumeration district 70-40, sheet 19, line 6; Bessie F. Amazon, wife, 53, married, born Poland; husband Samuel Amazon, head, 58, born Poland, on line 5; 721 Albany St. (image read).",
+              "source_id": "buff:S_NARA_1950",
+              "text": null
+            }
+          ],
+          "date": "1950",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1950"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Relation to Head of House: Wife; Marital Status: Married"
+            }
+          ],
+          "place": "721 Albany St, Schenectady, Schenectady, New York, USA",
+          "sort_key": "1950-00-00",
+          "type": "RESI",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
               "external_refs": [],
               "media_ids": [],
               "page": "U.S., Social Security Death Index, 1935-2014; Bessie F. Amazon, born 18 Jan 1895, died 8 Jan 1989; archive people/Maistelman_Bessie_1895_212218918843/record-3693-992458.txt",
@@ -35250,6 +35284,40 @@
           "address": null,
           "citations": [
             {
+              "external_refs": [
+                "https://1950census.archives.gov/iiif/2/1950census%2F43290879-Florida%2F43290879-Florida-126759%2F43290879-Florida-126759-0017.jpg/full/full/0/default.jpg"
+              ],
+              "media_ids": [],
+              "page": "1950 United States Census, Winter Park, Orange County, FL, enumeration district 48-42A, sheet 16, line 17; Virginia E. Walker, head, 22, married, born South Carolina; A. Margaret Estes, 24, born South Carolina, on line 18; 637 Holt Ave. (image read).",
+              "source_id": "buff:S_NARA_1950",
+              "text": null
+            }
+          ],
+          "date": "1950",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1950"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Relation to Head of House: Head; Marital Status: Married"
+            }
+          ],
+          "place": "637 Holt Ave, Winter Park, Orange, Florida, USA",
+          "sort_key": "1950-00-00",
+          "type": "RESI",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
               "external_refs": [],
               "media_ids": [],
               "page": "Newspapers.com Obituary Index; Virginia E. Broadway, d. 5 Mar 2017, Orlando Sentinel, 7 Mar 2017; sibling Margaret Woodbury; archiveEstes_Virginia-E_1929_212218916495/record-61843-663365026.txt",
@@ -36363,6 +36431,40 @@
           "notes": [],
           "place": "Piedmont, Calhoun, Alabama, USA",
           "sort_key": "1910-00-00",
+          "type": "RESI",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://1950census.archives.gov/iiif/2/1950census%2F43290879-Georgia%2F43290879-Georgia-086586%2F43290879-Georgia-086586-0011.jpg/full/full/0/default.jpg"
+              ],
+              "media_ids": [],
+              "page": "1950 United States Census, Pumpkin Vine, Paulding County, GA, enumeration district 110-13, sheet 9, line 2; Jessee Bulloch, wife, 53, married, born Alabama; husband H. Waitcel Bulloch, head, 56, born Georgia, on line 1; farm dwelling 63. (image read).",
+              "source_id": "buff:S_NARA_1950",
+              "text": null
+            }
+          ],
+          "date": "1950",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1950"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Relation to Head of House: Wife; Marital Status: Married"
+            }
+          ],
+          "place": "Pumpkin Vine, Paulding, Georgia, USA",
+          "sort_key": "1950-00-00",
           "type": "RESI",
           "value": null
         },
@@ -74790,6 +74892,40 @@
           "address": null,
           "citations": [
             {
+              "external_refs": [
+                "https://1950census.archives.gov/iiif/2/1950census%2F43290879-North_Carolina%2F43290879-North_Carolina-039378%2F43290879-North_Carolina-039378-0023.jpg/full/full/0/default.jpg"
+              ],
+              "media_ids": [],
+              "page": "1950 United States Census, Raleigh, Wake County, NC, enumeration district 105-57, sheet 73, line 23; Leroy D. Patten, head, 32, married, born Georgia; wife Emogene P. Patten, 26, born Georgia, on line 24; house number 124. (image read).",
+              "source_id": "patten:S_NARA_1950",
+              "text": null
+            }
+          ],
+          "date": "1950",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1950"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Relation to Head of House: Head; Marital Status: Married"
+            }
+          ],
+          "place": "Raleigh, Wake, North Carolina, USA",
+          "sort_key": "1950-00-00",
+          "type": "RESI",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
               "external_refs": [],
               "media_ids": [],
               "page": "U.S. Social Security Applications and Claims Index, Leroy Dalton Patten, born 28 Feb 1918, Madison Co, Georgia, died 23 Sep 1997, father James D Patten, mother Evie Carruthers; archivePatten_Leroy-Dalton_1918_1836718888/record-60901-48305083.txt (index only)",
@@ -78876,7 +79012,10 @@
         "buff:I212548111854",
         "buff:I212548111857",
         "buff:I212636189803",
+        "buff:I_BUFJ_5",
         "buff:I_ESTE_2",
+        "buff:I_ESTE_4",
+        "buff:I_ESTE_8",
         "buff:I_WOOD_10",
         "buff:I_WOOD_7",
         "buff:I_WOOD_9"
@@ -81726,6 +81865,7 @@
         "patten:I162221323987",
         "patten:I162221326692",
         "patten:I1836730555",
+        "patten:I_PATN_9",
         "patten:I_PAT_FW",
         "patten:I_PAT_WHB"
       ],

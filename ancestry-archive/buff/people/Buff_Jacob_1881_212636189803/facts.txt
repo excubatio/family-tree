@@ -1,0 +1,221 @@
+Name: Jacob Buff
+Person ID: 212636189803
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212636189803/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Jacob Buff
+
+BIRTH 20 SEP 1881 • Russia
+
+DEATH JUL 1970 • Rochester, Monroe, New York, USA
+
+great-granduncleAdd tags
+Hints15Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1881
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+20 Sep 1881 • Russia
+
+1882
+
+Birth of brother Hyman Benjamin (Chaim) Buff (1882–1933)
+
+14 May 1882 • Ostryna, Grodno, Belarus
+
+1885
+Age
+4
+
+Birth of sister Sarah Buff (1885–1983)
+
+1885 • Ostryna, Grodno, Belarus
+
+1886
+Age
+5
+
+Birth of brother Abraham (Avraham Asher) Buff (1886–1913)
+
+1886 • Ostryna, Grodno, Belarus
+
+1890
+Age
+8
+
+Birth of brother Louis (Leib) Buff (1890–1973)
+
+15 May 1890 • Ostryna, Grodno, Belarus
+
+1893
+Age
+11
+
+Birth of sister Rose Buff (1893–1989)
+
+19 May 1893 • Ostryna, Grodno, Belarus
+
+1893
+Age
+12
+
+Birth of brother Morris Buff (1893–1966)
+
+15 Dec 1893 • Russia
+
+1898
+Age
+17
+
+Birth of brother Morrie Buff (1898–1966)
+
+abt 1898 • Russia
+
+1901
+Age
+20
+
+Birth of sister Bessie (Pescha) Buff (1901–1919)
+
+1901 • Vilnius, Lithuania
+
+1902
+Age
+20
+
+Birth of brother William (Ze'ev Wolf) Buff (1902–1944)
+
+7 Mar 1902 • Ostryna, Grodno, Belarus
+
+Possible marriage records
+Search
+Close
+
+1913
+Age
+31
+
+Death of brother Abraham (Avraham Asher) Buff (1886–1913)
+
+20 Jun 1913 • Rochester , Monroe, New York
+
+1919
+Age
+37
+
+Death of sister Bessie (Pescha) Buff (1901–1919)
+
+13 Jun 1919 • Rochester, New York, USA
+
+1922
+Age
+41
+
+Death of mother Mariam H Goldstein (1862–1922)
+
+1922 • Rochester, Monroe, New York
+
+1933
+Age
+51
+
+Death of brother Hyman Benjamin (Chaim) Buff (1882–1933)
+
+7 Jun 1933 • Herkimer, New York, USA
+
+1940
+Age
+58
+
+Death of father Jacob "Yacov" Buff (1854–1940)
+
+22 Feb 1940 • Rochester, New York, USA
+
+1944
+Age
+62
+
+Death of brother William (Ze'ev Wolf) Buff (1902–1944)
+
+3 Jun 1944 • Brighton, New York, USA
+
+1966
+Age
+85
+
+Death of brother Morris Buff (1893–1966)
+
+1966 • Rochester, Monroe, New York
+
+1966
+Age
+85
+
+Death of brother Morrie Buff (1898–1966)
+
+1966
+
+1970
+Age
+88
+
+Select fact
+Death
+
+Jul 1970 • Rochester, Monroe, New York, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Jacob "Yacov" Buff
+
+1854–1940
+
+Mariam H Goldstein
+
+1862–1922
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Jacob /Buff/
+    GIVN: Jacob
+    SURN: Buff
+  SEX: M
+  FAMC: @F36@
+  BIRT: 
+    DATE: 20 Sep 1881
+    PLAC: Russia
+  DEAT: 
+    DATE: Jul 1970
+    PLAC: Rochester, Monroe, New York, USA
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 242628951335:1030:201837478
+    _APID: 372641177340:1030:201385971

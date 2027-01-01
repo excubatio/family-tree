@@ -1,0 +1,300 @@
+Name: Louisa C Duggan
+Person ID: 162220699599
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162220699599/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Louisa C Duggan
+
+BIRTH 22 FEB 1901 • New Jersey
+
+DEATH 26 NOV 1976 • South Amboy, Middlesex, New Jersey, USA
+
+grandauntAdd tags
+Hints3Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1901
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+22 Feb 1901 • New Jersey
+
+Description
+4 sources
+
+1905
+Age
+3
+
+Birth of brother William Francis Duggan (1905–)
+
+25 Jan 1905 • South Amboy, New Jersey
+
+1905
+Age
+4
+
+Select fact
+Residence
+
+1905 • South Amboy, Middlesex, New Jersey, USA
+
+Description
+1 source
+
+1908
+Age
+7
+
+Birth of sister Anna Josephine Duggan (1908–1981)
+
+24 Aug 1908 • New Jersey
+
+1910
+Age
+9
+
+Select fact
+Residence
+
+1910 • South Amboy Ward 1, Middlesex, New Jersey, USA
+
+Marital Status: Single; Relation to Head of House: Daughter
+
+1 source
+
+1910
+Age
+9
+
+Birth of sister Regina Duggan (1910–)
+
+abt 1910 • New Jersey
+
+1913
+Age
+12
+
+Birth of sister Grace Marie Duggan (1913–1991)
+
+16 May 1913 • New Jersey
+
+1917
+Age
+16
+
+Birth of brother 1st Lt. Gerald Charles Duggan (1917–1970)
+
+29 June 1917 • South Amboy, Middlesex, New Jersey, USA
+
+1920
+Age
+19
+
+Select fact
+Residence
+
+1920 • South Amboy Ward 1, Middlesex, New Jersey, USA
+
+Marital Status: Single; Relation to Head: Daughter
+
+1 source
+Possible marriage records
+Search
+Close
+
+1924
+Age
+23
+
+Death of brother John J Duggan (1899–1924)
+
+24 Aug 1924 • New York City, New York, USA
+
+1938
+
+Death of father Michael William Duggan (1876–1938)
+
+18/10/1938
+
+1951
+Age
+50
+
+Select fact
+Residence
+
+Before 1951 • New York
+
+Description
+1 source
+
+1970
+Age
+69
+
+Death of brother 1st Lt. Gerald Charles Duggan (1917–1970)
+
+27 September 1970 • Suffolk County, Massachusetts, USA
+
+1976
+Age
+75
+
+Select fact
+Death
+
+26 Nov 1976 • South Amboy, Middlesex, New Jersey, USA
+
+2 sources
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+1920 United States Federal Census
+
+Select source
+
+Beta: Newspapers.com Obituary Index, 1940-1955
+
+Select source
+
+New Jersey, Death Index, 1901-2017
+
+Select source
+
+New Jersey, State Census, 1905
+
+Select source
+
+Social Security Death Index
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Michael William Duggan
+
+1876–1938
+
+Marion Barry
+
+1874–1951
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Louisa C /Duggan/
+  2 GIVN Louisa C
+  2 SURN Duggan
+  2 SOUR @S_2081920567@
+  3 PAGE Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+  3 _APID 1,3693::16688025
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T625_1057; Page: 9A; Enumeration District: 66
+  3 _APID 1,6061::30508817
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T624_898; Page: 20A; Enumeration District: 0045; FHL microfilm: 1374911
+  3 _APID 1,7884::172078406
+  2 SOUR @S348474676@
+  3 PAGE Year Range: 1976; Surname Range: A-F; Title: New Jersey, Death Indexes, 1904-2000
+  3 _APID 1,61260::1751373
+  2 SOUR @S340086998@
+  3 PAGE New Jersey State Archive; Trenton, NJ, USA; State Census of New Jersey, 1905; Reference Number: L-17; Film Number: 30
+  3 _APID 1,61557::1416582
+  2 SOUR @S340086946@
+  3 PAGE The Courier-News; Publication Date: 14/ Mar/ 1951; Publication Place: Bridgewater, New Jersey, USA; URL: https://www.newspapers.com/image/220012302/?article=06e19a6a-143d-4256-b0fe-912857df33a9&focus=0.37365383,0.8564887,0.49205476,0.9708182&xid=23
+  4 CONC 78
+  3 _APID 1,61843::165322195
+  1 SEX F
+  1 FAMC @F16@
+  1 BIRT
+  2 DATE 22 Feb 1901
+  2 PLAC New Jersey
+  2 SOUR @S_2081920567@
+  3 PAGE Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+  3 _APID 1,3693::16688025
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T625_1057; Page: 9A; Enumeration District: 66
+  3 _APID 1,6061::30508817
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T624_898; Page: 20A; Enumeration District: 0045; FHL microfilm: 1374911
+  3 _APID 1,7884::172078406
+  2 SOUR @S340086998@
+  3 PAGE New Jersey State Archive; Trenton, NJ, USA; State Census of New Jersey, 1905; Reference Number: L-17; Film Number: 30
+  3 _APID 1,61557::1416582
+  1 RESI
+  2 DATE 1905
+  2 PLAC South Amboy, Middlesex, New Jersey, USA
+  2 SOUR @S340086998@
+  3 PAGE New Jersey State Archive; Trenton, NJ, USA; State Census of New Jersey, 1905; Reference Number: L-17; Film Number: 30
+  3 _APID 1,61557::1416582
+  1 RESI
+  2 DATE 1910
+  2 PLAC South Amboy Ward 1, Middlesex, New Jersey, USA
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T624_898; Page: 20A; Enumeration District: 0045; FHL microfilm: 1374911
+  3 _APID 1,7884::172078406
+  2 NOTE Marital Status: Single; Relation to Head of House: Daughter
+  1 RESI
+  2 DATE 1920
+  2 PLAC South Amboy Ward 1, Middlesex, New Jersey, USA
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T625_1057; Page: 9A; Enumeration District: 66
+  3 _APID 1,6061::30508817
+  2 NOTE Marital Status: Single; Relation to Head: Daughter
+  1 RESI
+  2 DATE Before 1951
+  2 PLAC New York
+  2 SOUR @S_2081920567@
+  3 PAGE Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+  3 _APID 1,3693::16688025
+  1 DEAT
+  2 DATE 26 Nov 1976
+  2 PLAC South Amboy, Middlesex, New Jersey, USA
+  2 SOUR @S_2081920567@
+  3 PAGE Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+  3 _APID 1,3693::16688025
+  2 SOUR @S348474676@
+  3 PAGE Year Range: 1976; Surname Range: A-F; Title: New Jersey, Death Indexes, 1904-2000
+  3 _APID 1,61260::1751373
+  1 SOUR @S_2081920567@
+  2 PAGE Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+  2 _APID 1,3693::16688025
+  1 SOUR @S_2082833031@
+  2 PAGE Year: 1920; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T625_1057; Page: 9A; Enumeration District: 66
+  2 _APID 1,6061::30508817
+  1 SOUR @S_2081925528@
+  2 PAGE Year: 1910; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T624_898; Page: 20A; Enumeration District: 0045; FHL microfilm: 1374911
+  2 _APID 1,7884::172078406
+  1 SOUR @S348474676@
+  2 PAGE Year Range: 1976; Surname Range: A-F; Title: New Jersey, Death Indexes, 1904-2000
+  2 _APID 1,61260::1751373
+  1 SOUR @S340086998@
+  2 PAGE New Jersey State Archive; Trenton, NJ, USA; State Census of New Jersey, 1905; Reference Number: L-17; Film Number: 30
+  2 _APID 1,61557::1416582
+  1 SOUR @S340086946@
+  2 PAGE The Courier-News; Publication Date: 14/ Mar/ 1951; Publication Place: Bridgewater, New Jersey, USA; URL: https://www.newspapers.com/image/220012302/?article=06e19a6a-143d-4256-b0fe-912857df33a9&focus=0.37365383,0.8564887,0.49205476,0.9708182&xid=23
+  3 CONC 78
+  2 _APID 1,61843::165322195

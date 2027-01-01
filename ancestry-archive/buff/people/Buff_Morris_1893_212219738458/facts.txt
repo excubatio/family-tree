@@ -1,0 +1,321 @@
+Name: Morris Buff
+Person ID: 212219738458
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212219738458/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Morris Buff
+
+BIRTH 15 DEC 1893 • Russia
+
+DEATH 1966 • Rochester, Monroe, New York
+
+great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1893
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+15 Dec 1893 • Russia
+
+Description
+3 sources
+
+1898
+Age
+5
+
+Birth of brother Morrie Buff (1898–1966)
+
+abt 1898 • Russia
+
+1901
+Age
+8
+
+Birth of sister Bessie (Pescha) Buff (1901–1919)
+
+1901 • Vilnius, Lithuania
+
+1902
+Age
+8
+
+Birth of brother William (Ze'ev Wolf) Buff (1902–1944)
+
+7 Mar 1902 • Ostryna, Grodno, Belarus
+
+1902
+Age
+9
+
+Select fact
+Arrival
+
+1902
+
+Description
+1 source
+
+1906
+Age
+13
+
+Select fact
+Arrival
+
+1906
+
+Description
+1 source
+
+1910
+Age
+17
+
+Select fact
+Residence
+
+1910 • Rochester Ward 7, Monroe, New York, USA
+
+Marital Status: Single; Relation to Head of House: Son
+
+1 source
+
+1913
+Age
+19
+
+Death of brother Abraham (Avraham Asher) Buff (1886–1913)
+
+20 Jun 1913 • Rochester , Monroe, New York
+
+Possible marriage records
+Search
+Close
+
+1919
+Age
+25
+
+Death of sister Bessie (Pescha) Buff (1901–1919)
+
+13 Jun 1919 • Rochester, New York, USA
+
+1922
+Age
+29
+
+Death of mother Mariam H Goldstein (1862–1922)
+
+1922 • Rochester, Monroe, New York
+
+1924
+Age
+31
+
+Select fact
+Residence
+
+1924 • Rochester, New York, USA
+
+Description
+1 source
+
+1930
+Age
+37
+
+Select fact
+Residence
+
+1930 • Rochester, Monroe, New York, USA
+
+Marital Status: Single; Relation to Head: Son
+
+1 source
+
+1933
+Age
+39
+
+Death of brother Hyman Benjamin (Chaim) Buff (1882–1933)
+
+7 Jun 1933 • Herkimer, New York, USA
+
+1940
+Age
+46
+
+Death of father Jacob "Yacov" Buff (1854–1940)
+
+22 Feb 1940 • Rochester, New York, USA
+
+1944
+Age
+50
+
+Death of brother William (Ze'ev Wolf) Buff (1902–1944)
+
+3 Jun 1944 • Brighton, New York, USA
+
+1966
+Age
+73
+
+Select fact
+Death
+
+1966 • Rochester, Monroe, New York
+
+Select fact
+Residence
+
+Rochester, Monroe, New York, USA
+
+Military Marital Status: Single
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+1930 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+U.S. City Directories, 1822-1995
+
+Select source
+
+U.S., World War I Draft Registration Cards, 1917-1918
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Jacob "Yacov" Buff
+
+1854–1940
+
+Mariam H Goldstein
+
+1862–1922
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Morris /Buff/
+    GIVN: Morris
+    SURN: Buff
+    SOUR: U.S. City Directories, 1822-1995 @S598762372@
+      _APID: 1,2469::117230652
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Rochester, Monroe, New York; Page: 11B; Enumeration District: 0027; FHL microfilm: 2341184
+      _APID: 1,6224::41123050
+    SOUR: U.S., World War I Draft Registration Cards, 1917-1918 @S598775700@
+      PAGE: Registration State: New York; Registration County: Monroe; Roll: 1818806; Draft Board: 5
+      _APID: 1,6482::1748075
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Rochester Ward 7, Monroe, New York; Roll: T624_990; Page: 2B; Enumeration District: 0081; FHL microfilm: 1375003
+      _APID: 1,7884::110045011
+  SEX: M
+  FAMC: @F36@
+  BIRT: 
+    DATE: 15 Dec 1893
+    PLAC: Russia
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Rochester, Monroe, New York; Page: 11B; Enumeration District: 0027; FHL microfilm: 2341184
+      _APID: 1,6224::41123050
+    SOUR: U.S., World War I Draft Registration Cards, 1917-1918 @S598775700@
+      PAGE: Registration State: New York; Registration County: Monroe; Roll: 1818806; Draft Board: 5
+      _APID: 1,6482::1748075
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Rochester Ward 7, Monroe, New York; Roll: T624_990; Page: 2B; Enumeration District: 0081; FHL microfilm: 1375003
+      _APID: 1,7884::110045011
+  EVEN: 
+    TYPE: Arrival
+    DATE: 1902
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Rochester Ward 7, Monroe, New York; Roll: T624_990; Page: 2B; Enumeration District: 0081; FHL microfilm: 1375003
+      _APID: 1,7884::110045011
+  EVEN: 
+    TYPE: Arrival
+    DATE: 1906
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Rochester, Monroe, New York; Page: 11B; Enumeration District: 0027; FHL microfilm: 2341184
+      _APID: 1,6224::41123050
+  RESI: 
+    DATE: 1910
+    PLAC: Rochester Ward 7, Monroe, New York, USA
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Rochester Ward 7, Monroe, New York; Roll: T624_990; Page: 2B; Enumeration District: 0081; FHL microfilm: 1375003
+      _APID: 1,7884::110045011
+    NOTE: Marital Status: Single; Relation to Head of House: Son
+  RESI: 
+    DATE: 1924
+    PLAC: Rochester, New York, USA
+    SOUR: U.S. City Directories, 1822-1995 @S598762372@
+      _APID: 1,2469::117230652
+  RESI: 
+    DATE: 1930
+    PLAC: Rochester, Monroe, New York, USA
+    SOUR: 1930 United States Federal Census @S598762654@
+      PAGE: Year: 1930; Census Place: Rochester, Monroe, New York; Page: 11B; Enumeration District: 0027; FHL microfilm: 2341184
+      _APID: 1,6224::41123050
+    NOTE: Marital Status: Single; Relation to Head: Son
+  RESI: 
+    PLAC: Rochester, Monroe, New York, USA
+    SOUR: U.S., World War I Draft Registration Cards, 1917-1918 @S598775700@
+      PAGE: Registration State: New York; Registration County: Monroe; Roll: 1818806; Draft Board: 5
+      _APID: 1,6482::1748075
+    NOTE: Military Marital Status: Single
+  DEAT: 
+    DATE: 1966
+    PLAC: Rochester, Monroe, New York
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 40530696461:1030:85716845
+    _APID: 152225585387:1030:163403631
+    _APID: 202073309711:1030:158150262
+    _APID: 242628951333:1030:201837478
+    _APID: 372641176851:1030:201385971
+    _APID: 432202031966:1030:82097079
+    _APID: 432202037133:1030:82097079
+  SOUR: U.S. City Directories, 1822-1995 @S598762372@
+    _APID: 1,2469::117230652
+  SOUR: 1930 United States Federal Census @S598762654@
+    PAGE: Year: 1930; Census Place: Rochester, Monroe, New York; Page: 11B; Enumeration District: 0027; FHL microfilm: 2341184
+    _APID: 1,6224::41123050
+  SOUR: U.S., World War I Draft Registration Cards, 1917-1918 @S598775700@
+    PAGE: Registration State: New York; Registration County: Monroe; Roll: 1818806; Draft Board: 5
+    _APID: 1,6482::1748075
+  SOUR: 1910 United States Federal Census @S598763223@
+    PAGE: Year: 1910; Census Place: Rochester Ward 7, Monroe, New York; Roll: T624_990; Page: 2B; Enumeration District: 0081; FHL microfilm: 1375003
+    _APID: 1,7884::110045011

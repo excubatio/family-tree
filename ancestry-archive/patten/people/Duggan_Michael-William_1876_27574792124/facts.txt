@@ -1,0 +1,551 @@
+Name: Michael William Duggan
+Person ID: 27574792124
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574792124/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Michael William Duggan
+
+BIRTH 9 OCT 1876 • South Amboy, New Jersey
+
+DEATH 18/10/1938
+
+great-grandfatherAdd tags
+Hints6Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1876
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+9 Oct 1876 • South Amboy, New Jersey
+
+Description
+8 sources
+
+1880
+Age
+3
+
+Death of mother Julia Whelan (1847–1880)
+
+Mar 1880 • South Amboy, Middlesex, New Jersey
+
+1880
+Age
+4
+
+Select fact
+Residence
+
+1880 • South Amboy, Middlesex, New Jersey, USA
+
+Marital Status: Single; Relation to Head of House: Son
+
+1 source
+
+1890
+Age
+13
+
+Select fact
+Residence
+
+1890 • New Brunswick, New Jersey, USA
+
+Description
+1 source
+
+1892
+Age
+15
+
+Select fact
+Residence
+
+8 Apr 1892 • New Brunswick, New Jersey, USA
+
+Description
+1 source
+
+1893
+Age
+16
+
+Death of father John J Duggan (1833–1893)
+
+17 May 1893 • New Jersey
+
+Possible marriage records
+Hints
+Close
+
+1899
+Age
+22
+
+Birth of son John J Duggan (1899–1924)
+
+9 Feb 1899 • New Jersey
+
+1901
+Age
+24
+
+Birth of daughter Louisa C Duggan (1901–1976)
+
+22 Feb 1901 • New Jersey
+
+1905
+Age
+28
+
+Birth of son William Francis Duggan (1905–)
+
+25 Jan 1905 • South Amboy, New Jersey
+
+1905
+Age
+29
+
+Select fact
+Residence
+
+1905 • South Amboy, Middlesex, New Jersey, USA
+
+Marital Status: Married
+
+1 source
+
+1908
+Age
+31
+
+Birth of daughter Anna Josephine Duggan (1908–1981)
+
+24 Aug 1908 • New Jersey
+
+1910
+Age
+34
+
+Select fact
+Residence
+
+1910 • South Amboy Ward 1, Middlesex, New Jersey, USA
+
+Marital Status: Married; Relation to Head of House: Head
+
+1 source
+
+1910
+Age
+34
+
+Birth of daughter Regina Duggan (1910–)
+
+abt 1910 • New Jersey
+
+1913
+Age
+36
+
+Birth of daughter Grace Marie Duggan (1913–1991)
+
+16 May 1913 • New Jersey
+
+1915
+Age
+39
+
+Select fact
+Residence
+
+1915 • South Amboy, New Jersey, USA
+
+Marital Status: Married
+
+1 source
+
+1917
+Age
+40
+
+Birth of son 1st Lt. Gerald Charles Duggan (1917–1970)
+
+29 June 1917 • South Amboy, Middlesex, New Jersey, USA
+
+1917
+Age
+41
+
+Select fact
+Residence
+
+1917-1918 • Middlesex, New Jersey
+
+Description
+1 source
+
+1920
+Age
+44
+
+Select fact
+Residence
+
+1920 • South Amboy Ward 1, Middlesex, New Jersey, USA
+
+Marital Status: Married; Relation to Head of House: Head
+
+1 source
+
+1924
+Age
+47
+
+Death of son John J Duggan (1899–1924)
+
+24 Aug 1924 • New York City, New York, USA
+
+1930
+Age
+54
+
+Select fact
+Residence
+
+1930 • South Amboy, Middlesex, New Jersey, USA
+
+Marital Status: Married; Relation to Head of House: Head
+
+1 source
+
+1938
+
+Select fact
+Death
+
+18/10/1938
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1880 United States Federal Census
+
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+1920 United States Federal Census
+
+Select source
+
+1930 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+New Jersey, State Census, 1905
+
+Select source
+
+New Jersey, State Census, 1915
+
+Select source
+
+New Jersey, U.S., Newspapers.com™ Stories and Events Index, 1800's-current
+
+Select source
+
+New York, New York, Index to Death Certificates, 1862-1948
+
+Select source
+
+U.S., City Directories, 1822-1995
+
+Select source
+
+U.S., Social Security Applications and Claims Index, 1936-2007
+
+Select source
+
+U.S., Social Security Applications and Claims Index, 1936-2007
+
+Select source
+
+U.S., World War I Draft Registration Cards, 1917-1918
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+John J Duggan
+
+1833–1893
+
+Julia Whelan
+
+1847–1880
+
+Siblings
+Spouse and children
+Marion Barry
+
+1874–1951
+
+John J Duggan
+
+1899–1924
+
+Louisa C Duggan
+
+1901–1976
+
+William Francis Duggan
+
+1905–
+
+Anna Josephine Duggan
+
+1908–1981
+
+Regina Duggan
+
+1910–
+
+Grace Marie Duggan
+
+1913–1991
+
+1st Lt. Gerald Charles Duggan
+
+1917–1970
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Michael William /Duggan/
+  2 GIVN Michael William
+  2 SURN Duggan
+  2 SOUR @S421767879@
+  3 _APID 1,2469::573095172
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T625_1057; Page: 9A; Enumeration District: 66; Image: 916
+  3 _APID 1,6061::30508815
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: South Amboy, Middlesex, New Jersey; Roll: 1369; Page: 13B; Enumeration District: 0111; Image: 27.0; FHL microfilm: 2341104
+  3 _APID 1,6224::18815418
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: South Amboy, Middlesex, New Jersey; Roll: 791; Family History Film: 1254791; Page: 498B; Enumeration District: 144; Image: 0026
+  3 _APID 1,6742::49676145
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T624_898; Page: 20A; Enumeration District: 0045; FHL microfilm: 1374911
+  3 _APID 1,7884::16555398
+  2 SOUR @S415045539@
+  3 PAGE The Daily Times; Publication Date: 8 Apr 1892; Publication Place: New Brunswick, New Jersey, USA; URL: https://www.newspapers.com/image/33692749/?article=856b3602-ba91-4639-b26d-b52d57c81375&xid=zzzzz&terms=Michael_Dugan
+  3 DATA
+  4 WWW https://www.newspapers.com/image/33692749/?article=856b3602-ba91-4639-b26d-b52d57c81375&xid=zzzzz&terms=Michael_Dugan
+  3 _APID 1,50061::4308458158
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::11935836
+  3 _APID 1,60901::642657686
+  2 SOUR @S340086998@
+  3 PAGE New Jersey State Archive; Trenton, NJ, USA; State Census of New Jersey, 1905; Reference Number: L-17; Film Number: 30
+  3 _APID 1,61557::1416579
+  2 SOUR @S340086968@
+  3 PAGE New Jersey State Archive; Trenton, NJ, USA; State Census of New Jersey, 1915; Reference Number: L-17; Film Number: 47
+  3 _APID 1,61558::1620975
+  2 SOUR @S349940170@
+  3 PAGE New York City Department of Records & Information Services; New York City, New York; New York City Death Certificates
+  3 _APID 1,61778::60463196
+  1 NAME William Michael /Dugan/
+  2 GIVN William Michael
+  2 SURN Dugan
+  1 NAME William /Dugan/
+  2 GIVN William
+  2 SURN Dugan
+  1 NAME Michael William /Dugan/
+  2 GIVN Michael William
+  2 SURN Dugan
+  2 SOUR @S_964090821@
+  3 PAGE Registration State: New Jersey; Registration County: Middlesex; Roll: 1712218; Draft Board: 3
+  3 _APID 1,6482::31995783
+  1 NAME William /Duggan/
+  2 GIVN William
+  2 SURN Duggan
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: South Amboy, Middlesex, New Jersey; Roll: 1369; Page: 13B; Enumeration District: 0111; Image: 27.0; FHL microfilm: 2341104
+  3 _APID 1,6224::18815418
+  1 SEX M
+  1 FAMC @F13@
+  1 FAMS @F16@
+  1 BIRT
+  2 DATE 9 Oct 1876
+  2 PLAC South Amboy, New Jersey
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T625_1057; Page: 9A; Enumeration District: 66; Image: 916
+  3 _APID 1,6061::30508815
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: South Amboy, Middlesex, New Jersey; Roll: 1369; Page: 13B; Enumeration District: 0111; Image: 27.0; FHL microfilm: 2341104
+  3 _APID 1,6224::18815418
+  2 SOUR @S_964090821@
+  3 PAGE Registration State: New Jersey; Registration County: Middlesex; Roll: 1712218; Draft Board: 3
+  3 _APID 1,6482::31995783
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: South Amboy, Middlesex, New Jersey; Roll: 791; Family History Film: 1254791; Page: 498B; Enumeration District: 144; Image: 0026
+  3 _APID 1,6742::49676145
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T624_898; Page: 20A; Enumeration District: 0045; FHL microfilm: 1374911
+  3 _APID 1,7884::16555398
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::11935836
+  2 SOUR @S340086998@
+  3 PAGE New Jersey State Archive; Trenton, NJ, USA; State Census of New Jersey, 1905; Reference Number: L-17; Film Number: 30
+  3 _APID 1,61557::1416579
+  2 SOUR @S349940170@
+  3 PAGE New York City Department of Records & Information Services; New York City, New York; New York City Death Certificates
+  3 _APID 1,61778::60463196
+  1 BIRT
+  2 DATE Feb 1877
+  2 PLAC South Amboy, New Jersey
+  2 SOUR @S340086968@
+  3 PAGE New Jersey State Archive; Trenton, NJ, USA; State Census of New Jersey, 1915; Reference Number: L-17; Film Number: 47
+  3 _APID 1,61558::1620975
+  1 RESI
+  2 DATE 1880
+  2 PLAC South Amboy, Middlesex, New Jersey, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: South Amboy, Middlesex, New Jersey; Roll: 791; Family History Film: 1254791; Page: 498B; Enumeration District: 144; Image: 0026
+  3 _APID 1,6742::49676145
+  2 NOTE Marital Status: Single; Relation to Head of House: Son
+  1 RESI
+  2 DATE 1890
+  2 PLAC New Brunswick, New Jersey, USA
+  2 SOUR @S421767879@
+  3 _APID 1,2469::573095172
+  1 RESI
+  2 DATE 8 Apr 1892
+  2 PLAC New Brunswick, New Jersey, USA
+  2 SOUR @S415045539@
+  3 PAGE The Daily Times; Publication Date: 8 Apr 1892; Publication Place: New Brunswick, New Jersey, USA; URL: https://www.newspapers.com/image/33692749/?article=856b3602-ba91-4639-b26d-b52d57c81375&xid=zzzzz&terms=Michael_Dugan
+  3 DATA
+  4 WWW https://www.newspapers.com/image/33692749/?article=856b3602-ba91-4639-b26d-b52d57c81375&xid=zzzzz&terms=Michael_Dugan
+  3 _APID 1,50061::4308458158
+  1 RESI
+  2 DATE 1905
+  2 PLAC South Amboy, Middlesex, New Jersey, USA
+  2 SOUR @S340086998@
+  3 PAGE New Jersey State Archive; Trenton, NJ, USA; State Census of New Jersey, 1905; Reference Number: L-17; Film Number: 30
+  3 _APID 1,61557::1416579
+  2 NOTE Marital Status: Married
+  1 RESI
+  2 DATE 1910
+  2 PLAC South Amboy Ward 1, Middlesex, New Jersey, USA
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T624_898; Page: 20A; Enumeration District: 0045; FHL microfilm: 1374911
+  3 _APID 1,7884::16555398
+  2 NOTE Marital Status: Married; Relation to Head of House: Head
+  1 RESI
+  2 DATE 1915
+  2 PLAC South Amboy, New Jersey, USA
+  2 SOUR @S340086968@
+  3 PAGE New Jersey State Archive; Trenton, NJ, USA; State Census of New Jersey, 1915; Reference Number: L-17; Film Number: 47
+  3 _APID 1,61558::1620975
+  2 NOTE Marital Status: Married
+  1 RESI
+  2 DATE 1917-1918
+  2 PLAC Middlesex, New Jersey
+  2 SOUR @S_964090821@
+  3 PAGE Registration State: New Jersey; Registration County: Middlesex; Roll: 1712218; Draft Board: 3
+  3 _APID 1,6482::31995783
+  1 RESI
+  2 DATE 1920
+  2 PLAC South Amboy Ward 1, Middlesex, New Jersey, USA
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T625_1057; Page: 9A; Enumeration District: 66; Image: 916
+  3 _APID 1,6061::30508815
+  2 NOTE Marital Status: Married; Relation to Head of House: Head
+  1 RESI
+  2 DATE 1930
+  2 PLAC South Amboy, Middlesex, New Jersey, USA
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: South Amboy, Middlesex, New Jersey; Roll: 1369; Page: 13B; Enumeration District: 0111; Image: 27.0; FHL microfilm: 2341104
+  3 _APID 1,6224::18815418
+  2 NOTE Marital Status: Married; Relation to Head of House: Head
+  1 DEAT
+  2 DATE 18/10/1938
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 12578458369:1030:25285263
+  2 _APID 13199672356:1030:51398489
+  2 _APID 212087792696:1030:120104365
+  1 SOUR @S421767879@
+  2 _APID 1,2469::573095172
+  1 SOUR @S_2082833031@
+  2 PAGE Year: 1920; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T625_1057; Page: 9A; Enumeration District: 66; Image: 916
+  2 _APID 1,6061::30508815
+  1 SOUR @S_2081921299@
+  2 PAGE Year: 1930; Census Place: South Amboy, Middlesex, New Jersey; Roll: 1369; Page: 13B; Enumeration District: 0111; Image: 27.0; FHL microfilm: 2341104
+  2 _APID 1,6224::18815418
+  1 SOUR @S_964090821@
+  2 PAGE Registration State: New Jersey; Registration County: Middlesex; Roll: 1712218; Draft Board: 3
+  2 _APID 1,6482::31995783
+  1 SOUR @S_2081925444@
+  2 PAGE Year: 1880; Census Place: South Amboy, Middlesex, New Jersey; Roll: 791; Family History Film: 1254791; Page: 498B; Enumeration District: 144; Image: 0026
+  2 _APID 1,6742::49676145
+  1 SOUR @S_2081925528@
+  2 PAGE Year: 1910; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T624_898; Page: 20A; Enumeration District: 0045; FHL microfilm: 1374911
+  2 _APID 1,7884::16555398
+  1 SOUR @S415045539@
+  2 PAGE The Daily Times; Publication Date: 8 Apr 1892; Publication Place: New Brunswick, New Jersey, USA; URL: https://www.newspapers.com/image/33692749/?article=856b3602-ba91-4639-b26d-b52d57c81375&xid=zzzzz&terms=Michael_Dugan
+  2 DATA
+  3 WWW https://www.newspapers.com/image/33692749/?article=856b3602-ba91-4639-b26d-b52d57c81375&xid=zzzzz&terms=Michael_Dugan
+  2 _APID 1,50061::4308458158
+  1 SOUR @S_964090844@
+  2 _APID 1,60901::11935836
+  2 _APID 1,60901::642657686
+  1 SOUR @S340086998@
+  2 PAGE New Jersey State Archive; Trenton, NJ, USA; State Census of New Jersey, 1905; Reference Number: L-17; Film Number: 30
+  2 _APID 1,61557::1416579
+  1 SOUR @S340086968@
+  2 PAGE New Jersey State Archive; Trenton, NJ, USA; State Census of New Jersey, 1915; Reference Number: L-17; Film Number: 47
+  2 _APID 1,61558::1620975
+  1 SOUR @S349940170@
+  2 PAGE New York City Department of Records & Information Services; New York City, New York; New York City Death Certificates
+  2 _APID 1,61778::60463196
+  1 OBJE @O208@
+  2 _PRIM Y
+  2 _CROP
+  3 _LEFT 2625
+  3 _TOP 710
+  3 _WDTH 2277
+  3 _HGHT 2277
+  3 _TYPE primary
+  1 OBJE @O225@
+  2 _CROP
+  3 _LEFT 392
+  3 _TOP 121
+  3 _WDTH 320
+  3 _HGHT 320
+  3 _TYPE primary
+  1 OBJE @O38@

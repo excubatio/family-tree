@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
 """Convert the published, deceased-only GEDCOM files into data/family.json.
 
+Living status is decided upstream by the sync filter, which replaces living
+people with "Living /Private/" stubs (see PRIVACY.md for the deceased rules).
+This converter does not reclassify anyone; it marks those stubs as
+living_placeholder and people marked "1 _LIVING Y" as living_published.
+
 Python 3 standard library only. The output is deterministic: keys are sorted,
 lists have a stable order, and meta.generated comes from the GEDCOM header
 dates rather than the clock, so regenerating unchanged input is byte-identical.

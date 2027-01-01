@@ -1,0 +1,338 @@
+Name: Catharine A Duggan
+Person ID: 162220551120
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162220551120/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Catharine A Duggan
+
+BIRTH OCT 1870 • New Jersey
+
+DEATH Unknown
+
+great-grandauntAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1870
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Oct 1870 • New Jersey
+
+Description
+8 sources
+
+1870
+
+Select fact
+Residence
+
+1870 • South Amboy, Middlesex, New Jersey, USA
+
+Residence Post Office: South Amboy
+
+1 source
+
+1873
+Age
+2
+
+Birth of brother John Joseph Dugan (1873–)
+
+7 May 1873 • South Amboy, New Jersey
+
+1875
+Age
+4
+
+Birth of brother James E Dugan (1875–)
+
+Jul 1875 • New Jersey
+
+1876
+Age
+5
+
+Birth of brother Michael William Duggan (1876–1938)
+
+9 Oct 1876 • South Amboy, New Jersey
+
+1880
+Age
+9
+
+Death of mother Julia Whelan (1847–1880)
+
+Mar 1880 • South Amboy, Middlesex, New Jersey
+
+1880
+Age
+10
+
+Select fact
+Residence
+
+1880 • South Amboy, Middlesex, New Jersey, USA
+
+Marital Status: Single; Relation to Head: Daughter
+
+1 source
+Possible marriage records
+Search
+Close
+
+1893
+Age
+22
+
+Death of father John J Duggan (1833–1893)
+
+17 May 1893 • New Jersey
+
+1900
+Age
+30
+
+Select fact
+Residence
+
+1900 • South Amboy, Middlesex, New Jersey, USA
+
+Marital Status: Married; Relation to Head: Wife
+
+1 source
+
+1910
+Age
+40
+
+Select fact
+Residence
+
+1910 • South Amboy Ward 1, Middlesex, New Jersey, USA
+
+Marital Status: Married; Relation to Head of House: Wife
+
+1 source
+
+1915
+Age
+45
+
+Select fact
+Residence
+
+1915 • South Amboy, New Jersey, USA
+
+Marital Status: Married
+
+1 source
+
+1920
+Age
+50
+
+Select fact
+Residence
+
+1920 • South Amboy Ward 1, Middlesex, New Jersey, USA
+
+Marital Status: Married; Relation to Head: Wife
+
+1 source
+
+1938
+
+Death of brother Michael William Duggan (1876–1938)
+
+18/10/1938
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1870 United States Federal Census
+
+Select source
+
+1880 United States Federal Census
+
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+1920 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+New Jersey, Births and Christenings Index, 1660-1931
+
+Select source
+
+New Jersey, Marriage Records, 1670-1965
+
+Select source
+
+New Jersey, State Census, 1915
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+John J Duggan
+
+1833–1893
+
+Julia Whelan
+
+1847–1880
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Catharine A /Duggan/
+  2 GIVN Catharine A
+  2 SURN Duggan
+  2 SOUR @S340087555@
+  3 _APID 1,2539::300866496
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T625_1057; Page: 11B; Enumeration District: 66
+  3 _APID 1,6061::30509080
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: South Amboy, Middlesex, New Jersey; Roll: 791; Page: 498B; Enumeration District: 144
+  3 _APID 1,6742::36123441
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: South Amboy, Middlesex, New Jersey; Roll: M593_874; Page: 470A; Family History Library Film: 552373
+  3 _APID 1,7163::29256124
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: South Amboy, Middlesex, New Jersey; Page: 14; Enumeration District: 0063; FHL microfilm: 1240985
+  3 _APID 1,7602::44995011
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T624_898; Page: 15B; Enumeration District: 0045; FHL microfilm: 1374911
+  3 _APID 1,7884::172077983
+  2 SOUR @S350162773@
+  3 _APID 1,61376::900456451
+  2 SOUR @S340086968@
+  3 PAGE New Jersey State Archive; Trenton, NJ, USA; State Census of New Jersey, 1915; Reference Number: L-17; Film Number: 47
+  3 _APID 1,61558::1620848
+  1 SEX F
+  1 FAMC @F13@
+  1 BIRT
+  2 DATE Oct 1870
+  2 PLAC New Jersey
+  2 SOUR @S340087555@
+  3 _APID 1,2539::300866496
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T625_1057; Page: 11B; Enumeration District: 66
+  3 _APID 1,6061::30509080
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: South Amboy, Middlesex, New Jersey; Roll: 791; Page: 498B; Enumeration District: 144
+  3 _APID 1,6742::36123441
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: South Amboy, Middlesex, New Jersey; Roll: M593_874; Page: 470A; Family History Library Film: 552373
+  3 _APID 1,7163::29256124
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: South Amboy, Middlesex, New Jersey; Page: 14; Enumeration District: 0063; FHL microfilm: 1240985
+  3 _APID 1,7602::44995011
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T624_898; Page: 15B; Enumeration District: 0045; FHL microfilm: 1374911
+  3 _APID 1,7884::172077983
+  2 SOUR @S350162773@
+  3 _APID 1,61376::900456451
+  2 SOUR @S340086968@
+  3 PAGE New Jersey State Archive; Trenton, NJ, USA; State Census of New Jersey, 1915; Reference Number: L-17; Film Number: 47
+  3 _APID 1,61558::1620848
+  1 RESI
+  2 DATE 1870
+  2 PLAC South Amboy, Middlesex, New Jersey, USA
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: South Amboy, Middlesex, New Jersey; Roll: M593_874; Page: 470A; Family History Library Film: 552373
+  3 _APID 1,7163::29256124
+  2 NOTE Residence Post Office: South Amboy
+  1 RESI
+  2 DATE 1880
+  2 PLAC South Amboy, Middlesex, New Jersey, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: South Amboy, Middlesex, New Jersey; Roll: 791; Page: 498B; Enumeration District: 144
+  3 _APID 1,6742::36123441
+  2 NOTE Marital Status: Single; Relation to Head: Daughter
+  1 RESI
+  2 DATE 1900
+  2 PLAC South Amboy, Middlesex, New Jersey, USA
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: South Amboy, Middlesex, New Jersey; Page: 14; Enumeration District: 0063; FHL microfilm: 1240985
+  3 _APID 1,7602::44995011
+  2 NOTE Marital Status: Married; Relation to Head: Wife
+  1 RESI
+  2 DATE 1910
+  2 PLAC South Amboy Ward 1, Middlesex, New Jersey, USA
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T624_898; Page: 15B; Enumeration District: 0045; FHL microfilm: 1374911
+  3 _APID 1,7884::172077983
+  2 NOTE Marital Status: Married; Relation to Head of House: Wife
+  1 RESI
+  2 DATE 1915
+  2 PLAC South Amboy, New Jersey, USA
+  2 SOUR @S340086968@
+  3 PAGE New Jersey State Archive; Trenton, NJ, USA; State Census of New Jersey, 1915; Reference Number: L-17; Film Number: 47
+  3 _APID 1,61558::1620848
+  2 NOTE Marital Status: Married
+  1 RESI
+  2 DATE 1920
+  2 PLAC South Amboy Ward 1, Middlesex, New Jersey, USA
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T625_1057; Page: 11B; Enumeration District: 66
+  3 _APID 1,6061::30509080
+  2 NOTE Marital Status: Married; Relation to Head: Wife
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 212087792692:1030:120104365
+  1 SOUR @S340087555@
+  2 _APID 1,2539::300866496
+  1 SOUR @S_2082833031@
+  2 PAGE Year: 1920; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T625_1057; Page: 11B; Enumeration District: 66
+  2 _APID 1,6061::30509080
+  1 SOUR @S_2081925444@
+  2 PAGE Year: 1880; Census Place: South Amboy, Middlesex, New Jersey; Roll: 791; Page: 498B; Enumeration District: 144
+  2 _APID 1,6742::36123441
+  1 SOUR @S_964072434@
+  2 PAGE Year: 1870; Census Place: South Amboy, Middlesex, New Jersey; Roll: M593_874; Page: 470A; Family History Library Film: 552373
+  2 _APID 1,7163::29256124
+  1 SOUR @S_2081936676@
+  2 PAGE Year: 1900; Census Place: South Amboy, Middlesex, New Jersey; Page: 14; Enumeration District: 0063; FHL microfilm: 1240985
+  2 _APID 1,7602::44995011
+  1 SOUR @S_2081925528@
+  2 PAGE Year: 1910; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T624_898; Page: 15B; Enumeration District: 0045; FHL microfilm: 1374911
+  2 _APID 1,7884::172077983
+  1 SOUR @S350162773@
+  2 _APID 1,61376::900456451
+  1 SOUR @S340086968@
+  2 PAGE New Jersey State Archive; Trenton, NJ, USA; State Census of New Jersey, 1915; Reference Number: L-17; Film Number: 47
+  2 _APID 1,61558::1620848

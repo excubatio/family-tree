@@ -1,0 +1,82 @@
+Name: Shaya Berezovski
+Person ID: 212636190065
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212636190065/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Shaya Berezovski
+
+BIRTH 1874 • Ostryna, Grodno, Belarus
+
+DEATH 1876 • Ostryna, Grodno, Belarus
+
+2nd great-granduncleAdd tags
+Hints1Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1874
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1874 • Ostryna, Grodno, Belarus
+
+1876
+Age
+2
+
+Select fact
+Death
+
+1876 • Ostryna, Grodno, Belarus
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Abraham Benjamin (Abram Binyamin) Berezovski
+
+1835–1912
+
+Anna (Chana) Cohen
+
+1835–1895
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Shaya /Berezovski/
+    GIVN: Shaya
+    SURN: Berezovski
+  SEX: M
+  FAMC: @F34@
+  BIRT: 
+    DATE: 1874
+    PLAC: Ostryna, Grodno, Belarus
+  DEAT: 
+    DATE: 1876
+    PLAC: Ostryna, Grodno, Belarus
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 242629674937:1030:201837478

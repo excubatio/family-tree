@@ -1,0 +1,153 @@
+Name: Henry Thomas Patten
+Person ID: 162679734548
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162679734548/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Henry Thomas Patten
+
+BIRTH 18 JULY 1862 • Madison Co., GA, Georgia, USA
+
+DEATH 1 MAY 1949 • Madison Co., GA, Georgia, USA
+
+3rd great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1862
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+18 July 1862 • Madison Co., GA, Georgia, USA
+
+Description
+1 source
+
+1864
+Age
+2
+
+Death of father Pvt. Samuel Warren Patten, CSA (1822–1864)
+
+20 September 1864 • CAMP CHASE PRISON COLUMBUS OHIO
+
+Possible marriage records
+Search
+Close
+
+1910
+Age
+48
+
+Death of mother Susan Evans (1832–1910)
+
+29 July 1910 • Madison County, Georgia, USA
+
+1916
+Age
+54
+
+Death of sister Mary R Patten (1854–1916)
+
+18 September 1916 • Madison Co., GA, Georgia, USA
+
+1923
+Age
+61
+
+Death of brother James Pink Patten (1861–1923)
+
+19 November 1923 • Madison Co., GA, Georgia, USA
+
+1938
+Age
+75
+
+Death of sister Susan N Patten (1858–1938)
+
+20 May 1938 • Madison Co., GA, Georgia, USA
+
+1940
+Age
+78
+
+Death of brother David Newton Patten (1851–1940)
+
+25 Oct 1940 • BULLOCKS MILL MADISON CO GA
+
+1949
+Age
+86
+
+Select fact
+Death
+
+1 May 1949 • Madison Co., GA, Georgia, USA
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Geneanet Community Trees Index
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Pvt. Samuel Warren Patten, CSA
+
+1822–1864
+
+Susan Evans
+
+1832–1910
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Henry Thomas /Patten/
+  2 GIVN Henry Thomas
+  2 SURN Patten
+  2 SOUR @S401604776@
+  3 _APID 1,62476::5595293637
+  1 SEX M
+  2 SOUR @S401604776@
+  3 _APID 1,62476::5595293637
+  1 FAMC @F106@
+  1 BIRT
+  2 DATE 18 July 1862
+  2 PLAC Madison Co., GA, Georgia, USA
+  2 SOUR @S401604776@
+  3 _APID 1,62476::5595293637
+  1 DEAT
+  2 DATE 1 May 1949
+  2 PLAC Madison Co., GA, Georgia, USA
+  2 SOUR @S401604776@
+  3 _APID 1,62476::5595293637
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 75008918133:1030:83320171
+  2 _APID 182237083607:1030:171660772
+  1 SOUR @S401604776@
+  2 _APID 1,62476::5595293637

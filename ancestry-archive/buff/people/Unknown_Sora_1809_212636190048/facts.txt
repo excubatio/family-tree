@@ -1,0 +1,188 @@
+Name: Sora
+Person ID: 212636190048
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212636190048/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Sora
+
+BIRTH 1809
+
+DEATH Unknown
+
+4th great-grandmotherAdd tags
+Hints1Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1809
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1809
+
+1830
+Age
+21
+
+Birth of son Kalman Berezovsky (1830–)
+
+abt 1830
+
+1831
+Age
+22
+
+Birth of daughter Basha Berezovski (1831–)
+
+1831 • Ostryna, Grodno, Belarus
+
+Possible marriage records
+Search
+Close
+
+1835
+Age
+26
+
+Birth of son Abraham Benjamin (Abram Binyamin) Berezovski (1835–1912)
+
+1835 • Ostryna, Grodno, Belarus
+
+1837
+Age
+28
+
+Birth of son Moses/Milton "Elya Meylach" Berezovski (1837–)
+
+1837 • Ostryna, Grodno, Belarus
+
+1841
+Age
+32
+
+Birth of son Zalman Berezovski (1841–1854)
+
+1841 • Ostryna, Grodno, Belarus
+
+1846
+Age
+37
+
+Birth of daughter Toyba Berezovski (1846–)
+
+1846 • Ostryna, Grodno, Belarus
+
+1847
+Age
+38
+
+Birth of son Morris Benjamin "Max" Buff (1847–1927)
+
+1847 • Ostryna, Lida, Grodno, Belarus
+
+1851
+Age
+42
+
+Birth of daughter Dvora Rivka Berezovski (1851–)
+
+1851 • Ostryna, Grodno, Belarus
+
+1854
+Age
+45
+
+Death of son Zalman Berezovski (1841–1854)
+
+1854
+
+1912
+Age
+103
+
+Death of son Abraham Benjamin (Abram Binyamin) Berezovski (1835–1912)
+
+After 1912 • Šiauliai, Siauliu, Lithuania
+
+1927
+Age
+118
+
+Death of son Morris Benjamin "Max" Buff (1847–1927)
+
+12 March 1927 • B'nai Jacob Cemetery, Charleston, Kanawha County, West Virginia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Yuda Leib Berezovski
+
+1808–
+
+Kalman Berezovsky
+
+1830–
+
+Basha Berezovski
+
+1831–
+
+Abraham Benjamin (Abram Binyamin) Berezovski
+
+1835–1912
+
+Moses/Milton "Elya Meylach" Berezovski
+
+1837–
+
+Zalman Berezovski
+
+1841–1854
+
+Toyba Berezovski
+
+1846–
+
+Morris Benjamin "Max" Buff
+
+1847–1927
+
+Dvora Rivka Berezovski
+
+1851–
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Sora //
+    GIVN: Sora
+  SEX: F
+  FAMS: @F39@
+  BIRT: 
+    DATE: 1809
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 242629368933:1030:201837478

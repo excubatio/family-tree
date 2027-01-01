@@ -1,0 +1,110 @@
+Name: Clarky McTyer
+Person ID: 212220297487
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212220297487/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Clarky McTyer
+
+BIRTH 05 MAR 1767 • Ashpole Church, Robeson Co. NC
+
+DEATH 07 OCT 1830 • Ashpole,Robeson,North Carolina,USA
+
+4th great-grandauntAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1767
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+05 Mar 1767 • Ashpole Church, Robeson Co. NC
+
+1778
+Age
+11
+
+Death of father William Andrew McTyre (1745–1778)
+
+1778-09-21 • Robeson,,North Carolina,USA
+
+Possible marriage records
+Search
+Close
+
+1794
+Age
+27
+
+Death of mother Sarah Anna Adair (1743–1794)
+
+04 Jul 1794 • Robeson Co., NC
+
+1817
+Age
+50
+
+Death of brother William Andrew McTyer Jr (1760–1817)
+
+1817 • Marlboro, South Carolina, United States
+
+1830
+Age
+63
+
+Select fact
+Death
+
+07 Oct 1830 • Ashpole,Robeson,North Carolina,USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+William Andrew McTyre
+
+1745–1778
+
+Sarah Anna Adair
+
+1743–1794
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Clarky /McTyer/
+    GIVN: Clarky
+    SURN: McTyer
+  SEX: F
+  FAMC: @F52@
+  BIRT: 
+    DATE: 05 Mar 1767
+    PLAC: Ashpole Church, Robeson Co. NC
+  DEAT: 
+    DATE: 07 Oct 1830
+    PLAC: Ashpole,Robeson,North Carolina,USA
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 42405617853:1030:75927616

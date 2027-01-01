@@ -1,0 +1,170 @@
+Name: Agnes Cade
+Person ID: 212201944563
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212201944563/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Agnes Cade
+
+BIRTH 1775 • Robeson County, North Carolina, USA
+
+DEATH 1842
+
+4th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1775
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1775 • Robeson County, North Carolina, USA
+
+Description
+1 source
+
+1791
+Age
+16
+
+Select fact
+Marriage
+
+28 Aug 1791 • Robeson County, North Carolina
+
+From Find a Grave: https://www.findagrave.com/memorial/112912466/andrew-fulmore
+
+Andrew Fulmore
+
+1765–1844
+
+1793
+Age
+18
+
+Death of father John Cade (1736–1793)
+
+1793 • Robeson County, North Carolina, USA
+
+1798
+Age
+23
+
+Death of mother Elizabeth Hobson Adair (1725–1798)
+
+1798
+
+1809
+Age
+34
+
+Birth of daughter Annie M. Fulmore Harllee (1809–1863)
+
+27 September 1809 • North Carolina, United States of America
+
+1815
+Age
+40
+
+Birth of child Alexander H. Fulmore (1815–1890)
+
+11 June 1815
+
+1820
+Age
+45
+
+Birth of daughter Caroline Heizer Fulmore (1820–1903)
+
+3 August 1820 • Robeson County, North Carolina, USA
+
+1842
+Age
+67
+
+Select fact
+Death
+
+1842
+
+1 source
+Select fact
+Burial
+
+Robeson County, North Carolina, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+John Cade
+
+1736–1793
+
+Elizabeth Hobson Adair
+
+1725–1798
+
+Spouse and children
+Andrew Fulmore
+
+1765–1844
+
+Annie M. Fulmore Harllee
+
+1809–1863
+
+Alexander H. Fulmore
+
+1815–1890
+
+Caroline Heizer Fulmore
+
+1820–1903
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Agnes /Cade/
+    GIVN: Agnes
+    SURN: Cade
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::63799657
+  SEX: F
+  FAMC: @F16@
+  FAMS: @F76@
+  BIRT: 
+    DATE: 1775
+    PLAC: Robeson County, North Carolina, USA
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::63799657
+  DEAT: 
+    DATE: 1842
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::63799657
+  BURI: 
+    PLAC: Robeson County, North Carolina, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::63799657
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    _APID: 1,60525::63799657

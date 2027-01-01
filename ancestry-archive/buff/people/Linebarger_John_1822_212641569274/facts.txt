@@ -1,0 +1,146 @@
+Name: John Linebarger
+Person ID: 212641569274
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212641569274/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+John Linebarger
+
+BIRTH 1822 • North Carolina, USA
+
+DEATH Unknown
+
+4th great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1822
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1822 • North Carolina, USA
+
+1824
+Age
+2
+
+Birth of brother Frederick Middleton Linebarger (1824–1905)
+
+05 Nov 1824 • Catawba County, North Carolina, USA
+
+1828
+Age
+6
+
+Death of father Daniel Lineberger (1775–1828)
+
+Jul 1828 • Newton, Catawba, North Carolina, United States
+
+1828
+Age
+6
+
+Birth of sister Korth Elizabeth Lineberger (1828–1895)
+
+1828 • North Carolina, USA
+
+Possible marriage records
+Search
+Close
+
+1870
+Age
+48
+
+Birth of sister Saba S. Lineberger (1870–)
+
+abt 1870 • North Carolina
+
+1879
+Age
+57
+
+Death of sister Nancy Linebarger (1815–1879)
+
+25 Aug 1879 • Lincoln, North Carolina, United States
+
+1880
+Age
+58
+
+Death of sister Susanna 'Guss' Linebarger (1800–1880)
+
+11 Feb 1880 • Mt. Mourne, Iredell County, North Carolina, USA
+
+1883
+Age
+61
+
+Death of mother Mary 'Polly' Cook (1802–1883)
+
+25 Dec 1883 • Lincoln County, North Carolina
+
+1895
+Age
+73
+
+Death of sister Korth Elizabeth Lineberger (1828–1895)
+
+22 August 1895 • Indiana, United States of America
+
+1905
+Age
+83
+
+Death of brother Frederick Middleton Linebarger (1824–1905)
+
+24 Jul 1905 • Catawba, North Carolina, United States
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Daniel Lineberger
+
+1775–1828
+
+Mary 'Polly' Cook
+
+1802–1883
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: John /Linebarger/
+    GIVN: John
+    SURN: Linebarger
+  SEX: M
+  FAMC: @F71@
+  BIRT: 
+    DATE: 1822
+    PLAC:  North Carolina, USA
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 270075502414:1030:85357255

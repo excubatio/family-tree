@@ -86,6 +86,8 @@ Citation `media_ids` come from `OBJE` links under the citation, which are rare, 
 
 Living people are placeholders unless explicitly opted in.
 
+The sync filter decides who is living before the GEDCOM reaches this repository. A person counts as deceased if they have no `RESN privacy` flag and any of these holds: a death or burial record (including `1 DEAT Y`); a birth or baptism more than 110 years ago; a marriage more than 90 years ago; a child born more than 90 years ago; or, when their own birth is unknown, a parent born more than 130 years ago. A person born after 1930 with no death record stays living. Anyone else, including someone with no dates and no qualifying relatives, is a living placeholder. See [PRIVACY.md](../PRIVACY.md).
+
 By default, living and possibly living people are `1 NAME Living /Private/` stubs with sex and family links only. In JSON they have `living_placeholder: true`, `living_published: false`, name `Living /Private/`, and empty timeline, notes, citations, and media. Families with a living placeholder spouse have `has_living_spouse: true` and no marriage events, notes, citations, or media. The text `[Private]` in notes and citations marks a living person whose name was removed.
 
 A living person listed in the private opt-in allowlist (`living-allowlist.csv`, outside this repository) is published in full, with names, facts, citations, and media. The published GEDCOM marks that person with `1 _LIVING Y`. In JSON they have `living_placeholder: false` and `living_published: true`. They have no death event. The allowlist starts empty, so every living person in the current data is a placeholder.

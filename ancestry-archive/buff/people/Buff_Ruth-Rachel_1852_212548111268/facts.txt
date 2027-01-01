@@ -1,0 +1,184 @@
+Name: Ruth (Rachel) Buff
+Person ID: 212548111268
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212548111268/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Ruth (Rachel) Buff
+
+BIRTH 1852 • Vilnius, Lithuania
+
+DEATH 1891 • Vilnius, Vilniaus, Lithuania
+
+2nd great-grandauntAdd tags
+Hints3Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1852
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1852 • Vilnius, Lithuania
+
+1854
+Age
+2
+
+Birth of brother Jacob "Yacov" Buff (1854–1940)
+
+1854 • Ostryna, Grodno, Belarus
+
+1862
+Age
+10
+
+Birth of brother William "Movsha Vulf" Boff (1862–1938)
+
+Apr 1862 • Ostryna, Grodno, Belarus
+
+1862
+Age
+10
+
+Birth of brother Louis "Eliezer Chaim" Buff (1862–1928)
+
+1862 • Ostryna, Grodno, Belarus
+
+1865
+Age
+13
+
+Birth of sister Blyuma Riva Berezovski (1865–)
+
+1865 • Ostryna, Grodno, Belarus
+
+1868
+Age
+16
+
+Birth of brother Isaac Israel "Srol Itzko" Buff (1868–1926)
+
+1868 • Ostryna, Grodno, Belarus
+
+1872
+Age
+20
+
+Birth of sister Tsirlya Berezovski (1872–1880)
+
+1872 • Ostryna, Grodno, Belarus
+
+1874
+Age
+22
+
+Birth of brother Shaya Berezovski (1874–1876)
+
+1874 • Ostryna, Grodno, Belarus
+
+Possible marriage records
+Search
+Close
+
+1876
+Age
+24
+
+Death of brother Shaya Berezovski (1874–1876)
+
+1876 • Ostryna, Grodno, Belarus
+
+1880
+Age
+28
+
+Death of sister Tsirlya Berezovski (1872–1880)
+
+1880 • Ostryna, Grodno, Belarus
+
+1882
+Age
+30
+
+Birth of daughter Sadie Schwartzberg (1882–1964)
+
+1882 • Lithuania
+
+1891
+Age
+39
+
+Select fact
+Death
+
+1891 • Vilnius, Vilniaus, Lithuania
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Abraham Benjamin (Abram Binyamin) Berezovski
+
+1835–1912
+
+Anna (Chana) Cohen
+
+1835–1895
+
+Siblings
+Spouse and children
+Louis (Leiba) Schwartzberg
+
+1854–1912
+
+Sadie Schwartzberg
+
+1882–1964
+
+William Schwartz
+
+1891–1965
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Ruth (Rachel) /Buff/
+    GIVN: Ruth (Rachel)
+    SURN: Buff
+  SEX: F
+  FAMC: @F34@
+  FAMS: @F44@
+  BIRT: 
+    DATE: 1852
+    PLAC: Vilnius, Lithuania
+  DEAT: 
+    DATE: 1891
+    PLAC: Vilnius, Vilniaus, Lithuania
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 152184247761:1030:163403631
+    _APID: 202073314153:1030:158150262
+    _APID: 220010093569:1030:87279474
+    _APID: 242628951320:1030:201837478
+    _APID: 300243356876:1030:88408520
+    _APID: 380157842949:1030:101777192
+    _APID: 432202037482:1030:82097079

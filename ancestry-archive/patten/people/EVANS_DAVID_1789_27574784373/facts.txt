@@ -1,0 +1,289 @@
+Name: DAVID EVANS
+Person ID: 27574784373
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574784373/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+DAVID EVANS
+
+BIRTH 1789 • Wilkes, Georgia, United States
+
+DEATH MAR 1866 • MADISON CO. GA
+
+5th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1789
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1789 • Wilkes, Georgia, United States
+
+Description
+1 source
+
+1812
+Age
+23
+
+Select fact
+Marriage
+
+19 Nov 1812 • Madison, Morgan, Georgia, USA
+
+MARY HAWKINS ALLEN
+
+1795–1880
+
+3 sources
+
+1820
+Age
+31
+
+Select fact
+Residence
+
+1820 • Madison, Georgia, United States
+
+Description
+1 source
+
+1830
+Age
+41
+
+Select fact
+Residence
+
+1830 • Madison, Georgia, USA
+
+Description
+1 source
+
+1832
+Age
+43
+
+Birth of daughter Susan Evans (1832–1910)
+
+25 Nov 1832 • Madison, Georgia, United States
+
+1838
+Age
+49
+
+Death of father Thomas Evans (1750–1838)
+
+1838 • Madison, Georgia, USA
+
+1840
+Age
+51
+
+Select fact
+Residence
+
+1840 • Williford, Madison, Georgia, USA
+
+Description
+1 source
+
+1841
+Age
+52
+
+Death of mother Martha Crenshaw (1759–1841)
+
+11 Nov 1841 • Troup, Georgia, United States
+
+1850
+Age
+61
+
+Select fact
+Residence
+
+21 Nov 1850 • Subdivision 56, Madison, Georgia, USA
+
+Description
+2 sources
+
+1866
+Age
+77
+
+Select fact
+Death
+
+Mar 1866 • MADISON CO. GA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1820 United States Federal Census
+
+Select source
+
+1830 United States Federal Census
+
+Select source
+
+1840 United States Federal Census
+
+Select source
+
+1850 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Georgia Marriages to 1850
+
+Select source
+
+Georgia Marriages, 1699-1944
+
+Select source
+
+Georgia, Marriage Records From Select Counties, 1828-1978
+
+Select source
+
+U.S., Selected Federal Census Non-Population Schedules, 1850-1880
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Thomas Evans
+
+1750–1838
+
+Martha Crenshaw
+
+1759–1841
+
+Spouse and children
+MARY HAWKINS ALLEN
+
+1795–1880
+
+Susan Evans
+
+1832–1910
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME DAVID /EVANS/
+  2 GIVN DAVID
+  2 SURN EVANS
+  2 SOUR @S306584965@
+  3 PAGE Census Year: 1850; Census Place: Subdivision 56, Madison, Georgia; Archive Collection Number: T1137; Roll: T1137:3; Page: 383; Line: 4; Schedule Type: Agriculture
+  3 _APID 1,1276::5229905
+  2 SOUR @S_964092069@
+  3 _APID 1,2085::131145
+  2 SOUR @S_964089717@
+  3 _APID 1,4766::893324
+  2 SOUR @S306580068@
+  3 PAGE 1820 U S Census; Census Place: Madison, Georgia; Page: 46; NARA Roll: M33_9; Image: 73
+  3 _APID 1,7734::1480319
+  2 SOUR @S_964089666@
+  3 _APID 1,7839::60978
+  2 SOUR @S_964085763@
+  3 PAGE Year: 1850; Census Place: Subdivision 56, Madison, Georgia; Roll: M432_76; Page: 200A; Image: 410
+  3 _APID 1,8054::18799340
+  2 SOUR @S_964048259@
+  3 PAGE Year: 1840; Census Place: Williford, Madison, Georgia; Roll: 46; Page: 38; Image: 660; Family History Library Film: 0007045
+  3 _APID 1,8057::3647985
+  2 SOUR @S_964048230@
+  3 PAGE 1830; Census Place: Madison, Georgia; Series: M19; Roll: 19; Page: 102; Family History Library Film: 0007039
+  3 _APID 1,8058::1851246
+  1 SEX M
+  1 FAMC @F73@
+  1 FAMS @F97@
+  1 BIRT
+  2 DATE 1789
+  2 PLAC Wilkes, Georgia, United States
+  2 SOUR @S_964085763@
+  3 PAGE Year: 1850; Census Place: Subdivision 56, Madison, Georgia; Roll: M432_76; Page: 200A; Image: 410
+  3 _APID 1,8054::18799340
+  1 RESI
+  2 DATE 1820
+  2 PLAC Madison, Georgia, United States
+  2 SOUR @S306580068@
+  3 PAGE 1820 U S Census; Census Place: Madison, Georgia; Page: 46; NARA Roll: M33_9; Image: 73
+  3 _APID 1,7734::1480319
+  1 RESI
+  2 DATE 1830
+  2 PLAC Madison, Georgia, USA
+  2 SOUR @S_964048230@
+  3 PAGE 1830; Census Place: Madison, Georgia; Series: M19; Roll: 19; Page: 102; Family History Library Film: 0007039
+  3 _APID 1,8058::1851246
+  1 RESI
+  2 DATE 1840
+  2 PLAC Williford, Madison, Georgia, USA
+  2 SOUR @S_964048259@
+  3 PAGE Year: 1840; Census Place: Williford, Madison, Georgia; Roll: 46; Page: 38; Image: 660; Family History Library Film: 0007045
+  3 _APID 1,8057::3647985
+  1 RESI
+  2 DATE 21 Nov 1850
+  2 PLAC Subdivision 56, Madison, Georgia, USA
+  2 SOUR @S306584965@
+  3 PAGE Census Year: 1850; Census Place: Subdivision 56, Madison, Georgia; Archive Collection Number: T1137; Roll: T1137:3; Page: 383; Line: 4; Schedule Type: Agriculture
+  3 _APID 1,1276::5229905
+  2 SOUR @S_964085763@
+  3 PAGE Year: 1850; Census Place: Subdivision 56, Madison, Georgia; Roll: M432_76; Page: 200A; Image: 410
+  3 _APID 1,8054::18799340
+  1 DEAT
+  2 DATE Mar 1866
+  2 PLAC MADISON CO. GA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID -675333023:1030:9576075
+  2 _APID 6159376084:1030:7383701
+  2 _APID 18566606708:1030:33996872
+  2 _APID 19086461111:1030:37343632
+  2 _APID 24015910912:1030:10877271
+  2 _APID 24072909800:1030:6503914
+  2 _APID 24443810452:1030:65625
+  1 SOUR @S306584965@
+  2 PAGE Census Year: 1850; Census Place: Subdivision 56, Madison, Georgia; Archive Collection Number: T1137; Roll: T1137:3; Page: 383; Line: 4; Schedule Type: Agriculture
+  2 _APID 1,1276::5229905
+  1 SOUR @S_964092069@
+  2 _APID 1,2085::131145
+  1 SOUR @S_964089717@
+  2 _APID 1,4766::893324
+  1 SOUR @S306580068@
+  2 PAGE 1820 U S Census; Census Place: Madison, Georgia; Page: 46; NARA Roll: M33_9; Image: 73
+  2 _APID 1,7734::1480319
+  1 SOUR @S_964089666@
+  2 _APID 1,7839::60978
+  1 SOUR @S_964085763@
+  2 PAGE Year: 1850; Census Place: Subdivision 56, Madison, Georgia; Roll: M432_76; Page: 200A; Image: 410
+  2 _APID 1,8054::18799340
+  1 SOUR @S_964048259@
+  2 PAGE Year: 1840; Census Place: Williford, Madison, Georgia; Roll: 46; Page: 38; Image: 660; Family History Library Film: 0007045
+  2 _APID 1,8057::3647985
+  1 SOUR @S_964048230@
+  2 PAGE 1830; Census Place: Madison, Georgia; Series: M19; Roll: 19; Page: 102; Family History Library Film: 0007039
+  2 _APID 1,8058::1851246

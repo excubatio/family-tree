@@ -9029,7 +9029,17 @@
 2 SOUR @S_GEN_USCENS@
 3 PAGE 1880 US census, Madison Co., GA, dwelling 7: Caruthers Walton, 30; Narcissa D, wife, 22; Mary T, Daughter, 3; Mattie C, Daughter, 7/12; archive Carithers_Walton-Walt-Monroe_1849_1836718292/record-6742-12853057.jpg (image read)
 0 @I_PATN_16@ INDI
+1 NAME Dallas R. /Carithers/
+2 GIVN Dallas R.
+2 SURN Carithers
+2 SOUR @S_LOU_3@
+3 PAGE 1910 US census, Madison County, Georgia, 204 Danielsville district, lines 58-59: Dallas R Carithers, head, 20, first marriage; Emma, wife, 24, married 1 year, 0 children, born Georgia. FamilySearch 
+4 CONC https://www.familysearch.org/ark:/61903/1:1:ML2P-R4T; image https://www.familysearch.org/ark:/61903/3:1:33SQ-GRJR-FD7 (image read)
+2 SOUR @S_LOU_4@
+3 PAGE United States, Social Security Numerical Identification Files (NUMIDENT), 1936-2007, FamilySearch; Estelle Carithers Smith, born 5 Jun 1910, Danielsville, Georgia; father Dallas Carithers; mother 
+4 CONC Emma L Patton. https://www.familysearch.org/ark:/61903/1:1:6KSV-8LSN. Supports the marriage of Dallas R. Carithers and Lou Emma Patten and identifies Lou Emma.
 1 NAME Dallis /Carithers/
+2 TYPE aka
 2 GIVN Dallis
 2 SURN Carithers
 2 SOUR @S_GEN_USCENS@
@@ -9043,6 +9053,9 @@
 2 SOUR @S_GEN_USCENS@
 3 PAGE 1900 US census, Danielsville District, Madison Co., GA, sheet 7, dwelling 114: Carothers Walton M, head, June 1849; Narcissus, wife, June 1857; Amand, Daughter, Oct 1886; Dallis, Son, Feb 1890; Clara M, Daughter, Sept 1898; Benton
 4 CONC Sarah, Mother (of the wife; 1910 calls her mother-in-law), Jan 1825; archive Carithers_Walton-Walt-Monroe_1849_1836718292/record-7602-54654567.jpg (image read); Dallis, Son, born Feb 1890
+2 SOUR @S_LOU_3@
+3 PAGE 1910 US census, Madison County, Georgia, 204 Danielsville district, lines 58-59: Dallas R Carithers, head, 20, first marriage; Emma, wife, 24, married 1 year, 0 children, born Georgia. FamilySearch 
+4 CONC https://www.familysearch.org/ark:/61903/1:1:ML2P-R4T; image https://www.familysearch.org/ark:/61903/3:1:33SQ-GRJR-FD7 (image read)
 1 RESI
 2 DATE 1900
 2 PLAC Danielsville District, Madison County, Georgia, USA
@@ -9054,6 +9067,27 @@
 2 SOUR @S_GEN_USCENS@
 3 PAGE 1900 US census, Danielsville District, Madison Co., GA, sheet 7, dwelling 114: Carothers Walton M, head, June 1849; Narcissus, wife, June 1857; Amand, Daughter, Oct 1886; Dallis, Son, Feb 1890; Clara M, Daughter, Sept 1898; Benton
 4 CONC Sarah, Mother (of the wife; 1910 calls her mother-in-law), Jan 1825; archive Carithers_Walton-Walt-Monroe_1849_1836718292/record-7602-54654567.jpg (image read)
+1 FAMS @F_LOU_1@
+1 RESI
+2 DATE 1910
+2 PLAC 204 Danielsville district, Madison County, Georgia, USA
+2 SOUR @S_LOU_3@
+3 PAGE 1910 US census, Madison County, Georgia, 204 Danielsville district, lines 58-59: Dallas R Carithers, head, 20, first marriage; Emma, wife, 24, married 1 year, 0 children, born Georgia. FamilySearch 
+4 CONC https://www.familysearch.org/ark:/61903/1:1:ML2P-R4T; image https://www.familysearch.org/ark:/61903/3:1:33SQ-GRJR-FD7 (image read)
+1 SOUR @S_LOU_3@
+2 PAGE 1910 US census, Madison County, Georgia, 204 Danielsville district, lines 58-59: Dallas R Carithers, head, 20, first marriage; Emma, wife, 24, married 1 year, 0 children, born Georgia. FamilySearch 
+3 CONC https://www.familysearch.org/ark:/61903/1:1:ML2P-R4T; image https://www.familysearch.org/ark:/61903/3:1:33SQ-GRJR-FD7 (image read)
+1 SOUR @S_LOU_4@
+2 PAGE United States, Social Security Numerical Identification Files (NUMIDENT), 1936-2007, FamilySearch; Estelle Carithers Smith, born 5 Jun 1910, Danielsville, Georgia; father Dallas Carithers; mother 
+3 CONC Emma L Patton. https://www.familysearch.org/ark:/61903/1:1:6KSV-8LSN. Supports the marriage of Dallas R. Carithers and Lou Emma Patten and identifies Lou Emma.
+1 NOTE Merged 2026-12-31 with former record I_LOU_2. Dallis Carithers, son of Walton M and Narcissus Carothers, born Feb 1890 in Georgia and living in Danielsville District in 1900, was 20 in April 1910. 
+2 CONC Dallas R Carithers, 20, headed a household in the 204 Danielsville district, Madison County, in 1910, with his wife Emma. His parents were still in Danielsville in 1910, and he was no longer in their household.
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1900 US census, Danielsville District, Madison Co., GA, sheet 7, dwelling 114: Carothers Walton M, head, June 1849; Narcissus, wife, June 1857; Amand, Daughter, Oct 1886; Dallis, Son, Feb 1890; Clara M, Daughter, Sept 1898; Benton
+4 CONC Sarah, Mother (of the wife; 1910 calls her mother-in-law), Jan 1825; archive Carithers_Walton-Walt-Monroe_1849_1836718292/record-7602-54654567.jpg (image read)
+2 SOUR @S_LOU_3@
+3 PAGE 1910 US census, Madison County, Georgia, 204 Danielsville district, lines 58-59: Dallas R Carithers, head, 20, first marriage; Emma, wife, 24, married 1 year, 0 children, born Georgia. FamilySearch 
+4 CONC https://www.familysearch.org/ark:/61903/1:1:ML2P-R4T; image https://www.familysearch.org/ark:/61903/3:1:33SQ-GRJR-FD7 (image read)
 0 @I_PATN_17@ INDI
 1 NAME Clara M /Carithers/
 2 GIVN Clara M
@@ -9660,43 +9694,8 @@
 1 SOUR @S_LOU_4@
 2 PAGE United States, Social Security Numerical Identification Files (NUMIDENT), 1936-2007, FamilySearch; Estelle Carithers Smith, born 5 Jun 1910, Danielsville, Georgia; father Dallas Carithers; mother 
 3 CONC Emma L Patton. https://www.familysearch.org/ark:/61903/1:1:6KSV-8LSN. Supports the marriage of Dallas R. Carithers and Lou Emma Patten and identifies Lou Emma.
-0 @I_LOU_2@ INDI
-1 NAME Dallas R. /Carithers/
-2 GIVN Dallas R.
-2 SURN Carithers
-2 SOUR @S_LOU_3@
-3 PAGE 1910 US census, Madison County, Georgia, 204 Danielsville district, lines 58-59: Dallas R Carithers, head, 20, first marriage; Emma, wife, 24, married 1 year, 0 children, born Georgia. FamilySearch 
-4 CONC https://www.familysearch.org/ark:/61903/1:1:ML2P-R4T; image https://www.familysearch.org/ark:/61903/3:1:33SQ-GRJR-FD7 (image read)
-2 SOUR @S_LOU_4@
-3 PAGE United States, Social Security Numerical Identification Files (NUMIDENT), 1936-2007, FamilySearch; Estelle Carithers Smith, born 5 Jun 1910, Danielsville, Georgia; father Dallas Carithers; mother 
-4 CONC Emma L Patton. https://www.familysearch.org/ark:/61903/1:1:6KSV-8LSN. Supports the marriage of Dallas R. Carithers and Lou Emma Patten and identifies Lou Emma.
-1 SEX M
-1 FAMS @F_LOU_1@
-1 BIRT
-2 DATE ABT 1890
-2 NOTE Estimated from his age, 20, in the 1910 census.
-2 SOUR @S_LOU_3@
-3 PAGE 1910 US census, Madison County, Georgia, 204 Danielsville district, lines 58-59: Dallas R Carithers, head, 20, first marriage; Emma, wife, 24, married 1 year, 0 children, born Georgia. FamilySearch 
-4 CONC https://www.familysearch.org/ark:/61903/1:1:ML2P-R4T; image https://www.familysearch.org/ark:/61903/3:1:33SQ-GRJR-FD7 (image read)
-1 RESI
-2 DATE 1910
-2 PLAC 204 Danielsville district, Madison County, Georgia, USA
-2 SOUR @S_LOU_3@
-3 PAGE 1910 US census, Madison County, Georgia, 204 Danielsville district, lines 58-59: Dallas R Carithers, head, 20, first marriage; Emma, wife, 24, married 1 year, 0 children, born Georgia. FamilySearch 
-4 CONC https://www.familysearch.org/ark:/61903/1:1:ML2P-R4T; image https://www.familysearch.org/ark:/61903/3:1:33SQ-GRJR-FD7 (image read)
-1 SOUR @S_LOU_3@
-2 PAGE 1910 US census, Madison County, Georgia, 204 Danielsville district, lines 58-59: Dallas R Carithers, head, 20, first marriage; Emma, wife, 24, married 1 year, 0 children, born Georgia. FamilySearch 
-3 CONC https://www.familysearch.org/ark:/61903/1:1:ML2P-R4T; image https://www.familysearch.org/ark:/61903/3:1:33SQ-GRJR-FD7 (image read)
-1 SOUR @S_LOU_4@
-2 PAGE United States, Social Security Numerical Identification Files (NUMIDENT), 1936-2007, FamilySearch; Estelle Carithers Smith, born 5 Jun 1910, Danielsville, Georgia; father Dallas Carithers; mother 
-3 CONC Emma L Patton. https://www.familysearch.org/ark:/61903/1:1:6KSV-8LSN. Supports the marriage of Dallas R. Carithers and Lou Emma Patten and identifies Lou Emma.
-1 NOTE FLAGGED possible duplicate (2026-12-31): Dallas R. Carithers, age 20 in the 1910 census of the 204 Danielsville district, may be the same man as Dallis Carithers (I_PATN_16), born Feb 1890 to Walton 
-2 CONC M and Narcissus Carothers in Danielsville District according to the 1900 census. No cited record proves they are the same person; the records are kept separate pending verification.
-2 SOUR @S_LOU_3@
-3 PAGE 1910 US census, Madison County, Georgia, 204 Danielsville district, lines 58-59: Dallas R Carithers, head, 20, first marriage; Emma, wife, 24, married 1 year, 0 children, born Georgia. FamilySearch 
-4 CONC https://www.familysearch.org/ark:/61903/1:1:ML2P-R4T; image https://www.familysearch.org/ark:/61903/3:1:33SQ-GRJR-FD7 (image read)
 0 @F_LOU_1@ FAM
-1 HUSB @I_LOU_2@
+1 HUSB @I_PATN_16@
 1 WIFE @I_LOU_1@
 1 MARR
 2 NOTE Married about 1909, according to the 1910 census, which records Emma as married for 1 year and Dallas as in his first marriage. No Madison County marriage record has been found yet.

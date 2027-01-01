@@ -9863,8 +9863,8 @@
   ],
   "meta": {
     "counts": {
-      "citations": 3017,
-      "events": 1087,
+      "citations": 3020,
+      "events": 1090,
       "families": 77,
       "living_placeholders": 52,
       "living_published": 0,
@@ -9888,7 +9888,7 @@
       {
         "file": "gedcom/Patten-verified.ged",
         "header_date": "2026-10-01",
-        "sha256": "2c73ecd6746512df29254bd351ebd55fbfa2b5399382e99018d41e130d308478",
+        "sha256": "d51fe381c9138ecee5ef6a309883ca5d49961fcbb02f1d0b67bac07228a32fef",
         "tree": "patten"
       }
     ]
@@ -51714,6 +51714,41 @@
           "address": null,
           "citations": [
             {
+              "external_refs": [
+                "https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_Jersey%2F43290879-New_Jersey-131115%2F43290879-New_Jersey-131115-0012.jpg/full/full/0/default.jpg",
+                "https://www.familysearch.org/ark:/61903/1:1:6F91-9YDK"
+              ],
+              "media_ids": [],
+              "page": "1950 United States Census, Metuchen, Middlesex County, NJ, enumeration district 12-62, sheet 11, line 5; Grace Jochen, wife, 36, married, born New Jersey; household headed by her husband, with three children. (image read). FamilySearch index",
+              "source_id": "patten:S_NARA_1950",
+              "text": null
+            }
+          ],
+          "date": "1950",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1950"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Relation to Head of House: Wife; Marital Status: Married"
+            }
+          ],
+          "place": "Metuchen, Middlesex, New Jersey, USA",
+          "sort_key": "1950-00-00",
+          "type": "RESI",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
               "external_refs": [],
               "media_ids": [],
               "page": "Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File",
@@ -52192,6 +52227,41 @@
           "notes": [],
           "place": "Middletown, New Jersey, USA",
           "sort_key": "1943-00-00",
+          "type": "RESI",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://1950census.archives.gov/iiif/2/1950census%2F43290879-Virginia%2F43290879-Virginia-129528%2F43290879-Virginia-129528-0004.jpg/full/full/0/default.jpg",
+                "https://www.familysearch.org/ark:/61903/1:1:6XL2-FHDL"
+              ],
+              "media_ids": [],
+              "page": "1950 United States Census, Princess Anne County, VA, enumeration district 77-13, sheet 3, line 21; Frank James Bishoff, head, 24, married, born New Jersey; with wife and one child; yeoman, US Navy. (image read). FamilySearch index",
+              "source_id": "patten:S_NARA_1950",
+              "text": null
+            }
+          ],
+          "date": "1950",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1950"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Relation to Head of House: Head; Marital Status: Married; Occupation: Yeoman, US Navy; FamilySearch index gives the locality as Kemps Landing"
+            }
+          ],
+          "place": "Princess Anne, Virginia, USA",
+          "sort_key": "1950-00-00",
           "type": "RESI",
           "value": null
         },
@@ -74788,6 +74858,41 @@
           "address": null,
           "citations": [
             {
+              "external_refs": [
+                "https://1950census.archives.gov/iiif/2/1950census%2F43290879-South_Carolina%2F43290879-South_Carolina-211549%2F43290879-South_Carolina-211549-0004.jpg/full/full/0/default.jpg",
+                "https://www.familysearch.org/ark:/61903/1:1:6F7X-HMFD"
+              ],
+              "media_ids": [],
+              "page": "1950 United States Census, Greenville, Greenville County, SC, enumeration district 23-126, sheet 3, line 21; A. D. Patton, head, 34, married, born Georgia; with wife and one child. (image read). FamilySearch index",
+              "source_id": "patten:S_NARA_1950",
+              "text": null
+            }
+          ],
+          "date": "1950",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1950"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Relation to Head of House: Head; Marital Status: Married"
+            }
+          ],
+          "place": "Greenville, Greenville County, South Carolina, USA",
+          "sort_key": "1950-00-00",
+          "type": "RESI",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
               "external_refs": [],
               "media_ids": [],
               "page": "South Carolina death certificate, state file 14188, Alan D Patten, died June 18 1963, Greenville, SC; born 2-28-14 (as written); father James D Patten, mother Evie Curithers; informant Mrs Mary Patten; burial Greenville; archivePatten_Alan-Daniel-Sr_1916_1836718736/record-8741-1689688.jpg (image read)",
@@ -82246,7 +82351,10 @@
         "patten:I162220699601",
         "patten:I162221323987",
         "patten:I162221326692",
+        "patten:I162221349633",
+        "patten:I162221351531",
         "patten:I1836730555",
+        "patten:I_PATN_8",
         "patten:I_PATN_9",
         "patten:I_PAT_FW",
         "patten:I_PAT_WHB",

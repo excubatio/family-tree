@@ -5125,6 +5125,13 @@
 1 NOTE Archive verification (2026-12-31): SSA Claims (60901-42657686), SSDI (3693-30809357), and CA Death Index (5180-3676555, indexes only) confirm Grace Marie Jochen, b. 16 May 1913 South Amboy, NJ, d. 11 Jul 1991, parents Micheal W Duggan and Marian Barry.
 2 SOUR @S_ARCH_PAT_08@
 3 PAGE SSA Claims 60901-42657686 & CA Death Index 5180-3676555 (indexes only)
+1 RESI
+2 DATE 1950
+2 PLAC Metuchen, Middlesex, New Jersey, USA
+2 SOUR @S_NARA_1950@
+3 PAGE 1950 United States Census, Metuchen, Middlesex County, NJ, enumeration district 12-62, sheet 11, line 5; Grace Jochen, wife, 36, married, born New Jersey; household headed by her husband, with three children. https://1950census.archives.g
+4 CONC ov/iiif/2/1950census%2F43290879-New_Jersey%2F43290879-New_Jersey-131115%2F43290879-New_Jersey-131115-0012.jpg/full/full/0/default.jpg (image read). FamilySearch index https://www.familysearch.org/ark:/61903/1:1:6F91-9YDK
+2 NOTE Relation to Head of House: Wife; Marital Status: Married
 0 @I162221351397@ INDI
 1 NAME Living /Private/
 1 SEX F
@@ -5215,6 +5222,13 @@
 1 SOUR @S340086909@
 2 PAGE News Record; Publication Date: 2/ Aug/ 2011; Publication Place: Greensboro, North Carolina, USA; URL: http://obituaries.news-record.com/obituaries/news-record/obituary.aspx?n=frank-james-bishoff&amp;pid=152837721
 2 _APID 1,7545::24989778
+1 RESI
+2 DATE 1950
+2 PLAC Princess Anne, Virginia, USA
+2 SOUR @S_NARA_1950@
+3 PAGE 1950 United States Census, Princess Anne County, VA, enumeration district 77-13, sheet 3, line 21; Frank James Bishoff, head, 24, married, born New Jersey; with wife and one child; yeoman, US Navy. https://1950census.archives.gov/iiif/2/1
+4 CONC 950census%2F43290879-Virginia%2F43290879-Virginia-129528%2F43290879-Virginia-129528-0004.jpg/full/full/0/default.jpg (image read). FamilySearch index https://www.familysearch.org/ark:/61903/1:1:6XL2-FHDL
+2 NOTE Relation to Head of House: Head; Marital Status: Married; Occupation: Yeoman, US Navy; FamilySearch index gives the locality as Kemps Landing
 0 @I162221351653@ INDI
 1 NAME Living /Private/
 1 SEX M
@@ -9262,6 +9276,13 @@
 2 SOUR @S_PATN_1@
 3 PAGE South Carolina death certificate, state file 14188, Alan D Patten, died June 18 1963, Greenville, SC; born 2-28-14 (as written); father James D Patten, mother Evie Curithers; informant Mrs Mary Patten; burial Greenville; archive
 4 CONC Patten_Alan-Daniel-Sr_1916_1836718736/record-8741-1689688.jpg (image read)
+1 RESI
+2 DATE 1950
+2 PLAC Greenville, Greenville County, South Carolina, USA
+2 SOUR @S_NARA_1950@
+3 PAGE 1950 United States Census, Greenville, Greenville County, SC, enumeration district 23-126, sheet 3, line 21; A. D. Patton, head, 34, married, born Georgia; with wife and one child. https://1950census.archives.gov/iiif/2/1950census%2F43290
+4 CONC 879-South_Carolina%2F43290879-South_Carolina-211549%2F43290879-South_Carolina-211549-0004.jpg/full/full/0/default.jpg (image read). FamilySearch index https://www.familysearch.org/ark:/61903/1:1:6F7X-HMFD
+2 NOTE Relation to Head of House: Head; Marital Status: Married
 0 @I_PATN_9@ INDI
 1 NAME Leroy Dalton /Patten/
 2 GIVN Leroy Dalton

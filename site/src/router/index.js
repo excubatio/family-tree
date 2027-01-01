@@ -1,28 +1,21 @@
 import { createRouter, createWebHashHistory } from 'vue-router';
-import HomeView from '@/views/HomeView.vue';
+import ChartView from '@/views/ChartView.vue';
 import PersonView from '@/views/PersonView.vue';
-import TreeView from '@/views/TreeView.vue';
 import SourceView from '@/views/SourceView.vue';
 import NotFoundView from '@/views/NotFoundView.vue';
 
 const routes = [
   {
     path: '/',
-    name: 'home',
-    component: HomeView,
-    meta: { title: 'Family archive' },
+    name: 'chart',
+    component: ChartView,
+    meta: { title: 'Family tree' },
   },
   {
     path: '/person/:id',
     name: 'person',
     component: PersonView,
     meta: { title: 'Person' },
-  },
-  {
-    path: '/tree/:id',
-    name: 'tree',
-    component: TreeView,
-    meta: { title: 'Family tree' },
   },
   {
     path: '/source/:id',

@@ -1,9 +1,10 @@
-import { stat } from 'node:fs/promises';
+import { stat, readFile } from 'node:fs/promises';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, URL } from 'node:url';
 import { defineConfig } from 'vite';
 import vue from '@vitejs/plugin-vue';
+import { toSlimTree } from './src/lib/slimTree.js';
 
 const repoRoot = fileURLToPath(new URL('..', import.meta.url));
 
@@ -27,12 +28,14 @@ const MIME_TYPES = {
 
 /**
  * Serves the generated data and published media straight from the repository
- * root during `npm run dev`, without copying anything. The production build
- * copies the same paths into dist/ (scripts/prepare-build.mjs), so the app
- * always resolves them relative to the site root.
+ * root during `npm run dev`, without copying anything. data/tree.json is
+ * synthesized on first request by slicing data/family.json. The production
+ * build writes the same paths into dist/ (scripts/prepare-build.mjs), so the
+ * app always resolves them relative to the site root.
  */
 function familyArchiveDevPlugin() {
   const prefixes = ['/data/', '/ancestry-archive/', '/records/', '/media/'];
+  let slimTreeCache = null;
 
   return {
     name: 'family-archive-dev-server',
@@ -44,6 +47,16 @@ function familyArchiveDevPlugin() {
             return;
           }
           const pathname = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
+          if (pathname === '/data/tree.json') {
+            if (!slimTreeCache) {
+              const raw = await readFile(path.join(repoRoot, 'data', 'family.json'), 'utf8');
+              slimTreeCache = JSON.stringify(toSlimTree(JSON.parse(raw)));
+            }
+            res.setHeader('Content-Type', 'application/json; charset=utf-8');
+            res.setHeader('Content-Length', Buffer.byteLength(slimTreeCache));
+            res.end(slimTreeCache);
+            return;
+          }
           if (!prefixes.some((prefix) => pathname.startsWith(prefix))) {
             next();
             return;

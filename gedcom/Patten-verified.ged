@@ -1342,6 +1342,9 @@
 3 PAGE National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: 95-68 Randald, Gregory, South Dakota; Roll: 1693; Page: 2; Enumeration District: 27-31
 3 _APID 1,62308::8443142
 2 NOTE Occupation: Farmer; Relation to Head of House: Head; Marital Status: Married
+2 SOUR @S_NARA_1950@
+3 PAGE 1950 United States Census, Fairfax Township, Gregory County, SD, enumeration district 27-31, sheet 2, line 4; Thomas F. Donlin, head, 47, married, born South Dakota. https://1950census.archives.gov/iiif/2/1950census%2F43290879-South_Dakot
+4 CONC a%2F43290879-South_Dakota-065325%2F43290879-South_Dakota-065325-0004.jpg/full/full/0/default.jpg (image read)
 1 RESI
 2 DATE Abt 1953
 2 PLAC Fort Randall S D
@@ -4743,6 +4746,9 @@
 3 PAGE National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: 95-68 Randald, Gregory, South Dakota; Roll: 1693; Page: 2; Enumeration District: 27-31
 3 _APID 1,62308::8443143
 2 NOTE Relation to Head of House: Wife; Marital Status: Married
+2 SOUR @S_NARA_1950@
+3 PAGE 1950 United States Census, Fairfax Township, Gregory County, SD, enumeration district 27-31, sheet 2, line 5; Hildegarde Donlin, wife, 45, married, born Nebraska. https://1950census.archives.gov/iiif/2/1950census%2F43290879-South_Dakota%2
+4 CONC F43290879-South_Dakota-065325%2F43290879-South_Dakota-065325-0004.jpg/full/full/0/default.jpg (image read)
 1 RESI
 2 DATE 1956
 2 PLAC South Dakota
@@ -10094,4 +10100,8 @@
 1 SOUR @S_LOU_4@
 2 PAGE United States, Social Security Numerical Identification Files (NUMIDENT), 1936-2007, FamilySearch; Estelle Carithers Smith, born 5 Jun 1910, Danielsville, Georgia; father Dallas Carithers; mother 
 3 CONC Emma L Patton. https://www.familysearch.org/ark:/61903/1:1:6KSV-8LSN. Supports the marriage of Dallas R. Carithers and Lou Emma Patten and identifies Lou Emma.
+0 @S_NARA_1950@ SOUR
+1 TITL 1950 United States Federal Census, National Archives
+1 AUTH United States Bureau of the Census
+1 PUBL National Archives and Records Administration, https://1950census.archives.gov/
 0 TRLR

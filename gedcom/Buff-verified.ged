@@ -1577,6 +1577,9 @@
 2 SOUR @S647630244@
 3 PAGE 1950 United States Federal Census; National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Rochester, Monroe
 4 CONC , New York; Roll: 4018; Page: 1; Enumeration District: 69-98; Louis Buff, head, line 15; Ancestry image 43290879-New_York-150476-0002.jpg; https://www.ancestry.com/search/collections/62308/records/289016856
+2 SOUR @S_NARA_1950@
+3 PAGE 1950 United States Census, Rochester, Monroe County, NY, enumeration district 69-98, sheet 1, line 15, 46 Morris St; Louis Buff, head, 59. https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-150476%2F
+4 CONC 43290879-New_York-150476-0002.jpg/full/full/0/default.jpg (image read)
 1 RESI
 2 DATE Before 1951
 2 PLAC New York
@@ -2439,6 +2442,14 @@
 2 _APID 1,60525::147513953
 1 SOUR @S598762103@
 2 _APID 1,60901::801675146
+1 RESI
+2 ADDR 46 Morris St
+2 DATE 1950
+2 PLAC Rochester, Monroe, New York, USA
+2 NOTE Relation to Head of House: Sister
+2 SOUR @S_NARA_1950@
+3 PAGE 1950 United States Census, Rochester, Monroe County, NY, enumeration district 69-98, sheet 1, line 19, 46 Morris St; Rose Buff, sister, 53, born Russia. https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_
+4 CONC York-150476%2F43290879-New_York-150476-0002.jpg/full/full/0/default.jpg (image read)
 0 @I212219738991@ INDI
 1 NAME Morrie /Buff/
 2 GIVN Morrie
@@ -2615,6 +2626,9 @@
 2 PLAC Rochester, Monroe, New York, USA
 2 SOUR @S647630244@
 3 _APID 1,62308::289016857
+2 SOUR @S_NARA_1950@
+3 PAGE 1950 United States Census, Rochester, Monroe County, NY, enumeration district 69-98, sheet 1, line 16, 46 Morris St; Jennie Buff, wife, 49, born Russia. https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_
+4 CONC York-150476%2F43290879-New_York-150476-0002.jpg/full/full/0/default.jpg (image read)
 1 DEAT
 2 DATE 1971
 2 SOUR @S598763290@
@@ -3074,6 +3088,9 @@
 2 PLAC Rochester, Monroe, New York, USA
 2 SOUR @S647630244@
 3 _APID 1,62308::289016858
+2 SOUR @S_NARA_1950@
+3 PAGE 1950 United States Census, Rochester, Monroe County, NY, enumeration district 69-98, sheet 1, line 17, 46 Morris St; Joseph Buff, son, 27, born New York. https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New
+4 CONC _York-150476%2F43290879-New_York-150476-0002.jpg/full/full/0/default.jpg (image read)
 1 DEAT
 2 DATE 2 Mar 1998
 2 PLAC Rochester, Monroe, New York, USA
@@ -4127,6 +4144,15 @@
 1 SOUR @S-William-obituary-1938@
 2 PAGE The Utica Daily Press, Friday, 14 October 1938, "William Boff, 64, dies; tailor"; photo added by Frank K on 27 May 2020 to Find a Grave memorial 210510578, https://www.findagrave.c
 3 CONC om/memorial/210510578/william-boff; son Arthur Boff, Syracuse
+1 RESI
+2 DATE 1950
+2 PLAC Syracuse, Onondaga, New York, USA
+2 NOTE Relation to Head of House: Head
+2 SOUR @S_NARA_1950@
+3 PAGE 1950 United States Census, Syracuse, Onondaga County, NY, enumeration district 71-276, sheet 1, line 21; Arthur Boff, head, 64, married, born New York; wife Anna on line 22. https://1950census.archives.gov/iiif/2/1950census%2F43290879-New
+4 CONC _York%2F43290879-New_York-064097%2F43290879-New_York-064097-0008.jpg/full/full/0/default.jpg (image read)
+2 SOUR @S598763290@
+3 PAGE Find a Grave index, Arthur Boff, spouse Anna Boff; supports identification with this census household. https://www.findagrave.com/memorial/210510026/arthur-boff
 0 @I212548111857@ INDI
 1 NAME Meyer /Boff/
 2 GIVN Meyer
@@ -4164,6 +4190,16 @@
 1 SOUR @S-William-obituary-1938@
 2 PAGE The Utica Daily Press, Friday, 14 October 1938, "William Boff, 64, dies; tailor"; photo added by Frank K on 27 May 2020 to Find a Grave memorial 210510578, https://www.findagrave.c
 3 CONC om/memorial/210510578/william-boff; son Myer Boff, Utica
+1 RESI
+2 DATE 1950
+2 PLAC Utica, Oneida, New York, USA
+2 NOTE Relation to Head of House: Head
+2 NOTE The 1950 census records age 53. His recorded birth on 4 April 1891 implies age 58 on 1 April 1950. The age discrepancy is unresolved; identification rests on the unusual name, Utica residence, New York birth, and wife named Diana.
+2 SOUR @S_NARA_1950@
+3 PAGE 1950 United States Census, Utica, Oneida County, NY, enumeration district 73-38, sheet 18, line 22; Myer Boff, head, 53, married, born New York; wife Diana on line 23. https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%
+4 CONC 2F43290879-New_York-036532%2F43290879-New_York-036532-0019.jpg/full/full/0/default.jpg (image read)
+2 SOUR @S598763290@
+3 PAGE Find a Grave index, Meyer Boff, spouse Diana Boff; supports identification with this census household. https://www.findagrave.com/memorial/228936841/meyer-boff
 0 @I212548111858@ INDI
 1 NAME Ruth Lena /Boff/
 2 GIVN Ruth Lena
@@ -9625,4 +9661,8 @@
 1 FILE /home/box/genealogy/records/hyman-buff-1906-declaration.png
 2 FORM png
 2 TITL Hyman Buff, declaration of intention, Monroe County Court, 14 Jul 1906
+0 @S_NARA_1950@ SOUR
+1 TITL 1950 United States Federal Census, National Archives
+1 AUTH United States Bureau of the Census
+1 PUBL National Archives and Records Administration, https://1950census.archives.gov/
 0 TRLR

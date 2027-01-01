@@ -9799,8 +9799,8 @@
   ],
   "meta": {
     "counts": {
-      "citations": 2971,
-      "events": 1060,
+      "citations": 2981,
+      "events": 1063,
       "families": 76,
       "living_placeholders": 52,
       "living_published": 0,
@@ -9808,7 +9808,7 @@
       "media_available": 291,
       "people": 266,
       "repositories": 3,
-      "sources": 229
+      "sources": 231
     },
     "generated": "2026-12-30",
     "generated_note": "Date from the GEDCOM headers, not the clock, so output is reproducible.",
@@ -9818,13 +9818,13 @@
       {
         "file": "gedcom/Buff-verified.ged",
         "header_date": "2026-12-30",
-        "sha256": "42071db92ee7561fc3bbf334927f44e8449b701ae0e56d84d7bab124655545ba",
+        "sha256": "6f1388a0c0bf705118cc4b836236d716cfea8dc17e6b749d8c5b04dde5dfd7bf",
         "tree": "buff"
       },
       {
         "file": "gedcom/Patten-verified.ged",
         "header_date": "2026-10-01",
-        "sha256": "df816580b4fd9a0279b5fcfc5cb43af6b623101bc8344a5f2e67eced9e3c619c",
+        "sha256": "e30e4d8ca23469731bc539e41af7d152358926cc01286e8bcebad19061fa869e",
         "tree": "patten"
       }
     ]
@@ -17077,6 +17077,15 @@
               "page": "1950 United States Federal Census; National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Rochester, Monroe, New York; Roll: 4018; Page: 1; Enumeration District: 69-98; Louis Buff, head, line 15; Ancestry image 43290879-New_York-150476-0002.jpg",
               "source_id": "buff:S647630244",
               "text": null
+            },
+            {
+              "external_refs": [
+                "https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-150476%2F43290879-New_York-150476-0002.jpg/full/full/0/default.jpg"
+              ],
+              "media_ids": [],
+              "page": "1950 United States Census, Rochester, Monroe County, NY, enumeration district 69-98, sheet 1, line 15, 46 Morris St; Louis Buff, head, 59. (image read)",
+              "source_id": "buff:S_NARA_1950",
+              "text": null
             }
           ],
           "date": "1950",
@@ -19997,6 +20006,40 @@
           "value": null
         },
         {
+          "address": "46 Morris St",
+          "citations": [
+            {
+              "external_refs": [
+                "https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-150476%2F43290879-New_York-150476-0002.jpg/full/full/0/default.jpg"
+              ],
+              "media_ids": [],
+              "page": "1950 United States Census, Rochester, Monroe County, NY, enumeration district 69-98, sheet 1, line 19, 46 Morris St; Rose Buff, sister, 53, born Russia. (image read)",
+              "source_id": "buff:S_NARA_1950",
+              "text": null
+            }
+          ],
+          "date": "1950",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1950"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Relation to Head of House: Sister"
+            }
+          ],
+          "place": "Rochester, Monroe, New York, USA",
+          "sort_key": "1950-00-00",
+          "type": "RESI",
+          "value": null
+        },
+        {
           "address": null,
           "citations": [
             {
@@ -21038,6 +21081,15 @@
               "media_ids": [],
               "page": null,
               "source_id": "buff:S647630244",
+              "text": null
+            },
+            {
+              "external_refs": [
+                "https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-150476%2F43290879-New_York-150476-0002.jpg/full/full/0/default.jpg"
+              ],
+              "media_ids": [],
+              "page": "1950 United States Census, Rochester, Monroe County, NY, enumeration district 69-98, sheet 1, line 16, 46 Morris St; Jennie Buff, wife, 49, born Russia. (image read)",
+              "source_id": "buff:S_NARA_1950",
               "text": null
             }
           ],
@@ -22964,6 +23016,15 @@
               "media_ids": [],
               "page": null,
               "source_id": "buff:S647630244",
+              "text": null
+            },
+            {
+              "external_refs": [
+                "https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-150476%2F43290879-New_York-150476-0002.jpg/full/full/0/default.jpg"
+              ],
+              "media_ids": [],
+              "page": "1950 United States Census, Rochester, Monroe County, NY, enumeration district 69-98, sheet 1, line 17, 46 Morris St; Joseph Buff, son, 27, born New York. (image read)",
+              "source_id": "buff:S_NARA_1950",
               "text": null
             }
           ],
@@ -27394,6 +27455,49 @@
           "address": null,
           "citations": [
             {
+              "external_refs": [
+                "https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-064097%2F43290879-New_York-064097-0008.jpg/full/full/0/default.jpg"
+              ],
+              "media_ids": [],
+              "page": "1950 United States Census, Syracuse, Onondaga County, NY, enumeration district 71-276, sheet 1, line 21; Arthur Boff, head, 64, married, born New York; wife Anna on line 22. (image read)",
+              "source_id": "buff:S_NARA_1950",
+              "text": null
+            },
+            {
+              "external_refs": [
+                "https://www.findagrave.com/memorial/210510026/arthur-boff"
+              ],
+              "media_ids": [],
+              "page": "Find a Grave index, Arthur Boff, spouse Anna Boff; supports identification with this census household.",
+              "source_id": "buff:S598763290",
+              "text": null
+            }
+          ],
+          "date": "1950",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1950"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Relation to Head of House: Head"
+            }
+          ],
+          "place": "Syracuse, Onondaga, New York, USA",
+          "sort_key": "1950-00-00",
+          "type": "RESI",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
               "external_refs": [],
               "media_ids": [],
               "page": null,
@@ -27704,6 +27808,53 @@
           "notes": [],
           "place": "Utica, New York",
           "sort_key": "1938-10-14",
+          "type": "RESI",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-036532%2F43290879-New_York-036532-0019.jpg/full/full/0/default.jpg"
+              ],
+              "media_ids": [],
+              "page": "1950 United States Census, Utica, Oneida County, NY, enumeration district 73-38, sheet 18, line 22; Myer Boff, head, 53, married, born New York; wife Diana on line 23. (image read)",
+              "source_id": "buff:S_NARA_1950",
+              "text": null
+            },
+            {
+              "external_refs": [
+                "https://www.findagrave.com/memorial/228936841/meyer-boff"
+              ],
+              "media_ids": [],
+              "page": "Find a Grave index, Meyer Boff, spouse Diana Boff; supports identification with this census household.",
+              "source_id": "buff:S598763290",
+              "text": null
+            }
+          ],
+          "date": "1950",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1950"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Relation to Head of House: Head"
+            },
+            {
+              "kind": "general",
+              "text": "The 1950 census records age 53. His recorded birth on 4 April 1891 implies age 58 on 1 April 1950. The age discrepancy is unresolved; identification rests on the unusual name, Utica residence, New York birth, and wife named Diana."
+            }
+          ],
+          "place": "Utica, Oneida, New York, USA",
+          "sort_key": "1950-00-00",
           "type": "RESI",
           "value": null
         },
@@ -49425,6 +49576,15 @@
               "page": "National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: 95-68 Randald, Gregory, South Dakota; Roll: 1693; Page: 2; Enumeration District: 27-31",
               "source_id": "patten:S388799399",
               "text": null
+            },
+            {
+              "external_refs": [
+                "https://1950census.archives.gov/iiif/2/1950census%2F43290879-South_Dakota%2F43290879-South_Dakota-065325%2F43290879-South_Dakota-065325-0004.jpg/full/full/0/default.jpg"
+              ],
+              "media_ids": [],
+              "page": "1950 United States Census, Fairfax Township, Gregory County, SD, enumeration district 27-31, sheet 2, line 5; Hildegarde Donlin, wife, 45, married, born Nebraska. (image read)",
+              "source_id": "patten:S_NARA_1950",
+              "text": null
             }
           ],
           "date": "1950",
@@ -57467,6 +57627,15 @@
               "media_ids": [],
               "page": "National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: 95-68 Randald, Gregory, South Dakota; Roll: 1693; Page: 2; Enumeration District: 27-31",
               "source_id": "patten:S388799399",
+              "text": null
+            },
+            {
+              "external_refs": [
+                "https://1950census.archives.gov/iiif/2/1950census%2F43290879-South_Dakota%2F43290879-South_Dakota-065325%2F43290879-South_Dakota-065325-0004.jpg/full/full/0/default.jpg"
+              ],
+              "media_ids": [],
+              "page": "1950 United States Census, Fairfax Township, Gregory County, SD, enumeration district 27-31, sheet 2, line 4; Thomas F. Donlin, head, 47, married, born South Dakota. (image read)",
+              "source_id": "patten:S_NARA_1950",
               "text": null
             }
           ],
@@ -78024,6 +78193,28 @@
       "xref": "@S_MCTY_9@"
     },
     {
+      "author": "United States Bureau of the Census",
+      "external_refs": [
+        "https://1950census.archives.gov/"
+      ],
+      "id": "buff:S_NARA_1950",
+      "notes": [],
+      "publication": "National Archives and Records Administration",
+      "repository_ids": [],
+      "supports": [
+        "buff:I212219738457",
+        "buff:I212219738464",
+        "buff:I212219739841",
+        "buff:I212219740552",
+        "buff:I212548111854",
+        "buff:I212548111857"
+      ],
+      "text": null,
+      "title": "1950 United States Federal Census, National Archives",
+      "tree": "buff",
+      "xref": "@S_NARA_1950@"
+    },
+    {
       "author": null,
       "external_refs": [],
       "id": "buff:S_WOOD_1",
@@ -80848,6 +81039,24 @@
       "title": "United States, Social Security Numerical Identification Files (NUMIDENT), 1936-2007, FamilySearch",
       "tree": "patten",
       "xref": "@S_LOU_4@"
+    },
+    {
+      "author": "United States Bureau of the Census",
+      "external_refs": [
+        "https://1950census.archives.gov/"
+      ],
+      "id": "patten:S_NARA_1950",
+      "notes": [],
+      "publication": "National Archives and Records Administration",
+      "repository_ids": [],
+      "supports": [
+        "patten:I162221326692",
+        "patten:I1836730555"
+      ],
+      "text": null,
+      "title": "1950 United States Federal Census, National Archives",
+      "tree": "patten",
+      "xref": "@S_NARA_1950@"
     },
     {
       "author": null,

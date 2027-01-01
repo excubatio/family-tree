@@ -4735,6 +4735,68 @@
       "tree": "patten",
       "wife": "patten:I162220699601",
       "xref": "@F_SCULLY_EP@"
+    },
+    {
+      "children": [
+        {
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:MKBW-RQ1"
+              ],
+              "media_ids": [],
+              "page": "1910 United States Census, Perth Amboy Ward 1, Middlesex, New Jersey, FamilySearch index only (image not viewed): George E. Scully, 32, father, head of household, born England; Ellen Scully, 32, mother, born New Jersey; Edwin P. Scully, 2, son.",
+              "source_id": "patten:S_LOU_3",
+              "text": null
+            },
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:M4TG-Z88"
+              ],
+              "media_ids": [],
+              "page": "1920 United States Census, South Amboy, Middlesex, New Jersey, FamilySearch index only (image not viewed): George E. Scully, 42, head; Ellen Scully, 42; Edwin Parker Scully, 11, in the same household.",
+              "source_id": "patten:S_FS_1920_SCULLY",
+              "text": null
+            }
+          ],
+          "id": "patten:I_SCULLY_EP",
+          "pedigree": "birth"
+        }
+      ],
+      "citations": [
+        {
+          "external_refs": [
+            "https://www.familysearch.org/ark:/61903/1:1:MKBW-RQ1"
+          ],
+          "media_ids": [],
+          "page": "1910 United States Census, Perth Amboy Ward 1, Middlesex, New Jersey, FamilySearch index only (image not viewed): George E. Scully, 32, father, head of household, born England; Ellen Scully, 32, mother, born New Jersey; Edwin P. Scully, 2, son.",
+          "source_id": "patten:S_LOU_3",
+          "text": null
+        },
+        {
+          "external_refs": [
+            "https://www.familysearch.org/ark:/61903/1:1:M4TG-Z88"
+          ],
+          "media_ids": [],
+          "page": "1920 United States Census, South Amboy, Middlesex, New Jersey, FamilySearch index only (image not viewed): George E. Scully, 42, head; Ellen Scully, 42; Edwin Parker Scully, 11, in the same household.",
+          "source_id": "patten:S_FS_1920_SCULLY",
+          "text": null
+        }
+      ],
+      "events": [],
+      "has_living_spouse": false,
+      "husband": "patten:I_SCULLY_GE",
+      "id": "patten:F_SCULLY_GE",
+      "media_ids": [],
+      "notes": [
+        {
+          "kind": "general",
+          "text": "Identification of the George who died in 1961 with Edwin's father is probable, based on matching name and middle initial, birth around 1877, English birth, and South Amboy residence; neither the death index nor the memorial names a wife or children. The 1910 census index gives George's birthplace as England, while Edwin's 1930 census entry says both of his parents were born in New Jersey; this conflict remains unresolved and needs verification."
+        }
+      ],
+      "tree": "patten",
+      "wife": null,
+      "xref": "@F_SCULLY_GE@"
     }
   ],
   "media": [
@@ -9863,16 +9925,16 @@
   ],
   "meta": {
     "counts": {
-      "citations": 3039,
-      "events": 1096,
-      "families": 77,
+      "citations": 3051,
+      "events": 1101,
+      "families": 78,
       "living_placeholders": 52,
       "living_published": 0,
       "media": 394,
       "media_available": 291,
-      "people": 267,
+      "people": 268,
       "repositories": 3,
-      "sources": 240
+      "sources": 242
     },
     "generated": "2026-12-30",
     "generated_note": "Date from the GEDCOM headers, not the clock, so output is reproducible.",
@@ -9888,7 +9950,7 @@
       {
         "file": "gedcom/Patten-verified.ged",
         "header_date": "2026-10-01",
-        "sha256": "4c92fc0c1aa120e2475ebd30fae921a56263b9711b37abf8cd0ed84ac68bc7a9",
+        "sha256": "f6225c11a38143083ae2f1bfb6c95aab3bf5b7eee01580053043a9db05094fe4",
         "tree": "patten"
       }
     ]
@@ -77810,10 +77872,35 @@
         },
         {
           "kind": "general",
-          "text": "The 1910 and 1920 FamilySearch census indexes place Edwin in the household of George E. and Ellen Scully as their son. The 1910 index gives George's birthplace as England, conflicting with the 1930 census statement that both of Edwin's parents were born in New Jersey. Parents not added pending death evidence for Ellen and further verification."
+          "text": "The 1910 and 1920 FamilySearch census indexes place Edwin in the household of George E. and Ellen Scully as their son. The 1910 index gives George's birthplace as England, conflicting with the 1930 census statement that both of Edwin's parents were born in New Jersey. George was added as his father on 2027-01-01; Ellen remains unadded pending a death record."
         }
       ],
-      "parent_families": [],
+      "parent_families": [
+        {
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:MKBW-RQ1"
+              ],
+              "media_ids": [],
+              "page": "1910 United States Census, Perth Amboy Ward 1, Middlesex, New Jersey, FamilySearch index only (image not viewed): George E. Scully, 32, father, head of household, born England; Ellen Scully, 32, mother, born New Jersey; Edwin P. Scully, 2, son.",
+              "source_id": "patten:S_LOU_3",
+              "text": null
+            },
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:M4TG-Z88"
+              ],
+              "media_ids": [],
+              "page": "1920 United States Census, South Amboy, Middlesex, New Jersey, FamilySearch index only (image not viewed): George E. Scully, 42, head; Ellen Scully, 42; Edwin Parker Scully, 11, in the same household.",
+              "source_id": "patten:S_FS_1920_SCULLY",
+              "text": null
+            }
+          ],
+          "family_id": "patten:F_SCULLY_GE",
+          "pedigree": "birth"
+        }
+      ],
       "sex": "M",
       "spouse_families": [
         "patten:F_SCULLY_EP"
@@ -78046,6 +78133,300 @@
       ],
       "tree": "patten",
       "xref": "@I_SCULLY_EP@"
+    },
+    {
+      "alternate_names": [],
+      "birth": {
+        "citations": [
+          {
+            "external_refs": [
+              "https://www.findagrave.com/memorial/287588638/george-edward-scully"
+            ],
+            "media_ids": [],
+            "page": "Find a Grave memorial 287588638: George Edward Scully, born 31 Jul 1877 in Shipley, West Yorkshire, England, died 11 Apr 1961 in South Amboy, Middlesex County, New Jersey, buried Saint James Cemetery, Jamesburg, Middlesex County, New Jersey. (accessed 2027-01-01).",
+            "source_id": "patten:S_GEN_FG",
+            "text": null
+          },
+          {
+            "external_refs": [
+              "https://sortedbyname.com/letter_s/scully/george_scully.html"
+            ],
+            "media_ids": [],
+            "page": "SortedByName, George Scully: George Scully, Social Security number 155-26-8624 (New Jersey), born 31 July 1877, marked deceased; NUMIDENT life claim dated 20 March 1958 at Perth Amboy, New Jersey district office. (accessed 2027-01-01).",
+            "source_id": "patten:S_SS_NUMIDENT_SBN",
+            "text": null
+          }
+        ],
+        "date": "31 JUL 1877",
+        "date_parsed": {
+          "end": null,
+          "precision": "day",
+          "qualifier": "exact",
+          "sort": "1877-07-31"
+        },
+        "place": "Shipley, West Yorkshire, England"
+      },
+      "burial": {
+        "citations": [
+          {
+            "external_refs": [
+              "https://www.findagrave.com/memorial/287588638/george-edward-scully"
+            ],
+            "media_ids": [],
+            "page": "Find a Grave memorial 287588638: George Edward Scully, born 31 Jul 1877 in Shipley, West Yorkshire, England, died 11 Apr 1961 in South Amboy, Middlesex County, New Jersey, buried Saint James Cemetery, Jamesburg, Middlesex County, New Jersey. (accessed 2027-01-01).",
+            "source_id": "patten:S_GEN_FG",
+            "text": null
+          }
+        ],
+        "date": null,
+        "date_parsed": {
+          "end": null,
+          "precision": "unknown",
+          "qualifier": "exact",
+          "sort": null
+        },
+        "place": "Saint James Cemetery, Jamesburg, Middlesex, New Jersey, USA"
+      },
+      "citations": [],
+      "death": {
+        "citations": [
+          {
+            "external_refs": [
+              "https://archive.org/details/NJ_Death_Index_1961_N-Z/page/n178/mode/1up",
+              "https://archive.org/details/NewJerseyDOHLocalityCodes1949-1984"
+            ],
+            "media_ids": [],
+            "page": "New Jersey Death Index, 1961, surnames N-Z: George E. Scully, state file no. 18454, place of death 12634, place of residence 12634, died April 1961. Locality code 1263 is South Amboy City, Middlesex County (New Jersey Department of Health locality codes, 1949-1984). Reclaim The Records, Internet Archive, image n178: (image read). Locality codes",
+            "source_id": "patten:S_NJ_DEATH_RTR",
+            "text": null
+          },
+          {
+            "external_refs": [
+              "https://www.findagrave.com/memorial/287588638/george-edward-scully"
+            ],
+            "media_ids": [],
+            "page": "Find a Grave memorial 287588638: George Edward Scully, born 31 Jul 1877 in Shipley, West Yorkshire, England, died 11 Apr 1961 in South Amboy, Middlesex County, New Jersey, buried Saint James Cemetery, Jamesburg, Middlesex County, New Jersey. (accessed 2027-01-01).",
+            "source_id": "patten:S_GEN_FG",
+            "text": null
+          }
+        ],
+        "date": "11 APR 1961",
+        "date_parsed": {
+          "end": null,
+          "precision": "day",
+          "qualifier": "exact",
+          "sort": "1961-04-11"
+        },
+        "place": "South Amboy, Middlesex, New Jersey, USA"
+      },
+      "id": "patten:I_SCULLY_GE",
+      "links": [],
+      "living_placeholder": false,
+      "living_published": false,
+      "media_ids": [],
+      "name": {
+        "citations": [
+          {
+            "external_refs": [
+              "https://www.findagrave.com/memorial/287588638/george-edward-scully"
+            ],
+            "media_ids": [],
+            "page": "Find a Grave memorial 287588638: George Edward Scully, born 31 Jul 1877 in Shipley, West Yorkshire, England, died 11 Apr 1961 in South Amboy, Middlesex County, New Jersey, buried Saint James Cemetery, Jamesburg, Middlesex County, New Jersey. (accessed 2027-01-01).",
+            "source_id": "patten:S_GEN_FG",
+            "text": null
+          }
+        ],
+        "full": "George Edward Scully",
+        "gedcom": "George Edward /Scully/",
+        "given": "George Edward",
+        "nickname": null,
+        "suffix": null,
+        "surname": "Scully",
+        "type": null
+      },
+      "notes": [
+        {
+          "kind": "general",
+          "text": "Wife Ellen Scully, born New Jersey, recorded in the 1910 and 1920 censuses; her maiden name and death record are unknown and she has not been added as a person."
+        },
+        {
+          "kind": "general",
+          "text": "Identification of the George who died in 1961 with Edwin's father is probable, based on matching name and middle initial, birth around 1877, English birth, and South Amboy residence; neither the death index nor the memorial names a wife or children. The 1910 census index gives George's birthplace as England, while Edwin's 1930 census entry says both of his parents were born in New Jersey; this conflict remains unresolved and needs verification."
+        }
+      ],
+      "parent_families": [],
+      "sex": "M",
+      "spouse_families": [
+        "patten:F_SCULLY_GE"
+      ],
+      "timeline": [
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.findagrave.com/memorial/287588638/george-edward-scully"
+              ],
+              "media_ids": [],
+              "page": "Find a Grave memorial 287588638: George Edward Scully, born 31 Jul 1877 in Shipley, West Yorkshire, England, died 11 Apr 1961 in South Amboy, Middlesex County, New Jersey, buried Saint James Cemetery, Jamesburg, Middlesex County, New Jersey. (accessed 2027-01-01).",
+              "source_id": "patten:S_GEN_FG",
+              "text": null
+            },
+            {
+              "external_refs": [
+                "https://sortedbyname.com/letter_s/scully/george_scully.html"
+              ],
+              "media_ids": [],
+              "page": "SortedByName, George Scully: George Scully, Social Security number 155-26-8624 (New Jersey), born 31 July 1877, marked deceased; NUMIDENT life claim dated 20 March 1958 at Perth Amboy, New Jersey district office. (accessed 2027-01-01).",
+              "source_id": "patten:S_SS_NUMIDENT_SBN",
+              "text": null
+            }
+          ],
+          "date": "31 JUL 1877",
+          "date_parsed": {
+            "end": null,
+            "precision": "day",
+            "qualifier": "exact",
+            "sort": "1877-07-31"
+          },
+          "event_type": null,
+          "label": "Birth",
+          "media_ids": [],
+          "notes": [],
+          "place": "Shipley, West Yorkshire, England",
+          "sort_key": "1877-07-31",
+          "type": "BIRT",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:MKBW-RQ1"
+              ],
+              "media_ids": [],
+              "page": "1910 United States Census, Perth Amboy Ward 1, Middlesex, New Jersey, FamilySearch index only (image not viewed): George E. Scully, 32, father, head of household, born England; Ellen Scully, 32, mother, born New Jersey; Edwin P. Scully, 2, son.",
+              "source_id": "patten:S_LOU_3",
+              "text": null
+            }
+          ],
+          "date": "1910",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1910"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [],
+          "place": "Perth Amboy Ward 1, Middlesex, New Jersey, USA",
+          "sort_key": "1910-00-00",
+          "type": "RESI",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:M4TG-Z88"
+              ],
+              "media_ids": [],
+              "page": "1920 United States Census, South Amboy, Middlesex, New Jersey, FamilySearch index only (image not viewed): George E. Scully, 42, head; Ellen Scully, 42; Edwin Parker Scully, 11, in the same household.",
+              "source_id": "patten:S_FS_1920_SCULLY",
+              "text": null
+            }
+          ],
+          "date": "1920",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1920"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [],
+          "place": "South Amboy, Middlesex, New Jersey, USA",
+          "sort_key": "1920-00-00",
+          "type": "RESI",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://archive.org/details/NJ_Death_Index_1961_N-Z/page/n178/mode/1up",
+                "https://archive.org/details/NewJerseyDOHLocalityCodes1949-1984"
+              ],
+              "media_ids": [],
+              "page": "New Jersey Death Index, 1961, surnames N-Z: George E. Scully, state file no. 18454, place of death 12634, place of residence 12634, died April 1961. Locality code 1263 is South Amboy City, Middlesex County (New Jersey Department of Health locality codes, 1949-1984). Reclaim The Records, Internet Archive, image n178: (image read). Locality codes",
+              "source_id": "patten:S_NJ_DEATH_RTR",
+              "text": null
+            },
+            {
+              "external_refs": [
+                "https://www.findagrave.com/memorial/287588638/george-edward-scully"
+              ],
+              "media_ids": [],
+              "page": "Find a Grave memorial 287588638: George Edward Scully, born 31 Jul 1877 in Shipley, West Yorkshire, England, died 11 Apr 1961 in South Amboy, Middlesex County, New Jersey, buried Saint James Cemetery, Jamesburg, Middlesex County, New Jersey. (accessed 2027-01-01).",
+              "source_id": "patten:S_GEN_FG",
+              "text": null
+            }
+          ],
+          "date": "11 APR 1961",
+          "date_parsed": {
+            "end": null,
+            "precision": "day",
+            "qualifier": "exact",
+            "sort": "1961-04-11"
+          },
+          "event_type": null,
+          "label": "Death",
+          "media_ids": [],
+          "notes": [],
+          "place": "South Amboy, Middlesex, New Jersey, USA",
+          "sort_key": "1961-04-11",
+          "type": "DEAT",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.findagrave.com/memorial/287588638/george-edward-scully"
+              ],
+              "media_ids": [],
+              "page": "Find a Grave memorial 287588638: George Edward Scully, born 31 Jul 1877 in Shipley, West Yorkshire, England, died 11 Apr 1961 in South Amboy, Middlesex County, New Jersey, buried Saint James Cemetery, Jamesburg, Middlesex County, New Jersey. (accessed 2027-01-01).",
+              "source_id": "patten:S_GEN_FG",
+              "text": null
+            }
+          ],
+          "date": null,
+          "date_parsed": {
+            "end": null,
+            "precision": "unknown",
+            "qualifier": "exact",
+            "sort": null
+          },
+          "event_type": null,
+          "label": "Burial",
+          "media_ids": [],
+          "notes": [],
+          "place": "Saint James Cemetery, Jamesburg, Middlesex, New Jersey, USA",
+          "sort_key": null,
+          "type": "BURI",
+          "value": null
+        }
+      ],
+      "tree": "patten",
+      "xref": "@I_SCULLY_GE@"
     }
   ],
   "repositories": [
@@ -82410,7 +82791,9 @@
       "publication": "FamilySearch",
       "repository_ids": [],
       "supports": [
-        "patten:I_SCULLY_EP"
+        "patten:F_SCULLY_GE",
+        "patten:I_SCULLY_EP",
+        "patten:I_SCULLY_GE"
       ],
       "text": null,
       "title": "1920 United States Federal Census, FamilySearch index",
@@ -82462,7 +82845,8 @@
         "patten:I162220551163",
         "patten:I1836664142",
         "patten:I1836722169",
-        "patten:I27574783124"
+        "patten:I27574783124",
+        "patten:I_SCULLY_GE"
       ],
       "text": null,
       "title": "Find a Grave",
@@ -82851,9 +83235,11 @@
       "repository_ids": [],
       "supports": [
         "patten:F_LOU_1",
+        "patten:F_SCULLY_GE",
         "patten:I_LOU_1",
         "patten:I_PATN_16",
-        "patten:I_SCULLY_EP"
+        "patten:I_SCULLY_EP",
+        "patten:I_SCULLY_GE"
       ],
       "text": null,
       "title": "1910 United States Federal Census, FamilySearch",
@@ -82907,6 +83293,21 @@
       "xref": "@S_NARA_1950@"
     },
     {
+      "author": "New Jersey Department of Health",
+      "external_refs": [],
+      "id": "patten:S_NJ_DEATH_RTR",
+      "notes": [],
+      "publication": "Reclaim The Records, Internet Archive",
+      "repository_ids": [],
+      "supports": [
+        "patten:I_SCULLY_GE"
+      ],
+      "text": null,
+      "title": "New Jersey Death Indexes, Reclaim The Records",
+      "tree": "patten",
+      "xref": "@S_NJ_DEATH_RTR@"
+    },
+    {
       "author": "New Jersey Bureau of Vital Statistics",
       "external_refs": [
         "https://archive.org/details/NJ_Marriage_Index_Brides_1920-1929_D-G"
@@ -82954,6 +83355,23 @@
       "title": "Social Security Death Master File, transcribed by SortedByName",
       "tree": "patten",
       "xref": "@S_SS_DMF_SBN@"
+    },
+    {
+      "author": "Social Security Administration",
+      "external_refs": [
+        "https://sortedbyname.com/"
+      ],
+      "id": "patten:S_SS_NUMIDENT_SBN",
+      "notes": [],
+      "publication": "SortedByName",
+      "repository_ids": [],
+      "supports": [
+        "patten:I_SCULLY_GE"
+      ],
+      "text": null,
+      "title": "Social Security NUMIDENT, transcribed by SortedByName",
+      "tree": "patten",
+      "xref": "@S_SS_NUMIDENT_SBN@"
     }
   ]
 }

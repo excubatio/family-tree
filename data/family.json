@@ -557,11 +557,6 @@
       "children": [
         {
           "citations": [],
-          "id": "buff:I212636189803",
-          "pedigree": "birth"
-        },
-        {
-          "citations": [],
           "id": "buff:I212219740544",
           "pedigree": "birth"
         },
@@ -9925,16 +9920,16 @@
   ],
   "meta": {
     "counts": {
-      "citations": 3062,
-      "events": 1105,
+      "citations": 3046,
+      "events": 1097,
       "families": 78,
       "living_placeholders": 52,
       "living_published": 0,
       "media": 394,
       "media_available": 291,
-      "people": 268,
+      "people": 267,
       "repositories": 3,
-      "sources": 245
+      "sources": 242
     },
     "generated": "2026-12-30",
     "generated_note": "Date from the GEDCOM headers, not the clock, so output is reproducible.",
@@ -9944,7 +9939,7 @@
       {
         "file": "gedcom/Buff-verified.ged",
         "header_date": "2026-12-30",
-        "sha256": "79f6dc0b5ad9caafe85d832dc2bb2e6c51a4c9fea4271bd9ce013e37b602cf3d",
+        "sha256": "7a90cb01c723f816889b871fd8aa2cb8ef8d6a31de441dba9842f840b22c2b6c",
         "tree": "buff"
       },
       {
@@ -30075,466 +30070,6 @@
       ],
       "tree": "buff",
       "xref": "@I212548114826@"
-    },
-    {
-      "alternate_names": [
-        {
-          "citations": [
-            {
-              "external_refs": [
-                "https://www.familysearch.org/ark:/61903/1:1:QP8X-CPDC"
-              ],
-              "media_ids": [],
-              "page": "New York, County Naturalization Records, 1791-1980, FamilySearch; Oneida County Supreme Court, petition for naturalization no. 824, \"Jacob Azerkowitz (changed to Jacob Buff)\", tailor, 20 Salina St, Utica; born 20 Sept 1881, Witebsk, Russia; emigrated from Liverpool, England, about 12 Dec 1906; arrived New York 20 Dec 1906 on the Majestic; declaration of intention 7 Sept 1912, Supreme Court, Oneida County; wife Anna Azerkowitz, 32, born Ostrin, Russia; children Israel (15 Dec 1904, Liverpool), Ella (12 May 1906, Liverpool), Sarah (22 Dec 1907, Utica), Joseph (3 July 1909, Utica); witnesses Harry Kanonofsky, 314 Whitesboro St, and Abraham Cohen, 415 Whitesboro St; affidavits signed Jacob Azercovitz, sworn 13 Nov 1914; oath signed Jacob Buff; court order admitting the petition and ordering the name changed to Jacob Buff, 27 Feb 1915; certificate of naturalization 553039. DGS 005400012, images 474-475 (images read 2027-01-01). Index",
-              "source_id": "buff:S_AZERKOWITZ_PETITION",
-              "text": null
-            },
-            {
-              "external_refs": [
-                "https://www.familysearch.org/ark:/61903/1:1:JF66-3Y6"
-              ],
-              "media_ids": [],
-              "page": "New York, Passenger Arrival Lists (Ellis Island), 1892-1924, FamilySearch; S.S. Majestic, sailing from Liverpool 12 Dec 1906, arriving New York 20 Dec 1906, list 5, lines 2-5: Azerkowitz Josef, 28, married, tailor; Hana, 23, wife; Israel, 2; Ettie, 9 months; Russia, Hebrew; last residence Liverpool, England; destination Utica, NY; joining \"Uncle Louis Buff, 150 Whitesboro Street, Utica NY\". Local images records/azerkowitz-1906-manifest-p1.png and azerkowitz-1906-manifest-p2.png (images read). Index",
-              "source_id": "buff:S_MAJESTIC_1906",
-              "text": null
-            }
-          ],
-          "full": "Jacob Azerkowitz",
-          "gedcom": "Jacob /Azerkowitz/",
-          "given": "Jacob",
-          "nickname": null,
-          "suffix": null,
-          "surname": "Azerkowitz",
-          "type": "birth_name"
-        }
-      ],
-      "birth": {
-        "citations": [
-          {
-            "external_refs": [
-              "https://www.familysearch.org/ark:/61903/1:1:QP8X-CPDC"
-            ],
-            "media_ids": [],
-            "page": "New York, County Naturalization Records, 1791-1980, FamilySearch; Oneida County Supreme Court, petition for naturalization no. 824, \"Jacob Azerkowitz (changed to Jacob Buff)\", tailor, 20 Salina St, Utica; born 20 Sept 1881, Witebsk, Russia; emigrated from Liverpool, England, about 12 Dec 1906; arrived New York 20 Dec 1906 on the Majestic; declaration of intention 7 Sept 1912, Supreme Court, Oneida County; wife Anna Azerkowitz, 32, born Ostrin, Russia; children Israel (15 Dec 1904, Liverpool), Ella (12 May 1906, Liverpool), Sarah (22 Dec 1907, Utica), Joseph (3 July 1909, Utica); witnesses Harry Kanonofsky, 314 Whitesboro St, and Abraham Cohen, 415 Whitesboro St; affidavits signed Jacob Azercovitz, sworn 13 Nov 1914; oath signed Jacob Buff; court order admitting the petition and ordering the name changed to Jacob Buff, 27 Feb 1915; certificate of naturalization 553039. DGS 005400012, images 474-475 (images read 2027-01-01). Index",
-            "source_id": "buff:S_AZERKOWITZ_PETITION",
-            "text": null
-          },
-          {
-            "external_refs": [
-              "https://www.familysearch.org/ark:/61903/1:1:QPHB-GGW3"
-            ],
-            "media_ids": [],
-            "page": "New York, County Naturalization Records, 1791-1980, FamilySearch; Oneida County, declaration of intention no. 1385, Jacob Buff, 30, tailor, white, dark complexion, 5 feet 6 inches, 160 pounds, brown hair, gray eyes, no distinguishing marks; born Witebsk, Russia, 20 Sept 1881; resides 20 Salina St, Utica, NY; emigrated from Liverpool, England, on the Majestic; last foreign residence Kisenoff, Russia; arrived New York about 20 Dec 1906; signed Jacob Buff; sworn 7 Sept 1912. DGS 005399989, image 317 (image read 2027-01-01). Index",
-            "source_id": "buff:S_BUFF_DECL_1912",
-            "text": null
-          }
-        ],
-        "date": "20 Sep 1881",
-        "date_parsed": {
-          "end": null,
-          "precision": "day",
-          "qualifier": "exact",
-          "sort": "1881-09-20"
-        },
-        "place": "Vitebsk (Witebsk), Russia"
-      },
-      "burial": {
-        "citations": [
-          {
-            "external_refs": [
-              "https://www.jewishgen.org/search/jowbr-record.php?rec=J_NY_0224649"
-            ],
-            "media_ids": [],
-            "page": "JewishGen International Jewish Cemetery Project JOWBR, Waad Hakolel Stone Road Cemetery, Rochester (USA-10595); Jacob Buff, 1881-1970, spouse Anna. (searched 2027-01-01)",
-            "source_id": "buff:S_JOWBR",
-            "text": null
-          }
-        ],
-        "date": null,
-        "date_parsed": {
-          "end": null,
-          "precision": "unknown",
-          "qualifier": "exact",
-          "sort": null
-        },
-        "place": "Waad Hakolel (Stone Road) Cemetery, Rochester, Monroe County, New York, USA"
-      },
-      "citations": [
-        {
-          "external_refs": [],
-          "media_ids": [],
-          "page": "Ancestry Family Tree",
-          "source_id": "buff:S598763379",
-          "text": null
-        }
-      ],
-      "death": {
-        "citations": [
-          {
-            "external_refs": [
-              "https://www.jewishgen.org/search/jowbr-record.php?rec=J_NY_0224649"
-            ],
-            "media_ids": [],
-            "page": "JewishGen International Jewish Cemetery Project JOWBR, Waad Hakolel Stone Road Cemetery, Rochester (USA-10595); Jacob Buff, 1881-1970, spouse Anna. (searched 2027-01-01)",
-            "source_id": "buff:S_JOWBR",
-            "text": null
-          },
-          {
-            "external_refs": [
-              "https://roccitylibrary.org/death-records/"
-            ],
-            "media_ids": [],
-            "page": "Rochester Public Library Death Records index, Buff, Jacob, death 29 Jul 1970, notice published 30 Jul 1970, Democrat and Chronicle and Times-Union (searched 2027-01-01)",
-            "source_id": "buff:S_RPL_DEATHS",
-            "text": null
-          }
-        ],
-        "date": "29 Jul 1970",
-        "date_parsed": {
-          "end": null,
-          "precision": "day",
-          "qualifier": "exact",
-          "sort": "1970-07-29"
-        },
-        "place": "Rochester, Monroe, New York, USA"
-      },
-      "id": "buff:I212636189803",
-      "links": [],
-      "living_placeholder": false,
-      "living_published": false,
-      "media_ids": [],
-      "name": {
-        "citations": [],
-        "full": "Jacob Buff",
-        "gedcom": "Jacob /Buff/",
-        "given": "Jacob",
-        "nickname": null,
-        "suffix": null,
-        "surname": "Buff",
-        "type": null
-      },
-      "notes": [
-        {
-          "kind": "unverified",
-          "text": "Parentage unresolved, for Garret's decision: this record is still linked as a child of Jacob Buff (1854-1940) and Mariam in family @F36@, but the 1914 petition shows he was born Jacob Azerkowitz and took the name Buff in 1915, and the 1906 manifest says the family was joining \"Uncle Louis Buff\" in Utica. Jacob Sr.'s 1940 funeral notice lists three sons, Louis, William, and Morris, and not Jacob. His wife Anna's maiden name is given as Krain on their daughter Sarah's Social Security records. See Open Questions, \"Was Jacob Buff (1881-1970) a son or a son-in-law of Jacob Buff (1854-1940)?\". The family link was not changed."
-        }
-      ],
-      "parent_families": [
-        {
-          "citations": [],
-          "family_id": "buff:F36",
-          "pedigree": "birth"
-        }
-      ],
-      "sex": "M",
-      "spouse_families": [],
-      "timeline": [
-        {
-          "address": null,
-          "citations": [
-            {
-              "external_refs": [
-                "https://www.familysearch.org/ark:/61903/1:1:QP8X-CPDC"
-              ],
-              "media_ids": [],
-              "page": "New York, County Naturalization Records, 1791-1980, FamilySearch; Oneida County Supreme Court, petition for naturalization no. 824, \"Jacob Azerkowitz (changed to Jacob Buff)\", tailor, 20 Salina St, Utica; born 20 Sept 1881, Witebsk, Russia; emigrated from Liverpool, England, about 12 Dec 1906; arrived New York 20 Dec 1906 on the Majestic; declaration of intention 7 Sept 1912, Supreme Court, Oneida County; wife Anna Azerkowitz, 32, born Ostrin, Russia; children Israel (15 Dec 1904, Liverpool), Ella (12 May 1906, Liverpool), Sarah (22 Dec 1907, Utica), Joseph (3 July 1909, Utica); witnesses Harry Kanonofsky, 314 Whitesboro St, and Abraham Cohen, 415 Whitesboro St; affidavits signed Jacob Azercovitz, sworn 13 Nov 1914; oath signed Jacob Buff; court order admitting the petition and ordering the name changed to Jacob Buff, 27 Feb 1915; certificate of naturalization 553039. DGS 005400012, images 474-475 (images read 2027-01-01). Index",
-              "source_id": "buff:S_AZERKOWITZ_PETITION",
-              "text": null
-            },
-            {
-              "external_refs": [
-                "https://www.familysearch.org/ark:/61903/1:1:QPHB-GGW3"
-              ],
-              "media_ids": [],
-              "page": "New York, County Naturalization Records, 1791-1980, FamilySearch; Oneida County, declaration of intention no. 1385, Jacob Buff, 30, tailor, white, dark complexion, 5 feet 6 inches, 160 pounds, brown hair, gray eyes, no distinguishing marks; born Witebsk, Russia, 20 Sept 1881; resides 20 Salina St, Utica, NY; emigrated from Liverpool, England, on the Majestic; last foreign residence Kisenoff, Russia; arrived New York about 20 Dec 1906; signed Jacob Buff; sworn 7 Sept 1912. DGS 005399989, image 317 (image read 2027-01-01). Index",
-              "source_id": "buff:S_BUFF_DECL_1912",
-              "text": null
-            }
-          ],
-          "date": "20 Sep 1881",
-          "date_parsed": {
-            "end": null,
-            "precision": "day",
-            "qualifier": "exact",
-            "sort": "1881-09-20"
-          },
-          "event_type": null,
-          "label": "Birth",
-          "media_ids": [],
-          "notes": [],
-          "place": "Vitebsk (Witebsk), Russia",
-          "sort_key": "1881-09-20",
-          "type": "BIRT",
-          "value": null
-        },
-        {
-          "address": null,
-          "citations": [
-            {
-              "external_refs": [
-                "https://www.familysearch.org/ark:/61903/1:1:QP8X-CPDC"
-              ],
-              "media_ids": [],
-              "page": "New York, County Naturalization Records, 1791-1980, FamilySearch; Oneida County Supreme Court, petition for naturalization no. 824, \"Jacob Azerkowitz (changed to Jacob Buff)\", tailor, 20 Salina St, Utica; born 20 Sept 1881, Witebsk, Russia; emigrated from Liverpool, England, about 12 Dec 1906; arrived New York 20 Dec 1906 on the Majestic; declaration of intention 7 Sept 1912, Supreme Court, Oneida County; wife Anna Azerkowitz, 32, born Ostrin, Russia; children Israel (15 Dec 1904, Liverpool), Ella (12 May 1906, Liverpool), Sarah (22 Dec 1907, Utica), Joseph (3 July 1909, Utica); witnesses Harry Kanonofsky, 314 Whitesboro St, and Abraham Cohen, 415 Whitesboro St; affidavits signed Jacob Azercovitz, sworn 13 Nov 1914; oath signed Jacob Buff; court order admitting the petition and ordering the name changed to Jacob Buff, 27 Feb 1915; certificate of naturalization 553039. DGS 005400012, images 474-475 (images read 2027-01-01). Index",
-              "source_id": "buff:S_AZERKOWITZ_PETITION",
-              "text": null
-            },
-            {
-              "external_refs": [
-                "https://www.familysearch.org/ark:/61903/1:1:QPHB-GGW3"
-              ],
-              "media_ids": [],
-              "page": "New York, County Naturalization Records, 1791-1980, FamilySearch; Oneida County, declaration of intention no. 1385, Jacob Buff, 30, tailor, white, dark complexion, 5 feet 6 inches, 160 pounds, brown hair, gray eyes, no distinguishing marks; born Witebsk, Russia, 20 Sept 1881; resides 20 Salina St, Utica, NY; emigrated from Liverpool, England, on the Majestic; last foreign residence Kisenoff, Russia; arrived New York about 20 Dec 1906; signed Jacob Buff; sworn 7 Sept 1912. DGS 005399989, image 317 (image read 2027-01-01). Index",
-              "source_id": "buff:S_BUFF_DECL_1912",
-              "text": null
-            },
-            {
-              "external_refs": [
-                "https://www.familysearch.org/ark:/61903/1:1:JF66-3Y6"
-              ],
-              "media_ids": [],
-              "page": "New York, Passenger Arrival Lists (Ellis Island), 1892-1924, FamilySearch; S.S. Majestic, sailing from Liverpool 12 Dec 1906, arriving New York 20 Dec 1906, list 5, lines 2-5: Azerkowitz Josef, 28, married, tailor; Hana, 23, wife; Israel, 2; Ettie, 9 months; Russia, Hebrew; last residence Liverpool, England; destination Utica, NY; joining \"Uncle Louis Buff, 150 Whitesboro Street, Utica NY\". Local images records/azerkowitz-1906-manifest-p1.png and azerkowitz-1906-manifest-p2.png (images read). Index",
-              "source_id": "buff:S_MAJESTIC_1906",
-              "text": null
-            }
-          ],
-          "date": "20 DEC 1906",
-          "date_parsed": {
-            "end": null,
-            "precision": "day",
-            "qualifier": "exact",
-            "sort": "1906-12-20"
-          },
-          "event_type": null,
-          "label": "Immigration",
-          "media_ids": [],
-          "notes": [
-            {
-              "kind": "general",
-              "text": "Arrived on the S.S. Majestic from Liverpool, which sailed 12 Dec 1906. The manifest lists the family as Azerkowitz, bound for Utica, joining \"Uncle Louis Buff, 150 Whitesboro Street, Utica NY\"."
-            }
-          ],
-          "place": "New York, New York, USA",
-          "sort_key": "1906-12-20",
-          "type": "IMMI",
-          "value": null
-        },
-        {
-          "address": null,
-          "citations": [
-            {
-              "external_refs": [
-                "https://www.familysearch.org/ark:/61903/1:1:QPHB-GGW3"
-              ],
-              "media_ids": [],
-              "page": "New York, County Naturalization Records, 1791-1980, FamilySearch; Oneida County, declaration of intention no. 1385, Jacob Buff, 30, tailor, white, dark complexion, 5 feet 6 inches, 160 pounds, brown hair, gray eyes, no distinguishing marks; born Witebsk, Russia, 20 Sept 1881; resides 20 Salina St, Utica, NY; emigrated from Liverpool, England, on the Majestic; last foreign residence Kisenoff, Russia; arrived New York about 20 Dec 1906; signed Jacob Buff; sworn 7 Sept 1912. DGS 005399989, image 317 (image read 2027-01-01). Index",
-              "source_id": "buff:S_BUFF_DECL_1912",
-              "text": null
-            }
-          ],
-          "date": "7 SEP 1912",
-          "date_parsed": {
-            "end": null,
-            "precision": "day",
-            "qualifier": "exact",
-            "sort": "1912-09-07"
-          },
-          "event_type": null,
-          "label": "Naturalization",
-          "media_ids": [],
-          "notes": [
-            {
-              "kind": "general",
-              "text": "Declaration of intention no. 1385, made as Jacob Buff."
-            }
-          ],
-          "place": "Supreme Court, Utica, Oneida County, New York, USA",
-          "sort_key": "1912-09-07",
-          "type": "NATU",
-          "value": null
-        },
-        {
-          "address": null,
-          "citations": [
-            {
-              "external_refs": [
-                "https://www.familysearch.org/ark:/61903/1:1:QPHB-GGW3"
-              ],
-              "media_ids": [],
-              "page": "New York, County Naturalization Records, 1791-1980, FamilySearch; Oneida County, declaration of intention no. 1385, Jacob Buff, 30, tailor, white, dark complexion, 5 feet 6 inches, 160 pounds, brown hair, gray eyes, no distinguishing marks; born Witebsk, Russia, 20 Sept 1881; resides 20 Salina St, Utica, NY; emigrated from Liverpool, England, on the Majestic; last foreign residence Kisenoff, Russia; arrived New York about 20 Dec 1906; signed Jacob Buff; sworn 7 Sept 1912. DGS 005399989, image 317 (image read 2027-01-01). Index",
-              "source_id": "buff:S_BUFF_DECL_1912",
-              "text": null
-            },
-            {
-              "external_refs": [
-                "https://www.familysearch.org/ark:/61903/1:1:QP8X-CPDC"
-              ],
-              "media_ids": [],
-              "page": "New York, County Naturalization Records, 1791-1980, FamilySearch; Oneida County Supreme Court, petition for naturalization no. 824, \"Jacob Azerkowitz (changed to Jacob Buff)\", tailor, 20 Salina St, Utica; born 20 Sept 1881, Witebsk, Russia; emigrated from Liverpool, England, about 12 Dec 1906; arrived New York 20 Dec 1906 on the Majestic; declaration of intention 7 Sept 1912, Supreme Court, Oneida County; wife Anna Azerkowitz, 32, born Ostrin, Russia; children Israel (15 Dec 1904, Liverpool), Ella (12 May 1906, Liverpool), Sarah (22 Dec 1907, Utica), Joseph (3 July 1909, Utica); witnesses Harry Kanonofsky, 314 Whitesboro St, and Abraham Cohen, 415 Whitesboro St; affidavits signed Jacob Azercovitz, sworn 13 Nov 1914; oath signed Jacob Buff; court order admitting the petition and ordering the name changed to Jacob Buff, 27 Feb 1915; certificate of naturalization 553039. DGS 005400012, images 474-475 (images read 2027-01-01). Index",
-              "source_id": "buff:S_AZERKOWITZ_PETITION",
-              "text": null
-            }
-          ],
-          "date": "FROM 7 SEP 1912 TO 13 NOV 1914",
-          "date_parsed": {
-            "end": "1914-11-13",
-            "precision": "range",
-            "qualifier": "FROM",
-            "sort": "1912-09-07"
-          },
-          "event_type": null,
-          "label": "Residence",
-          "media_ids": [],
-          "notes": [
-            {
-              "kind": "general",
-              "text": "Address on the 1912 declaration and the 1914 petition. The Utica city directories for 1910 and 1913 list \"Boff Jacob, tailor, h 20 Salina\"."
-            }
-          ],
-          "place": "20 Salina Street, Utica, Oneida County, New York, USA",
-          "sort_key": "1912-09-07",
-          "type": "RESI",
-          "value": null
-        },
-        {
-          "address": null,
-          "citations": [
-            {
-              "external_refs": [
-                "https://www.familysearch.org/ark:/61903/1:1:QP8X-CPDC"
-              ],
-              "media_ids": [],
-              "page": "New York, County Naturalization Records, 1791-1980, FamilySearch; Oneida County Supreme Court, petition for naturalization no. 824, \"Jacob Azerkowitz (changed to Jacob Buff)\", tailor, 20 Salina St, Utica; born 20 Sept 1881, Witebsk, Russia; emigrated from Liverpool, England, about 12 Dec 1906; arrived New York 20 Dec 1906 on the Majestic; declaration of intention 7 Sept 1912, Supreme Court, Oneida County; wife Anna Azerkowitz, 32, born Ostrin, Russia; children Israel (15 Dec 1904, Liverpool), Ella (12 May 1906, Liverpool), Sarah (22 Dec 1907, Utica), Joseph (3 July 1909, Utica); witnesses Harry Kanonofsky, 314 Whitesboro St, and Abraham Cohen, 415 Whitesboro St; affidavits signed Jacob Azercovitz, sworn 13 Nov 1914; oath signed Jacob Buff; court order admitting the petition and ordering the name changed to Jacob Buff, 27 Feb 1915; certificate of naturalization 553039. DGS 005400012, images 474-475 (images read 2027-01-01). Index",
-              "source_id": "buff:S_AZERKOWITZ_PETITION",
-              "text": null
-            }
-          ],
-          "date": "27 FEB 1915",
-          "date_parsed": {
-            "end": null,
-            "precision": "day",
-            "qualifier": "exact",
-            "sort": "1915-02-27"
-          },
-          "event_type": null,
-          "label": "Naturalization",
-          "media_ids": [],
-          "notes": [
-            {
-              "kind": "general",
-              "text": "Petition no. 824, filed 13 Nov 1914 as Jacob Azerkowitz. The court admitted him and ordered his name changed to Jacob Buff. Certificate of naturalization 553039."
-            }
-          ],
-          "place": "Supreme Court, Oneida County, New York, USA",
-          "sort_key": "1915-02-27",
-          "type": "NATU",
-          "value": null
-        },
-        {
-          "address": null,
-          "citations": [
-            {
-              "external_refs": [
-                "https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-175723%2F43290879-New_York-175723-0015.jpg/full/full/0/default.jpg",
-                "https://www.familysearch.org/ark:/61903/1:1:6XTP-Q2CZ"
-              ],
-              "media_ids": [],
-              "page": "1950 United States Census, Rochester, Monroe County, NY, enumeration district 69-296, sheet 14, line 9; Jacob Buff, head, 68, married, born Russia, tailor. (image read). FamilySearch index",
-              "source_id": "buff:S_NARA_1950",
-              "text": null
-            }
-          ],
-          "date": "1950",
-          "date_parsed": {
-            "end": null,
-            "precision": "year",
-            "qualifier": "exact",
-            "sort": "1950"
-          },
-          "event_type": null,
-          "label": "Residence",
-          "media_ids": [],
-          "notes": [
-            {
-              "kind": "general",
-              "text": "Relation to Head of House: Head"
-            }
-          ],
-          "place": "Rochester, Monroe, New York, USA",
-          "sort_key": "1950-00-00",
-          "type": "RESI",
-          "value": null
-        },
-        {
-          "address": null,
-          "citations": [
-            {
-              "external_refs": [
-                "https://www.jewishgen.org/search/jowbr-record.php?rec=J_NY_0224649"
-              ],
-              "media_ids": [],
-              "page": "JewishGen International Jewish Cemetery Project JOWBR, Waad Hakolel Stone Road Cemetery, Rochester (USA-10595); Jacob Buff, 1881-1970, spouse Anna. (searched 2027-01-01)",
-              "source_id": "buff:S_JOWBR",
-              "text": null
-            },
-            {
-              "external_refs": [
-                "https://roccitylibrary.org/death-records/"
-              ],
-              "media_ids": [],
-              "page": "Rochester Public Library Death Records index, Buff, Jacob, death 29 Jul 1970, notice published 30 Jul 1970, Democrat and Chronicle and Times-Union (searched 2027-01-01)",
-              "source_id": "buff:S_RPL_DEATHS",
-              "text": null
-            }
-          ],
-          "date": "29 Jul 1970",
-          "date_parsed": {
-            "end": null,
-            "precision": "day",
-            "qualifier": "exact",
-            "sort": "1970-07-29"
-          },
-          "event_type": null,
-          "label": "Death",
-          "media_ids": [],
-          "notes": [],
-          "place": "Rochester, Monroe, New York, USA",
-          "sort_key": "1970-07-29",
-          "type": "DEAT",
-          "value": null
-        },
-        {
-          "address": null,
-          "citations": [
-            {
-              "external_refs": [
-                "https://www.jewishgen.org/search/jowbr-record.php?rec=J_NY_0224649"
-              ],
-              "media_ids": [],
-              "page": "JewishGen International Jewish Cemetery Project JOWBR, Waad Hakolel Stone Road Cemetery, Rochester (USA-10595); Jacob Buff, 1881-1970, spouse Anna. (searched 2027-01-01)",
-              "source_id": "buff:S_JOWBR",
-              "text": null
-            }
-          ],
-          "date": null,
-          "date_parsed": {
-            "end": null,
-            "precision": "unknown",
-            "qualifier": "exact",
-            "sort": null
-          },
-          "event_type": null,
-          "label": "Burial",
-          "media_ids": [],
-          "notes": [],
-          "place": "Waad Hakolel (Stone Road) Cemetery, Rochester, Monroe County, New York, USA",
-          "sort_key": null,
-          "type": "BURI",
-          "value": null
-        }
-      ],
-      "tree": "buff",
-      "xref": "@I212636189803@"
     },
     {
       "alternate_names": [],
@@ -79475,7 +79010,6 @@
         "buff:I212548111854",
         "buff:I212548111857",
         "buff:I212548111858",
-        "buff:I212636189803",
         "buff:I212636189804"
       ],
       "text": null,
@@ -80195,40 +79729,6 @@
       "xref": "@S_ARCH_B17@"
     },
     {
-      "author": "Oneida County Supreme Court (Oneida County, New York)",
-      "external_refs": [
-        "https://www.familysearch.org/"
-      ],
-      "id": "buff:S_AZERKOWITZ_PETITION",
-      "notes": [],
-      "publication": "FamilySearch",
-      "repository_ids": [],
-      "supports": [
-        "buff:I212636189803"
-      ],
-      "text": null,
-      "title": "New York, County Naturalization Records, 1791-1980: Oneida County Supreme Court petition no. 824, Jacob Azerkowitz (changed to Jacob Buff), 1914-1915",
-      "tree": "buff",
-      "xref": "@S_AZERKOWITZ_PETITION@"
-    },
-    {
-      "author": "Oneida County (New York)",
-      "external_refs": [
-        "https://www.familysearch.org/"
-      ],
-      "id": "buff:S_BUFF_DECL_1912",
-      "notes": [],
-      "publication": "FamilySearch",
-      "repository_ids": [],
-      "supports": [
-        "buff:I212636189803"
-      ],
-      "text": null,
-      "title": "New York, County Naturalization Records, 1791-1980: Oneida County declaration of intention no. 1385, Jacob Buff, 7 Sep 1912",
-      "tree": "buff",
-      "xref": "@S_BUFF_DECL_1912@"
-    },
-    {
       "author": null,
       "external_refs": [],
       "id": "buff:S_ESTE_11",
@@ -80451,30 +79951,12 @@
         "buff:I212219738461",
         "buff:I212219739923",
         "buff:I212219740552",
-        "buff:I212548111272",
-        "buff:I212636189803"
+        "buff:I212548111272"
       ],
       "text": null,
       "title": "JewishGen Online Worldwide Burial Registry (JOWBR)",
       "tree": "buff",
       "xref": "@S_JOWBR@"
-    },
-    {
-      "author": null,
-      "external_refs": [
-        "https://www.familysearch.org/"
-      ],
-      "id": "buff:S_MAJESTIC_1906",
-      "notes": [],
-      "publication": "FamilySearch",
-      "repository_ids": [],
-      "supports": [
-        "buff:I212636189803"
-      ],
-      "text": null,
-      "title": "New York, Passenger Arrival Lists (Ellis Island), 1892-1924: S.S. Majestic, arriving New York 20 Dec 1906, list 5",
-      "tree": "buff",
-      "xref": "@S_MAJESTIC_1906@"
     },
     {
       "author": null,
@@ -80634,7 +80116,6 @@
         "buff:I212219740696",
         "buff:I212548111854",
         "buff:I212548111857",
-        "buff:I212636189803",
         "buff:I_BUFJ_5",
         "buff:I_ESTE_2",
         "buff:I_ESTE_4",
@@ -80660,8 +80141,7 @@
         "buff:I212219738457",
         "buff:I212219738464",
         "buff:I212219739923",
-        "buff:I212219740552",
-        "buff:I212636189803"
+        "buff:I212219740552"
       ],
       "text": null,
       "title": "Rochester Public Library Death Records index",

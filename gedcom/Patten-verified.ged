@@ -1108,6 +1108,37 @@
 3 PAGE Anderson Co., SC Marriage License No. 63, p. 513, 18 Jan 1930 (image verified)
 2 SOUR @S_ARCH_PAT_03@
 3 PAGE SSDI 3693-47619489 (index only)
+1 FAMC @F_AGNES_1@
+2 PEDI birth
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1930 US census, Danielsville, Madison Co., GA, ED 98-4, sheet 20A, lines 41-44, household 382: D. N. Patten, head, 79; Quillen, grandson, 19; Agnes, granddaughter, 19, married; Tillman, grandson, 13; 
+4 CONC FamilySearch https://www.familysearch.org/ark:/61903/1:1:34XG-C2M
+2 SOUR @S_BRAY_7@
+3 PAGE U.S., Newspapers.com Obituary Index (index only); Anderson Independent, Anderson, South Carolina, 10 Mar 1980, obituary of Gussie Bell White Patten, spouse Otha Thomas Patten; lists Agnes Patten 
+4 CONC among her children; archive White_Gussie-Belle_1883_1836677097/record-61843-1022378104.txt; https://www.newspapers.com/image/811717264/
+2 SOUR @S340086946@
+3 PAGE U.S., Newspapers.com Obituary Index (index only); Anderson Independent, Anderson, South Carolina, 10 Mar 1980; Agnes Patten, mother Gussie Bell White Patten; archive 
+4 CONC Patten_Agnes-Mozelle_1910_1836655956/record-61843-928406740.txt; https://www.newspapers.com/image/811717264/
+2 SOUR @S_GEN_FH@
+3 PAGE Family account from [Private], 31 Dec 2026: Agnes Mozelle Patten was a Patten by birth and a first cousin of her husband James Quillan Patten. Garret met her, and his father knew her well. Garret conf
+4 CONC irmed that Otha Thomas Patten was Agnes's father and that he was known as Otto.
+1 NOTE Agnes Mozelle Patten is recorded as a birth child of Otha (Otho) Thomas Patten and Gussie Bell White. In the 1930 census of Danielsville, Madison Co., Georgia, Agnes, 19, married, is listed as grandda
+2 CONC ughter of D. N. Patten, alongside grandson Quillen. The Newspapers.com obituary index for Gussie Bell White Patten (Anderson Independent, 10 Mar 1980) lists Agnes among her children, and Agnes's index
+2 CONC  entry names her mother as Gussie Bell White Patten. Family account from [Private], 31 Dec 2026: Agnes was a Patten by birth and a first cousin of her husband James Quillan Patten; Garret met her, and
+2 CONC  his father knew her well. Garret also confirmed that Otha was Agnes's father and that Otha was known as Otto. The obituary image and her death certificate haven't been read; both are optional confirm
+2 CONC ation.
+2 SOUR @S_GEN_USCENS@
+3 PAGE 1930 US census, Danielsville, Madison Co., GA, ED 98-4, sheet 20A, lines 41-44, household 382: D. N. Patten, head, 79; Quillen, grandson, 19; Agnes, granddaughter, 19, married; Tillman, grandson, 13; 
+4 CONC FamilySearch https://www.familysearch.org/ark:/61903/1:1:34XG-C2M
+2 SOUR @S_BRAY_7@
+3 PAGE U.S., Newspapers.com Obituary Index (index only); Anderson Independent, Anderson, South Carolina, 10 Mar 1980, obituary of Gussie Bell White Patten, spouse Otha Thomas Patten; lists Agnes Patten 
+4 CONC among her children; archive White_Gussie-Belle_1883_1836677097/record-61843-1022378104.txt; https://www.newspapers.com/image/811717264/
+2 SOUR @S340086946@
+3 PAGE U.S., Newspapers.com Obituary Index (index only); Anderson Independent, Anderson, South Carolina, 10 Mar 1980; Agnes Patten, mother Gussie Bell White Patten; archive 
+4 CONC Patten_Agnes-Mozelle_1910_1836655956/record-61843-928406740.txt; https://www.newspapers.com/image/811717264/
+2 SOUR @S_GEN_FH@
+3 PAGE Family account from [Private], 31 Dec 2026: Agnes Mozelle Patten was a Patten by birth and a first cousin of her husband James Quillan Patten. Garret met her, and his father knew her well. Garret conf
+4 CONC irmed that Otha Thomas Patten was Agnes's father and that he was known as Otto.
 0 @I1836730555@ INDI
 1 NAME Thomas F /Donlin/
 2 GIVN Thomas F
@@ -3343,6 +3374,14 @@
 3 _APID 1,70667::9414996
 1 SEX M
 1 FAMC @F102@
+2 PEDI birth
+2 SOUR @S_DUGG_1@
+3 PAGE Ireland civil marriage register, IrishGenealogy.ie; Roman Catholic Chapel of Ballina, Ballina district, County Mayo, entry 15, 15 Aug 1883: Martin Duggan, full age, bachelor, policeman, of Ballina,fat
+4 CONC her "[Private] (Dead)", farmer; Lucy (signed "Lucie") Delmer, full age, spinster, of Ballina, father "Joseph Delmer (Dead)", farmer; officiant David Breheny(?); witnesses John J. Maughan(?)and Maria K
+4 CONC elly. https://www.irishgenealogy.ie/view/?record_id=cima-2249760 (image read)
+2 SOUR @S_GEN_LETTERS@
+3 PAGE Duggan family letters: [Private], Danville, Illinois, 22 Apr 1874 and 28 Dec 1874; M. Duggan, Mullingar, County Westmeath, 7 Nov 1875, addressed to his brother John and mentioning BrotherTimothy. Veri
+4 CONC fies that John J, Martin, and [Private] were brothers.
 1 _MILT
 2 DATE 1867
 2 SOUR @S350040910@
@@ -3367,8 +3406,13 @@
 2 TITL Martin Duggan WikiTree
 2 NOTE https://www.wikitree.com/wiki/Duggan-652#_note-1
 1 DEAT
-2 DATE 11 May 1912
-2 PLAC Waterford City, Waterford, Ireland
+2 DATE 11 MAR 1912
+2 PLAC 40 Lady Lane, Waterford, Ireland
+2 CAUS Abdominal carcinoma
+2 SOUR @S_DUGG_2@
+3 PAGE Ireland civil death register, IrishGenealogy.ie; Waterford, entry 26: Martin Duggan, male, married, 63, ex-sergeant RIC pensioner, died 11 Mar 1912 at 40 Lady Lane; abdominal carcinoma; informant R.
+4 CONC A. J. Duggan, son, in attendance, 40 Lady Lane; registered 14 Mar 1912. https://www.irishgenealogy.ie/view/?record_id=cide-5225634 (image read)
+2 NOTE Death date conflict: the civil death register image gives 11 Mar 1912, which is used here. The tree previously gave 11 May 1912, citing the Ireland Civil Registration Deaths Index.
 2 SOUR @S306571647@
 3 _APID 1,2534::5178436
 1 SOUR @S306571647@
@@ -3400,6 +3444,29 @@
 2 SOUR @S_GEN_RIC@
 3 PAGE Royal Irish Constabulary Register Extract, The National Archives, Kew, service number 33653, Martin Duggan; as cited by WikiTree Duggan-652, https://www.wikitree.com/wiki/Duggan-652, source 3.
 1 FAMS @F_IRSH_4@
+1 BIRT
+2 DATE ABT 1849
+2 NOTE Calculated from his age, 63, at his death on 11 Mar 1912. A Martin Duggan, son of Tim Duggan and Mary Kelly, was baptized 7 May 1847 at Cannonswood, Durrow; the age fits that baptism loosely. No
+3 CONC single record yet ties this Martin to that baptism.
+2 SOUR @S_DUGG_2@
+3 PAGE Ireland civil death register, IrishGenealogy.ie; Waterford, entry 26: Martin Duggan, male, married, 63, ex-sergeant RIC pensioner, died 11 Mar 1912 at 40 Lady Lane; abdominal carcinoma; informant R.
+4 CONC A. J. Duggan, son, in attendance, 40 Lady Lane; registered 14 Mar 1912. https://www.irishgenealogy.ie/view/?record_id=cide-5225634 (image read)
+2 SOUR @S_GEN_NLI@
+3 PAGE National Library of Ireland, Catholic Parish Registers; Durrow (Ossory), microfilm 05013/05, image 86, 7 May 1847: Martin, parents Tim Duggan and Mary Kelly, Canonwood, sponsor Bridget Duggan.
+4 CONC https://registers.nli.ie/registers/vtls000635293#page/86/mode/1up
+1 OCCU Policeman
+2 DATE 15 AUG 1883
+2 PLAC Ballina, County Mayo, Ireland
+2 SOUR @S_DUGG_1@
+3 PAGE Ireland civil marriage register, IrishGenealogy.ie; Roman Catholic Chapel of Ballina, Ballina district, County Mayo, entry 15, 15 Aug 1883: Martin Duggan, full age, bachelor, policeman, of Ballina,fat
+4 CONC her "[Private] (Dead)", farmer; Lucy (signed "Lucie") Delmer, full age, spinster, of Ballina, father "Joseph Delmer (Dead)", farmer; officiant David Breheny(?); witnesses John J. Maughan(?)and Maria K
+4 CONC elly. https://www.irishgenealogy.ie/view/?record_id=cima-2249760 (image read)
+1 OCCU Ex-sergeant, Royal Irish Constabulary pensioner
+2 DATE 11 MAR 1912
+2 PLAC Waterford, Ireland
+2 SOUR @S_DUGG_2@
+3 PAGE Ireland civil death register, IrishGenealogy.ie; Waterford, entry 26: Martin Duggan, male, married, 63, ex-sergeant RIC pensioner, died 11 Mar 1912 at 40 Lady Lane; abdominal carcinoma; informant R.
+4 CONC A. J. Duggan, son, in attendance, 40 Lady Lane; registered 14 Mar 1912. https://www.irishgenealogy.ie/view/?record_id=cide-5225634 (image read)
 0 @I162220699598@ INDI
 1 NAME John J /Duggan/
 2 GIVN John J
@@ -5225,11 +5292,34 @@
 1 HUSB @I1850518817@
 1 WIFE @I162575292106@
 0 @F102@ FAM
+1 HUSB @I_DUGG_1@
 1 CHIL @I27574927285@
 1 CHIL @I162220593396@
 1 CHIL @I162220699926@
-1 NOTE 2026-12-31: Retained as the sibling group of brothers John J, Martin, and [Private], verified by the 1874-1875 family letters. The previously recorded parents, [Private] Sr. and Mary Kelly, were remov
-2 CONC ed in the trim because those parent links were supported but not conclusive.
+1 NOTE 2026-12-31: Family of brothers John J, Martin, and [Private], verified by the 1874-1875 family letters. Martin's 1883 marriage record proves their father was [Private], farmer, deceased by 15 Aug 1883
+2 CONC .
+2 SOUR @S_DUGG_1@
+3 PAGE Ireland civil marriage register, IrishGenealogy.ie; Roman Catholic Chapel of Ballina, Ballina district, County Mayo, entry 15, 15 Aug 1883: Martin Duggan, full age, bachelor, policeman, of Ballina,fat
+4 CONC her "[Private] (Dead)", farmer; Lucy (signed "Lucie") Delmer, full age, spinster, of Ballina, father "Joseph Delmer (Dead)", farmer; officiant David Breheny(?); witnesses John J. Maughan(?)and Maria K
+4 CONC elly. https://www.irishgenealogy.ie/view/?record_id=cima-2249760 (image read)
+2 SOUR @S_GEN_LETTERS@
+3 PAGE Duggan family letters: [Private], Danville, Illinois, 22 Apr 1874 and 28 Dec 1874; M. Duggan, Mullingar, County Westmeath, 7 Nov 1875, addressed to his brother John and mentioning BrotherTimothy. Veri
+4 CONC fies that John J, Martin, and [Private] were brothers.
+1 NOTE FLAGGED identification (2026-12-31), high confidence: [Private], father of Martin and his brothers, was probably Tim Duggan of Cannonswood, Durrow parish, whose wife Mary Kelly is named in theDurrow b
+2 CONC aptisms. Three facts point strongly to this couple: (1) Martin's 1883 marriage names his father as [Private], a farmer; (2) Mary Duggan, farmer's widow, aged 71 (born about 1805), diedat Cannonswood i
+2 CONC n 1876, with James Duggan of Cannonswood as informant; the informant relationship to Mary is not stated, and this James is not identified with James E Dugan, the son of John J Dugganborn in New Jersey
+2 CONC  about 1871; (3) Griffith's Valuation of 1850 shows Mary and [Private] farming in Cannonswood. Still no single record ties the South Amboy family or the Ballina Martin to theDurrow baptism of Martin o
+2 CONC n 7 May 1847. Mary Kelly remains flagged and is not entered as a linked mother.
+2 SOUR @S_DUGG_1@
+3 PAGE Ireland civil marriage register, IrishGenealogy.ie; Roman Catholic Chapel of Ballina, Ballina district, County Mayo, entry 15, 15 Aug 1883: Martin Duggan, full age, bachelor, policeman, of Ballina,fat
+4 CONC her "[Private] (Dead)", farmer; Lucy (signed "Lucie") Delmer, full age, spinster, of Ballina, father "Joseph Delmer (Dead)", farmer; officiant David Breheny(?); witnesses John J. Maughan(?)and Maria K
+4 CONC elly. https://www.irishgenealogy.ie/view/?record_id=cima-2249760 (image read)
+2 SOUR @S_DUGG_2@
+3 PAGE Ireland civil death register, IrishGenealogy.ie; Durrow registrar's district, Abbeyleix, Queen's County, entry 372: Mary Duggan, female, widow, 71, farmer's widow, died 8 Feb 1876 at Carnons Wood
+4 CONC (Cannonswood); natural decay, ill 3 weeks, uncertified; informant James Duggan, his mark, present at death, Cannonswood; registered 9 Feb 1876. https://www.irishgenealogy.ie/view/?record_id=cide-7676397 (image read)
+2 SOUR @S_DUGG_3@
+3 PAGE Griffith's Valuation, printed 1850, Cannonswood, Aghmacart, Queen's County: plot 4, [Private], 22 acres 1 rood 20 perches; plot 5, Mary Duggan, 23 acres 0 roods 36 perches; lessor Michael Hibbits.http
+4 CONC s://griffiths.librariesireland.ie/gv4/z/pix/235/235031.jpg
 1 SOUR @S_GEN_LETTERS@
 2 PAGE Duggan family letters, 1874-1875, identifying John, Martin, and Timothy as brothers
 0 @F113@ FAM
@@ -6734,6 +6824,11 @@
 1 CHIL @I_PATN_6@
 1 SOUR @S_GEN_USCENS@
 2 PAGE 1900 US census, Danielsville District, Madison Co., GA, ED 64, sheet 14, dwelling 271: David N head; Emma F wife; Otho S Son; Jessie B Son; daughter born Mar 1886; Henry G Son; archive Patten_David-Newton_1851_1836722160/record-7602-54655337.jpg
+1 CHIL @I_LOU_1@
+1 SOUR @S_LOU_2@
+2 PAGE 1900 US census, Georgia, Madison County, Danielsville District, ED 64, sheet 14B, dwelling 271, family 272, line 77: "Lue E" / "Lou E" Patten, daughter, born Mch 1886, age 14, born Georgia; child of
+3 CONC David N. Patten (head, born Mch 1851) and Emma F. Patten (wife, born Feb 1853). FamilySearch https://www.familysearch.org/ark:/61903/1:1:M3JJ-TDR; image https://www.familysearch.org/ark:/61903/3:1:S3HT-DYMS-VQL (image read)
+2 NOTE Index misread: FamilySearch indexed this person as "June E Patton"; the census image reads Lue E / Lou E.
 0 @F203@ FAM
 1 HUSB @I27574783124@
 1 WIFE @I27574783125@
@@ -7258,17 +7353,17 @@
 0 @S_ARCH_PAT_25@ SOUR
 1 TITL Newspaper obituary clipping in [Private] Ancestry archive gallery (Image verified)
 1 PUBL South Amboy/Perth Amboy newspaper clipping (Aug 25, 1924) in Ancestry archive
-0 @I_PRIV_008@ INDI
+0 @I_PRIV_009@ INDI
 1 NAME Living /Private/
 1 SEX M
 1 FAMS @F_PAT_BARRY@
-0 @I_PRIV_007@ INDI
+0 @I_PRIV_008@ INDI
 1 NAME Living /Private/
 1 SEX F
 1 FAMS @F_PAT_BARRY@
 0 @F_PAT_BARRY@ FAM
-1 HUSB @I_PRIV_008@
-1 WIFE @I_PRIV_007@
+1 HUSB @I_PRIV_009@
+1 WIFE @I_PRIV_008@
 1 CHIL @I27574792139@
 0 @S_GEN_NLI@ SOUR
 1 TITL National Library of Ireland, Catholic Parish Registers
@@ -7734,8 +7829,21 @@
 1 FAMS @F_IRSH_4@
 1 NOTE Added 2026-12-31: wife of Martin W Duggan, brother of [Private]. Proved by the 1901 and 1911 Ireland census indexes (Lucie, wife). Birth 24 Jan 1859, Bours, France, and death 1 Aug 1935 are from the A
 2 CONC ncestry tree only, so not entered.
-1 NOTE Unverified maiden name: the Ancestry tree gives Lucie Ferdinande Joseph Delmer. This comes only from the Ancestry tree; the 1901 and 1911 Ireland censuses record her as Lucie Duggan, wife of Martin Duggan, and do not give a maiden name.
+1 NOTE Her 1883 marriage to Martin Duggan records her as Lucy Delmer, signed Lucie Delmer, of Ballina, daughter of Joseph Delmer, farmer, then deceased. The other given names in the Ancestry tree, Lucie
+2 CONC Ferdinande Joseph Delmer, remain unverified.
+2 SOUR @S_DUGG_1@
+3 PAGE Ireland civil marriage register, IrishGenealogy.ie; Roman Catholic Chapel of Ballina, Ballina district, County Mayo, entry 15, 15 Aug 1883: Martin Duggan, full age, bachelor, policeman, of Ballina,fat
+4 CONC her "[Private] (Dead)", farmer; Lucy (signed "Lucie") Delmer, full age, spinster, of Ballina, father "Joseph Delmer (Dead)", farmer; officiant David Breheny(?); witnesses John J. Maughan(?)and Maria K
+4 CONC elly. https://www.irishgenealogy.ie/view/?record_id=cima-2249760 (image read)
 1 OBJE @O_IRSH_11@
+1 NAME Lucie /Delmer/
+2 GIVN Lucie
+2 SURN Delmer
+2 TYPE birth
+2 SOUR @S_DUGG_1@
+3 PAGE Ireland civil marriage register, IrishGenealogy.ie; Roman Catholic Chapel of Ballina, Ballina district, County Mayo, entry 15, 15 Aug 1883: Martin Duggan, full age, bachelor, policeman, of Ballina,fat
+4 CONC her "[Private] (Dead)", farmer; Lucy (signed "Lucie") Delmer, full age, spinster, of Ballina, father "Joseph Delmer (Dead)", farmer; officiant David Breheny(?); witnesses John J. Maughan(?)and Maria K
+4 CONC elly. https://www.irishgenealogy.ie/view/?record_id=cima-2249760 (image read)
 0 @F_IRSH_1@ FAM
 1 HUSB @I_IRSH_4@
 1 WIFE @I_IRSH_5@
@@ -7765,6 +7873,13 @@
 2 PAGE 1901 Ireland Census, Waterford: Martin Duggan, head; Lucie Duggan, wife.
 1 SOUR @S349862248@
 2 PAGE 1911 Ireland Census, Waterford: Martin Duggan, head; Lucie Duggan, wife.
+1 MARR
+2 DATE 15 AUG 1883
+2 PLAC Roman Catholic Chapel, Ballina, County Mayo, Ireland
+2 SOUR @S_DUGG_1@
+3 PAGE Ireland civil marriage register, IrishGenealogy.ie; Roman Catholic Chapel of Ballina, Ballina district, County Mayo, entry 15, 15 Aug 1883: Martin Duggan, full age, bachelor, policeman, of Ballina,fat
+4 CONC her "[Private] (Dead)", farmer; Lucy (signed "Lucie") Delmer, full age, spinster, of Ballina, father "Joseph Delmer (Dead)", farmer; officiant David Breheny(?); witnesses John J. Maughan(?)and Maria K
+4 CONC elly. https://www.irishgenealogy.ie/view/?record_id=cima-2249760 (image read)
 0 @S_IRSH_PADEATH@ SOUR
 1 TITL Pennsylvania, U.S., Death Certificates, 1906-1974 (Ancestry archive image)
 1 PUBL Pennsylvania Historical and Museum Commission via Ancestry.com
@@ -8640,11 +8755,16 @@
 1 NAME Otho Thomas /Patten/
 2 GIVN Otho Thomas
 2 SURN Patten
+2 NICK Otto
 2 SOUR @S_GEN_USCENS@
 3 PAGE 1900 US census, Danielsville District, Madison Co., GA, ED 64, sheet 14, dwelling 271, family 272: Patten David N, head; Emma F, wife; James D, Son, Dec 1878; Otho S, Son, June 1880; Jessie B, Son, May 1883; [Sue/Lou] E, Daughter,
 4 CONC Mar 1886; Henry G, Son, Jan 1892; archive Patten_David-Newton_1851_1836722160/record-7602-54655337.jpg (image read)
+2 SOUR @S_GEN_FH@
+3 PAGE Family account from [Private], 31 Dec 2026: Agnes Mozelle Patten was a Patten by birth and a first cousin of her husband James Quillan Patten. Garret met her, and his father knew her well. Garret conf
+4 CONC irmed that Otha Thomas Patten was Agnes's father and that he was known as Otto.
 1 SEX M
 1 FAMC @F202@
+1 FAMS @F_AGNES_1@
 1 BIRT
 2 DATE 9 JUN 1880
 2 PLAC Madison County, Georgia, USA
@@ -8846,19 +8966,19 @@
 2 SOUR @S_GEN_USCENS@
 3 PAGE 1920 US census, Danielsville District, Madison Co., GA, ED 81, dwelling 43: Patten J D, head, 41; Evie, wife, 33; Tulin, Son, 9; Carice, Son, 7; Allen, Son, 3; Lee Roy, Son, 2; archive
 4 CONC Patten_James-David-Sr_1878_1836664142/record-6061-71062966.jpg (image read)
-0 @I_PRIV_003@ INDI
-1 NAME Living /Private/
-1 SEX M
-1 FAMS @F_PATN_1@
 0 @I_PRIV_004@ INDI
 1 NAME Living /Private/
-1 SEX F
+1 SEX M
 1 FAMS @F_PATN_1@
 0 @I_PRIV_005@ INDI
 1 NAME Living /Private/
+1 SEX F
+1 FAMS @F_PATN_1@
+0 @I_PRIV_006@ INDI
+1 NAME Living /Private/
 1 SEX M
 1 FAMS @F_PATN_2@
-0 @I_PRIV_006@ INDI
+0 @I_PRIV_007@ INDI
 1 NAME Living /Private/
 1 SEX F
 1 FAMS @F_PATN_2@
@@ -9244,12 +9364,12 @@
 3 PAGE 1880 US census, 215th District Brookline, Madison Co., GA, ED 71, page 26, dwelling 193: Loftis William F, 53, head; Elizabeth, wife, 45; Catherine, Mother, 80; Laura L, Daughter, 15; George W, Son, 13; Mary E, Daughter, 11; James W,
 4 CONC Son, 8; Thomas E, Son, 5; John A, Son, 2; archive Loftis_William-F._1828_162132926465/record-6742-8800288.jpg (image read)
 0 @F_PATN_1@ FAM
-1 HUSB @I_PRIV_003@
-1 WIFE @I_PRIV_004@
+1 HUSB @I_PRIV_004@
+1 WIFE @I_PRIV_005@
 1 CHIL @I_PAT_WMC@
 0 @F_PATN_2@ FAM
-1 HUSB @I_PRIV_005@
-1 WIFE @I_PRIV_006@
+1 HUSB @I_PRIV_006@
+1 WIFE @I_PRIV_007@
 1 CHIL @I_PAT_NARC@
 0 @F_PATN_3@ FAM
 1 WIFE @I_PATN_18@
@@ -9364,4 +9484,187 @@
 1 FILE /home/box/genealogy/ancestry-archive/patten/people/Loftis_William-F._1828_162132926465/record-7602-54656464.jpg
 2 FORM jpg
 2 TITL 1900 census, William F Loftis household
+0 @I_AGNES_1@ INDI
+1 NAME Gussie Bell /White/
+2 GIVN Gussie Bell
+2 SURN White
+2 SOUR @S_BRAY_7@
+3 PAGE U.S., Newspapers.com Obituary Index (index only); Anderson Independent, Anderson, South Carolina, 10 Mar 1980, obituary of Gussie Bell White Patten, spouse Otha Thomas Patten; lists Agnes Patten 
+4 CONC among her children; archive White_Gussie-Belle_1883_1836677097/record-61843-1022378104.txt; https://www.newspapers.com/image/811717264/
+2 SOUR @S340086946@
+3 PAGE U.S., Newspapers.com Obituary Index (index only); Anderson Independent, Anderson, South Carolina, 10 Mar 1980; Agnes Patten, mother Gussie Bell White Patten; archive 
+4 CONC Patten_Agnes-Mozelle_1910_1836655956/record-61843-928406740.txt; https://www.newspapers.com/image/811717264/
+1 SEX F
+1 FAMS @F_AGNES_1@
+1 BIRT
+2 DATE 18 DEC 1883
+2 SOUR @S_ARCH_PAT_23@
+3 PAGE Headstone photo, Gussie B. Patten, Dec. 18, 1883 - Mar. 9, 1980; archive White_Gussie-Belle_1883_1836677097/media-f4554211-5dcc-4266-aa99-6c2854226b33.jpg (image read)
+1 DEAT
+2 DATE 9 MAR 1980
+2 SOUR @S_ARCH_PAT_23@
+3 PAGE Headstone photo, Gussie B. Patten, Dec. 18, 1883 - Mar. 9, 1980; archive White_Gussie-Belle_1883_1836677097/media-f4554211-5dcc-4266-aa99-6c2854226b33.jpg (image read)
+0 @F_AGNES_1@ FAM
+1 HUSB @I_PATN_3@
+1 WIFE @I_AGNES_1@
+1 CHIL @I1836655956@
+1 MARR
+2 DATE 16 JUN 1901
+2 PLAC Madison County, Georgia, USA
+2 SOUR @S_ARCH_PAT_22@
+3 PAGE Georgia, U.S., Marriage Records From Select Counties, 1828-1978; Madison County, Georgia: Otha Thomas Patton and Gussie White married 16 Jun 1901; archive White_Gussie-Belle_1883_1836677097/record-4766-20812527.jpg and .txt
+1 SOUR @S_GEN_USCENS@
+2 PAGE 1930 US census, Danielsville, Madison Co., GA, ED 98-4, sheet 20A, lines 41-44, household 382: D. N. Patten, head, 79; Quillen, grandson, 19; Agnes, granddaughter, 19, married; Tillman, grandson, 13; 
+3 CONC FamilySearch https://www.familysearch.org/ark:/61903/1:1:34XG-C2M
+1 SOUR @S_BRAY_7@
+2 PAGE U.S., Newspapers.com Obituary Index (index only); Anderson Independent, Anderson, South Carolina, 10 Mar 1980, obituary of Gussie Bell White Patten, spouse Otha Thomas Patten; lists Agnes Patten 
+3 CONC among her children; archive White_Gussie-Belle_1883_1836677097/record-61843-1022378104.txt; https://www.newspapers.com/image/811717264/
+1 SOUR @S340086946@
+2 PAGE U.S., Newspapers.com Obituary Index (index only); Anderson Independent, Anderson, South Carolina, 10 Mar 1980; Agnes Patten, mother Gussie Bell White Patten; archive 
+3 CONC Patten_Agnes-Mozelle_1910_1836655956/record-61843-928406740.txt; https://www.newspapers.com/image/811717264/
+1 SOUR @S_GEN_FH@
+2 PAGE Family account from [Private], 31 Dec 2026: Agnes Mozelle Patten was a Patten by birth and a first cousin of her husband James Quillan Patten. Garret met her, and his father knew her well. Garret conf
+3 CONC irmed that Otha Thomas Patten was Agnes's father and that he was known as Otto.
+0 @S_DUGG_1@ SOUR
+1 TITL Ireland civil marriage registers, IrishGenealogy.ie
+1 PUBL IrishGenealogy.ie, https://www.irishgenealogy.ie/
+0 @S_DUGG_2@ SOUR
+1 TITL Ireland civil death registers, IrishGenealogy.ie
+1 PUBL IrishGenealogy.ie, https://www.irishgenealogy.ie/
+0 @S_DUGG_3@ SOUR
+1 TITL Griffith's Valuation
+1 PUBL Libraries Ireland, https://griffiths.librariesireland.ie/
+0 @I_DUGG_1@ INDI
+1 NAME Timothy /Duggan/
+2 GIVN Timothy
+2 SURN Duggan
+2 SOUR @S_DUGG_1@
+3 PAGE Ireland civil marriage register, IrishGenealogy.ie; Roman Catholic Chapel of Ballina, Ballina district, County Mayo, entry 15, 15 Aug 1883: Martin Duggan, full age, bachelor, policeman, of Ballina,fat
+4 CONC her "[Private] (Dead)", farmer; Lucy (signed "Lucie") Delmer, full age, spinster, of Ballina, father "Joseph Delmer (Dead)", farmer; officiant David Breheny(?); witnesses John J. Maughan(?)and Maria K
+4 CONC elly. https://www.irishgenealogy.ie/view/?record_id=cima-2249760 (image read)
+1 SEX M
+1 FAMS @F102@
+1 OCCU Farmer
+2 SOUR @S_DUGG_1@
+3 PAGE Ireland civil marriage register, IrishGenealogy.ie; Roman Catholic Chapel of Ballina, Ballina district, County Mayo, entry 15, 15 Aug 1883: Martin Duggan, full age, bachelor, policeman, of Ballina,fat
+4 CONC her "[Private] (Dead)", farmer; Lucy (signed "Lucie") Delmer, full age, spinster, of Ballina, father "Joseph Delmer (Dead)", farmer; officiant David Breheny(?); witnesses John J. Maughan(?)and Maria K
+4 CONC elly. https://www.irishgenealogy.ie/view/?record_id=cima-2249760 (image read)
+1 DEAT
+2 DATE BEF 15 AUG 1883
+2 NOTE His son Martin Duggan's marriage record of 15 Aug 1883 describes him as "[Private] (Dead)".
+2 SOUR @S_DUGG_1@
+3 PAGE Ireland civil marriage register, IrishGenealogy.ie; Roman Catholic Chapel of Ballina, Ballina district, County Mayo, entry 15, 15 Aug 1883: Martin Duggan, full age, bachelor, policeman, of Ballina,fat
+4 CONC her "[Private] (Dead)", farmer; Lucy (signed "Lucie") Delmer, full age, spinster, of Ballina, father "Joseph Delmer (Dead)", farmer; officiant David Breheny(?); witnesses John J. Maughan(?)and Maria K
+4 CONC elly. https://www.irishgenealogy.ie/view/?record_id=cima-2249760 (image read)
+1 NOTE FLAGGED identification (2026-12-31), high confidence: [Private], father of Martin and his brothers, was probably Tim Duggan of Cannonswood, Durrow parish, whose wife Mary Kelly is named in theDurrow b
+2 CONC aptisms. Three facts point strongly to this couple: (1) Martin's 1883 marriage names his father as [Private], a farmer; (2) Mary Duggan, farmer's widow, aged 71 (born about 1805), diedat Cannonswood i
+2 CONC n 1876, with James Duggan of Cannonswood as informant; the informant relationship to Mary is not stated, and this James is not identified with James E Dugan, the son of John J Dugganborn in New Jersey
+2 CONC  about 1871; (3) Griffith's Valuation of 1850 shows Mary and [Private] farming in Cannonswood. Still no single record ties the South Amboy family or the Ballina Martin to theDurrow baptism of Martin o
+2 CONC n 7 May 1847. Mary Kelly remains flagged and is not entered as a linked mother.
+2 SOUR @S_DUGG_1@
+3 PAGE Ireland civil marriage register, IrishGenealogy.ie; Roman Catholic Chapel of Ballina, Ballina district, County Mayo, entry 15, 15 Aug 1883: Martin Duggan, full age, bachelor, policeman, of Ballina,fat
+4 CONC her "[Private] (Dead)", farmer; Lucy (signed "Lucie") Delmer, full age, spinster, of Ballina, father "Joseph Delmer (Dead)", farmer; officiant David Breheny(?); witnesses John J. Maughan(?)and Maria K
+4 CONC elly. https://www.irishgenealogy.ie/view/?record_id=cima-2249760 (image read)
+2 SOUR @S_DUGG_2@
+3 PAGE Ireland civil death register, IrishGenealogy.ie; Durrow registrar's district, Abbeyleix, Queen's County, entry 372: Mary Duggan, female, widow, 71, farmer's widow, died 8 Feb 1876 at Carnons Wood
+4 CONC (Cannonswood); natural decay, ill 3 weeks, uncertified; informant James Duggan, his mark, present at death, Cannonswood; registered 9 Feb 1876. https://www.irishgenealogy.ie/view/?record_id=cide-7676397 (image read)
+2 SOUR @S_DUGG_3@
+3 PAGE Griffith's Valuation, printed 1850, Cannonswood, Aghmacart, Queen's County: plot 4, [Private], 22 acres 1 rood 20 perches; plot 5, Mary Duggan, 23 acres 0 roods 36 perches; lessor Michael Hibbits.http
+4 CONC s://griffiths.librariesireland.ie/gv4/z/pix/235/235031.jpg
+1 NOTE Probable death of Mary Kelly (Duggan): Mary Duggan, a 71-year-old farmer's widow, died 8 Feb 1876 at Cannonswood, Durrow registrar's district; James Duggan, present at the death, was the informant.
+2 CONC This is probably the wife of Tim Duggan of Durrow, but the record doesn't give her maiden name or husband's name.
+2 SOUR @S_DUGG_2@
+3 PAGE Ireland civil death register, IrishGenealogy.ie; Durrow registrar's district, Abbeyleix, Queen's County, entry 372: Mary Duggan, female, widow, 71, farmer's widow, died 8 Feb 1876 at Carnons Wood
+4 CONC (Cannonswood); natural decay, ill 3 weeks, uncertified; informant James Duggan, his mark, present at death, Cannonswood; registered 9 Feb 1876. https://www.irishgenealogy.ie/view/?record_id=cide-7676397 (image read)
+0 @S_LOU_1@ SOUR
+1 TITL Find a Grave Index, FamilySearch
+1 PUBL FamilySearch, https://www.familysearch.org/
+0 @S_LOU_2@ SOUR
+1 TITL 1900 United States Federal Census, FamilySearch
+1 PUBL FamilySearch, https://www.familysearch.org/
+0 @S_LOU_3@ SOUR
+1 TITL 1910 United States Federal Census, FamilySearch
+1 PUBL FamilySearch, https://www.familysearch.org/
+0 @S_LOU_4@ SOUR
+1 TITL United States, Social Security Numerical Identification Files (NUMIDENT), 1936-2007, FamilySearch
+1 PUBL FamilySearch, https://www.familysearch.org/
+0 @I_LOU_1@ INDI
+1 NAME Lou Emma /Patten/
+2 GIVN Lou Emma
+2 SURN Patten
+2 SOUR @S_LOU_1@
+3 PAGE Find a Grave Index, FamilySearch; memorial 50906976: "Lou Emma Patten Carithers", born 2 Mar 1886, died 29 Jun 1911, buried New Hope Presbyterian Church Cemetery, Paoli, Madison County, Georgia.
+4 CONC https://www.familysearch.org/ark:/61903/1:1:QVKK-3Z6J
+2 SOUR @S_LOU_2@
+3 PAGE 1900 US census, Georgia, Madison County, Danielsville District, ED 64, sheet 14B, dwelling 271, family 272, line 77: "Lue E" / "Lou E" Patten, daughter, born Mch 1886, age 14, born Georgia; child of
+4 CONC David N. Patten (head, born Mch 1851) and Emma F. Patten (wife, born Feb 1853). FamilySearch https://www.familysearch.org/ark:/61903/1:1:M3JJ-TDR; image https://www.familysearch.org/ark:/61903/3:1:S3HT-DYMS-VQL (image read)
+3 NOTE Index misread: FamilySearch indexed this person as "June E Patton"; the census image reads Lue E / Lou E.
+2 SOUR @S_LOU_4@
+3 PAGE United States, Social Security Numerical Identification Files (NUMIDENT), 1936-2007, FamilySearch; Estelle Carithers Smith, born 5 Jun 1910, Danielsville, Georgia; father [Private]; motherEmma L Patto
+4 CONC n. https://www.familysearch.org/ark:/61903/1:1:6KSV-8LSN. Supports the marriage of [Private] and Lou Emma Patten and identifies Lou Emma.
+1 NAME Lou Emma /Carithers/
+2 TYPE married
+2 GIVN Lou Emma
+2 SURN Carithers
+2 SOUR @S_LOU_1@
+3 PAGE Find a Grave Index, FamilySearch; memorial 50906976: "Lou Emma Patten Carithers", born 2 Mar 1886, died 29 Jun 1911, buried New Hope Presbyterian Church Cemetery, Paoli, Madison County, Georgia.
+4 CONC https://www.familysearch.org/ark:/61903/1:1:QVKK-3Z6J
+2 SOUR @S_LOU_3@
+3 PAGE 1910 US census, Madison County, Georgia, 204 Danielsville district, lines 58-59: Dallas R Carithers, head, 20, first marriage; Emma, wife, 24, married 1 year, 0 children, born Georgia. FamilySearch
+4 CONC https://www.familysearch.org/ark:/61903/1:1:ML2P-R4T; image https://www.familysearch.org/ark:/61903/3:1:33SQ-GRJR-FD7 (image read)
+2 SOUR @S_LOU_4@
+3 PAGE United States, Social Security Numerical Identification Files (NUMIDENT), 1936-2007, FamilySearch; Estelle Carithers Smith, born 5 Jun 1910, Danielsville, Georgia; father [Private]; motherEmma L Patto
+4 CONC n. https://www.familysearch.org/ark:/61903/1:1:6KSV-8LSN. Supports the marriage of [Private] and Lou Emma Patten and identifies Lou Emma.
+1 SEX F
+1 FAMC @F202@
+2 PEDI birth
+2 SOUR @S_LOU_2@
+3 PAGE 1900 US census, Georgia, Madison County, Danielsville District, ED 64, sheet 14B, dwelling 271, family 272, line 77: "Lue E" / "Lou E" Patten, daughter, born Mch 1886, age 14, born Georgia; child of
+4 CONC David N. Patten (head, born Mch 1851) and Emma F. Patten (wife, born Feb 1853). FamilySearch https://www.familysearch.org/ark:/61903/1:1:M3JJ-TDR; image https://www.familysearch.org/ark:/61903/3:1:S3HT-DYMS-VQL (image read)
+3 NOTE Index misread: FamilySearch indexed this person as "June E Patton"; the census image reads Lue E / Lou E.
+1 FAMS @F_LOU_1@
+1 BIRT
+2 DATE 2 MAR 1886
+2 PLAC Georgia, USA
+2 SOUR @S_LOU_1@
+3 PAGE Find a Grave Index, FamilySearch; memorial 50906976: "Lou Emma Patten Carithers", born 2 Mar 1886, died 29 Jun 1911, buried New Hope Presbyterian Church Cemetery, Paoli, Madison County, Georgia.
+4 CONC https://www.familysearch.org/ark:/61903/1:1:QVKK-3Z6J
+2 SOUR @S_LOU_2@
+3 PAGE 1900 US census, Georgia, Madison County, Danielsville District, ED 64, sheet 14B, dwelling 271, family 272, line 77: "Lue E" / "Lou E" Patten, daughter, born Mch 1886, age 14, born Georgia; child of
+4 CONC David N. Patten (head, born Mch 1851) and Emma F. Patten (wife, born Feb 1853). FamilySearch https://www.familysearch.org/ark:/61903/1:1:M3JJ-TDR; image https://www.familysearch.org/ark:/61903/3:1:S3HT-DYMS-VQL (image read)
+3 NOTE Index misread: FamilySearch indexed this person as "June E Patton"; the census image reads Lue E / Lou E.
+2 NOTE The 1900 census gives her birthplace as Georgia, where her family lived in Madison County in 1900. Neither cited record states the county of her birth.
+1 RESI
+2 DATE 1900
+2 PLAC Danielsville District, Madison County, Georgia, USA
+2 SOUR @S_LOU_2@
+3 PAGE 1900 US census, Georgia, Madison County, Danielsville District, ED 64, sheet 14B, dwelling 271, family 272, line 77: "Lue E" / "Lou E" Patten, daughter, born Mch 1886, age 14, born Georgia; child of
+4 CONC David N. Patten (head, born Mch 1851) and Emma F. Patten (wife, born Feb 1853). FamilySearch https://www.familysearch.org/ark:/61903/1:1:M3JJ-TDR; image https://www.familysearch.org/ark:/61903/3:1:S3HT-DYMS-VQL (image read)
+3 NOTE Index misread: FamilySearch indexed this person as "June E Patton"; the census image reads Lue E / Lou E.
+1 RESI
+2 DATE 1910
+2 PLAC 204 Danielsville district, Madison County, Georgia, USA
+2 SOUR @S_LOU_3@
+3 PAGE 1910 US census, Madison County, Georgia, 204 Danielsville district, lines 58-59: Dallas R Carithers, head, 20, first marriage; Emma, wife, 24, married 1 year, 0 children, born Georgia. FamilySearch
+4 CONC https://www.familysearch.org/ark:/61903/1:1:ML2P-R4T; image https://www.familysearch.org/ark:/61903/3:1:33SQ-GRJR-FD7 (image read)
+1 DEAT
+2 DATE 29 JUN 1911
+2 SOUR @S_LOU_1@
+3 PAGE Find a Grave Index, FamilySearch; memorial 50906976: "Lou Emma Patten Carithers", born 2 Mar 1886, died 29 Jun 1911, buried New Hope Presbyterian Church Cemetery, Paoli, Madison County, Georgia.
+4 CONC https://www.familysearch.org/ark:/61903/1:1:QVKK-3Z6J
+1 BURI
+2 PLAC New Hope Presbyterian Church Cemetery, Paoli, Madison County, Georgia
+2 SOUR @S_LOU_1@
+3 PAGE Find a Grave Index, FamilySearch; memorial 50906976: "Lou Emma Patten Carithers", born 2 Mar 1886, died 29 Jun 1911, buried New Hope Presbyterian Church Cemetery, Paoli, Madison County, Georgia.
+4 CONC https://www.familysearch.org/ark:/61903/1:1:QVKK-3Z6J
+1 SOUR @S_LOU_4@
+2 PAGE United States, Social Security Numerical Identification Files (NUMIDENT), 1936-2007, FamilySearch; Estelle Carithers Smith, born 5 Jun 1910, Danielsville, Georgia; father [Private]; motherEmma L Patto
+3 CONC n. https://www.familysearch.org/ark:/61903/1:1:6KSV-8LSN. Supports the marriage of [Private] and Lou Emma Patten and identifies Lou Emma.
+0 @I_PRIV_003@ INDI
+1 NAME Living /Private/
+1 SEX M
+1 FAMS @F_LOU_1@
+0 @F_LOU_1@ FAM
+1 HUSB @I_PRIV_003@
+1 WIFE @I_LOU_1@
 0 TRLR

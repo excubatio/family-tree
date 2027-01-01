@@ -7010,11 +7010,14 @@
 1 SEX M
 1 FAMS @F_MCTY_4@
 1 BIRT
-2 DATE ABT 1851
-2 PLAC North Carolina, USA
+2 DATE 6 JAN 1851
+2 PLAC Catawba County, North Carolina, USA
 2 SOUR @S_WOOD_8@
 3 PAGE 1880 US census, Ironton, Lincoln Co., NC, Coleman Linebarger, 29, born North Carolina; archive Lineberger_Adolphus-Coleman_1851_212261356663/record-6742-14660651.jpg
-2 NOTE The Ancestry tree gives 6 Jan 1851, Catawba County, which rests only on the Find a Grave index.
+2 SOUR @S_MCTY_15@
+3 PAGE North Carolina Deaths, 1931-1994, FamilySearch; death certificate of Adolphus Coleman Lineberger, Lincoln Co., Ironton Twp., Certificate No. 19: died 23 Jun 1940, aged 89y 5m 17d; born 6 Jan 1851, Cat
+4 CONC awba Co.; father Midleton Lineberger, born Catawba Co.; mother's maiden name [Private], born Catawba Co.; spouse Etta Reel Lineberger; informant Mrs. A.C. Lineberger, Iron Station; buried Asbury Cemet
+4 CONC ery, 24 Jun 1940. Record https://www.familysearch.org/ark:/61903/1:1:FG3T-MVQ ; image https://www.familysearch.org/ark:/61903/3:1:3QS7-89G8-G9RR-2 (image read).
 1 RESI
 2 DATE 1880
 2 PLAC Ironton, Lincoln, North Carolina, USA
@@ -7030,7 +7033,31 @@
 1 OBJE @O_MCTY_79@
 1 OBJE @O_MCTY_74@
 1 OBJE @O_MCTY_81@
-1 NOTE Added 2026-12-31. His parents Middleton and Lavina Lineberger are named on his 1907 marriage license, but his parentage remains a lead, and he is not linked to [Private] and [Private].
+1 NOTE Added 2026-12-31. His parents Middleton and Lavina Lineberger are named on his 1907 marriage license. His 1940 death certificate names his father "Midleton Lineberger" and his mother [Private], both b
+2 CONC orn in Catawba Co., NC.
+1 FAMC @F_MCTY_5@
+2 PEDI birth
+2 SOUR @S_MCTY_15@
+3 PAGE North Carolina Deaths, 1931-1994, FamilySearch; death certificate of Adolphus Coleman Lineberger, Lincoln Co., Ironton Twp., Certificate No. 19: died 23 Jun 1940, aged 89y 5m 17d; born 6 Jan 1851, Cat
+4 CONC awba Co.; father Midleton Lineberger, born Catawba Co.; mother's maiden name [Private], born Catawba Co.; spouse Etta Reel Lineberger; informant Mrs. A.C. Lineberger, Iron Station; buried Asbury Cemet
+4 CONC ery, 24 Jun 1940. Record https://www.familysearch.org/ark:/61903/1:1:FG3T-MVQ ; image https://www.familysearch.org/ark:/61903/3:1:3QS7-89G8-G9RR-2 (image read).
+2 SOUR @S_MCTY_7@
+3 PAGE Lincoln County, NC, marriage license and certificate, A. Coleman Lineberger, 56, and L. Etta Reel, 21 Nov 1907: father Middleton Lineberger, mother Lavina Lineberger; archive 
+4 CONC Lineberger_Adolphus-Coleman_1851_212261356663/record-60548-2382625.jpg (image read)
+1 DEAT
+2 DATE 23 JUN 1940
+2 PLAC Ironton Township, Lincoln County, North Carolina, USA
+2 SOUR @S_MCTY_15@
+3 PAGE North Carolina Deaths, 1931-1994, FamilySearch; death certificate of Adolphus Coleman Lineberger, Lincoln Co., Ironton Twp., Certificate No. 19: died 23 Jun 1940, aged 89y 5m 17d; born 6 Jan 1851, Cat
+4 CONC awba Co.; father Midleton Lineberger, born Catawba Co.; mother's maiden name [Private], born Catawba Co.; spouse Etta Reel Lineberger; informant Mrs. A.C. Lineberger, Iron Station; buried Asbury Cemet
+4 CONC ery, 24 Jun 1940. Record https://www.familysearch.org/ark:/61903/1:1:FG3T-MVQ ; image https://www.familysearch.org/ark:/61903/3:1:3QS7-89G8-G9RR-2 (image read).
+1 BURI
+2 DATE 24 JUN 1940
+2 PLAC Asbury Cemetery
+2 SOUR @S_MCTY_15@
+3 PAGE North Carolina Deaths, 1931-1994, FamilySearch; death certificate of Adolphus Coleman Lineberger, Lincoln Co., Ironton Twp., Certificate No. 19: died 23 Jun 1940, aged 89y 5m 17d; born 6 Jan 1851, Cat
+4 CONC awba Co.; father Midleton Lineberger, born Catawba Co.; mother's maiden name [Private], born Catawba Co.; spouse Etta Reel Lineberger; informant Mrs. A.C. Lineberger, Iron Station; buried Asbury Cemet
+4 CONC ery, 24 Jun 1940. Record https://www.familysearch.org/ark:/61903/1:1:FG3T-MVQ ; image https://www.familysearch.org/ark:/61903/3:1:3QS7-89G8-G9RR-2 (image read).
 0 @I_MCTY_8@ INDI
 1 NAME Margaret /Lineberger/
 2 GIVN Margaret
@@ -7482,6 +7509,7 @@
 1 HUSB @I_PRIV_012@
 1 WIFE @I_PRIV_013@
 1 CHIL @I_MCTY_24@
+1 CHIL @I_MCTY_7@
 0 @S_MCTY_3@ SOUR
 1 TITL Georgia, U.S., Marriage Records From Select Counties, 1828-1978 (Ancestry coll. 4766; scanned record image)
 0 @S_MCTY_6@ SOUR
@@ -8046,9 +8074,13 @@
 2 NOTE The day 7 Feb 1859 and birthplace Centre, Cherokee County, in the Ancestry tree come from a Geneanet tree and are not used.
 1 DEAT
 2 DATE 11 FEB 1941
-2 PLAC Floyd, Georgia, USA
+2 PLAC Rome, Floyd County, Georgia, USA
 2 SOUR @S_ESTE_3@
 3 PAGE Georgia, U.S., Death Index, 1919-1998; Samuel B Estes, d. 11 Feb 1941, Floyd County, certificate 3716; archive Estes_Samuel-Bumpus_1859_212201939160/record-5426-745188.txt
+2 SOUR @S_ESTE_14@
+3 PAGE Georgia Deaths, 1928-1943, FamilySearch; death certificate of Samuel B. Estes, State File No. 3716, Registrar's No. 78: died 11 Feb 1941 in Rome, Floyd Co., GA, aged 82 years 7 days, born in Cherokee 
+4 CONC Co., Ala.; father James A. Estes, born NC; mother's maiden name Harriet Holmes, born NC; spouse Ella Williams Estes; informant Mrs. Harry Wright, Rome; buried in Dallas, Ga., 12 Feb 1941. Record 
+4 CONC https://www.familysearch.org/ark:/61903/1:1:QLH4-98FR ; image https://www.familysearch.org/ark:/61903/3:1:9392-JN3H-B (image read).
 1 RESI
 2 DATE 1900
 2 PLAC Piedmont, Calhoun, Alabama, USA
@@ -8075,8 +8107,34 @@
 1 OBJE @O_ESTE_44@
 1 OBJE @O_ESTE_46@
 1 OBJE @O_ESTE_47@
-1 NOTE Added 2026-12-31 from the Ancestry Buff archive. Father of Samuel Jacob Estes Jr, Tommie, and Jessie. His own parents, James Arthur Estes and Harriet Martha Holmes, are not proposed: the
+1 NOTE Added 2026-12-31 from the Ancestry Buff archive. Father of Samuel Jacob Estes Jr, Tommie, and Jessie. His parents James A. Estes and Harriet Holmes were added on 2026-12-31 from the 1880 census image 
+2 CONC and his 1941 Georgia death certificate. The birth-date field on that death certificate is mistyped as Feb 7 1941 and is not used; his existing birth date rests on the 1900 and 1940 censuses.
 1 CONC 1880 census index lists Samuel B. Estes, 21, son, father J. Author Estes, mother Martha H. Estes, but the saved 1880 image is sheet 440 and does not show that household.
+1 FAMC @F_ESTE_6@
+2 PEDI birth
+2 SOUR @S_ESTE_13@
+3 PAGE United States Census, 1880, FamilySearch; T. 12 R. 9, Cherokee Co., Alabama, ED 30, page 14 (indexed sheet 442B), NARA T9 roll 6, enumerated 22 Jun 1880, dwelling 74, family 148: Estes, J. Author, M, 
+4 CONC 57, farmer, born NC; Martha H., wife, 55, NC; Emily C., daughter, 29, Ala.; Irey W., son, 23, Ala.; Samuel B., son, 21, at school, Ala. Record https://www.familysearch.org/ark:/61903/1:1:M4JW-6KM ; 
+4 CONC image https://www.familysearch.org/ark:/61903/3:1:33S7-9YYT-BSZ (image read).
+2 SOUR @S_ESTE_14@
+3 PAGE Georgia Deaths, 1928-1943, FamilySearch; death certificate of Samuel B. Estes, State File No. 3716, Registrar's No. 78: died 11 Feb 1941 in Rome, Floyd Co., GA, aged 82 years 7 days, born in Cherokee 
+4 CONC Co., Ala.; father James A. Estes, born NC; mother's maiden name Harriet Holmes, born NC; spouse Ella Williams Estes; informant Mrs. Harry Wright, Rome; buried in Dallas, Ga., 12 Feb 1941. Record 
+4 CONC https://www.familysearch.org/ark:/61903/1:1:QLH4-98FR ; image https://www.familysearch.org/ark:/61903/3:1:9392-JN3H-B (image read).
+1 RESI
+2 DATE 22 JUN 1880
+2 PLAC T. 12 R. 9, Cherokee County, Alabama, USA
+2 NOTE Son, age 21, at school, in the household of J. Author Estes.
+2 SOUR @S_ESTE_13@
+3 PAGE United States Census, 1880, FamilySearch; T. 12 R. 9, Cherokee Co., Alabama, ED 30, page 14 (indexed sheet 442B), NARA T9 roll 6, enumerated 22 Jun 1880, dwelling 74, family 148: Estes, J. Author, M, 
+4 CONC 57, farmer, born NC; Martha H., wife, 55, NC; Emily C., daughter, 29, Ala.; Irey W., son, 23, Ala.; Samuel B., son, 21, at school, Ala. Record https://www.familysearch.org/ark:/61903/1:1:M4JW-6KM ; 
+4 CONC image https://www.familysearch.org/ark:/61903/3:1:33S7-9YYT-BSZ (image read).
+1 BURI
+2 DATE 12 FEB 1941
+2 PLAC Dallas, Georgia, USA
+2 SOUR @S_ESTE_14@
+3 PAGE Georgia Deaths, 1928-1943, FamilySearch; death certificate of Samuel B. Estes, State File No. 3716, Registrar's No. 78: died 11 Feb 1941 in Rome, Floyd Co., GA, aged 82 years 7 days, born in Cherokee 
+4 CONC Co., Ala.; father James A. Estes, born NC; mother's maiden name Harriet Holmes, born NC; spouse Ella Williams Estes; informant Mrs. Harry Wright, Rome; buried in Dallas, Ga., 12 Feb 1941. Record 
+4 CONC https://www.familysearch.org/ark:/61903/1:1:QLH4-98FR ; image https://www.familysearch.org/ark:/61903/3:1:9392-JN3H-B (image read).
 0 @I_ESTE_6@ INDI
 1 NAME Ella Margaret /Williams/
 2 GIVN Ella Margaret
@@ -8868,4 +8926,94 @@
 3 PAGE Family account of [Private], recorded 31 Dec 2026: Jennie's biological father died in a railway accident, and her widowed mother gave her to an aunt and uncle.
 1 SOUR @S598763223@
 2 PAGE 1910 US census, Dallas, Gaston County, North Carolina, ED 55, sheet 18B: Ida Abernethy, widowed head; Jennie Abernethy, 9, daughter, born North Carolina. Archive: Abernathy_Virginia-Lillian-Jennie-Lineberger_1900_212201939079/record-7884-178779474.jpg
+0 @S_ESTE_13@ SOUR
+1 TITL United States Census, 1880
+1 PUBL FamilySearch, https://www.familysearch.org/
+0 @S_ESTE_14@ SOUR
+1 TITL Georgia Deaths, 1928-1943
+1 PUBL FamilySearch, https://www.familysearch.org/
+0 @S_MCTY_15@ SOUR
+1 TITL North Carolina Deaths, 1931-1994
+1 PUBL FamilySearch, https://www.familysearch.org/
+0 @I_ESTE_19@ INDI
+1 NAME James A. /Estes/
+2 GIVN James A.
+2 SURN Estes
+2 SOUR @S_ESTE_14@
+3 PAGE Georgia Deaths, 1928-1943, FamilySearch; death certificate of Samuel B. Estes, State File No. 3716, Registrar's No. 78: died 11 Feb 1941 in Rome, Floyd Co., GA, aged 82 years 7 days, born in Cherokee 
+4 CONC Co., Ala.; father James A. Estes, born NC; mother's maiden name Harriet Holmes, born NC; spouse Ella Williams Estes; informant Mrs. Harry Wright, Rome; buried in Dallas, Ga., 12 Feb 1941. Record 
+4 CONC https://www.familysearch.org/ark:/61903/1:1:QLH4-98FR ; image https://www.familysearch.org/ark:/61903/3:1:9392-JN3H-B (image read).
+1 NAME J. Author /Estes/
+2 GIVN J. Author
+2 SURN Estes
+2 TYPE aka
+2 SOUR @S_ESTE_13@
+3 PAGE United States Census, 1880, FamilySearch; T. 12 R. 9, Cherokee Co., Alabama, ED 30, page 14 (indexed sheet 442B), NARA T9 roll 6, enumerated 22 Jun 1880, dwelling 74, family 148: Estes, J. Author, M, 
+4 CONC 57, farmer, born NC; Martha H., wife, 55, NC; Emily C., daughter, 29, Ala.; Irey W., son, 23, Ala.; Samuel B., son, 21, at school, Ala. Record https://www.familysearch.org/ark:/61903/1:1:M4JW-6KM ; 
+4 CONC image https://www.familysearch.org/ark:/61903/3:1:33S7-9YYT-BSZ (image read).
+1 SEX M
+1 FAMS @F_ESTE_6@
+1 BIRT
+2 DATE ABT 1823
+2 PLAC North Carolina, USA
+2 NOTE Approximate year calculated from his age, 57, in the 1880 census.
+2 SOUR @S_ESTE_13@
+3 PAGE United States Census, 1880, FamilySearch; T. 12 R. 9, Cherokee Co., Alabama, ED 30, page 14 (indexed sheet 442B), NARA T9 roll 6, enumerated 22 Jun 1880, dwelling 74, family 148: Estes, J. Author, M, 
+4 CONC 57, farmer, born NC; Martha H., wife, 55, NC; Emily C., daughter, 29, Ala.; Irey W., son, 23, Ala.; Samuel B., son, 21, at school, Ala. Record https://www.familysearch.org/ark:/61903/1:1:M4JW-6KM ; 
+4 CONC image https://www.familysearch.org/ark:/61903/3:1:33S7-9YYT-BSZ (image read).
+1 RESI
+2 DATE 22 JUN 1880
+2 PLAC T. 12 R. 9, Cherokee County, Alabama, USA
+2 NOTE Farmer.
+2 SOUR @S_ESTE_13@
+3 PAGE United States Census, 1880, FamilySearch; T. 12 R. 9, Cherokee Co., Alabama, ED 30, page 14 (indexed sheet 442B), NARA T9 roll 6, enumerated 22 Jun 1880, dwelling 74, family 148: Estes, J. Author, M, 
+4 CONC 57, farmer, born NC; Martha H., wife, 55, NC; Emily C., daughter, 29, Ala.; Irey W., son, 23, Ala.; Samuel B., son, 21, at school, Ala. Record https://www.familysearch.org/ark:/61903/1:1:M4JW-6KM ; 
+4 CONC image https://www.familysearch.org/ark:/61903/3:1:33S7-9YYT-BSZ (image read).
+0 @I_ESTE_20@ INDI
+1 NAME Harriet /Holmes/
+2 GIVN Harriet
+2 SURN Holmes
+2 SOUR @S_ESTE_14@
+3 PAGE Georgia Deaths, 1928-1943, FamilySearch; death certificate of Samuel B. Estes, State File No. 3716, Registrar's No. 78: died 11 Feb 1941 in Rome, Floyd Co., GA, aged 82 years 7 days, born in Cherokee 
+4 CONC Co., Ala.; father James A. Estes, born NC; mother's maiden name Harriet Holmes, born NC; spouse Ella Williams Estes; informant Mrs. Harry Wright, Rome; buried in Dallas, Ga., 12 Feb 1941. Record 
+4 CONC https://www.familysearch.org/ark:/61903/1:1:QLH4-98FR ; image https://www.familysearch.org/ark:/61903/3:1:9392-JN3H-B (image read).
+1 SEX F
+1 FAMS @F_ESTE_6@
+1 BIRT
+2 DATE ABT 1825
+2 PLAC North Carolina, USA
+2 NOTE Approximate year calculated from her age, 55, in the 1880 census.
+2 SOUR @S_ESTE_13@
+3 PAGE United States Census, 1880, FamilySearch; T. 12 R. 9, Cherokee Co., Alabama, ED 30, page 14 (indexed sheet 442B), NARA T9 roll 6, enumerated 22 Jun 1880, dwelling 74, family 148: Estes, J. Author, M, 
+4 CONC 57, farmer, born NC; Martha H., wife, 55, NC; Emily C., daughter, 29, Ala.; Irey W., son, 23, Ala.; Samuel B., son, 21, at school, Ala. Record https://www.familysearch.org/ark:/61903/1:1:M4JW-6KM ; 
+4 CONC image https://www.familysearch.org/ark:/61903/3:1:33S7-9YYT-BSZ (image read).
+1 RESI
+2 DATE 22 JUN 1880
+2 PLAC T. 12 R. 9, Cherokee County, Alabama, USA
+2 SOUR @S_ESTE_13@
+3 PAGE United States Census, 1880, FamilySearch; T. 12 R. 9, Cherokee Co., Alabama, ED 30, page 14 (indexed sheet 442B), NARA T9 roll 6, enumerated 22 Jun 1880, dwelling 74, family 148: Estes, J. Author, M, 
+4 CONC 57, farmer, born NC; Martha H., wife, 55, NC; Emily C., daughter, 29, Ala.; Irey W., son, 23, Ala.; Samuel B., son, 21, at school, Ala. Record https://www.familysearch.org/ark:/61903/1:1:M4JW-6KM ; 
+4 CONC image https://www.familysearch.org/ark:/61903/3:1:33S7-9YYT-BSZ (image read).
+1 NOTE The 1880 census calls her Martha H., wife of J. Author Estes. Samuel B. Estes's 1941 death certificate gives his mother's maiden name as Harriet Holmes.
+2 SOUR @S_ESTE_13@
+3 PAGE United States Census, 1880, FamilySearch; T. 12 R. 9, Cherokee Co., Alabama, ED 30, page 14 (indexed sheet 442B), NARA T9 roll 6, enumerated 22 Jun 1880, dwelling 74, family 148: Estes, J. Author, M, 
+4 CONC 57, farmer, born NC; Martha H., wife, 55, NC; Emily C., daughter, 29, Ala.; Irey W., son, 23, Ala.; Samuel B., son, 21, at school, Ala. Record https://www.familysearch.org/ark:/61903/1:1:M4JW-6KM ; 
+4 CONC image https://www.familysearch.org/ark:/61903/3:1:33S7-9YYT-BSZ (image read).
+2 SOUR @S_ESTE_14@
+3 PAGE Georgia Deaths, 1928-1943, FamilySearch; death certificate of Samuel B. Estes, State File No. 3716, Registrar's No. 78: died 11 Feb 1941 in Rome, Floyd Co., GA, aged 82 years 7 days, born in Cherokee 
+4 CONC Co., Ala.; father James A. Estes, born NC; mother's maiden name Harriet Holmes, born NC; spouse Ella Williams Estes; informant Mrs. Harry Wright, Rome; buried in Dallas, Ga., 12 Feb 1941. Record 
+4 CONC https://www.familysearch.org/ark:/61903/1:1:QLH4-98FR ; image https://www.familysearch.org/ark:/61903/3:1:9392-JN3H-B (image read).
+0 @F_ESTE_6@ FAM
+1 HUSB @I_ESTE_19@
+1 WIFE @I_ESTE_20@
+1 CHIL @I_ESTE_5@
+1 NOTE Samuel B. is listed as son in the household of J. Author and Martha H. Estes in 1880. His 1941 death certificate names his parents James A. Estes and Harriet Holmes.
+1 SOUR @S_ESTE_13@
+2 PAGE United States Census, 1880, FamilySearch; T. 12 R. 9, Cherokee Co., Alabama, ED 30, page 14 (indexed sheet 442B), NARA T9 roll 6, enumerated 22 Jun 1880, dwelling 74, family 148: Estes, J. Author, M, 
+3 CONC 57, farmer, born NC; Martha H., wife, 55, NC; Emily C., daughter, 29, Ala.; Irey W., son, 23, Ala.; Samuel B., son, 21, at school, Ala. Record https://www.familysearch.org/ark:/61903/1:1:M4JW-6KM ; 
+3 CONC image https://www.familysearch.org/ark:/61903/3:1:33S7-9YYT-BSZ (image read).
+1 SOUR @S_ESTE_14@
+2 PAGE Georgia Deaths, 1928-1943, FamilySearch; death certificate of Samuel B. Estes, State File No. 3716, Registrar's No. 78: died 11 Feb 1941 in Rome, Floyd Co., GA, aged 82 years 7 days, born in Cherokee 
+3 CONC Co., Ala.; father James A. Estes, born NC; mother's maiden name Harriet Holmes, born NC; spouse Ella Williams Estes; informant Mrs. Harry Wright, Rome; buried in Dallas, Ga., 12 Feb 1941. Record 
+3 CONC https://www.familysearch.org/ark:/61903/1:1:QLH4-98FR ; image https://www.familysearch.org/ark:/61903/3:1:9392-JN3H-B (image read).
 0 TRLR

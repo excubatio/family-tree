@@ -1422,6 +1422,72 @@
     {
       "children": [
         {
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:M4JW-6KM",
+                "https://www.familysearch.org/ark:/61903/3:1:33S7-9YYT-BSZ"
+              ],
+              "media_ids": [],
+              "page": "United States Census, 1880, FamilySearch; T. 12 R. 9, Cherokee Co., Alabama, ED 30, page 14 (indexed sheet 442B), NARA T9 roll 6, enumerated 22 Jun 1880, dwelling 74, family 148: Estes, J. Author, M, 57, farmer, born NC; Martha H., wife, 55, NC; Emily C., daughter, 29, Ala.; Irey W., son, 23, Ala.; Samuel B., son, 21, at school, Ala. Record; image (image read).",
+              "source_id": "buff:S_ESTE_13",
+              "text": null
+            },
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:QLH4-98FR",
+                "https://www.familysearch.org/ark:/61903/3:1:9392-JN3H-B"
+              ],
+              "media_ids": [],
+              "page": "Georgia Deaths, 1928-1943, FamilySearch; death certificate of Samuel B. Estes, State File No. 3716, Registrar's No. 78: died 11 Feb 1941 in Rome, Floyd Co., GA, aged 82 years 7 days, born in Cherokee Co., Ala.; father James A. Estes, born NC; mother's maiden name Harriet Holmes, born NC; spouse Ella Williams Estes; informant Mrs. Harry Wright, Rome; buried in Dallas, Ga., 12 Feb 1941. Record; image (image read).",
+              "source_id": "buff:S_ESTE_14",
+              "text": null
+            }
+          ],
+          "id": "buff:I_ESTE_5",
+          "pedigree": "birth"
+        }
+      ],
+      "citations": [
+        {
+          "external_refs": [
+            "https://www.familysearch.org/ark:/61903/1:1:M4JW-6KM",
+            "https://www.familysearch.org/ark:/61903/3:1:33S7-9YYT-BSZ"
+          ],
+          "media_ids": [],
+          "page": "United States Census, 1880, FamilySearch; T. 12 R. 9, Cherokee Co., Alabama, ED 30, page 14 (indexed sheet 442B), NARA T9 roll 6, enumerated 22 Jun 1880, dwelling 74, family 148: Estes, J. Author, M, 57, farmer, born NC; Martha H., wife, 55, NC; Emily C., daughter, 29, Ala.; Irey W., son, 23, Ala.; Samuel B., son, 21, at school, Ala. Record; image (image read).",
+          "source_id": "buff:S_ESTE_13",
+          "text": null
+        },
+        {
+          "external_refs": [
+            "https://www.familysearch.org/ark:/61903/1:1:QLH4-98FR",
+            "https://www.familysearch.org/ark:/61903/3:1:9392-JN3H-B"
+          ],
+          "media_ids": [],
+          "page": "Georgia Deaths, 1928-1943, FamilySearch; death certificate of Samuel B. Estes, State File No. 3716, Registrar's No. 78: died 11 Feb 1941 in Rome, Floyd Co., GA, aged 82 years 7 days, born in Cherokee Co., Ala.; father James A. Estes, born NC; mother's maiden name Harriet Holmes, born NC; spouse Ella Williams Estes; informant Mrs. Harry Wright, Rome; buried in Dallas, Ga., 12 Feb 1941. Record; image (image read).",
+          "source_id": "buff:S_ESTE_14",
+          "text": null
+        }
+      ],
+      "events": [],
+      "has_living_spouse": false,
+      "husband": "buff:I_ESTE_19",
+      "id": "buff:F_ESTE_6",
+      "media_ids": [],
+      "notes": [
+        {
+          "kind": "general",
+          "text": "Samuel B. is listed as son in the household of J. Author and Martha H. Estes in 1880. His 1941 death certificate names his parents James A. Estes and Harriet Holmes."
+        }
+      ],
+      "tree": "buff",
+      "wife": "buff:I_ESTE_20",
+      "xref": "@F_ESTE_6@"
+    },
+    {
+      "children": [
+        {
           "citations": [],
           "id": "buff:I_WOOD_4",
           "pedigree": "birth"
@@ -1658,6 +1724,31 @@
         {
           "citations": [],
           "id": "buff:I_MCTY_24",
+          "pedigree": "birth"
+        },
+        {
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:FG3T-MVQ",
+                "https://www.familysearch.org/ark:/61903/3:1:3QS7-89G8-G9RR-2"
+              ],
+              "media_ids": [],
+              "page": "North Carolina Deaths, 1931-1994, FamilySearch; death certificate of Adolphus Coleman Lineberger, Lincoln Co., Ironton Twp., Certificate No. 19: died 23 Jun 1940, aged 89y 5m 17d; born 6 Jan 1851, Catawba Co.; father Midleton Lineberger, born Catawba Co.; mother's maiden name [Private], born Catawba Co.; spouse Etta Reel Lineberger; informant Mrs. A.C. Lineberger, Iron Station; buried Asbury Cemetery, 24 Jun 1940. Record; image (image read).",
+              "source_id": "buff:S_MCTY_15",
+              "text": null
+            },
+            {
+              "external_refs": [],
+              "media_ids": [
+                "buff:O_MCTY_81"
+              ],
+              "page": "Lincoln County, NC, marriage license and certificate, A. Coleman Lineberger, 56, and L. Etta Reel, 21 Nov 1907: father Middleton Lineberger, mother Lavina Lineberger; archive Lineberger_Adolphus-Coleman_1851_212261356663/record-60548-2382625.jpg (image read)",
+              "source_id": "buff:S_MCTY_7",
+              "text": null
+            }
+          ],
+          "id": "buff:I_MCTY_7",
           "pedigree": "birth"
         }
       ],
@@ -2048,7 +2139,24 @@
           "pedigree": "birth"
         },
         {
-          "citations": [],
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.irishgenealogy.ie/view/?record_id=cima-2249760"
+              ],
+              "media_ids": [],
+              "page": "Ireland civil marriage register, IrishGenealogy.ie; Roman Catholic Chapel of Ballina, Ballina district, County Mayo, entry 15, 15 Aug 1883: Martin Duggan, full age, bachelor, policeman, of Ballina,father \"[Private] (Dead)\", farmer; Lucy (signed \"Lucie\") Delmer, full age, spinster, of Ballina, father \"Joseph Delmer (Dead)\", farmer; officiant David Breheny(?); witnesses John J. Maughan(?)and Maria Kelly. (image read)",
+              "source_id": "patten:S_DUGG_1",
+              "text": null
+            },
+            {
+              "external_refs": [],
+              "media_ids": [],
+              "page": "Duggan family letters: [Private], Danville, Illinois, 22 Apr 1874 and 28 Dec 1874; M. Duggan, Mullingar, County Westmeath, 7 Nov 1875, addressed to his brother John and mentioning BrotherTimothy. Verifies that John J, Martin, and [Private] were brothers.",
+              "source_id": "patten:S_GEN_LETTERS",
+              "text": null
+            }
+          ],
           "id": "patten:I162220593396",
           "pedigree": "birth"
         },
@@ -2069,13 +2177,17 @@
       ],
       "events": [],
       "has_living_spouse": false,
-      "husband": null,
+      "husband": "patten:I_DUGG_1",
       "id": "patten:F102",
       "media_ids": [],
       "notes": [
         {
           "kind": "general",
-          "text": "2026-12-31: Retained as the sibling group of brothers John J, Martin, and [Private], verified by the 1874-1875 family letters. The previously recorded parents, [Private] Sr. and Mary Kelly, were removed in the trim because those parent links were supported but not conclusive."
+          "text": "2026-12-31: Family of brothers John J, Martin, and [Private], verified by the 1874-1875 family letters. Martin's 1883 marriage record proves their father was [Private], farmer, deceased by 15 Aug 1883."
+        },
+        {
+          "kind": "flagged",
+          "text": "FLAGGED identification (2026-12-31), high confidence: [Private], father of Martin and his brothers, was probably Tim Duggan of Cannonswood, Durrow parish, whose wife Mary Kelly is named in theDurrow baptisms. Three facts point strongly to this couple: (1) Martin's 1883 marriage names his father as [Private], a farmer; (2) Mary Duggan, farmer's widow, aged 71 (born about 1805), diedat Cannonswood in 1876, with James Duggan of Cannonswood as informant; the informant relationship to Mary is not stated, and this James is not identified with James E Dugan, the son of John J Dugganborn in New Jersey about 1871; (3) Griffith's Valuation of 1850 shows Mary and [Private] farming in Cannonswood. Still no single record ties the South Amboy family or the Ballina Martin to theDurrow baptism of Martin on 7 May 1847. Mary Kelly remains flagged and is not entered as a linked mother."
         }
       ],
       "tree": "patten",
@@ -2506,6 +2618,25 @@
           "citations": [],
           "id": "patten:I_PATN_6",
           "pedigree": "birth"
+        },
+        {
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:M3JJ-TDR",
+                "https://www.familysearch.org/ark:/61903/3:1:S3HT-DYMS-VQL"
+              ],
+              "media_ids": [],
+              "notes": [
+                "Index misread: FamilySearch indexed this person as \"June E Patton\"; the census image reads Lue E / Lou E."
+              ],
+              "page": "1900 US census, Georgia, Madison County, Danielsville District, ED 64, sheet 14B, dwelling 271, family 272, line 77: \"Lue E\" / \"Lou E\" Patten, daughter, born Mch 1886, age 14, born Georgia; child ofDavid N. Patten (head, born Mch 1851) and Emma F. Patten (wife, born Feb 1853). FamilySearch image (image read)",
+              "source_id": "patten:S_LOU_2",
+              "text": null
+            }
+          ],
+          "id": "patten:I_LOU_1",
+          "pedigree": "birth"
         }
       ],
       "citations": [
@@ -2525,6 +2656,19 @@
           ],
           "page": "1900 US census, Danielsville District, Madison Co., GA, ED 64, sheet 14, dwelling 271: David N head; Emma F wife; Otho S Son; Jessie B Son; daughter born Mar 1886; Henry G Son; archive Patten_David-Newton_1851_1836722160/record-7602-54655337.jpg",
           "source_id": "patten:S_GEN_USCENS",
+          "text": null
+        },
+        {
+          "external_refs": [
+            "https://www.familysearch.org/ark:/61903/1:1:M3JJ-TDR",
+            "https://www.familysearch.org/ark:/61903/3:1:S3HT-DYMS-VQL"
+          ],
+          "media_ids": [],
+          "notes": [
+            "Index misread: FamilySearch indexed this person as \"June E Patton\"; the census image reads Lue E / Lou E."
+          ],
+          "page": "1900 US census, Georgia, Madison County, Danielsville District, ED 64, sheet 14B, dwelling 271, family 272, line 77: \"Lue E\" / \"Lou E\" Patten, daughter, born Mch 1886, age 14, born Georgia; child ofDavid N. Patten (head, born Mch 1851) and Emma F. Patten (wife, born Feb 1853). FamilySearch image (image read)",
+          "source_id": "patten:S_LOU_2",
           "text": null
         }
       ],
@@ -3276,6 +3420,123 @@
         {
           "citations": [
             {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:34XG-C2M"
+              ],
+              "media_ids": [],
+              "page": "1930 US census, Danielsville, Madison Co., GA, ED 98-4, sheet 20A, lines 41-44, household 382: D. N. Patten, head, 79; Quillen, grandson, 19; Agnes, granddaughter, 19, married; Tillman, grandson, 13; FamilySearch",
+              "source_id": "patten:S_GEN_USCENS",
+              "text": null
+            },
+            {
+              "external_refs": [
+                "https://www.newspapers.com/image/811717264/"
+              ],
+              "media_ids": [],
+              "page": "U.S., Newspapers.com Obituary Index (index only); Anderson Independent, Anderson, South Carolina, 10 Mar 1980, obituary of Gussie Bell White Patten, spouse Otha Thomas Patten; lists Agnes Patten among her children; archive White_Gussie-Belle_1883_1836677097/record-61843-1022378104.txt",
+              "source_id": "patten:S_BRAY_7",
+              "text": null
+            },
+            {
+              "external_refs": [
+                "https://www.newspapers.com/image/811717264/"
+              ],
+              "media_ids": [],
+              "page": "U.S., Newspapers.com Obituary Index (index only); Anderson Independent, Anderson, South Carolina, 10 Mar 1980; Agnes Patten, mother Gussie Bell White Patten; archive Patten_Agnes-Mozelle_1910_1836655956/record-61843-928406740.txt",
+              "source_id": "patten:S340086946",
+              "text": null
+            },
+            {
+              "external_refs": [],
+              "media_ids": [],
+              "page": "Family account from [Private], 31 Dec 2026: Agnes Mozelle Patten was a Patten by birth and a first cousin of her husband James Quillan Patten. Garret met her, and his father knew her well. Garret confirmed that Otha Thomas Patten was Agnes's father and that he was known as Otto.",
+              "source_id": "patten:S_GEN_FH",
+              "text": null
+            }
+          ],
+          "id": "patten:I1836655956",
+          "pedigree": "birth"
+        }
+      ],
+      "citations": [
+        {
+          "external_refs": [
+            "https://www.familysearch.org/ark:/61903/1:1:34XG-C2M"
+          ],
+          "media_ids": [],
+          "page": "1930 US census, Danielsville, Madison Co., GA, ED 98-4, sheet 20A, lines 41-44, household 382: D. N. Patten, head, 79; Quillen, grandson, 19; Agnes, granddaughter, 19, married; Tillman, grandson, 13; FamilySearch",
+          "source_id": "patten:S_GEN_USCENS",
+          "text": null
+        },
+        {
+          "external_refs": [
+            "https://www.newspapers.com/image/811717264/"
+          ],
+          "media_ids": [],
+          "page": "U.S., Newspapers.com Obituary Index (index only); Anderson Independent, Anderson, South Carolina, 10 Mar 1980, obituary of Gussie Bell White Patten, spouse Otha Thomas Patten; lists Agnes Patten among her children; archive White_Gussie-Belle_1883_1836677097/record-61843-1022378104.txt",
+          "source_id": "patten:S_BRAY_7",
+          "text": null
+        },
+        {
+          "external_refs": [
+            "https://www.newspapers.com/image/811717264/"
+          ],
+          "media_ids": [],
+          "page": "U.S., Newspapers.com Obituary Index (index only); Anderson Independent, Anderson, South Carolina, 10 Mar 1980; Agnes Patten, mother Gussie Bell White Patten; archive Patten_Agnes-Mozelle_1910_1836655956/record-61843-928406740.txt",
+          "source_id": "patten:S340086946",
+          "text": null
+        },
+        {
+          "external_refs": [],
+          "media_ids": [],
+          "page": "Family account from [Private], 31 Dec 2026: Agnes Mozelle Patten was a Patten by birth and a first cousin of her husband James Quillan Patten. Garret met her, and his father knew her well. Garret confirmed that Otha Thomas Patten was Agnes's father and that he was known as Otto.",
+          "source_id": "patten:S_GEN_FH",
+          "text": null
+        }
+      ],
+      "events": [
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [],
+              "media_ids": [],
+              "page": "Georgia, U.S., Marriage Records From Select Counties, 1828-1978; Madison County, Georgia: Otha Thomas Patton and Gussie White married 16 Jun 1901; archive White_Gussie-Belle_1883_1836677097/record-4766-20812527.jpg and.txt",
+              "source_id": "patten:S_ARCH_PAT_22",
+              "text": null
+            }
+          ],
+          "date": "16 JUN 1901",
+          "date_parsed": {
+            "end": null,
+            "precision": "day",
+            "qualifier": "exact",
+            "sort": "1901-06-16"
+          },
+          "event_type": null,
+          "label": "Marriage",
+          "media_ids": [],
+          "notes": [],
+          "place": "Madison County, Georgia, USA",
+          "sort_key": "1901-06-16",
+          "type": "MARR",
+          "value": null
+        }
+      ],
+      "has_living_spouse": false,
+      "husband": "patten:I_PATN_3",
+      "id": "patten:F_AGNES_1",
+      "media_ids": [],
+      "notes": [],
+      "tree": "patten",
+      "wife": "patten:I_AGNES_1",
+      "xref": "@F_AGNES_1@"
+    },
+    {
+      "children": [
+        {
+          "citations": [
+            {
               "external_refs": [],
               "media_ids": [],
               "page": "1880 US census, Washington Twp, Appanoose Co., Iowa, ED 22, p. 616D, dwelling 237, family 247: Nathan J. Bray 41 head, Rebecca S. 37 wife, William H. 1 son; ancestry-archive/patten/people/Bray_Dr-William-Henry_1879_27574790224/record-6742-47561541.jpg (image read)",
@@ -3626,7 +3887,37 @@
           "text": null
         }
       ],
-      "events": [],
+      "events": [
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.irishgenealogy.ie/view/?record_id=cima-2249760"
+              ],
+              "media_ids": [],
+              "page": "Ireland civil marriage register, IrishGenealogy.ie; Roman Catholic Chapel of Ballina, Ballina district, County Mayo, entry 15, 15 Aug 1883: Martin Duggan, full age, bachelor, policeman, of Ballina,father \"[Private] (Dead)\", farmer; Lucy (signed \"Lucie\") Delmer, full age, spinster, of Ballina, father \"Joseph Delmer (Dead)\", farmer; officiant David Breheny(?); witnesses John J. Maughan(?)and Maria Kelly. (image read)",
+              "source_id": "patten:S_DUGG_1",
+              "text": null
+            }
+          ],
+          "date": "15 AUG 1883",
+          "date_parsed": {
+            "end": null,
+            "precision": "day",
+            "qualifier": "exact",
+            "sort": "1883-08-15"
+          },
+          "event_type": null,
+          "label": "Marriage",
+          "media_ids": [],
+          "notes": [],
+          "place": "Roman Catholic Chapel, Ballina, County Mayo, Ireland",
+          "sort_key": "1883-08-15",
+          "type": "MARR",
+          "value": null
+        }
+      ],
       "has_living_spouse": false,
       "husband": "patten:I162220593396",
       "id": "patten:F_IRSH_4",
@@ -3635,6 +3926,19 @@
       "tree": "patten",
       "wife": "patten:I_IRSH_14",
       "xref": "@F_IRSH_4@"
+    },
+    {
+      "children": [],
+      "citations": [],
+      "events": [],
+      "has_living_spouse": true,
+      "husband": "patten:I_PRIV_003",
+      "id": "patten:F_LOU_1",
+      "media_ids": [],
+      "notes": [],
+      "tree": "patten",
+      "wife": "patten:I_LOU_1",
+      "xref": "@F_LOU_1@"
     },
     {
       "children": [
@@ -3647,12 +3951,12 @@
       "citations": [],
       "events": [],
       "has_living_spouse": true,
-      "husband": "patten:I_PRIV_003",
+      "husband": "patten:I_PRIV_004",
       "id": "patten:F_PATN_1",
       "media_ids": [],
       "notes": [],
       "tree": "patten",
-      "wife": "patten:I_PRIV_004",
+      "wife": "patten:I_PRIV_005",
       "xref": "@F_PATN_1@"
     },
     {
@@ -3666,12 +3970,12 @@
       "citations": [],
       "events": [],
       "has_living_spouse": true,
-      "husband": "patten:I_PRIV_005",
+      "husband": "patten:I_PRIV_006",
       "id": "patten:F_PATN_2",
       "media_ids": [],
       "notes": [],
       "tree": "patten",
-      "wife": "patten:I_PRIV_006",
+      "wife": "patten:I_PRIV_007",
       "xref": "@F_PATN_2@"
     },
     {
@@ -3719,12 +4023,12 @@
       "citations": [],
       "events": [],
       "has_living_spouse": true,
-      "husband": "patten:I_PRIV_008",
+      "husband": "patten:I_PRIV_009",
       "id": "patten:F_PAT_BARRY",
       "media_ids": [],
       "notes": [],
       "tree": "patten",
-      "wife": "patten:I_PRIV_007",
+      "wife": "patten:I_PRIV_008",
       "xref": "@F_PAT_BARRY@"
     },
     {
@@ -8650,16 +8954,16 @@
   ],
   "meta": {
     "counts": {
-      "citations": 2762,
-      "events": 996,
-      "families": 73,
-      "living_placeholders": 80,
+      "citations": 2822,
+      "events": 1018,
+      "families": 76,
+      "living_placeholders": 81,
       "living_published": 0,
       "media": 362,
       "media_available": 264,
-      "people": 261,
+      "people": 267,
       "repositories": 3,
-      "sources": 211
+      "sources": 221
     },
     "generated": "2026-12-30",
     "generated_note": "Date from the GEDCOM headers, not the clock, so output is reproducible.",
@@ -8669,13 +8973,13 @@
       {
         "file": "gedcom/Buff-verified.ged",
         "header_date": "2026-12-30",
-        "sha256": "e2f2cf6a84b2cc4ea3ada9b0c783f51467b4d262fdbdffec92bf382dd698a62c",
+        "sha256": "da343f575a3ea65a2d79850925575bc59f2e57c5640275a549435d60722abb4f",
         "tree": "buff"
       },
       {
         "file": "gedcom/Patten-verified.ged",
         "header_date": "2026-10-01",
-        "sha256": "dacc7e7fafdc4a89d9305173043d81769a58cb665b2667e477e754b88e0842bf",
+        "sha256": "1d5ddbd99853c2fa3b08f3b59c142c2ba0d2ec638d8d9bafbb24b225d24009bd",
         "tree": "patten"
       }
     ]
@@ -30693,6 +30997,162 @@
         {
           "citations": [
             {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:M4JW-6KM",
+                "https://www.familysearch.org/ark:/61903/3:1:33S7-9YYT-BSZ"
+              ],
+              "media_ids": [],
+              "page": "United States Census, 1880, FamilySearch; T. 12 R. 9, Cherokee Co., Alabama, ED 30, page 14 (indexed sheet 442B), NARA T9 roll 6, enumerated 22 Jun 1880, dwelling 74, family 148: Estes, J. Author, M, 57, farmer, born NC; Martha H., wife, 55, NC; Emily C., daughter, 29, Ala.; Irey W., son, 23, Ala.; Samuel B., son, 21, at school, Ala. Record; image (image read).",
+              "source_id": "buff:S_ESTE_13",
+              "text": null
+            }
+          ],
+          "full": "J. Author Estes",
+          "gedcom": "J. Author /Estes/",
+          "given": "J. Author",
+          "nickname": null,
+          "suffix": null,
+          "surname": "Estes",
+          "type": "aka"
+        }
+      ],
+      "birth": {
+        "citations": [
+          {
+            "external_refs": [
+              "https://www.familysearch.org/ark:/61903/1:1:M4JW-6KM",
+              "https://www.familysearch.org/ark:/61903/3:1:33S7-9YYT-BSZ"
+            ],
+            "media_ids": [],
+            "page": "United States Census, 1880, FamilySearch; T. 12 R. 9, Cherokee Co., Alabama, ED 30, page 14 (indexed sheet 442B), NARA T9 roll 6, enumerated 22 Jun 1880, dwelling 74, family 148: Estes, J. Author, M, 57, farmer, born NC; Martha H., wife, 55, NC; Emily C., daughter, 29, Ala.; Irey W., son, 23, Ala.; Samuel B., son, 21, at school, Ala. Record; image (image read).",
+            "source_id": "buff:S_ESTE_13",
+            "text": null
+          }
+        ],
+        "date": "ABT 1823",
+        "date_parsed": {
+          "end": null,
+          "precision": "year",
+          "qualifier": "ABT",
+          "sort": "1823"
+        },
+        "place": "North Carolina, USA"
+      },
+      "burial": null,
+      "citations": [],
+      "death": null,
+      "id": "buff:I_ESTE_19",
+      "links": [],
+      "living_placeholder": false,
+      "living_published": false,
+      "media_ids": [],
+      "name": {
+        "citations": [
+          {
+            "external_refs": [
+              "https://www.familysearch.org/ark:/61903/1:1:QLH4-98FR",
+              "https://www.familysearch.org/ark:/61903/3:1:9392-JN3H-B"
+            ],
+            "media_ids": [],
+            "page": "Georgia Deaths, 1928-1943, FamilySearch; death certificate of Samuel B. Estes, State File No. 3716, Registrar's No. 78: died 11 Feb 1941 in Rome, Floyd Co., GA, aged 82 years 7 days, born in Cherokee Co., Ala.; father James A. Estes, born NC; mother's maiden name Harriet Holmes, born NC; spouse Ella Williams Estes; informant Mrs. Harry Wright, Rome; buried in Dallas, Ga., 12 Feb 1941. Record; image (image read).",
+            "source_id": "buff:S_ESTE_14",
+            "text": null
+          }
+        ],
+        "full": "James A. Estes",
+        "gedcom": "James A. /Estes/",
+        "given": "James A.",
+        "nickname": null,
+        "suffix": null,
+        "surname": "Estes",
+        "type": null
+      },
+      "notes": [],
+      "parent_families": [],
+      "sex": "M",
+      "spouse_families": [
+        "buff:F_ESTE_6"
+      ],
+      "timeline": [
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:M4JW-6KM",
+                "https://www.familysearch.org/ark:/61903/3:1:33S7-9YYT-BSZ"
+              ],
+              "media_ids": [],
+              "page": "United States Census, 1880, FamilySearch; T. 12 R. 9, Cherokee Co., Alabama, ED 30, page 14 (indexed sheet 442B), NARA T9 roll 6, enumerated 22 Jun 1880, dwelling 74, family 148: Estes, J. Author, M, 57, farmer, born NC; Martha H., wife, 55, NC; Emily C., daughter, 29, Ala.; Irey W., son, 23, Ala.; Samuel B., son, 21, at school, Ala. Record; image (image read).",
+              "source_id": "buff:S_ESTE_13",
+              "text": null
+            }
+          ],
+          "date": "ABT 1823",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "ABT",
+            "sort": "1823"
+          },
+          "event_type": null,
+          "label": "Birth",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Approximate year calculated from his age, 57, in the 1880 census."
+            }
+          ],
+          "place": "North Carolina, USA",
+          "sort_key": "1823-00-00",
+          "type": "BIRT",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:M4JW-6KM",
+                "https://www.familysearch.org/ark:/61903/3:1:33S7-9YYT-BSZ"
+              ],
+              "media_ids": [],
+              "page": "United States Census, 1880, FamilySearch; T. 12 R. 9, Cherokee Co., Alabama, ED 30, page 14 (indexed sheet 442B), NARA T9 roll 6, enumerated 22 Jun 1880, dwelling 74, family 148: Estes, J. Author, M, 57, farmer, born NC; Martha H., wife, 55, NC; Emily C., daughter, 29, Ala.; Irey W., son, 23, Ala.; Samuel B., son, 21, at school, Ala. Record; image (image read).",
+              "source_id": "buff:S_ESTE_13",
+              "text": null
+            }
+          ],
+          "date": "22 JUN 1880",
+          "date_parsed": {
+            "end": null,
+            "precision": "day",
+            "qualifier": "exact",
+            "sort": "1880-06-22"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Farmer."
+            }
+          ],
+          "place": "T. 12 R. 9, Cherokee County, Alabama, USA",
+          "sort_key": "1880-06-22",
+          "type": "RESI",
+          "value": null
+        }
+      ],
+      "tree": "buff",
+      "xref": "@I_ESTE_19@"
+    },
+    {
+      "alternate_names": [
+        {
+          "citations": [
+            {
               "external_refs": [],
               "media_ids": [],
               "page": "Texas, U.S., Death Index, 1903-2000; Sam Jacob Estes, d. 18 Jan 1986, Bexar; archive Estes_Samuel-Jacob-B_1902_212201938996/record-4876-2267116.txt",
@@ -31081,6 +31541,140 @@
       ],
       "tree": "buff",
       "xref": "@I_ESTE_2@"
+    },
+    {
+      "alternate_names": [],
+      "birth": {
+        "citations": [
+          {
+            "external_refs": [
+              "https://www.familysearch.org/ark:/61903/1:1:M4JW-6KM",
+              "https://www.familysearch.org/ark:/61903/3:1:33S7-9YYT-BSZ"
+            ],
+            "media_ids": [],
+            "page": "United States Census, 1880, FamilySearch; T. 12 R. 9, Cherokee Co., Alabama, ED 30, page 14 (indexed sheet 442B), NARA T9 roll 6, enumerated 22 Jun 1880, dwelling 74, family 148: Estes, J. Author, M, 57, farmer, born NC; Martha H., wife, 55, NC; Emily C., daughter, 29, Ala.; Irey W., son, 23, Ala.; Samuel B., son, 21, at school, Ala. Record; image (image read).",
+            "source_id": "buff:S_ESTE_13",
+            "text": null
+          }
+        ],
+        "date": "ABT 1825",
+        "date_parsed": {
+          "end": null,
+          "precision": "year",
+          "qualifier": "ABT",
+          "sort": "1825"
+        },
+        "place": "North Carolina, USA"
+      },
+      "burial": null,
+      "citations": [],
+      "death": null,
+      "id": "buff:I_ESTE_20",
+      "links": [],
+      "living_placeholder": false,
+      "living_published": false,
+      "media_ids": [],
+      "name": {
+        "citations": [
+          {
+            "external_refs": [
+              "https://www.familysearch.org/ark:/61903/1:1:QLH4-98FR",
+              "https://www.familysearch.org/ark:/61903/3:1:9392-JN3H-B"
+            ],
+            "media_ids": [],
+            "page": "Georgia Deaths, 1928-1943, FamilySearch; death certificate of Samuel B. Estes, State File No. 3716, Registrar's No. 78: died 11 Feb 1941 in Rome, Floyd Co., GA, aged 82 years 7 days, born in Cherokee Co., Ala.; father James A. Estes, born NC; mother's maiden name Harriet Holmes, born NC; spouse Ella Williams Estes; informant Mrs. Harry Wright, Rome; buried in Dallas, Ga., 12 Feb 1941. Record; image (image read).",
+            "source_id": "buff:S_ESTE_14",
+            "text": null
+          }
+        ],
+        "full": "Harriet Holmes",
+        "gedcom": "Harriet /Holmes/",
+        "given": "Harriet",
+        "nickname": null,
+        "suffix": null,
+        "surname": "Holmes",
+        "type": null
+      },
+      "notes": [
+        {
+          "kind": "general",
+          "text": "The 1880 census calls her Martha H., wife of J. Author Estes. Samuel B. Estes's 1941 death certificate gives his mother's maiden name as Harriet Holmes."
+        }
+      ],
+      "parent_families": [],
+      "sex": "F",
+      "spouse_families": [
+        "buff:F_ESTE_6"
+      ],
+      "timeline": [
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:M4JW-6KM",
+                "https://www.familysearch.org/ark:/61903/3:1:33S7-9YYT-BSZ"
+              ],
+              "media_ids": [],
+              "page": "United States Census, 1880, FamilySearch; T. 12 R. 9, Cherokee Co., Alabama, ED 30, page 14 (indexed sheet 442B), NARA T9 roll 6, enumerated 22 Jun 1880, dwelling 74, family 148: Estes, J. Author, M, 57, farmer, born NC; Martha H., wife, 55, NC; Emily C., daughter, 29, Ala.; Irey W., son, 23, Ala.; Samuel B., son, 21, at school, Ala. Record; image (image read).",
+              "source_id": "buff:S_ESTE_13",
+              "text": null
+            }
+          ],
+          "date": "ABT 1825",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "ABT",
+            "sort": "1825"
+          },
+          "event_type": null,
+          "label": "Birth",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Approximate year calculated from her age, 55, in the 1880 census."
+            }
+          ],
+          "place": "North Carolina, USA",
+          "sort_key": "1825-00-00",
+          "type": "BIRT",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:M4JW-6KM",
+                "https://www.familysearch.org/ark:/61903/3:1:33S7-9YYT-BSZ"
+              ],
+              "media_ids": [],
+              "page": "United States Census, 1880, FamilySearch; T. 12 R. 9, Cherokee Co., Alabama, ED 30, page 14 (indexed sheet 442B), NARA T9 roll 6, enumerated 22 Jun 1880, dwelling 74, family 148: Estes, J. Author, M, 57, farmer, born NC; Martha H., wife, 55, NC; Emily C., daughter, 29, Ala.; Irey W., son, 23, Ala.; Samuel B., son, 21, at school, Ala. Record; image (image read).",
+              "source_id": "buff:S_ESTE_13",
+              "text": null
+            }
+          ],
+          "date": "22 JUN 1880",
+          "date_parsed": {
+            "end": null,
+            "precision": "day",
+            "qualifier": "exact",
+            "sort": "1880-06-22"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [],
+          "place": "T. 12 R. 9, Cherokee County, Alabama, USA",
+          "sort_key": "1880-06-22",
+          "type": "RESI",
+          "value": null
+        }
+      ],
+      "tree": "buff",
+      "xref": "@I_ESTE_20@"
     },
     {
       "alternate_names": [
@@ -31753,7 +32347,28 @@
         },
         "place": "Alabama, USA"
       },
-      "burial": null,
+      "burial": {
+        "citations": [
+          {
+            "external_refs": [
+              "https://www.familysearch.org/ark:/61903/1:1:QLH4-98FR",
+              "https://www.familysearch.org/ark:/61903/3:1:9392-JN3H-B"
+            ],
+            "media_ids": [],
+            "page": "Georgia Deaths, 1928-1943, FamilySearch; death certificate of Samuel B. Estes, State File No. 3716, Registrar's No. 78: died 11 Feb 1941 in Rome, Floyd Co., GA, aged 82 years 7 days, born in Cherokee Co., Ala.; father James A. Estes, born NC; mother's maiden name Harriet Holmes, born NC; spouse Ella Williams Estes; informant Mrs. Harry Wright, Rome; buried in Dallas, Ga., 12 Feb 1941. Record; image (image read).",
+            "source_id": "buff:S_ESTE_14",
+            "text": null
+          }
+        ],
+        "date": "12 FEB 1941",
+        "date_parsed": {
+          "end": null,
+          "precision": "day",
+          "qualifier": "exact",
+          "sort": "1941-02-12"
+        },
+        "place": "Dallas, Georgia, USA"
+      },
       "citations": [],
       "death": {
         "citations": [
@@ -31762,6 +32377,16 @@
             "media_ids": [],
             "page": "Georgia, U.S., Death Index, 1919-1998; Samuel B Estes, d. 11 Feb 1941, Floyd County, certificate 3716; archive Estes_Samuel-Bumpus_1859_212201939160/record-5426-745188.txt",
             "source_id": "buff:S_ESTE_3",
+            "text": null
+          },
+          {
+            "external_refs": [
+              "https://www.familysearch.org/ark:/61903/1:1:QLH4-98FR",
+              "https://www.familysearch.org/ark:/61903/3:1:9392-JN3H-B"
+            ],
+            "media_ids": [],
+            "page": "Georgia Deaths, 1928-1943, FamilySearch; death certificate of Samuel B. Estes, State File No. 3716, Registrar's No. 78: died 11 Feb 1941 in Rome, Floyd Co., GA, aged 82 years 7 days, born in Cherokee Co., Ala.; father James A. Estes, born NC; mother's maiden name Harriet Holmes, born NC; spouse Ella Williams Estes; informant Mrs. Harry Wright, Rome; buried in Dallas, Ga., 12 Feb 1941. Record; image (image read).",
+            "source_id": "buff:S_ESTE_14",
             "text": null
           }
         ],
@@ -31772,7 +32397,7 @@
           "qualifier": "exact",
           "sort": "1941-02-11"
         },
-        "place": "Floyd, Georgia, USA"
+        "place": "Rome, Floyd County, Georgia, USA"
       },
       "id": "buff:I_ESTE_5",
       "links": [],
@@ -31810,10 +32435,37 @@
       "notes": [
         {
           "kind": "general",
-          "text": "Added 2026-12-31 from the Ancestry Buff archive. Father of Samuel Jacob Estes Jr, Tommie, and Jessie. His own parents, James Arthur Estes and Harriet Martha Holmes, are not proposed: the1880 census index lists Samuel B. Estes, 21, son, father J. Author Estes, mother Martha H. Estes, but the saved 1880 image is sheet 440 and does not show that household."
+          "text": "Added 2026-12-31 from the Ancestry Buff archive. Father of Samuel Jacob Estes Jr, Tommie, and Jessie. His parents James A. Estes and Harriet Holmes were added on 2026-12-31 from the 1880 census image and his 1941 Georgia death certificate. The birth-date field on that death certificate is mistyped as Feb 7 1941 and is not used; his existing birth date rests on the 1900 and 1940 censuses.1880 census index lists Samuel B. Estes, 21, son, father J. Author Estes, mother Martha H. Estes, but the saved 1880 image is sheet 440 and does not show that household."
         }
       ],
-      "parent_families": [],
+      "parent_families": [
+        {
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:M4JW-6KM",
+                "https://www.familysearch.org/ark:/61903/3:1:33S7-9YYT-BSZ"
+              ],
+              "media_ids": [],
+              "page": "United States Census, 1880, FamilySearch; T. 12 R. 9, Cherokee Co., Alabama, ED 30, page 14 (indexed sheet 442B), NARA T9 roll 6, enumerated 22 Jun 1880, dwelling 74, family 148: Estes, J. Author, M, 57, farmer, born NC; Martha H., wife, 55, NC; Emily C., daughter, 29, Ala.; Irey W., son, 23, Ala.; Samuel B., son, 21, at school, Ala. Record; image (image read).",
+              "source_id": "buff:S_ESTE_13",
+              "text": null
+            },
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:QLH4-98FR",
+                "https://www.familysearch.org/ark:/61903/3:1:9392-JN3H-B"
+              ],
+              "media_ids": [],
+              "page": "Georgia Deaths, 1928-1943, FamilySearch; death certificate of Samuel B. Estes, State File No. 3716, Registrar's No. 78: died 11 Feb 1941 in Rome, Floyd Co., GA, aged 82 years 7 days, born in Cherokee Co., Ala.; father James A. Estes, born NC; mother's maiden name Harriet Holmes, born NC; spouse Ella Williams Estes; informant Mrs. Harry Wright, Rome; buried in Dallas, Ga., 12 Feb 1941. Record; image (image read).",
+              "source_id": "buff:S_ESTE_14",
+              "text": null
+            }
+          ],
+          "family_id": "buff:F_ESTE_6",
+          "pedigree": "birth"
+        }
+      ],
       "sex": "M",
       "spouse_families": [
         "buff:F_ESTE_2"
@@ -31860,6 +32512,41 @@
           "place": "Alabama, USA",
           "sort_key": "1859-02-00",
           "type": "BIRT",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:M4JW-6KM",
+                "https://www.familysearch.org/ark:/61903/3:1:33S7-9YYT-BSZ"
+              ],
+              "media_ids": [],
+              "page": "United States Census, 1880, FamilySearch; T. 12 R. 9, Cherokee Co., Alabama, ED 30, page 14 (indexed sheet 442B), NARA T9 roll 6, enumerated 22 Jun 1880, dwelling 74, family 148: Estes, J. Author, M, 57, farmer, born NC; Martha H., wife, 55, NC; Emily C., daughter, 29, Ala.; Irey W., son, 23, Ala.; Samuel B., son, 21, at school, Ala. Record; image (image read).",
+              "source_id": "buff:S_ESTE_13",
+              "text": null
+            }
+          ],
+          "date": "22 JUN 1880",
+          "date_parsed": {
+            "end": null,
+            "precision": "day",
+            "qualifier": "exact",
+            "sort": "1880-06-22"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Son, age 21, at school, in the household of J. Author Estes."
+            }
+          ],
+          "place": "T. 12 R. 9, Cherokee County, Alabama, USA",
+          "sort_key": "1880-06-22",
+          "type": "RESI",
           "value": null
         },
         {
@@ -31956,6 +32643,16 @@
               "page": "Georgia, U.S., Death Index, 1919-1998; Samuel B Estes, d. 11 Feb 1941, Floyd County, certificate 3716; archive Estes_Samuel-Bumpus_1859_212201939160/record-5426-745188.txt",
               "source_id": "buff:S_ESTE_3",
               "text": null
+            },
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:QLH4-98FR",
+                "https://www.familysearch.org/ark:/61903/3:1:9392-JN3H-B"
+              ],
+              "media_ids": [],
+              "page": "Georgia Deaths, 1928-1943, FamilySearch; death certificate of Samuel B. Estes, State File No. 3716, Registrar's No. 78: died 11 Feb 1941 in Rome, Floyd Co., GA, aged 82 years 7 days, born in Cherokee Co., Ala.; father James A. Estes, born NC; mother's maiden name Harriet Holmes, born NC; spouse Ella Williams Estes; informant Mrs. Harry Wright, Rome; buried in Dallas, Ga., 12 Feb 1941. Record; image (image read).",
+              "source_id": "buff:S_ESTE_14",
+              "text": null
             }
           ],
           "date": "11 FEB 1941",
@@ -31969,9 +32666,39 @@
           "label": "Death",
           "media_ids": [],
           "notes": [],
-          "place": "Floyd, Georgia, USA",
+          "place": "Rome, Floyd County, Georgia, USA",
           "sort_key": "1941-02-11",
           "type": "DEAT",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:QLH4-98FR",
+                "https://www.familysearch.org/ark:/61903/3:1:9392-JN3H-B"
+              ],
+              "media_ids": [],
+              "page": "Georgia Deaths, 1928-1943, FamilySearch; death certificate of Samuel B. Estes, State File No. 3716, Registrar's No. 78: died 11 Feb 1941 in Rome, Floyd Co., GA, aged 82 years 7 days, born in Cherokee Co., Ala.; father James A. Estes, born NC; mother's maiden name Harriet Holmes, born NC; spouse Ella Williams Estes; informant Mrs. Harry Wright, Rome; buried in Dallas, Ga., 12 Feb 1941. Record; image (image read).",
+              "source_id": "buff:S_ESTE_14",
+              "text": null
+            }
+          ],
+          "date": "12 FEB 1941",
+          "date_parsed": {
+            "end": null,
+            "precision": "day",
+            "qualifier": "exact",
+            "sort": "1941-02-12"
+          },
+          "event_type": null,
+          "label": "Burial",
+          "media_ids": [],
+          "notes": [],
+          "place": "Dallas, Georgia, USA",
+          "sort_key": "1941-02-12",
+          "type": "BURI",
           "value": null
         }
       ],
@@ -35868,20 +36595,72 @@
             "page": "1880 US census, Ironton, Lincoln Co., NC, Coleman Linebarger, 29, born North Carolina; archive Lineberger_Adolphus-Coleman_1851_212261356663/record-6742-14660651.jpg",
             "source_id": "buff:S_WOOD_8",
             "text": null
+          },
+          {
+            "external_refs": [
+              "https://www.familysearch.org/ark:/61903/1:1:FG3T-MVQ",
+              "https://www.familysearch.org/ark:/61903/3:1:3QS7-89G8-G9RR-2"
+            ],
+            "media_ids": [],
+            "page": "North Carolina Deaths, 1931-1994, FamilySearch; death certificate of Adolphus Coleman Lineberger, Lincoln Co., Ironton Twp., Certificate No. 19: died 23 Jun 1940, aged 89y 5m 17d; born 6 Jan 1851, Catawba Co.; father Midleton Lineberger, born Catawba Co.; mother's maiden name [Private], born Catawba Co.; spouse Etta Reel Lineberger; informant Mrs. A.C. Lineberger, Iron Station; buried Asbury Cemetery, 24 Jun 1940. Record; image (image read).",
+            "source_id": "buff:S_MCTY_15",
+            "text": null
           }
         ],
-        "date": "ABT 1851",
+        "date": "6 JAN 1851",
         "date_parsed": {
           "end": null,
-          "precision": "year",
-          "qualifier": "ABT",
-          "sort": "1851"
+          "precision": "day",
+          "qualifier": "exact",
+          "sort": "1851-01-06"
         },
-        "place": "North Carolina, USA"
+        "place": "Catawba County, North Carolina, USA"
       },
-      "burial": null,
+      "burial": {
+        "citations": [
+          {
+            "external_refs": [
+              "https://www.familysearch.org/ark:/61903/1:1:FG3T-MVQ",
+              "https://www.familysearch.org/ark:/61903/3:1:3QS7-89G8-G9RR-2"
+            ],
+            "media_ids": [],
+            "page": "North Carolina Deaths, 1931-1994, FamilySearch; death certificate of Adolphus Coleman Lineberger, Lincoln Co., Ironton Twp., Certificate No. 19: died 23 Jun 1940, aged 89y 5m 17d; born 6 Jan 1851, Catawba Co.; father Midleton Lineberger, born Catawba Co.; mother's maiden name [Private], born Catawba Co.; spouse Etta Reel Lineberger; informant Mrs. A.C. Lineberger, Iron Station; buried Asbury Cemetery, 24 Jun 1940. Record; image (image read).",
+            "source_id": "buff:S_MCTY_15",
+            "text": null
+          }
+        ],
+        "date": "24 JUN 1940",
+        "date_parsed": {
+          "end": null,
+          "precision": "day",
+          "qualifier": "exact",
+          "sort": "1940-06-24"
+        },
+        "place": "Asbury Cemetery"
+      },
       "citations": [],
-      "death": null,
+      "death": {
+        "citations": [
+          {
+            "external_refs": [
+              "https://www.familysearch.org/ark:/61903/1:1:FG3T-MVQ",
+              "https://www.familysearch.org/ark:/61903/3:1:3QS7-89G8-G9RR-2"
+            ],
+            "media_ids": [],
+            "page": "North Carolina Deaths, 1931-1994, FamilySearch; death certificate of Adolphus Coleman Lineberger, Lincoln Co., Ironton Twp., Certificate No. 19: died 23 Jun 1940, aged 89y 5m 17d; born 6 Jan 1851, Catawba Co.; father Midleton Lineberger, born Catawba Co.; mother's maiden name [Private], born Catawba Co.; spouse Etta Reel Lineberger; informant Mrs. A.C. Lineberger, Iron Station; buried Asbury Cemetery, 24 Jun 1940. Record; image (image read).",
+            "source_id": "buff:S_MCTY_15",
+            "text": null
+          }
+        ],
+        "date": "23 JUN 1940",
+        "date_parsed": {
+          "end": null,
+          "precision": "day",
+          "qualifier": "exact",
+          "sort": "1940-06-23"
+        },
+        "place": "Ironton Township, Lincoln County, North Carolina, USA"
+      },
       "id": "buff:I_MCTY_7",
       "links": [],
       "living_placeholder": false,
@@ -35921,10 +36700,36 @@
       "notes": [
         {
           "kind": "general",
-          "text": "Added 2026-12-31. His parents Middleton and Lavina Lineberger are named on his 1907 marriage license, but his parentage remains a lead, and he is not linked to [Private] and [Private]."
+          "text": "Added 2026-12-31. His parents Middleton and Lavina Lineberger are named on his 1907 marriage license. His 1940 death certificate names his father \"Midleton Lineberger\" and his mother [Private], both born in Catawba Co., NC."
         }
       ],
-      "parent_families": [],
+      "parent_families": [
+        {
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:FG3T-MVQ",
+                "https://www.familysearch.org/ark:/61903/3:1:3QS7-89G8-G9RR-2"
+              ],
+              "media_ids": [],
+              "page": "North Carolina Deaths, 1931-1994, FamilySearch; death certificate of Adolphus Coleman Lineberger, Lincoln Co., Ironton Twp., Certificate No. 19: died 23 Jun 1940, aged 89y 5m 17d; born 6 Jan 1851, Catawba Co.; father Midleton Lineberger, born Catawba Co.; mother's maiden name [Private], born Catawba Co.; spouse Etta Reel Lineberger; informant Mrs. A.C. Lineberger, Iron Station; buried Asbury Cemetery, 24 Jun 1940. Record; image (image read).",
+              "source_id": "buff:S_MCTY_15",
+              "text": null
+            },
+            {
+              "external_refs": [],
+              "media_ids": [
+                "buff:O_MCTY_81"
+              ],
+              "page": "Lincoln County, NC, marriage license and certificate, A. Coleman Lineberger, 56, and L. Etta Reel, 21 Nov 1907: father Middleton Lineberger, mother Lavina Lineberger; archive Lineberger_Adolphus-Coleman_1851_212261356663/record-60548-2382625.jpg (image read)",
+              "source_id": "buff:S_MCTY_7",
+              "text": null
+            }
+          ],
+          "family_id": "buff:F_MCTY_5",
+          "pedigree": "birth"
+        }
+      ],
       "sex": "M",
       "spouse_families": [
         "buff:F_MCTY_4"
@@ -35939,26 +36744,31 @@
               "page": "1880 US census, Ironton, Lincoln Co., NC, Coleman Linebarger, 29, born North Carolina; archive Lineberger_Adolphus-Coleman_1851_212261356663/record-6742-14660651.jpg",
               "source_id": "buff:S_WOOD_8",
               "text": null
+            },
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:FG3T-MVQ",
+                "https://www.familysearch.org/ark:/61903/3:1:3QS7-89G8-G9RR-2"
+              ],
+              "media_ids": [],
+              "page": "North Carolina Deaths, 1931-1994, FamilySearch; death certificate of Adolphus Coleman Lineberger, Lincoln Co., Ironton Twp., Certificate No. 19: died 23 Jun 1940, aged 89y 5m 17d; born 6 Jan 1851, Catawba Co.; father Midleton Lineberger, born Catawba Co.; mother's maiden name [Private], born Catawba Co.; spouse Etta Reel Lineberger; informant Mrs. A.C. Lineberger, Iron Station; buried Asbury Cemetery, 24 Jun 1940. Record; image (image read).",
+              "source_id": "buff:S_MCTY_15",
+              "text": null
             }
           ],
-          "date": "ABT 1851",
+          "date": "6 JAN 1851",
           "date_parsed": {
             "end": null,
-            "precision": "year",
-            "qualifier": "ABT",
-            "sort": "1851"
+            "precision": "day",
+            "qualifier": "exact",
+            "sort": "1851-01-06"
           },
           "event_type": null,
           "label": "Birth",
           "media_ids": [],
-          "notes": [
-            {
-              "kind": "general",
-              "text": "The Ancestry tree gives 6 Jan 1851, Catawba County, which rests only on the Find a Grave index."
-            }
-          ],
-          "place": "North Carolina, USA",
-          "sort_key": "1851-00-00",
+          "notes": [],
+          "place": "Catawba County, North Carolina, USA",
+          "sort_key": "1851-01-06",
           "type": "BIRT",
           "value": null
         },
@@ -36028,6 +36838,66 @@
           "place": "Lincoln County, North Carolina, USA",
           "sort_key": "1907-11-21",
           "type": "MARR",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:FG3T-MVQ",
+                "https://www.familysearch.org/ark:/61903/3:1:3QS7-89G8-G9RR-2"
+              ],
+              "media_ids": [],
+              "page": "North Carolina Deaths, 1931-1994, FamilySearch; death certificate of Adolphus Coleman Lineberger, Lincoln Co., Ironton Twp., Certificate No. 19: died 23 Jun 1940, aged 89y 5m 17d; born 6 Jan 1851, Catawba Co.; father Midleton Lineberger, born Catawba Co.; mother's maiden name [Private], born Catawba Co.; spouse Etta Reel Lineberger; informant Mrs. A.C. Lineberger, Iron Station; buried Asbury Cemetery, 24 Jun 1940. Record; image (image read).",
+              "source_id": "buff:S_MCTY_15",
+              "text": null
+            }
+          ],
+          "date": "23 JUN 1940",
+          "date_parsed": {
+            "end": null,
+            "precision": "day",
+            "qualifier": "exact",
+            "sort": "1940-06-23"
+          },
+          "event_type": null,
+          "label": "Death",
+          "media_ids": [],
+          "notes": [],
+          "place": "Ironton Township, Lincoln County, North Carolina, USA",
+          "sort_key": "1940-06-23",
+          "type": "DEAT",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:FG3T-MVQ",
+                "https://www.familysearch.org/ark:/61903/3:1:3QS7-89G8-G9RR-2"
+              ],
+              "media_ids": [],
+              "page": "North Carolina Deaths, 1931-1994, FamilySearch; death certificate of Adolphus Coleman Lineberger, Lincoln Co., Ironton Twp., Certificate No. 19: died 23 Jun 1940, aged 89y 5m 17d; born 6 Jan 1851, Catawba Co.; father Midleton Lineberger, born Catawba Co.; mother's maiden name [Private], born Catawba Co.; spouse Etta Reel Lineberger; informant Mrs. A.C. Lineberger, Iron Station; buried Asbury Cemetery, 24 Jun 1940. Record; image (image read).",
+              "source_id": "buff:S_MCTY_15",
+              "text": null
+            }
+          ],
+          "date": "24 JUN 1940",
+          "date_parsed": {
+            "end": null,
+            "precision": "day",
+            "qualifier": "exact",
+            "sort": "1940-06-24"
+          },
+          "event_type": null,
+          "label": "Burial",
+          "media_ids": [],
+          "notes": [],
+          "place": "Asbury Cemetery",
+          "sort_key": "1940-06-24",
+          "type": "BURI",
           "value": null
         }
       ],
@@ -40770,7 +41640,36 @@
     },
     {
       "alternate_names": [],
-      "birth": null,
+      "birth": {
+        "citations": [
+          {
+            "external_refs": [
+              "https://www.irishgenealogy.ie/view/?record_id=cide-5225634"
+            ],
+            "media_ids": [],
+            "page": "Ireland civil death register, IrishGenealogy.ie; Waterford, entry 26: Martin Duggan, male, married, 63, ex-sergeant RIC pensioner, died 11 Mar 1912 at 40 Lady Lane; abdominal carcinoma; informant R.A. J. Duggan, son, in attendance, 40 Lady Lane; registered 14 Mar 1912. (image read)",
+            "source_id": "patten:S_DUGG_2",
+            "text": null
+          },
+          {
+            "external_refs": [
+              "https://registers.nli.ie/registers/vtls000635293#page/86/mode/1up"
+            ],
+            "media_ids": [],
+            "page": "National Library of Ireland, Catholic Parish Registers; Durrow (Ossory), microfilm 05013/05, image 86, 7 May 1847: Martin, parents Tim Duggan and Mary Kelly, Canonwood, sponsor Bridget Duggan.",
+            "source_id": "patten:S_GEN_NLI",
+            "text": null
+          }
+        ],
+        "date": "ABT 1849",
+        "date_parsed": {
+          "end": null,
+          "precision": "year",
+          "qualifier": "ABT",
+          "sort": "1849"
+        },
+        "place": null
+      },
       "burial": null,
       "citations": [
         {
@@ -40826,6 +41725,15 @@
       "death": {
         "citations": [
           {
+            "external_refs": [
+              "https://www.irishgenealogy.ie/view/?record_id=cide-5225634"
+            ],
+            "media_ids": [],
+            "page": "Ireland civil death register, IrishGenealogy.ie; Waterford, entry 26: Martin Duggan, male, married, 63, ex-sergeant RIC pensioner, died 11 Mar 1912 at 40 Lady Lane; abdominal carcinoma; informant R.A. J. Duggan, son, in attendance, 40 Lady Lane; registered 14 Mar 1912. (image read)",
+            "source_id": "patten:S_DUGG_2",
+            "text": null
+          },
+          {
             "external_refs": [],
             "media_ids": [],
             "page": null,
@@ -40833,14 +41741,14 @@
             "text": null
           }
         ],
-        "date": "11 May 1912",
+        "date": "11 MAR 1912",
         "date_parsed": {
           "end": null,
           "precision": "day",
           "qualifier": "exact",
-          "sort": "1912-05-11"
+          "sort": "1912-03-11"
         },
-        "place": "Waterford City, Waterford, Ireland"
+        "place": "40 Lady Lane, Waterford, Ireland"
       },
       "id": "patten:I162220593396",
       "links": [
@@ -40912,7 +41820,24 @@
       "notes": [],
       "parent_families": [
         {
-          "citations": [],
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.irishgenealogy.ie/view/?record_id=cima-2249760"
+              ],
+              "media_ids": [],
+              "page": "Ireland civil marriage register, IrishGenealogy.ie; Roman Catholic Chapel of Ballina, Ballina district, County Mayo, entry 15, 15 Aug 1883: Martin Duggan, full age, bachelor, policeman, of Ballina,father \"[Private] (Dead)\", farmer; Lucy (signed \"Lucie\") Delmer, full age, spinster, of Ballina, father \"Joseph Delmer (Dead)\", farmer; officiant David Breheny(?); witnesses John J. Maughan(?)and Maria Kelly. (image read)",
+              "source_id": "patten:S_DUGG_1",
+              "text": null
+            },
+            {
+              "external_refs": [],
+              "media_ids": [],
+              "page": "Duggan family letters: [Private], Danville, Illinois, 22 Apr 1874 and 28 Dec 1874; M. Duggan, Mullingar, County Westmeath, 7 Nov 1875, addressed to his brother John and mentioning BrotherTimothy. Verifies that John J, Martin, and [Private] were brothers.",
+              "source_id": "patten:S_GEN_LETTERS",
+              "text": null
+            }
+          ],
           "family_id": "patten:F102",
           "pedigree": "birth"
         }
@@ -40922,6 +41847,49 @@
         "patten:F_IRSH_4"
       ],
       "timeline": [
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.irishgenealogy.ie/view/?record_id=cide-5225634"
+              ],
+              "media_ids": [],
+              "page": "Ireland civil death register, IrishGenealogy.ie; Waterford, entry 26: Martin Duggan, male, married, 63, ex-sergeant RIC pensioner, died 11 Mar 1912 at 40 Lady Lane; abdominal carcinoma; informant R.A. J. Duggan, son, in attendance, 40 Lady Lane; registered 14 Mar 1912. (image read)",
+              "source_id": "patten:S_DUGG_2",
+              "text": null
+            },
+            {
+              "external_refs": [
+                "https://registers.nli.ie/registers/vtls000635293#page/86/mode/1up"
+              ],
+              "media_ids": [],
+              "page": "National Library of Ireland, Catholic Parish Registers; Durrow (Ossory), microfilm 05013/05, image 86, 7 May 1847: Martin, parents Tim Duggan and Mary Kelly, Canonwood, sponsor Bridget Duggan.",
+              "source_id": "patten:S_GEN_NLI",
+              "text": null
+            }
+          ],
+          "date": "ABT 1849",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "ABT",
+            "sort": "1849"
+          },
+          "event_type": null,
+          "label": "Birth",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Calculated from his age, 63, at his death on 11 Mar 1912. A Martin Duggan, son of Tim Duggan and Mary Kelly, was baptized 7 May 1847 at Cannonswood, Durrow; the age fits that baptism loosely. Nosingle record yet ties this Martin to that baptism."
+            }
+          ],
+          "place": null,
+          "sort_key": "1849-00-00",
+          "type": "BIRT",
+          "value": null
+        },
         {
           "address": null,
           "citations": [
@@ -40998,6 +41966,35 @@
           "address": null,
           "citations": [
             {
+              "external_refs": [
+                "https://www.irishgenealogy.ie/view/?record_id=cima-2249760"
+              ],
+              "media_ids": [],
+              "page": "Ireland civil marriage register, IrishGenealogy.ie; Roman Catholic Chapel of Ballina, Ballina district, County Mayo, entry 15, 15 Aug 1883: Martin Duggan, full age, bachelor, policeman, of Ballina,father \"[Private] (Dead)\", farmer; Lucy (signed \"Lucie\") Delmer, full age, spinster, of Ballina, father \"Joseph Delmer (Dead)\", farmer; officiant David Breheny(?); witnesses John J. Maughan(?)and Maria Kelly. (image read)",
+              "source_id": "patten:S_DUGG_1",
+              "text": null
+            }
+          ],
+          "date": "15 AUG 1883",
+          "date_parsed": {
+            "end": null,
+            "precision": "day",
+            "qualifier": "exact",
+            "sort": "1883-08-15"
+          },
+          "event_type": null,
+          "label": "Occupation",
+          "media_ids": [],
+          "notes": [],
+          "place": "Ballina, County Mayo, Ireland",
+          "sort_key": "1883-08-15",
+          "type": "OCCU",
+          "value": "Policeman"
+        },
+        {
+          "address": null,
+          "citations": [
+            {
               "external_refs": [],
               "media_ids": [],
               "page": "Class: RG14",
@@ -41062,6 +42059,44 @@
           "address": null,
           "citations": [
             {
+              "external_refs": [
+                "https://www.irishgenealogy.ie/view/?record_id=cide-5225634"
+              ],
+              "media_ids": [],
+              "page": "Ireland civil death register, IrishGenealogy.ie; Waterford, entry 26: Martin Duggan, male, married, 63, ex-sergeant RIC pensioner, died 11 Mar 1912 at 40 Lady Lane; abdominal carcinoma; informant R.A. J. Duggan, son, in attendance, 40 Lady Lane; registered 14 Mar 1912. (image read)",
+              "source_id": "patten:S_DUGG_2",
+              "text": null
+            }
+          ],
+          "date": "11 MAR 1912",
+          "date_parsed": {
+            "end": null,
+            "precision": "day",
+            "qualifier": "exact",
+            "sort": "1912-03-11"
+          },
+          "event_type": null,
+          "label": "Occupation",
+          "media_ids": [],
+          "notes": [],
+          "place": "Waterford, Ireland",
+          "sort_key": "1912-03-11",
+          "type": "OCCU",
+          "value": "Ex-sergeant, Royal Irish Constabulary pensioner"
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.irishgenealogy.ie/view/?record_id=cide-5225634"
+              ],
+              "media_ids": [],
+              "page": "Ireland civil death register, IrishGenealogy.ie; Waterford, entry 26: Martin Duggan, male, married, 63, ex-sergeant RIC pensioner, died 11 Mar 1912 at 40 Lady Lane; abdominal carcinoma; informant R.A. J. Duggan, son, in attendance, 40 Lady Lane; registered 14 Mar 1912. (image read)",
+              "source_id": "patten:S_DUGG_2",
+              "text": null
+            },
+            {
               "external_refs": [],
               "media_ids": [],
               "page": null,
@@ -41069,19 +42104,24 @@
               "text": null
             }
           ],
-          "date": "11 May 1912",
+          "date": "11 MAR 1912",
           "date_parsed": {
             "end": null,
             "precision": "day",
             "qualifier": "exact",
-            "sort": "1912-05-11"
+            "sort": "1912-03-11"
           },
           "event_type": null,
           "label": "Death",
           "media_ids": [],
-          "notes": [],
-          "place": "Waterford City, Waterford, Ireland",
-          "sort_key": "1912-05-11",
+          "notes": [
+            {
+              "kind": "conflict",
+              "text": "Death date conflict: the civil death register image gives 11 Mar 1912, which is used here. The tree previously gave 11 May 1912, citing the Ireland Civil Registration Deaths Index."
+            }
+          ],
+          "place": "40 Lady Lane, Waterford, Ireland",
+          "sort_key": "1912-03-11",
           "type": "DEAT",
           "value": null
         }
@@ -51764,9 +52804,54 @@
         {
           "kind": "verification",
           "text": "Archive verification (2026-12-31): Marriage to J. Q. Patten verified by Anderson Co., SC Marriage License No. 63 (p. 513, m. 18 Jan 1930, both age 19 of Danielsville, GA; image verified). Death 8 Jan 2002 Archer, Alachua, FL confirmed by SSDI 3693-47619489 (index only)."
+        },
+        {
+          "kind": "general",
+          "text": "Agnes Mozelle Patten is recorded as a birth child of Otha (Otho) Thomas Patten and Gussie Bell White. In the 1930 census of Danielsville, Madison Co., Georgia, Agnes, 19, married, is listed as granddaughter of D. N. Patten, alongside grandson Quillen. The Newspapers.com obituary index for Gussie Bell White Patten (Anderson Independent, 10 Mar 1980) lists Agnes among her children, and Agnes's index entry names her mother as Gussie Bell White Patten. Family account from [Private], 31 Dec 2026: Agnes was a Patten by birth and a first cousin of her husband James Quillan Patten; Garret met her, and his father knew her well. Garret also confirmed that Otha was Agnes's father and that Otha was known as Otto. The obituary image and her death certificate haven't been read; both are optional confirmation."
         }
       ],
-      "parent_families": [],
+      "parent_families": [
+        {
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:34XG-C2M"
+              ],
+              "media_ids": [],
+              "page": "1930 US census, Danielsville, Madison Co., GA, ED 98-4, sheet 20A, lines 41-44, household 382: D. N. Patten, head, 79; Quillen, grandson, 19; Agnes, granddaughter, 19, married; Tillman, grandson, 13; FamilySearch",
+              "source_id": "patten:S_GEN_USCENS",
+              "text": null
+            },
+            {
+              "external_refs": [
+                "https://www.newspapers.com/image/811717264/"
+              ],
+              "media_ids": [],
+              "page": "U.S., Newspapers.com Obituary Index (index only); Anderson Independent, Anderson, South Carolina, 10 Mar 1980, obituary of Gussie Bell White Patten, spouse Otha Thomas Patten; lists Agnes Patten among her children; archive White_Gussie-Belle_1883_1836677097/record-61843-1022378104.txt",
+              "source_id": "patten:S_BRAY_7",
+              "text": null
+            },
+            {
+              "external_refs": [
+                "https://www.newspapers.com/image/811717264/"
+              ],
+              "media_ids": [],
+              "page": "U.S., Newspapers.com Obituary Index (index only); Anderson Independent, Anderson, South Carolina, 10 Mar 1980; Agnes Patten, mother Gussie Bell White Patten; archive Patten_Agnes-Mozelle_1910_1836655956/record-61843-928406740.txt",
+              "source_id": "patten:S340086946",
+              "text": null
+            },
+            {
+              "external_refs": [],
+              "media_ids": [],
+              "page": "Family account from [Private], 31 Dec 2026: Agnes Mozelle Patten was a Patten by birth and a first cousin of her husband James Quillan Patten. Garret met her, and his father knew her well. Garret confirmed that Otha Thomas Patten was Agnes's father and that he was known as Otto.",
+              "source_id": "patten:S_GEN_FH",
+              "text": null
+            }
+          ],
+          "family_id": "patten:F_AGNES_1",
+          "pedigree": "birth"
+        }
+      ],
       "sex": "F",
       "spouse_families": [
         "patten:F15"
@@ -60832,6 +61917,147 @@
           {
             "external_refs": [],
             "media_ids": [],
+            "page": "Headstone photo, Gussie B. Patten, Dec. 18, 1883 - Mar. 9, 1980; archive White_Gussie-Belle_1883_1836677097/media-f4554211-5dcc-4266-aa99-6c2854226b33.jpg (image read)",
+            "source_id": "patten:S_ARCH_PAT_23",
+            "text": null
+          }
+        ],
+        "date": "18 DEC 1883",
+        "date_parsed": {
+          "end": null,
+          "precision": "day",
+          "qualifier": "exact",
+          "sort": "1883-12-18"
+        },
+        "place": null
+      },
+      "burial": null,
+      "citations": [],
+      "death": {
+        "citations": [
+          {
+            "external_refs": [],
+            "media_ids": [],
+            "page": "Headstone photo, Gussie B. Patten, Dec. 18, 1883 - Mar. 9, 1980; archive White_Gussie-Belle_1883_1836677097/media-f4554211-5dcc-4266-aa99-6c2854226b33.jpg (image read)",
+            "source_id": "patten:S_ARCH_PAT_23",
+            "text": null
+          }
+        ],
+        "date": "9 MAR 1980",
+        "date_parsed": {
+          "end": null,
+          "precision": "day",
+          "qualifier": "exact",
+          "sort": "1980-03-09"
+        },
+        "place": null
+      },
+      "id": "patten:I_AGNES_1",
+      "links": [],
+      "living_placeholder": false,
+      "living_published": false,
+      "media_ids": [],
+      "name": {
+        "citations": [
+          {
+            "external_refs": [
+              "https://www.newspapers.com/image/811717264/"
+            ],
+            "media_ids": [],
+            "page": "U.S., Newspapers.com Obituary Index (index only); Anderson Independent, Anderson, South Carolina, 10 Mar 1980, obituary of Gussie Bell White Patten, spouse Otha Thomas Patten; lists Agnes Patten among her children; archive White_Gussie-Belle_1883_1836677097/record-61843-1022378104.txt",
+            "source_id": "patten:S_BRAY_7",
+            "text": null
+          },
+          {
+            "external_refs": [
+              "https://www.newspapers.com/image/811717264/"
+            ],
+            "media_ids": [],
+            "page": "U.S., Newspapers.com Obituary Index (index only); Anderson Independent, Anderson, South Carolina, 10 Mar 1980; Agnes Patten, mother Gussie Bell White Patten; archive Patten_Agnes-Mozelle_1910_1836655956/record-61843-928406740.txt",
+            "source_id": "patten:S340086946",
+            "text": null
+          }
+        ],
+        "full": "Gussie Bell White",
+        "gedcom": "Gussie Bell /White/",
+        "given": "Gussie Bell",
+        "nickname": null,
+        "suffix": null,
+        "surname": "White",
+        "type": null
+      },
+      "notes": [],
+      "parent_families": [],
+      "sex": "F",
+      "spouse_families": [
+        "patten:F_AGNES_1"
+      ],
+      "timeline": [
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [],
+              "media_ids": [],
+              "page": "Headstone photo, Gussie B. Patten, Dec. 18, 1883 - Mar. 9, 1980; archive White_Gussie-Belle_1883_1836677097/media-f4554211-5dcc-4266-aa99-6c2854226b33.jpg (image read)",
+              "source_id": "patten:S_ARCH_PAT_23",
+              "text": null
+            }
+          ],
+          "date": "18 DEC 1883",
+          "date_parsed": {
+            "end": null,
+            "precision": "day",
+            "qualifier": "exact",
+            "sort": "1883-12-18"
+          },
+          "event_type": null,
+          "label": "Birth",
+          "media_ids": [],
+          "notes": [],
+          "place": null,
+          "sort_key": "1883-12-18",
+          "type": "BIRT",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [],
+              "media_ids": [],
+              "page": "Headstone photo, Gussie B. Patten, Dec. 18, 1883 - Mar. 9, 1980; archive White_Gussie-Belle_1883_1836677097/media-f4554211-5dcc-4266-aa99-6c2854226b33.jpg (image read)",
+              "source_id": "patten:S_ARCH_PAT_23",
+              "text": null
+            }
+          ],
+          "date": "9 MAR 1980",
+          "date_parsed": {
+            "end": null,
+            "precision": "day",
+            "qualifier": "exact",
+            "sort": "1980-03-09"
+          },
+          "event_type": null,
+          "label": "Death",
+          "media_ids": [],
+          "notes": [],
+          "place": null,
+          "sort_key": "1980-03-09",
+          "type": "DEAT",
+          "value": null
+        }
+      ],
+      "tree": "patten",
+      "xref": "@I_AGNES_1@"
+    },
+    {
+      "alternate_names": [],
+      "birth": {
+        "citations": [
+          {
+            "external_refs": [],
+            "media_ids": [],
             "page": "Military headstone photo, \"NATHAN J. BRAY, CO. C, 36 IOWA INF., BORN JUNE 9, 1839\"; ancestry-archive/patten/people/Bray_USA-Pvt.-Nathan-Junius_1839_27574790599/media-57660942-599f-4b56-9344-4619fc08585a.jpg (image read)",
             "source_id": "patten:S_ARCH_PAT_23",
             "text": null
@@ -61623,6 +62849,140 @@
       ],
       "tree": "patten",
       "xref": "@I_BRAY_2@"
+    },
+    {
+      "alternate_names": [],
+      "birth": null,
+      "burial": null,
+      "citations": [],
+      "death": {
+        "citations": [
+          {
+            "external_refs": [
+              "https://www.irishgenealogy.ie/view/?record_id=cima-2249760"
+            ],
+            "media_ids": [],
+            "page": "Ireland civil marriage register, IrishGenealogy.ie; Roman Catholic Chapel of Ballina, Ballina district, County Mayo, entry 15, 15 Aug 1883: Martin Duggan, full age, bachelor, policeman, of Ballina,father \"[Private] (Dead)\", farmer; Lucy (signed \"Lucie\") Delmer, full age, spinster, of Ballina, father \"Joseph Delmer (Dead)\", farmer; officiant David Breheny(?); witnesses John J. Maughan(?)and Maria Kelly. (image read)",
+            "source_id": "patten:S_DUGG_1",
+            "text": null
+          }
+        ],
+        "date": "BEF 15 AUG 1883",
+        "date_parsed": {
+          "end": null,
+          "precision": "day",
+          "qualifier": "BEF",
+          "sort": "1883-08-15"
+        },
+        "place": null
+      },
+      "id": "patten:I_DUGG_1",
+      "links": [],
+      "living_placeholder": false,
+      "living_published": false,
+      "media_ids": [],
+      "name": {
+        "citations": [
+          {
+            "external_refs": [
+              "https://www.irishgenealogy.ie/view/?record_id=cima-2249760"
+            ],
+            "media_ids": [],
+            "page": "Ireland civil marriage register, IrishGenealogy.ie; Roman Catholic Chapel of Ballina, Ballina district, County Mayo, entry 15, 15 Aug 1883: Martin Duggan, full age, bachelor, policeman, of Ballina,father \"[Private] (Dead)\", farmer; Lucy (signed \"Lucie\") Delmer, full age, spinster, of Ballina, father \"Joseph Delmer (Dead)\", farmer; officiant David Breheny(?); witnesses John J. Maughan(?)and Maria Kelly. (image read)",
+            "source_id": "patten:S_DUGG_1",
+            "text": null
+          }
+        ],
+        "full": "Timothy Duggan",
+        "gedcom": "Timothy /Duggan/",
+        "given": "Timothy",
+        "nickname": null,
+        "suffix": null,
+        "surname": "Duggan",
+        "type": null
+      },
+      "notes": [
+        {
+          "kind": "flagged",
+          "text": "FLAGGED identification (2026-12-31), high confidence: [Private], father of Martin and his brothers, was probably Tim Duggan of Cannonswood, Durrow parish, whose wife Mary Kelly is named in theDurrow baptisms. Three facts point strongly to this couple: (1) Martin's 1883 marriage names his father as [Private], a farmer; (2) Mary Duggan, farmer's widow, aged 71 (born about 1805), diedat Cannonswood in 1876, with James Duggan of Cannonswood as informant; the informant relationship to Mary is not stated, and this James is not identified with James E Dugan, the son of John J Dugganborn in New Jersey about 1871; (3) Griffith's Valuation of 1850 shows Mary and [Private] farming in Cannonswood. Still no single record ties the South Amboy family or the Ballina Martin to theDurrow baptism of Martin on 7 May 1847. Mary Kelly remains flagged and is not entered as a linked mother."
+        },
+        {
+          "kind": "general",
+          "text": "Probable death of Mary Kelly (Duggan): Mary Duggan, a 71-year-old farmer's widow, died 8 Feb 1876 at Cannonswood, Durrow registrar's district; James Duggan, present at the death, was the informant.This is probably the wife of Tim Duggan of Durrow, but the record doesn't give her maiden name or husband's name."
+        }
+      ],
+      "parent_families": [],
+      "sex": "M",
+      "spouse_families": [
+        "patten:F102"
+      ],
+      "timeline": [
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.irishgenealogy.ie/view/?record_id=cima-2249760"
+              ],
+              "media_ids": [],
+              "page": "Ireland civil marriage register, IrishGenealogy.ie; Roman Catholic Chapel of Ballina, Ballina district, County Mayo, entry 15, 15 Aug 1883: Martin Duggan, full age, bachelor, policeman, of Ballina,father \"[Private] (Dead)\", farmer; Lucy (signed \"Lucie\") Delmer, full age, spinster, of Ballina, father \"Joseph Delmer (Dead)\", farmer; officiant David Breheny(?); witnesses John J. Maughan(?)and Maria Kelly. (image read)",
+              "source_id": "patten:S_DUGG_1",
+              "text": null
+            }
+          ],
+          "date": "BEF 15 AUG 1883",
+          "date_parsed": {
+            "end": null,
+            "precision": "day",
+            "qualifier": "BEF",
+            "sort": "1883-08-15"
+          },
+          "event_type": null,
+          "label": "Death",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "His son Martin Duggan's marriage record of 15 Aug 1883 describes him as \"[Private] (Dead)\"."
+            }
+          ],
+          "place": null,
+          "sort_key": "1883-08-15",
+          "type": "DEAT",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.irishgenealogy.ie/view/?record_id=cima-2249760"
+              ],
+              "media_ids": [],
+              "page": "Ireland civil marriage register, IrishGenealogy.ie; Roman Catholic Chapel of Ballina, Ballina district, County Mayo, entry 15, 15 Aug 1883: Martin Duggan, full age, bachelor, policeman, of Ballina,father \"[Private] (Dead)\", farmer; Lucy (signed \"Lucie\") Delmer, full age, spinster, of Ballina, father \"Joseph Delmer (Dead)\", farmer; officiant David Breheny(?); witnesses John J. Maughan(?)and Maria Kelly. (image read)",
+              "source_id": "patten:S_DUGG_1",
+              "text": null
+            }
+          ],
+          "date": null,
+          "date_parsed": {
+            "end": null,
+            "precision": "unknown",
+            "qualifier": "exact",
+            "sort": null
+          },
+          "event_type": null,
+          "label": "Occupation",
+          "media_ids": [],
+          "notes": [],
+          "place": null,
+          "sort_key": null,
+          "type": "OCCU",
+          "value": "Farmer"
+        }
+      ],
+      "tree": "patten",
+      "xref": "@I_DUGG_1@"
     },
     {
       "alternate_names": [],
@@ -63530,7 +64890,28 @@
       "xref": "@I_IRSH_13@"
     },
     {
-      "alternate_names": [],
+      "alternate_names": [
+        {
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.irishgenealogy.ie/view/?record_id=cima-2249760"
+              ],
+              "media_ids": [],
+              "page": "Ireland civil marriage register, IrishGenealogy.ie; Roman Catholic Chapel of Ballina, Ballina district, County Mayo, entry 15, 15 Aug 1883: Martin Duggan, full age, bachelor, policeman, of Ballina,father \"[Private] (Dead)\", farmer; Lucy (signed \"Lucie\") Delmer, full age, spinster, of Ballina, father \"Joseph Delmer (Dead)\", farmer; officiant David Breheny(?); witnesses John J. Maughan(?)and Maria Kelly. (image read)",
+              "source_id": "patten:S_DUGG_1",
+              "text": null
+            }
+          ],
+          "full": "Lucie Delmer",
+          "gedcom": "Lucie /Delmer/",
+          "given": "Lucie",
+          "nickname": null,
+          "suffix": null,
+          "surname": "Delmer",
+          "type": "birth"
+        }
+      ],
       "birth": {
         "citations": [
           {
@@ -63591,8 +64972,8 @@
           "text": "Added 2026-12-31: wife of Martin W Duggan, brother of [Private]. Proved by the 1901 and 1911 Ireland census indexes (Lucie, wife). Birth 24 Jan 1859, Bours, France, and death 1 Aug 1935 are from the Ancestry tree only, so not entered."
         },
         {
-          "kind": "unverified",
-          "text": "Unverified maiden name: the Ancestry tree gives Lucie Ferdinande Joseph Delmer. This comes only from the Ancestry tree; the 1901 and 1911 Ireland censuses record her as Lucie Duggan, wife of Martin Duggan, and do not give a maiden name."
+          "kind": "general",
+          "text": "Her 1883 marriage to Martin Duggan records her as Lucy Delmer, signed Lucie Delmer, of Ballina, daughter of Joseph Delmer, farmer, then deceased. The other given names in the Ancestry tree, LucieFerdinande Joseph Delmer, remain unverified."
         }
       ],
       "parent_families": [],
@@ -65598,6 +66979,381 @@
       ],
       "tree": "patten",
       "xref": "@I_IRSH_9@"
+    },
+    {
+      "alternate_names": [
+        {
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:QVKK-3Z6J"
+              ],
+              "media_ids": [],
+              "page": "Find a Grave Index, FamilySearch; memorial 50906976: \"Lou Emma Patten Carithers\", born 2 Mar 1886, died 29 Jun 1911, buried New Hope Presbyterian Church Cemetery, Paoli, Madison County, Georgia.",
+              "source_id": "patten:S_LOU_1",
+              "text": null
+            },
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:ML2P-R4T",
+                "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRJR-FD7"
+              ],
+              "media_ids": [],
+              "page": "1910 US census, Madison County, Georgia, 204 Danielsville district, lines 58-59: Dallas R Carithers, head, 20, first marriage; Emma, wife, 24, married 1 year, 0 children, born Georgia. FamilySearch image (image read)",
+              "source_id": "patten:S_LOU_3",
+              "text": null
+            },
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:6KSV-8LSN"
+              ],
+              "media_ids": [],
+              "page": "United States, Social Security Numerical Identification Files (NUMIDENT), 1936-2007, FamilySearch; Estelle Carithers Smith, born 5 Jun 1910, Danielsville, Georgia; father [Private]; motherEmma L Patton. Supports the marriage of [Private] and Lou Emma Patten and identifies Lou Emma.",
+              "source_id": "patten:S_LOU_4",
+              "text": null
+            }
+          ],
+          "full": "Lou Emma Carithers",
+          "gedcom": "Lou Emma /Carithers/",
+          "given": "Lou Emma",
+          "nickname": null,
+          "suffix": null,
+          "surname": "Carithers",
+          "type": "married"
+        }
+      ],
+      "birth": {
+        "citations": [
+          {
+            "external_refs": [
+              "https://www.familysearch.org/ark:/61903/1:1:QVKK-3Z6J"
+            ],
+            "media_ids": [],
+            "page": "Find a Grave Index, FamilySearch; memorial 50906976: \"Lou Emma Patten Carithers\", born 2 Mar 1886, died 29 Jun 1911, buried New Hope Presbyterian Church Cemetery, Paoli, Madison County, Georgia.",
+            "source_id": "patten:S_LOU_1",
+            "text": null
+          },
+          {
+            "external_refs": [
+              "https://www.familysearch.org/ark:/61903/1:1:M3JJ-TDR",
+              "https://www.familysearch.org/ark:/61903/3:1:S3HT-DYMS-VQL"
+            ],
+            "media_ids": [],
+            "notes": [
+              "Index misread: FamilySearch indexed this person as \"June E Patton\"; the census image reads Lue E / Lou E."
+            ],
+            "page": "1900 US census, Georgia, Madison County, Danielsville District, ED 64, sheet 14B, dwelling 271, family 272, line 77: \"Lue E\" / \"Lou E\" Patten, daughter, born Mch 1886, age 14, born Georgia; child ofDavid N. Patten (head, born Mch 1851) and Emma F. Patten (wife, born Feb 1853). FamilySearch image (image read)",
+            "source_id": "patten:S_LOU_2",
+            "text": null
+          }
+        ],
+        "date": "2 MAR 1886",
+        "date_parsed": {
+          "end": null,
+          "precision": "day",
+          "qualifier": "exact",
+          "sort": "1886-03-02"
+        },
+        "place": "Georgia, USA"
+      },
+      "burial": {
+        "citations": [
+          {
+            "external_refs": [
+              "https://www.familysearch.org/ark:/61903/1:1:QVKK-3Z6J"
+            ],
+            "media_ids": [],
+            "page": "Find a Grave Index, FamilySearch; memorial 50906976: \"Lou Emma Patten Carithers\", born 2 Mar 1886, died 29 Jun 1911, buried New Hope Presbyterian Church Cemetery, Paoli, Madison County, Georgia.",
+            "source_id": "patten:S_LOU_1",
+            "text": null
+          }
+        ],
+        "date": null,
+        "date_parsed": {
+          "end": null,
+          "precision": "unknown",
+          "qualifier": "exact",
+          "sort": null
+        },
+        "place": "New Hope Presbyterian Church Cemetery, Paoli, Madison County, Georgia"
+      },
+      "citations": [
+        {
+          "external_refs": [
+            "https://www.familysearch.org/ark:/61903/1:1:6KSV-8LSN"
+          ],
+          "media_ids": [],
+          "page": "United States, Social Security Numerical Identification Files (NUMIDENT), 1936-2007, FamilySearch; Estelle Carithers Smith, born 5 Jun 1910, Danielsville, Georgia; father [Private]; motherEmma L Patton. Supports the marriage of [Private] and Lou Emma Patten and identifies Lou Emma.",
+          "source_id": "patten:S_LOU_4",
+          "text": null
+        }
+      ],
+      "death": {
+        "citations": [
+          {
+            "external_refs": [
+              "https://www.familysearch.org/ark:/61903/1:1:QVKK-3Z6J"
+            ],
+            "media_ids": [],
+            "page": "Find a Grave Index, FamilySearch; memorial 50906976: \"Lou Emma Patten Carithers\", born 2 Mar 1886, died 29 Jun 1911, buried New Hope Presbyterian Church Cemetery, Paoli, Madison County, Georgia.",
+            "source_id": "patten:S_LOU_1",
+            "text": null
+          }
+        ],
+        "date": "29 JUN 1911",
+        "date_parsed": {
+          "end": null,
+          "precision": "day",
+          "qualifier": "exact",
+          "sort": "1911-06-29"
+        },
+        "place": null
+      },
+      "id": "patten:I_LOU_1",
+      "links": [],
+      "living_placeholder": false,
+      "living_published": false,
+      "media_ids": [],
+      "name": {
+        "citations": [
+          {
+            "external_refs": [
+              "https://www.familysearch.org/ark:/61903/1:1:QVKK-3Z6J"
+            ],
+            "media_ids": [],
+            "page": "Find a Grave Index, FamilySearch; memorial 50906976: \"Lou Emma Patten Carithers\", born 2 Mar 1886, died 29 Jun 1911, buried New Hope Presbyterian Church Cemetery, Paoli, Madison County, Georgia.",
+            "source_id": "patten:S_LOU_1",
+            "text": null
+          },
+          {
+            "external_refs": [
+              "https://www.familysearch.org/ark:/61903/1:1:M3JJ-TDR",
+              "https://www.familysearch.org/ark:/61903/3:1:S3HT-DYMS-VQL"
+            ],
+            "media_ids": [],
+            "notes": [
+              "Index misread: FamilySearch indexed this person as \"June E Patton\"; the census image reads Lue E / Lou E."
+            ],
+            "page": "1900 US census, Georgia, Madison County, Danielsville District, ED 64, sheet 14B, dwelling 271, family 272, line 77: \"Lue E\" / \"Lou E\" Patten, daughter, born Mch 1886, age 14, born Georgia; child ofDavid N. Patten (head, born Mch 1851) and Emma F. Patten (wife, born Feb 1853). FamilySearch image (image read)",
+            "source_id": "patten:S_LOU_2",
+            "text": null
+          },
+          {
+            "external_refs": [
+              "https://www.familysearch.org/ark:/61903/1:1:6KSV-8LSN"
+            ],
+            "media_ids": [],
+            "page": "United States, Social Security Numerical Identification Files (NUMIDENT), 1936-2007, FamilySearch; Estelle Carithers Smith, born 5 Jun 1910, Danielsville, Georgia; father [Private]; motherEmma L Patton. Supports the marriage of [Private] and Lou Emma Patten and identifies Lou Emma.",
+            "source_id": "patten:S_LOU_4",
+            "text": null
+          }
+        ],
+        "full": "Lou Emma Patten",
+        "gedcom": "Lou Emma /Patten/",
+        "given": "Lou Emma",
+        "nickname": null,
+        "suffix": null,
+        "surname": "Patten",
+        "type": null
+      },
+      "notes": [],
+      "parent_families": [
+        {
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:M3JJ-TDR",
+                "https://www.familysearch.org/ark:/61903/3:1:S3HT-DYMS-VQL"
+              ],
+              "media_ids": [],
+              "notes": [
+                "Index misread: FamilySearch indexed this person as \"June E Patton\"; the census image reads Lue E / Lou E."
+              ],
+              "page": "1900 US census, Georgia, Madison County, Danielsville District, ED 64, sheet 14B, dwelling 271, family 272, line 77: \"Lue E\" / \"Lou E\" Patten, daughter, born Mch 1886, age 14, born Georgia; child ofDavid N. Patten (head, born Mch 1851) and Emma F. Patten (wife, born Feb 1853). FamilySearch image (image read)",
+              "source_id": "patten:S_LOU_2",
+              "text": null
+            }
+          ],
+          "family_id": "patten:F202",
+          "pedigree": "birth"
+        }
+      ],
+      "sex": "F",
+      "spouse_families": [
+        "patten:F_LOU_1"
+      ],
+      "timeline": [
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:QVKK-3Z6J"
+              ],
+              "media_ids": [],
+              "page": "Find a Grave Index, FamilySearch; memorial 50906976: \"Lou Emma Patten Carithers\", born 2 Mar 1886, died 29 Jun 1911, buried New Hope Presbyterian Church Cemetery, Paoli, Madison County, Georgia.",
+              "source_id": "patten:S_LOU_1",
+              "text": null
+            },
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:M3JJ-TDR",
+                "https://www.familysearch.org/ark:/61903/3:1:S3HT-DYMS-VQL"
+              ],
+              "media_ids": [],
+              "notes": [
+                "Index misread: FamilySearch indexed this person as \"June E Patton\"; the census image reads Lue E / Lou E."
+              ],
+              "page": "1900 US census, Georgia, Madison County, Danielsville District, ED 64, sheet 14B, dwelling 271, family 272, line 77: \"Lue E\" / \"Lou E\" Patten, daughter, born Mch 1886, age 14, born Georgia; child ofDavid N. Patten (head, born Mch 1851) and Emma F. Patten (wife, born Feb 1853). FamilySearch image (image read)",
+              "source_id": "patten:S_LOU_2",
+              "text": null
+            }
+          ],
+          "date": "2 MAR 1886",
+          "date_parsed": {
+            "end": null,
+            "precision": "day",
+            "qualifier": "exact",
+            "sort": "1886-03-02"
+          },
+          "event_type": null,
+          "label": "Birth",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "The 1900 census gives her birthplace as Georgia, where her family lived in Madison County in 1900. Neither cited record states the county of her birth."
+            }
+          ],
+          "place": "Georgia, USA",
+          "sort_key": "1886-03-02",
+          "type": "BIRT",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:M3JJ-TDR",
+                "https://www.familysearch.org/ark:/61903/3:1:S3HT-DYMS-VQL"
+              ],
+              "media_ids": [],
+              "notes": [
+                "Index misread: FamilySearch indexed this person as \"June E Patton\"; the census image reads Lue E / Lou E."
+              ],
+              "page": "1900 US census, Georgia, Madison County, Danielsville District, ED 64, sheet 14B, dwelling 271, family 272, line 77: \"Lue E\" / \"Lou E\" Patten, daughter, born Mch 1886, age 14, born Georgia; child ofDavid N. Patten (head, born Mch 1851) and Emma F. Patten (wife, born Feb 1853). FamilySearch image (image read)",
+              "source_id": "patten:S_LOU_2",
+              "text": null
+            }
+          ],
+          "date": "1900",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1900"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [],
+          "place": "Danielsville District, Madison County, Georgia, USA",
+          "sort_key": "1900-00-00",
+          "type": "RESI",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:ML2P-R4T",
+                "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRJR-FD7"
+              ],
+              "media_ids": [],
+              "page": "1910 US census, Madison County, Georgia, 204 Danielsville district, lines 58-59: Dallas R Carithers, head, 20, first marriage; Emma, wife, 24, married 1 year, 0 children, born Georgia. FamilySearch image (image read)",
+              "source_id": "patten:S_LOU_3",
+              "text": null
+            }
+          ],
+          "date": "1910",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1910"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [],
+          "place": "204 Danielsville district, Madison County, Georgia, USA",
+          "sort_key": "1910-00-00",
+          "type": "RESI",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:QVKK-3Z6J"
+              ],
+              "media_ids": [],
+              "page": "Find a Grave Index, FamilySearch; memorial 50906976: \"Lou Emma Patten Carithers\", born 2 Mar 1886, died 29 Jun 1911, buried New Hope Presbyterian Church Cemetery, Paoli, Madison County, Georgia.",
+              "source_id": "patten:S_LOU_1",
+              "text": null
+            }
+          ],
+          "date": "29 JUN 1911",
+          "date_parsed": {
+            "end": null,
+            "precision": "day",
+            "qualifier": "exact",
+            "sort": "1911-06-29"
+          },
+          "event_type": null,
+          "label": "Death",
+          "media_ids": [],
+          "notes": [],
+          "place": null,
+          "sort_key": "1911-06-29",
+          "type": "DEAT",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:QVKK-3Z6J"
+              ],
+              "media_ids": [],
+              "page": "Find a Grave Index, FamilySearch; memorial 50906976: \"Lou Emma Patten Carithers\", born 2 Mar 1886, died 29 Jun 1911, buried New Hope Presbyterian Church Cemetery, Paoli, Madison County, Georgia.",
+              "source_id": "patten:S_LOU_1",
+              "text": null
+            }
+          ],
+          "date": null,
+          "date_parsed": {
+            "end": null,
+            "precision": "unknown",
+            "qualifier": "exact",
+            "sort": null
+          },
+          "event_type": null,
+          "label": "Burial",
+          "media_ids": [],
+          "notes": [],
+          "place": "New Hope Presbyterian Church Cemetery, Paoli, Madison County, Georgia",
+          "sort_key": null,
+          "type": "BURI",
+          "value": null
+        }
+      ],
+      "tree": "patten",
+      "xref": "@I_LOU_1@"
     },
     {
       "alternate_names": [],
@@ -67827,12 +69583,19 @@
             "page": "1900 US census, Danielsville District, Madison Co., GA, ED 64, sheet 14, dwelling 271, family 272: Patten David N, head; Emma F, wife; James D, Son, Dec 1878; Otho S, Son, June 1880; Jessie B, Son, May 1883; [Sue/Lou] E, Daughter,Mar 1886; Henry G, Son, Jan 1892; archive Patten_David-Newton_1851_1836722160/record-7602-54655337.jpg (image read)",
             "source_id": "patten:S_GEN_USCENS",
             "text": null
+          },
+          {
+            "external_refs": [],
+            "media_ids": [],
+            "page": "Family account from [Private], 31 Dec 2026: Agnes Mozelle Patten was a Patten by birth and a first cousin of her husband James Quillan Patten. Garret met her, and his father knew her well. Garret confirmed that Otha Thomas Patten was Agnes's father and that he was known as Otto.",
+            "source_id": "patten:S_GEN_FH",
+            "text": null
           }
         ],
         "full": "Otho Thomas Patten",
         "gedcom": "Otho Thomas /Patten/",
         "given": "Otho Thomas",
-        "nickname": null,
+        "nickname": "Otto",
         "suffix": null,
         "surname": "Patten",
         "type": null
@@ -67851,7 +69614,9 @@
         }
       ],
       "sex": "M",
-      "spouse_families": [],
+      "spouse_families": [
+        "patten:F_AGNES_1"
+      ],
       "timeline": [
         {
           "address": null,
@@ -70952,7 +72717,7 @@
       "parent_families": [],
       "sex": "M",
       "spouse_families": [
-        "patten:F_PATN_1"
+        "patten:F_LOU_1"
       ],
       "timeline": [],
       "tree": "patten",
@@ -70981,7 +72746,7 @@
       },
       "notes": [],
       "parent_families": [],
-      "sex": "F",
+      "sex": "M",
       "spouse_families": [
         "patten:F_PATN_1"
       ],
@@ -71012,9 +72777,9 @@
       },
       "notes": [],
       "parent_families": [],
-      "sex": "M",
+      "sex": "F",
       "spouse_families": [
-        "patten:F_PATN_2"
+        "patten:F_PATN_1"
       ],
       "timeline": [],
       "tree": "patten",
@@ -71043,7 +72808,7 @@
       },
       "notes": [],
       "parent_families": [],
-      "sex": "F",
+      "sex": "M",
       "spouse_families": [
         "patten:F_PATN_2"
       ],
@@ -71076,7 +72841,7 @@
       "parent_families": [],
       "sex": "F",
       "spouse_families": [
-        "patten:F_PAT_BARRY"
+        "patten:F_PATN_2"
       ],
       "timeline": [],
       "tree": "patten",
@@ -71105,13 +72870,44 @@
       },
       "notes": [],
       "parent_families": [],
-      "sex": "M",
+      "sex": "F",
       "spouse_families": [
         "patten:F_PAT_BARRY"
       ],
       "timeline": [],
       "tree": "patten",
       "xref": "@I_PRIV_008@"
+    },
+    {
+      "alternate_names": [],
+      "birth": null,
+      "burial": null,
+      "citations": [],
+      "death": null,
+      "id": "patten:I_PRIV_009",
+      "links": [],
+      "living_placeholder": true,
+      "living_published": false,
+      "media_ids": [],
+      "name": {
+        "citations": [],
+        "full": "Living /Private/",
+        "gedcom": "Living /Private/",
+        "given": "Living",
+        "nickname": null,
+        "suffix": null,
+        "surname": "Private",
+        "type": null
+      },
+      "notes": [],
+      "parent_families": [],
+      "sex": "M",
+      "spouse_families": [
+        "patten:F_PAT_BARRY"
+      ],
+      "timeline": [],
+      "tree": "patten",
+      "xref": "@I_PRIV_009@"
     }
   ],
   "repositories": [
@@ -72619,6 +74415,46 @@
     },
     {
       "author": null,
+      "external_refs": [
+        "https://www.familysearch.org/"
+      ],
+      "id": "buff:S_ESTE_13",
+      "notes": [],
+      "publication": "FamilySearch",
+      "repository_ids": [],
+      "supports": [
+        "buff:F_ESTE_6",
+        "buff:I_ESTE_19",
+        "buff:I_ESTE_20",
+        "buff:I_ESTE_5"
+      ],
+      "text": null,
+      "title": "United States Census, 1880",
+      "tree": "buff",
+      "xref": "@S_ESTE_13@"
+    },
+    {
+      "author": null,
+      "external_refs": [
+        "https://www.familysearch.org/"
+      ],
+      "id": "buff:S_ESTE_14",
+      "notes": [],
+      "publication": "FamilySearch",
+      "repository_ids": [],
+      "supports": [
+        "buff:F_ESTE_6",
+        "buff:I_ESTE_19",
+        "buff:I_ESTE_20",
+        "buff:I_ESTE_5"
+      ],
+      "text": null,
+      "title": "Georgia Deaths, 1928-1943",
+      "tree": "buff",
+      "xref": "@S_ESTE_14@"
+    },
+    {
+      "author": null,
       "external_refs": [],
       "id": "buff:S_ESTE_2",
       "notes": [],
@@ -72712,6 +74548,23 @@
       "title": "1870 United States Federal Census (Ancestry coll. 7163; supporting evidence only)",
       "tree": "buff",
       "xref": "@S_MCTY_14@"
+    },
+    {
+      "author": null,
+      "external_refs": [
+        "https://www.familysearch.org/"
+      ],
+      "id": "buff:S_MCTY_15",
+      "notes": [],
+      "publication": "FamilySearch",
+      "repository_ids": [],
+      "supports": [
+        "buff:I_MCTY_7"
+      ],
+      "text": null,
+      "title": "North Carolina Deaths, 1931-1994",
+      "tree": "buff",
+      "xref": "@S_MCTY_15@"
     },
     {
       "author": null,
@@ -73172,6 +75025,7 @@
         "patten:R_2141893380"
       ],
       "supports": [
+        "patten:F_AGNES_1",
         "patten:I162220699599",
         "patten:I162220699600",
         "patten:I162221326692",
@@ -73186,7 +75040,8 @@
         "patten:I27574789305",
         "patten:I27574789428",
         "patten:I27574789451",
-        "patten:I27574792139"
+        "patten:I27574792139",
+        "patten:I_AGNES_1"
       ],
       "text": null,
       "title": "Beta: Newspapers.com Obituary Index, 1940-1955",
@@ -74853,6 +76708,7 @@
       "supports": [
         "patten:F207",
         "patten:F208",
+        "patten:F_AGNES_1",
         "patten:I_PAT_EH",
         "patten:I_PAT_NARC"
       ],
@@ -74869,6 +76725,7 @@
       "publication": "Read directly from gallery.jpg files in [local file not published]",
       "repository_ids": [],
       "supports": [
+        "patten:I_AGNES_1",
         "patten:I_BRAY_1",
         "patten:I_BRAY_2",
         "patten:I_GERM_1",
@@ -75017,7 +76874,11 @@
       "notes": [],
       "publication": "Ancestry.com",
       "repository_ids": [],
-      "supports": [],
+      "supports": [
+        "patten:F_AGNES_1",
+        "patten:I1836655956",
+        "patten:I_AGNES_1"
+      ],
       "text": null,
       "title": "U.S., Newspapers.com Obituary Index, 1800s-current (Index only, Ancestry archive)",
       "tree": "patten",
@@ -75035,6 +76896,58 @@
       "title": "Iowa State Census, 1885 (Ancestry archive)",
       "tree": "patten",
       "xref": "@S_BRAY_8@"
+    },
+    {
+      "author": null,
+      "external_refs": [
+        "https://www.irishgenealogy.ie/"
+      ],
+      "id": "patten:S_DUGG_1",
+      "notes": [],
+      "publication": "IrishGenealogy.ie",
+      "repository_ids": [],
+      "supports": [
+        "patten:F_IRSH_4",
+        "patten:I162220593396",
+        "patten:I_DUGG_1",
+        "patten:I_IRSH_14"
+      ],
+      "text": null,
+      "title": "Ireland civil marriage registers, IrishGenealogy.ie",
+      "tree": "patten",
+      "xref": "@S_DUGG_1@"
+    },
+    {
+      "author": null,
+      "external_refs": [
+        "https://www.irishgenealogy.ie/"
+      ],
+      "id": "patten:S_DUGG_2",
+      "notes": [],
+      "publication": "IrishGenealogy.ie",
+      "repository_ids": [],
+      "supports": [
+        "patten:I162220593396"
+      ],
+      "text": null,
+      "title": "Ireland civil death registers, IrishGenealogy.ie",
+      "tree": "patten",
+      "xref": "@S_DUGG_2@"
+    },
+    {
+      "author": null,
+      "external_refs": [
+        "https://griffiths.librariesireland.ie/"
+      ],
+      "id": "patten:S_DUGG_3",
+      "notes": [],
+      "publication": "Libraries Ireland",
+      "repository_ids": [],
+      "supports": [],
+      "text": null,
+      "title": "Griffith's Valuation",
+      "tree": "patten",
+      "xref": "@S_DUGG_3@"
     },
     {
       "author": null,
@@ -75102,6 +77015,7 @@
         "patten:F41",
         "patten:F48",
         "patten:F70",
+        "patten:F_AGNES_1",
         "patten:I162221326692",
         "patten:I1836557577",
         "patten:I1836585962",
@@ -75113,7 +77027,8 @@
         "patten:I27574789428",
         "patten:I27574789451",
         "patten:I27574792124",
-        "patten:I27574792139"
+        "patten:I27574792139",
+        "patten:I_PATN_3"
       ],
       "text": null,
       "title": "Family knowledge, firsthand, per [Private]",
@@ -75210,6 +77125,7 @@
       "publication": null,
       "repository_ids": [],
       "supports": [
+        "patten:I162220593396",
         "patten:I27574792139"
       ],
       "text": null,
@@ -75275,7 +77191,9 @@
         "patten:F202",
         "patten:F207",
         "patten:F208",
+        "patten:F_AGNES_1",
         "patten:F_PATN_3",
+        "patten:I1836655956",
         "patten:I1836664142",
         "patten:I1836664313",
         "patten:I1836722160",
@@ -75381,6 +77299,75 @@
       "title": "Pennsylvania, U.S., Death Certificates, 1906-1974 (Ancestry archive image)",
       "tree": "patten",
       "xref": "@S_IRSH_PADEATH@"
+    },
+    {
+      "author": null,
+      "external_refs": [
+        "https://www.familysearch.org/"
+      ],
+      "id": "patten:S_LOU_1",
+      "notes": [],
+      "publication": "FamilySearch",
+      "repository_ids": [],
+      "supports": [
+        "patten:I_LOU_1"
+      ],
+      "text": null,
+      "title": "Find a Grave Index, FamilySearch",
+      "tree": "patten",
+      "xref": "@S_LOU_1@"
+    },
+    {
+      "author": null,
+      "external_refs": [
+        "https://www.familysearch.org/"
+      ],
+      "id": "patten:S_LOU_2",
+      "notes": [],
+      "publication": "FamilySearch",
+      "repository_ids": [],
+      "supports": [
+        "patten:F202",
+        "patten:I_LOU_1"
+      ],
+      "text": null,
+      "title": "1900 United States Federal Census, FamilySearch",
+      "tree": "patten",
+      "xref": "@S_LOU_2@"
+    },
+    {
+      "author": null,
+      "external_refs": [
+        "https://www.familysearch.org/"
+      ],
+      "id": "patten:S_LOU_3",
+      "notes": [],
+      "publication": "FamilySearch",
+      "repository_ids": [],
+      "supports": [
+        "patten:I_LOU_1"
+      ],
+      "text": null,
+      "title": "1910 United States Federal Census, FamilySearch",
+      "tree": "patten",
+      "xref": "@S_LOU_3@"
+    },
+    {
+      "author": null,
+      "external_refs": [
+        "https://www.familysearch.org/"
+      ],
+      "id": "patten:S_LOU_4",
+      "notes": [],
+      "publication": "FamilySearch",
+      "repository_ids": [],
+      "supports": [
+        "patten:I_LOU_1"
+      ],
+      "text": null,
+      "title": "United States, Social Security Numerical Identification Files (NUMIDENT), 1936-2007, FamilySearch",
+      "tree": "patten",
+      "xref": "@S_LOU_4@"
     },
     {
       "author": null,

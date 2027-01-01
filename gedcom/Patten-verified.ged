@@ -7422,6 +7422,13 @@
 2 PLAC Fowler, Otero, Colorado, USA
 2 SOUR @S_ARCH_PAT_24@
 3 PAGE 1920 US Census, Fowler, Otero, CO (image verified; enumerated with 2nd wife Minnie D. and children H. Eldon, Hazel R., Irma F.)
+1 EVEN
+2 TYPE Marriage
+2 DATE 7 DEC 1909
+2 PLAC Pueblo, Pueblo, Colorado, USA
+2 NOTE Second marriage, to Minnie Baker (24). Minnie Baker is not added as a person in the tree.
+2 SOUR @S_ARCH_PAT_18@
+3 PAGE Colorado marriage record report, Pueblo County, no. 10841: Bray, William H., 30, and Baker, Minnie, 24, Pueblo, Colo., 12/7/09, minister J. D. Pontius; ancestry-archive/patten/people/Bray_Dr-William-Henry_1879_27574790224/record-61366-43581.jpg (image read)
 1 FAMS @F_PAT_BRAY@
 1 NOTE Added 2026-12-31 (FLAGGED new direct-line parent): proved father of Hazel Ruth Bray (@I27574789451@) by 1920 US Census, Fowler, Otero, CO (image verified). Birthplace conflict: 1920 census says Iowa; Hazel's 1930 NJ census says Ohio.
 2 SOUR @S_ARCH_PAT_24@
@@ -7483,6 +7490,26 @@
 2 PLAC Kinsley, Edwards, Kansas, USA
 2 SOUR @S_ARCH_PAT_24@
 3 PAGE 1910 US Census, Kinsley, Edwards, KS (image verified; head of household with children Elden, Hazel, Erma)
+1 RESI
+2 DATE 1900
+2 PLAC Springfield, Baca, Colorado, USA
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1900 US census, Precincts 1-6 (Precinct No. 4, Springfield), Baca Co., Colorado, ED 2, sheet 10A, dwelling 142, family 143: William Bray 21 head, Artie Bray 20 wife, born Mar 1880 Kansas, father born Illinois, mother born Illinois, son Eldon born Jan 1900 Colorado; ancestry-archive/patten/people/King_Artie-Meatrice_1880_27574790340/record-7602-6692748.jpg (image read)
+1 RESI
+2 DATE 1911
+2 PLAC 2203 E 26th St, Kansas City, Jackson, Missouri, USA
+2 SOUR @S_KC_DIR@
+3 PAGE Kansas City, Missouri, City Directory, 1911, p. 235: "Bray Artie wid William r 2203 E 26th"; ancestry-archive/patten/people/King_Artie-Meatrice_1880_27574790340/record-2469-617880338.jpg (image read)
+1 RESI
+2 DATE 1912
+2 PLAC 2203 E 26th St, Kansas City, Jackson, Missouri, USA
+2 SOUR @S_KC_DIR@
+3 PAGE Kansas City, Missouri, City Directory, 1912, p. 253: "Bray Artie wid William r 2203 E 26th"; ancestry-archive/patten/people/King_Artie-Meatrice_1880_27574790340/record-2469-626893437.jpg (image read)
+1 NOTE Parents' birthplaces: the 1900 census (Baca Co., Colorado) and the 1910 census (Kinsley, Kansas) both record Artie's father and mother as born in Illinois. Neither names them, so no parents are added to the tree.
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1900 US census, Precincts 1-6 (Precinct No. 4, Springfield), Baca Co., Colorado, ED 2, sheet 10A, dwelling 142, family 143: William Bray 21 head, Artie Bray 20 wife, born Mar 1880 Kansas, father born Illinois, mother born Illinois, son Eldon born Jan 1900 Colorado; ancestry-archive/patten/people/King_Artie-Meatrice_1880_27574790340/record-7602-6692748.jpg (image read)
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1910 US census, Kinsley City, Edwards Co., Kansas, Fifth Street, ED 35, sheet 10B, dwelling 245, family 256: Artie Bray, head, 29, widowed, born Kansas, father born Illinois, mother born Illinois, with children Elden 10, Hazel 6, Erma 3; ancestry-archive/patten/people/King_Artie-Meatrice_1880_27574790340/record-7884-7936506.jpg (image read)
 1 FAMS @F_PAT_BRAY@
 1 NOTE Added 2026-12-31 (FLAGGED new direct-line parent): proved mother of Hazel Ruth Bray (@I27574789451@) by 1910 US Census, Kinsley, Edwards, KS (image verified). Name corrected 2026-12-31 from Ollie Unknown to Artie M. King, from the 1910 census image and the 1899 Colorado marriage record. Birthplace conflict: 1910 KS census says Kansas; Hazel's 1930 NJ census says Oklahoma. In 1910 Artie was recorded as widowed; William H. Bray married Minnie Baker in Pueblo on 7 Dec 1909.
 2 SOUR @S_ARCH_PAT_24@
@@ -7603,12 +7630,23 @@
 1 HUSB @I_PAT_WHB@
 1 WIFE @I_PAT_OB@
 1 CHIL @I27574789451@
+1 CHIL @I_PAT_ELDON@
+1 CHIL @I_PAT_ERMA@
 1 MARR
 2 DATE 10 APR 1899
 2 PLAC Springfield, Baca, Colorado, USA
 2 SOUR @S_ARCH_PAT_18@
 3 PAGE Colorado marriage record report, Baca County, no. 1: Bray, William H. and King, Artie M., Springfield, Colo., 4-10-99, JP Elmer E. Alexander (image read; the Ancestry index misreads the year as 1999); ancestry-archive/patten/people/Bray_Dr-William-Henry_1879_27574790224/record-61366-43582.jpg
 1 OBJE @O_BRAY_37@
+1 NOTE Children Eldon and Erma added 2027-01-01: the 1900 census lists Eldon, son, in William and Artie Bray's household, and the 1910 census lists Elden (10) and Erma (3) as son and daughter in Artie Bray's household. Henry Eldon Bray's Social Security claim names his parents as William H Bray and Artee M Bray; Irma Bray Metsger's names William H Bray and Artie M King.
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1900 US census, Precincts 1-6 (Precinct No. 4, Springfield), Baca Co., Colorado, ED 2, sheet 10A, dwelling 142, family 143: William Bray 21 head, Artie Bray 20 wife, born Mar 1880 Kansas, father born Illinois, mother born Illinois, son Eldon born Jan 1900 Colorado; ancestry-archive/patten/people/King_Artie-Meatrice_1880_27574790340/record-7602-6692748.jpg (image read)
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1910 US census, Kinsley City, Edwards Co., Kansas, Fifth Street, ED 35, sheet 10B, dwelling 245, family 256: Artie Bray, head, 29, widowed, born Kansas, father born Illinois, mother born Illinois, with children Elden 10, Hazel 6, Erma 3; ancestry-archive/patten/people/King_Artie-Meatrice_1880_27574790340/record-7884-7936506.jpg (image read)
+2 SOUR @S_ARCH_PAT_08@
+3 PAGE U.S., Social Security Applications and Claims Index, 1936-2007, Henry Eldon Bray: born 26 Jan 1900, Springfield, Colorado, died 28 Nov 1988, father William H Bray, mother Artee M Bray (index only); ancestry-archive/patten/people/Bray_Henry-Eldon_1901_160058100111/record-60901-45630636.txt
+2 SOUR @S_ARCH_PAT_08@
+3 PAGE U.S., Social Security Applications and Claims Index, 1936-2007, Irma Bray Metsger: father William H Bray, mother Artie M King (index only); ancestry-archive/patten/people/Bray_Irma-Fay_1907_160058093268/record-60901-25056786.txt
 0 @F_PAT_WIEBELHAUS@ FAM
 1 HUSB @I_PAT_FW@
 1 WIFE @I_PAT_AW@
@@ -10385,4 +10423,84 @@
 2 SOUR @S_GEN_FG@
 3 PAGE Find a Grave memorial 287588638: George Edward Scully, born 31 Jul 1877 in Shipley, West Yorkshire, England, died 11 Apr 1961 in South Amboy, Middlesex County, New Jersey, buried Saint James Cemetery, Jamesburg, Middlesex County, New Jers
 4 CONC ey. https://www.findagrave.com/memorial/287588638/george-edward-scully (accessed 2027-01-01).
+0 @I_PAT_ELDON@ INDI
+1 NAME Henry Eldon /Bray/
+2 GIVN Henry Eldon
+2 SURN Bray
+2 SOUR @S_ARCH_PAT_08@
+3 PAGE U.S., Social Security Applications and Claims Index, 1936-2007, Henry Eldon Bray: born 26 Jan 1900, Springfield, Colorado, died 28 Nov 1988, father William H Bray, mother Artee M Bray (index only); ancestry-archive/patten/people/Bray_Henry-Eldon_1901_160058100111/record-60901-45630636.txt
+1 NAME Eldon /Bray/
+2 TYPE census
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1900 US census, Precincts 1-6, Baca Co., Colorado, dwelling 142: Eldon Bray, 4/12, born Jan 1900 Colorado, son of William and Artie Bray; ancestry-archive/patten/people/Bray_Henry-Eldon_1901_160058100111/record-7602-6692749.jpg
+1 SEX M
+1 BIRT
+2 DATE 26 JAN 1900
+2 PLAC Springfield, Baca, Colorado, USA
+2 SOUR @S_ARCH_PAT_08@
+3 PAGE U.S., Social Security Applications and Claims Index, 1936-2007, Henry Eldon Bray: born 26 Jan 1900, Springfield, Colorado, died 28 Nov 1988, father William H Bray, mother Artee M Bray (index only); ancestry-archive/patten/people/Bray_Henry-Eldon_1901_160058100111/record-60901-45630636.txt
+2 SOUR @S_ARCH_PAT_03@
+3 PAGE Social Security Death Index, Henry E. Bray, born 26 Jan 1900, died 28 Nov 1988, last residence Yountville, Napa, California, SSN 521-18-2137 (index only); ancestry-archive/patten/people/Bray_Henry-Eldon_1901_160058100111/record-3693-6601375.txt
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1900 US census, Precincts 1-6, Baca Co., Colorado, dwelling 142: Eldon Bray, 4/12, born Jan 1900 Colorado, son of William and Artie Bray; ancestry-archive/patten/people/Bray_Henry-Eldon_1901_160058100111/record-7602-6692749.jpg
+1 DEAT
+2 DATE 28 NOV 1988
+2 SOUR @S_ARCH_PAT_03@
+3 PAGE Social Security Death Index, Henry E. Bray, born 26 Jan 1900, died 28 Nov 1988, last residence Yountville, Napa, California, SSN 521-18-2137 (index only); ancestry-archive/patten/people/Bray_Henry-Eldon_1901_160058100111/record-3693-6601375.txt
+2 SOUR @S_ARCH_PAT_08@
+3 PAGE U.S., Social Security Applications and Claims Index, 1936-2007, Henry Eldon Bray: born 26 Jan 1900, Springfield, Colorado, died 28 Nov 1988, father William H Bray, mother Artee M Bray (index only); ancestry-archive/patten/people/Bray_Henry-Eldon_1901_160058100111/record-60901-45630636.txt
+1 RESI
+2 DATE 1900
+2 PLAC Springfield, Baca, Colorado, USA
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1900 US census, Precincts 1-6, Baca Co., Colorado, dwelling 142: Eldon Bray, 4/12, born Jan 1900 Colorado, son of William and Artie Bray; ancestry-archive/patten/people/Bray_Henry-Eldon_1901_160058100111/record-7602-6692749.jpg
+1 RESI
+2 DATE 1910
+2 PLAC Kinsley, Edwards, Kansas, USA
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1910 US census, Kinsley, Edwards Co., Kansas, sheet 10B: Eldon Bray, 10, son, born Colorado, in Artie Bray's household; ancestry-archive/patten/people/Bray_Henry-Eldon_1901_160058100111/record-7884-132812905.jpg
+1 FAMC @F_PAT_BRAY@
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1900 US census, Precincts 1-6, Baca Co., Colorado, dwelling 142: Eldon Bray, 4/12, born Jan 1900 Colorado, son of William and Artie Bray; ancestry-archive/patten/people/Bray_Henry-Eldon_1901_160058100111/record-7602-6692749.jpg
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1910 US census, Kinsley, Edwards Co., Kansas, sheet 10B: Eldon Bray, 10, son, born Colorado, in Artie Bray's household; ancestry-archive/patten/people/Bray_Henry-Eldon_1901_160058100111/record-7884-132812905.jpg
+2 SOUR @S_ARCH_PAT_08@
+3 PAGE U.S., Social Security Applications and Claims Index, 1936-2007, Henry Eldon Bray: born 26 Jan 1900, Springfield, Colorado, died 28 Nov 1988, father William H Bray, mother Artee M Bray (index only); ancestry-archive/patten/people/Bray_Henry-Eldon_1901_160058100111/record-60901-45630636.txt
+1 NOTE Added 2027-01-01. Son of William H. Bray and Artie M. King, brother of Hazel Ruth Bray. The Ancestry tree gives his birth as 26 Jan 1901, but the 1900 census (Jan 1900), the Social Security claims index, and the SSDI all give 1900.
+0 @I_PAT_ERMA@ INDI
+1 NAME Irma Fay /Bray/
+2 GIVN Irma Fay
+2 SURN Bray
+2 SOUR @S_ARCH_PAT_08@
+3 PAGE U.S., Social Security Applications and Claims Index, 1936-2007, Irma Bray Metsger: father William H Bray, mother Artie M King (index only); ancestry-archive/patten/people/Bray_Irma-Fay_1907_160058093268/record-60901-25056786.txt
+1 NAME Erma /Bray/
+2 TYPE census
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1910 US census, Kinsley, Edwards Co., Kansas, sheet 10B: Erma Bray, 3, daughter, born Colorado, in Artie Bray's household; ancestry-archive/patten/people/Bray_Irma-Fay_1907_160058093268/record-7884-132812907.jpg
+1 SEX F
+1 BIRT
+2 DATE 16 JUN 1907
+2 PLAC Colorado, USA
+2 SOUR @S_ARCH_PAT_03@
+3 PAGE Social Security Death Index, Irma B. Metsger, born 16 Jun 1907, died 9 Aug 2002, last residence Connellys Springs, Burke, North Carolina, SSN 149-38-0348 (index only); ancestry-archive/patten/people/Bray_Irma-Fay_1907_160058093268/record-3693-41937815.txt
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1910 US census, Kinsley, Edwards Co., Kansas, sheet 10B: Erma Bray, 3, daughter, born Colorado, in Artie Bray's household; ancestry-archive/patten/people/Bray_Irma-Fay_1907_160058093268/record-7884-132812907.jpg
+1 DEAT
+2 DATE 9 AUG 2002
+2 SOUR @S_ARCH_PAT_03@
+3 PAGE Social Security Death Index, Irma B. Metsger, born 16 Jun 1907, died 9 Aug 2002, last residence Connellys Springs, Burke, North Carolina, SSN 149-38-0348 (index only); ancestry-archive/patten/people/Bray_Irma-Fay_1907_160058093268/record-3693-41937815.txt
+1 RESI
+2 DATE 1910
+2 PLAC Kinsley, Edwards, Kansas, USA
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1910 US census, Kinsley, Edwards Co., Kansas, sheet 10B: Erma Bray, 3, daughter, born Colorado, in Artie Bray's household; ancestry-archive/patten/people/Bray_Irma-Fay_1907_160058093268/record-7884-132812907.jpg
+1 FAMC @F_PAT_BRAY@
+2 SOUR @S_ARCH_PAT_24@
+3 PAGE 1910 US census, Kinsley, Edwards Co., Kansas, sheet 10B: Erma Bray, 3, daughter, born Colorado, in Artie Bray's household; ancestry-archive/patten/people/Bray_Irma-Fay_1907_160058093268/record-7884-132812907.jpg
+2 SOUR @S_ARCH_PAT_08@
+3 PAGE U.S., Social Security Applications and Claims Index, 1936-2007, Irma Bray Metsger: father William H Bray, mother Artie M King (index only); ancestry-archive/patten/people/Bray_Irma-Fay_1907_160058093268/record-60901-25056786.txt
+1 NOTE Added 2027-01-01. Daughter of William H. Bray and Artie M. King, sister of Hazel Ruth Bray. Recorded as Erma in the 1910 census and as Irma Bray Metsger in Social Security records. Birth day and month and death date are from the SSDI (index only); the 1910 census gives birth about 1907 in Colorado.
+0 @S_KC_DIR@ SOUR
+1 TITL Kansas City, Missouri, City Directories, 1911 and 1912 (Images verified, Ancestry archive)
+1 PUBL U.S., City Directories, 1822-2026, Ancestry.com collection 2469
 0 TRLR

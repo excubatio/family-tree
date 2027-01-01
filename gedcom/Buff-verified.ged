@@ -6768,6 +6768,25 @@
 2 PLAC Quincy, Gadsden, Florida, USA
 2 SOUR @S_WOOD_1@
 3 PAGE Florida State Census 1885, Quincy, Gadsden, p. 1, family 6, E B Woodbury, 39, head; archive Woodbery_Edward-Benson_1846_212202102741/record-1506-141602.jpg
+1 RESI
+2 DATE 1870
+2 PLAC Quincy, Gadsden, Florida, USA
+2 SOUR @S_1870_CENSUS@
+3 PAGE 1870 US census, Gadsden County, Florida, post office Quincy, page 814A, enumerated 25 Jul 1870, dwelling 1650: Woodbery Edward 23 M farmer, born Georgia; Mary 22 F keeping house, born Florida; Samuel 1 M, born Florida; archive Woodbery_Edward-Benson_1846_212202102741/record-7163-13846770.jpg (image read)
+2 NOTE Farmer, 23; household includes Mary, 22, and Samuel, 1.
+1 OCCU Farmer
+2 DATE 1870
+2 SOUR @S_1870_CENSUS@
+3 PAGE 1870 US census, Gadsden County, Florida, post office Quincy, page 814A, enumerated 25 Jul 1870, dwelling 1650: Woodbery Edward 23 M farmer, born Georgia; Mary 22 F keeping house, born Florida; Samuel 1 M, born Florida; archive Woodbery_Edward-Benson_1846_212202102741/record-7163-13846770.jpg (image read)
+1 OCCU Farmer
+2 DATE 1880
+2 SOUR @S_WOOD_8@
+3 PAGE 1880 US census, Precinct 1, Gadsden, Florida, ED 049, p. 162C, dwelling 254: Woodburry Edward 33, farmer, born Florida, father born S.C., mother born S.C.; Mary E. 32 wife; Robert L. 10 son; Edward B. 9 son; archive Woodbery_Edward-Benson_1846_212202102741/record-6742-5015569.jpg (image read)
+1 NOTE Birthplace conflict: the 1870 census records Edward as born in Georgia; the 1880 and 1885 censuses record Florida. The 1880 census records both his father and his mother as born in South Carolina; it does not name them, so no parents are added.
+2 SOUR @S_1870_CENSUS@
+3 PAGE 1870 US census, Gadsden County, Florida, post office Quincy, page 814A, enumerated 25 Jul 1870, dwelling 1650: Woodbery Edward 23 M farmer, born Georgia; Mary 22 F keeping house, born Florida; Samuel 1 M, born Florida; archive Woodbery_Edward-Benson_1846_212202102741/record-7163-13846770.jpg (image read)
+2 SOUR @S_WOOD_8@
+3 PAGE 1880 US census, Precinct 1, Gadsden, Florida, ED 049, p. 162C, dwelling 254: Woodburry Edward 33, farmer, born Florida, father born S.C., mother born S.C.; Mary E. 32 wife; Robert L. 10 son; Edward B. 9 son; archive Woodbery_Edward-Benson_1846_212202102741/record-6742-5015569.jpg (image read)
 1 OBJE @O_WOOD_14@
 1 NOTE Unverified: Find a Grave memorial 117596443 transcribes the inscription as FATHER E.B. WOODBERRY FEB. 10, 1846 OCT. 24, 1892. These exact dates are not verified; the archive photo of his marker is too distant to read.
 1 NOTE Added 2026-12-31 from the Ancestry Buff archive. The death place Thomas County, Georgia, in the tree is unsourced in the archive and left out. His parents are not proven; see review.
@@ -9684,4 +9703,7 @@
 1 TITL Rochester Public Library Death Records index
 1 AUTH Rochester Public Library
 1 _URL https://roccitylibrary.org/death-records/
+0 @S_1870_CENSUS@ SOUR
+1 TITL 1870 United States Federal Census (Image verified, Ancestry archive)
+1 PUBL NARA microfilm M593, via Ancestry.com collection 7163
 0 TRLR

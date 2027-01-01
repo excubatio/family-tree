@@ -4061,6 +4061,7 @@
 3 PAGE 1950 United States Census, South Amboy, Middlesex County, NJ, enumeration district 12-255, sheet 16, line 5; Anna J. Scully, wife, 42, married, born New Jersey; husband Edwin P. Scully, head, 42, born New Jersey, on line 4; house number 2
 4 CONC 33. https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_Jersey%2F43290879-New_Jersey-185438%2F43290879-New_Jersey-185438-0017.jpg/full/full/0/default.jpg (image read).
 2 NOTE Relation to Head of House: Wife; Marital Status: Married
+1 FAMS @F_SCULLY_EP@
 0 @I162220699602@ INDI
 1 NAME Regina /Duggan/
 2 GIVN Regina
@@ -10139,4 +10140,78 @@
 1 TITL 1950 United States Federal Census, National Archives
 1 AUTH United States Bureau of the Census
 1 PUBL National Archives and Records Administration, https://1950census.archives.gov/
+0 @S_NJ_MARR_RTR_1920@ SOUR
+1 TITL New Jersey Marriage Index (Brides), 1920-1929
+1 AUTH New Jersey Bureau of Vital Statistics
+1 PUBL Reclaim The Records, Internet Archive, https://archive.org/details/NJ_Marriage_Index_Brides_1920-1929_D-G
+0 @S_SS_DMF_SBN@ SOUR
+1 TITL Social Security Death Master File, transcribed by SortedByName
+1 AUTH Social Security Administration
+1 PUBL SortedByName, https://sortedbyname.com/letter_s/scully/index_34.html
+0 @I_SCULLY_EP@ INDI
+1 NAME Edwin Parker /Scully/
+2 GIVN Edwin Parker
+2 SURN Scully
+2 SOUR @S305272065@
+3 PAGE WWII Draft Registration Card, Edwin Parker Scully, serial number 2346, order number 2285; born 16 Feb 1908 in Perth Amboy, New Jersey; address 114 N. Broadway, South Amboy, Middlesex, New Jersey; wife Mrs. Anna Josephine Scully; employe
+4 CONC d by American Smelting & Refining Co., Perth Amboy. National Archives at St. Louis, WWII Draft Registration Cards for New Jersey, 10/16/1940-03/31/1947, RG 147, box 594. Saved Ancestry archive, record-2238-330984277 (image read).
+1 SEX M
+2 SOUR @S305272065@
+3 PAGE WWII Draft Registration Card, Edwin Parker Scully, serial number 2346, order number 2285; born 16 Feb 1908 in Perth Amboy, New Jersey; address 114 N. Broadway, South Amboy, Middlesex, New Jersey; wife Mrs. Anna Josephine Scully; employe
+4 CONC d by American Smelting & Refining Co., Perth Amboy. National Archives at St. Louis, WWII Draft Registration Cards for New Jersey, 10/16/1940-03/31/1947, RG 147, box 594. Saved Ancestry archive, record-2238-330984277 (image read).
+1 FAMS @F_SCULLY_EP@
+1 BIRT
+2 DATE 16 FEB 1908
+2 PLAC Perth Amboy, Middlesex, New Jersey, USA
+2 SOUR @S305272065@
+3 PAGE WWII Draft Registration Card, Edwin Parker Scully, serial number 2346, order number 2285; born 16 Feb 1908 in Perth Amboy, New Jersey; address 114 N. Broadway, South Amboy, Middlesex, New Jersey; wife Mrs. Anna Josephine Scully; employe
+4 CONC d by American Smelting & Refining Co., Perth Amboy. National Archives at St. Louis, WWII Draft Registration Cards for New Jersey, 10/16/1940-03/31/1947, RG 147, box 594. Saved Ancestry archive, record-2238-330984277 (image read).
+1 DEAT
+2 DATE AUG 1985
+2 SOUR @S_SS_DMF_SBN@
+3 PAGE Social Security Death Master File, transcribed by SortedByName, Scully index page 34: Edwin Scully, SSN 157-07-1967 (issued New Jersey), born 16 February 1908, died August 1985, death residence South Amboy, New Jersey, ZIP 08879. https://
+4 CONC sortedbyname.com/letter_s/scully/index_34.html (accessed 2027-01-01).
+2 NOTE Last residence recorded as South Amboy, New Jersey, ZIP 08879; the record does not state the place of death.
+1 RESI
+2 DATE APR 1930
+2 PLAC 375 Fifth Street, South Amboy, Middlesex, New Jersey, USA
+2 SOUR @S_2081921299@
+3 PAGE 1930 US Census, South Amboy, Middlesex County, NJ, ED 12-111, sheet 13B; 375 Fifth Street, William Duggan household: Parker Scully, son-in-law, 21, married, age at first marriage 20, born New Jersey, both parents born New Jersey; Anna Scu
+4 CONC lly, daughter, 22, married, age at first marriage 21. Saved Ancestry archive, record-6224-18815392 (image read).
+1 RESI
+2 DATE 1940
+2 PLAC 114 Broadway, South Amboy, Middlesex, New Jersey, USA
+2 SOUR @S_964090994@
+3 PAGE 1940 US Census, South Amboy, Middlesex County, NJ, ED 12-158, sheet 14A, roll m-t0627-02363; 114 Broadway: Parker Scully, head, 32, married; Anna Scully, wife, 32, married; two children in the household. Saved Ancestry archive, record-244
+4 CONC 2-132697565 (image read).
+2 SOUR @S305272065@
+3 PAGE WWII Draft Registration Card, Edwin Parker Scully, serial number 2346, order number 2285; born 16 Feb 1908 in Perth Amboy, New Jersey; address 114 N. Broadway, South Amboy, Middlesex, New Jersey; wife Mrs. Anna Josephine Scully; employe
+4 CONC d by American Smelting & Refining Co., Perth Amboy. National Archives at St. Louis, WWII Draft Registration Cards for New Jersey, 10/16/1940-03/31/1947, RG 147, box 594. Saved Ancestry archive, record-2238-330984277 (image read).
+1 RESI
+2 DATE 1950
+2 PLAC South Amboy, Middlesex, New Jersey, USA
+2 SOUR @S_NARA_1950@
+3 PAGE 1950 United States Census, South Amboy, Middlesex County, NJ, enumeration district 12-255, sheet 16, lines 4-5; Edwin P. Scully, head, 42, married, born New Jersey; Anna J. Scully, wife, 42, married, born New Jersey; house number 233. htt
+4 CONC ps://1950census.archives.gov/iiif/2/1950census%2F43290879-New_Jersey%2F43290879-New_Jersey-185438%2F43290879-New_Jersey-185438-0017.jpg/full/full/0/default.jpg (image read).
+2 NOTE House number 233; head of household; married.
+1 NOTE Both parents were recorded as born in New Jersey in the 1930 census. Their names have not been identified.
+2 SOUR @S_2081921299@
+3 PAGE 1930 US Census, South Amboy, Middlesex County, NJ, ED 12-111, sheet 13B; 375 Fifth Street, William Duggan household: Parker Scully, son-in-law, 21, married, age at first marriage 20, born New Jersey, both parents born New Jersey; Anna Scu
+4 CONC lly, daughter, 22, married, age at first marriage 21. Saved Ancestry archive, record-6224-18815392 (image read).
+0 @F_SCULLY_EP@ FAM
+1 HUSB @I_SCULLY_EP@
+1 WIFE @I162220699601@
+1 MARR
+2 DATE 4 JUN 1929
+2 PLAC Middlesex County, New Jersey, USA
+2 SOUR @S_NJ_MARR_RTR_1920@
+3 PAGE Index of Marriages in New Jersey, 1920-1929, brides D-G: Anna Duggan, husband initials ES, place code 38 (Middlesex County), date 6/4/1929, volume 33, page 225. Reclaim The Records, Internet Archive, image n200: https://archive.org/detail
+4 CONC s/NJ_Marriage_Index_Brides_1920-1929_D-G (image read). Place code from Bring Out Yer Dead, Place Codes - New Jersey Marriages, 1920-1929: https://www.bringoutyerdead.com/wp-content/uploads/2024/12/1920s-Place-Codes.pdf .
+2 NOTE The index gives only the husband initials ES. This is the only Anna Duggan in the 1920-1929 bride index; the date and county fit the couple recorded as married in South Amboy in April 1930.
+1 SOUR @S305272065@
+2 PAGE WWII Draft Registration Card, Edwin Parker Scully, serial number 2346, order number 2285; born 16 Feb 1908 in Perth Amboy, New Jersey; address 114 N. Broadway, South Amboy, Middlesex, New Jersey; wife Mrs. Anna Josephine Scully; employe
+3 CONC d by American Smelting & Refining Co., Perth Amboy. National Archives at St. Louis, WWII Draft Registration Cards for New Jersey, 10/16/1940-03/31/1947, RG 147, box 594. Saved Ancestry archive, record-2238-330984277 (image read).
+1 SOUR @S_2081921299@
+2 PAGE 1930 US Census, South Amboy, Middlesex County, NJ, ED 12-111, sheet 13B; 375 Fifth Street, William Duggan household: Parker Scully, son-in-law, 21, married, age at first marriage 20, born New Jersey, both parents born New Jersey; Anna Scu
+3 CONC lly, daughter, 22, married, age at first marriage 21. Saved Ancestry archive, record-6224-18815392 (image read).
 0 TRLR

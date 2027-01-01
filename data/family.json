@@ -4671,6 +4671,70 @@
       "tree": "patten",
       "wife": "patten:I_PAT_AW",
       "xref": "@F_PAT_WIEBELHAUS@"
+    },
+    {
+      "children": [],
+      "citations": [
+        {
+          "external_refs": [],
+          "media_ids": [],
+          "page": "WWII Draft Registration Card, Edwin Parker Scully, serial number 2346, order number 2285; born 16 Feb 1908 in Perth Amboy, New Jersey; address 114 N. Broadway, South Amboy, Middlesex, New Jersey; wife Mrs. Anna Josephine Scully; employed by American Smelting & Refining Co., Perth Amboy. National Archives at St. Louis, WWII Draft Registration Cards for New Jersey, 10/16/1940-03/31/1947, RG 147, box 594. Saved Ancestry archive, record-2238-330984277 (image read).",
+          "source_id": "patten:S305272065",
+          "text": null
+        },
+        {
+          "external_refs": [],
+          "media_ids": [],
+          "page": "1930 US Census, South Amboy, Middlesex County, NJ, ED 12-111, sheet 13B; 375 Fifth Street, William Duggan household: Parker Scully, son-in-law, 21, married, age at first marriage 20, born New Jersey, both parents born New Jersey; Anna Scully, daughter, 22, married, age at first marriage 21. Saved Ancestry archive, record-6224-18815392 (image read).",
+          "source_id": "patten:S_2081921299",
+          "text": null
+        }
+      ],
+      "events": [
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://archive.org/details/NJ_Marriage_Index_Brides_1920-1929_D-G",
+                "https://www.bringoutyerdead.com/wp-content/uploads/2024/12/1920s-Place-Codes.pdf"
+              ],
+              "media_ids": [],
+              "page": "Index of Marriages in New Jersey, 1920-1929, brides D-G: Anna Duggan, husband initials ES, place code 38 (Middlesex County), date 6/4/1929, volume 33, page 225. Reclaim The Records, Internet Archive, image n200: (image read). Place code from Bring Out Yer Dead, Place Codes - New Jersey Marriages, 1920-1929:.",
+              "source_id": "patten:S_NJ_MARR_RTR_1920",
+              "text": null
+            }
+          ],
+          "date": "4 JUN 1929",
+          "date_parsed": {
+            "end": null,
+            "precision": "day",
+            "qualifier": "exact",
+            "sort": "1929-06-04"
+          },
+          "event_type": null,
+          "label": "Marriage",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "The index gives only the husband initials ES. This is the only Anna Duggan in the 1920-1929 bride index; the date and county fit the couple recorded as married in South Amboy in April 1930."
+            }
+          ],
+          "place": "Middlesex County, New Jersey, USA",
+          "sort_key": "1929-06-04",
+          "type": "MARR",
+          "value": null
+        }
+      ],
+      "has_living_spouse": false,
+      "husband": "patten:I_SCULLY_EP",
+      "id": "patten:F_SCULLY_EP",
+      "media_ids": [],
+      "notes": [],
+      "tree": "patten",
+      "wife": "patten:I162220699601",
+      "xref": "@F_SCULLY_EP@"
     }
   ],
   "media": [
@@ -9799,16 +9863,16 @@
   ],
   "meta": {
     "counts": {
-      "citations": 3005,
-      "events": 1080,
-      "families": 76,
+      "citations": 3015,
+      "events": 1086,
+      "families": 77,
       "living_placeholders": 52,
       "living_published": 0,
       "media": 394,
       "media_available": 291,
-      "people": 266,
+      "people": 267,
       "repositories": 3,
-      "sources": 232
+      "sources": 234
     },
     "generated": "2026-12-30",
     "generated_note": "Date from the GEDCOM headers, not the clock, so output is reproducible.",
@@ -9824,7 +9888,7 @@
       {
         "file": "gedcom/Patten-verified.ged",
         "header_date": "2026-10-01",
-        "sha256": "36694f94df579e8b3e53cb6cd91b7455919f25b91cfd382449fd648589b02779",
+        "sha256": "2c73ecd6746512df29254bd351ebd55fbfa2b5399382e99018d41e130d308478",
         "tree": "patten"
       }
     ]
@@ -46658,7 +46722,9 @@
         }
       ],
       "sex": "F",
-      "spouse_families": [],
+      "spouse_families": [
+        "patten:F_SCULLY_EP"
+      ],
       "timeline": [
         {
           "address": null,
@@ -77127,6 +77193,245 @@
       ],
       "tree": "patten",
       "xref": "@I_PAT_WMC@"
+    },
+    {
+      "alternate_names": [],
+      "birth": {
+        "citations": [
+          {
+            "external_refs": [],
+            "media_ids": [],
+            "page": "WWII Draft Registration Card, Edwin Parker Scully, serial number 2346, order number 2285; born 16 Feb 1908 in Perth Amboy, New Jersey; address 114 N. Broadway, South Amboy, Middlesex, New Jersey; wife Mrs. Anna Josephine Scully; employed by American Smelting & Refining Co., Perth Amboy. National Archives at St. Louis, WWII Draft Registration Cards for New Jersey, 10/16/1940-03/31/1947, RG 147, box 594. Saved Ancestry archive, record-2238-330984277 (image read).",
+            "source_id": "patten:S305272065",
+            "text": null
+          }
+        ],
+        "date": "16 FEB 1908",
+        "date_parsed": {
+          "end": null,
+          "precision": "day",
+          "qualifier": "exact",
+          "sort": "1908-02-16"
+        },
+        "place": "Perth Amboy, Middlesex, New Jersey, USA"
+      },
+      "burial": null,
+      "citations": [],
+      "death": {
+        "citations": [
+          {
+            "external_refs": [
+              "https://sortedbyname.com/letter_s/scully/index_34.html"
+            ],
+            "media_ids": [],
+            "page": "Social Security Death Master File, transcribed by SortedByName, Scully index page 34: Edwin Scully, SSN 157-07-1967 (issued New Jersey), born 16 February 1908, died August 1985, death residence South Amboy, New Jersey, ZIP 08879. (accessed 2027-01-01).",
+            "source_id": "patten:S_SS_DMF_SBN",
+            "text": null
+          }
+        ],
+        "date": "AUG 1985",
+        "date_parsed": {
+          "end": null,
+          "precision": "month",
+          "qualifier": "exact",
+          "sort": "1985-08"
+        },
+        "place": null
+      },
+      "id": "patten:I_SCULLY_EP",
+      "links": [],
+      "living_placeholder": false,
+      "living_published": false,
+      "media_ids": [],
+      "name": {
+        "citations": [
+          {
+            "external_refs": [],
+            "media_ids": [],
+            "page": "WWII Draft Registration Card, Edwin Parker Scully, serial number 2346, order number 2285; born 16 Feb 1908 in Perth Amboy, New Jersey; address 114 N. Broadway, South Amboy, Middlesex, New Jersey; wife Mrs. Anna Josephine Scully; employed by American Smelting & Refining Co., Perth Amboy. National Archives at St. Louis, WWII Draft Registration Cards for New Jersey, 10/16/1940-03/31/1947, RG 147, box 594. Saved Ancestry archive, record-2238-330984277 (image read).",
+            "source_id": "patten:S305272065",
+            "text": null
+          }
+        ],
+        "full": "Edwin Parker Scully",
+        "gedcom": "Edwin Parker /Scully/",
+        "given": "Edwin Parker",
+        "nickname": null,
+        "suffix": null,
+        "surname": "Scully",
+        "type": null
+      },
+      "notes": [
+        {
+          "kind": "general",
+          "text": "Both parents were recorded as born in New Jersey in the 1930 census. Their names have not been identified."
+        }
+      ],
+      "parent_families": [],
+      "sex": "M",
+      "spouse_families": [
+        "patten:F_SCULLY_EP"
+      ],
+      "timeline": [
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [],
+              "media_ids": [],
+              "page": "WWII Draft Registration Card, Edwin Parker Scully, serial number 2346, order number 2285; born 16 Feb 1908 in Perth Amboy, New Jersey; address 114 N. Broadway, South Amboy, Middlesex, New Jersey; wife Mrs. Anna Josephine Scully; employed by American Smelting & Refining Co., Perth Amboy. National Archives at St. Louis, WWII Draft Registration Cards for New Jersey, 10/16/1940-03/31/1947, RG 147, box 594. Saved Ancestry archive, record-2238-330984277 (image read).",
+              "source_id": "patten:S305272065",
+              "text": null
+            }
+          ],
+          "date": "16 FEB 1908",
+          "date_parsed": {
+            "end": null,
+            "precision": "day",
+            "qualifier": "exact",
+            "sort": "1908-02-16"
+          },
+          "event_type": null,
+          "label": "Birth",
+          "media_ids": [],
+          "notes": [],
+          "place": "Perth Amboy, Middlesex, New Jersey, USA",
+          "sort_key": "1908-02-16",
+          "type": "BIRT",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [],
+              "media_ids": [],
+              "page": "1930 US Census, South Amboy, Middlesex County, NJ, ED 12-111, sheet 13B; 375 Fifth Street, William Duggan household: Parker Scully, son-in-law, 21, married, age at first marriage 20, born New Jersey, both parents born New Jersey; Anna Scully, daughter, 22, married, age at first marriage 21. Saved Ancestry archive, record-6224-18815392 (image read).",
+              "source_id": "patten:S_2081921299",
+              "text": null
+            }
+          ],
+          "date": "APR 1930",
+          "date_parsed": {
+            "end": null,
+            "precision": "month",
+            "qualifier": "exact",
+            "sort": "1930-04"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [],
+          "place": "375 Fifth Street, South Amboy, Middlesex, New Jersey, USA",
+          "sort_key": "1930-04-00",
+          "type": "RESI",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [],
+              "media_ids": [],
+              "page": "1940 US Census, South Amboy, Middlesex County, NJ, ED 12-158, sheet 14A, roll m-t0627-02363; 114 Broadway: Parker Scully, head, 32, married; Anna Scully, wife, 32, married; two children in the household. Saved Ancestry archive, record-2442-132697565 (image read).",
+              "source_id": "patten:S_964090994",
+              "text": null
+            },
+            {
+              "external_refs": [],
+              "media_ids": [],
+              "page": "WWII Draft Registration Card, Edwin Parker Scully, serial number 2346, order number 2285; born 16 Feb 1908 in Perth Amboy, New Jersey; address 114 N. Broadway, South Amboy, Middlesex, New Jersey; wife Mrs. Anna Josephine Scully; employed by American Smelting & Refining Co., Perth Amboy. National Archives at St. Louis, WWII Draft Registration Cards for New Jersey, 10/16/1940-03/31/1947, RG 147, box 594. Saved Ancestry archive, record-2238-330984277 (image read).",
+              "source_id": "patten:S305272065",
+              "text": null
+            }
+          ],
+          "date": "1940",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1940"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [],
+          "place": "114 Broadway, South Amboy, Middlesex, New Jersey, USA",
+          "sort_key": "1940-00-00",
+          "type": "RESI",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_Jersey%2F43290879-New_Jersey-185438%2F43290879-New_Jersey-185438-0017.jpg/full/full/0/default.jpg"
+              ],
+              "media_ids": [],
+              "page": "1950 United States Census, South Amboy, Middlesex County, NJ, enumeration district 12-255, sheet 16, lines 4-5; Edwin P. Scully, head, 42, married, born New Jersey; Anna J. Scully, wife, 42, married, born New Jersey; house number 233. (image read).",
+              "source_id": "patten:S_NARA_1950",
+              "text": null
+            }
+          ],
+          "date": "1950",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1950"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "House number 233; head of household; married."
+            }
+          ],
+          "place": "South Amboy, Middlesex, New Jersey, USA",
+          "sort_key": "1950-00-00",
+          "type": "RESI",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://sortedbyname.com/letter_s/scully/index_34.html"
+              ],
+              "media_ids": [],
+              "page": "Social Security Death Master File, transcribed by SortedByName, Scully index page 34: Edwin Scully, SSN 157-07-1967 (issued New Jersey), born 16 February 1908, died August 1985, death residence South Amboy, New Jersey, ZIP 08879. (accessed 2027-01-01).",
+              "source_id": "patten:S_SS_DMF_SBN",
+              "text": null
+            }
+          ],
+          "date": "AUG 1985",
+          "date_parsed": {
+            "end": null,
+            "precision": "month",
+            "qualifier": "exact",
+            "sort": "1985-08"
+          },
+          "event_type": null,
+          "label": "Death",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Last residence recorded as South Amboy, New Jersey, ZIP 08879; the record does not state the place of death."
+            }
+          ],
+          "place": null,
+          "sort_key": "1985-08-00",
+          "type": "DEAT",
+          "value": null
+        }
+      ],
+      "tree": "patten",
+      "xref": "@I_SCULLY_EP@"
     }
   ],
   "repositories": [
@@ -79243,12 +79548,14 @@
         "patten:R_2141893380"
       ],
       "supports": [
+        "patten:F_SCULLY_EP",
         "patten:I162220699600",
         "patten:I162220699601",
         "patten:I1836613434",
         "patten:I27574789246",
         "patten:I27574789428",
-        "patten:I27574792139"
+        "patten:I27574792139",
+        "patten:I_SCULLY_EP"
       ],
       "text": null,
       "title": "U.S. WWII Draft Cards Young Men, 1940-1947",
@@ -80450,6 +80757,7 @@
         "patten:R_2141893380"
       ],
       "supports": [
+        "patten:F_SCULLY_EP",
         "patten:I162220699600",
         "patten:I162220699601",
         "patten:I162220699602",
@@ -80467,7 +80775,8 @@
         "patten:I27574789428",
         "patten:I27574789451",
         "patten:I27574792124",
-        "patten:I27574792139"
+        "patten:I27574792139",
+        "patten:I_SCULLY_EP"
       ],
       "text": null,
       "title": "1930 United States Federal Census",
@@ -80818,7 +81127,8 @@
         "patten:I27574789305",
         "patten:I27574789428",
         "patten:I27574789451",
-        "patten:I27574792139"
+        "patten:I27574792139",
+        "patten:I_SCULLY_EP"
       ],
       "text": null,
       "title": "1940 United States Federal Census",
@@ -81867,12 +82177,30 @@
         "patten:I1836730555",
         "patten:I_PATN_9",
         "patten:I_PAT_FW",
-        "patten:I_PAT_WHB"
+        "patten:I_PAT_WHB",
+        "patten:I_SCULLY_EP"
       ],
       "text": null,
       "title": "1950 United States Federal Census, National Archives",
       "tree": "patten",
       "xref": "@S_NARA_1950@"
+    },
+    {
+      "author": "New Jersey Bureau of Vital Statistics",
+      "external_refs": [
+        "https://archive.org/details/NJ_Marriage_Index_Brides_1920-1929_D-G"
+      ],
+      "id": "patten:S_NJ_MARR_RTR_1920",
+      "notes": [],
+      "publication": "Reclaim The Records, Internet Archive",
+      "repository_ids": [],
+      "supports": [
+        "patten:F_SCULLY_EP"
+      ],
+      "text": null,
+      "title": "New Jersey Marriage Index (Brides), 1920-1929",
+      "tree": "patten",
+      "xref": "@S_NJ_MARR_RTR_1920@"
     },
     {
       "author": null,
@@ -81888,6 +82216,23 @@
       "title": "South Carolina, U.S., Death Records, 1821-1974 (Image verified, Ancestry archive)",
       "tree": "patten",
       "xref": "@S_PATN_1@"
+    },
+    {
+      "author": "Social Security Administration",
+      "external_refs": [
+        "https://sortedbyname.com/letter_s/scully/index_34.html"
+      ],
+      "id": "patten:S_SS_DMF_SBN",
+      "notes": [],
+      "publication": "SortedByName",
+      "repository_ids": [],
+      "supports": [
+        "patten:I_SCULLY_EP"
+      ],
+      "text": null,
+      "title": "Social Security Death Master File, transcribed by SortedByName",
+      "tree": "patten",
+      "xref": "@S_SS_DMF_SBN@"
     }
   ]
 }

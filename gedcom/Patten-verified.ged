@@ -4472,6 +4472,13 @@
 3 _WDTH 309
 3 _HGHT 403
 3 _TYPE primary
+1 RESI
+2 DATE 1950
+2 PLAC Kansas City, Jackson, Missouri, USA
+2 SOUR @S_NARA_1950@
+3 PAGE 1950 United States Census, Kansas City, Jackson County, MO, enumeration district 116-347, sheet 5, line 30; Constance Donlin, lodger, 20, single, born Nebraska. https://1950census.archives.gov/iiif/2/1950census%2F43290879-Missouri%2F43290
+4 CONC 879-Missouri-201857%2F43290879-Missouri-201857-0006.jpg/full/full/0/default.jpg (image read). FamilySearch index https://www.familysearch.org/ark:/61903/1:1:6FML-TXKZ
+2 NOTE Relation to Head of House: Lodger; Marital Status: Single
 0 @I162221323988@ INDI
 1 NAME Thomas Francis /Donlin/ Jr
 2 GIVN Thomas Francis
@@ -7393,6 +7400,13 @@
 1 OBJE @O_BRAY_36@
 1 OBJE @O_BRAY_37@
 1 OBJE @O_BRAY_39@
+1 RESI
+2 DATE 1950
+2 PLAC Crowley, Otero, Colorado, USA
+2 SOUR @S_NARA_1950@
+3 PAGE 1950 United States Census, Crowley, Otero County, CO, enumeration district 13-2, sheet 1, line 10; William H. Bray, head, 70, married, born Iowa; wife Minnie D. on line 11. https://1950census.archives.gov/iiif/2/1950census%2F43290879-Colo
+4 CONC rado%2F43290879-Colorado-085482%2F43290879-Colorado-085482-0003.jpg/full/full/0/default.jpg (image read). FamilySearch index https://www.familysearch.org/ark:/61903/1:1:6FMD-RHZM
+2 NOTE Relation to Head of House: Head; Marital Status: Married
 0 @I_PAT_OB@ INDI
 1 NAME Artie M. /King/
 2 GIVN Artie M.
@@ -7482,6 +7496,13 @@
 1 OBJE @O_GERM_34@
 1 OBJE @O_GERM_35@
 1 OBJE @O_GERM_36@
+1 RESI
+2 DATE 1950
+2 PLAC Fairfax, Gregory, South Dakota, USA
+2 SOUR @S_NARA_1950@
+3 PAGE 1950 United States Census, Fairfax, Gregory County, SD, enumeration district 27-10, sheet 3, line 5; Ferdinand H. Wiebelhaus, head, 70, married, born Nebraska; wife Anna M., 69, born Arkansas, on line 6. https://1950census.archives.gov/ii
+4 CONC if/2/1950census%2F43290879-South_Dakota%2F43290879-South_Dakota-065304%2F43290879-South_Dakota-065304-0004.jpg/full/full/0/default.jpg (image read). FamilySearch index https://www.familysearch.org/ark:/61903/1:1:6F9J-W2RH
+2 NOTE Relation to Head of House: Head; Marital Status: Married
 0 @I_PAT_AW@ INDI
 1 NAME Anna /Mueller/
 2 GIVN Anna

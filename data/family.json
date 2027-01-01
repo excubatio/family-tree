@@ -9799,8 +9799,8 @@
   ],
   "meta": {
     "counts": {
-      "citations": 2993,
-      "events": 1068,
+      "citations": 2996,
+      "events": 1071,
       "families": 76,
       "living_placeholders": 52,
       "living_published": 0,
@@ -9824,7 +9824,7 @@
       {
         "file": "gedcom/Patten-verified.ged",
         "header_date": "2026-10-01",
-        "sha256": "e30e4d8ca23469731bc539e41af7d152358926cc01286e8bcebad19061fa869e",
+        "sha256": "d7cd15fc6741017d76fb0d5a3b8d888668c5637410b3bed2fb341921d57a1a52",
         "tree": "patten"
       }
     ]
@@ -48412,6 +48412,41 @@
           "citations": [
             {
               "external_refs": [
+                "https://1950census.archives.gov/iiif/2/1950census%2F43290879-Missouri%2F43290879-Missouri-201857%2F43290879-Missouri-201857-0006.jpg/full/full/0/default.jpg",
+                "https://www.familysearch.org/ark:/61903/1:1:6FML-TXKZ"
+              ],
+              "media_ids": [],
+              "page": "1950 United States Census, Kansas City, Jackson County, MO, enumeration district 116-347, sheet 5, line 30; Constance Donlin, lodger, 20, single, born Nebraska. (image read). FamilySearch index",
+              "source_id": "patten:S_NARA_1950",
+              "text": null
+            }
+          ],
+          "date": "1950",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1950"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Relation to Head of House: Lodger; Marital Status: Single"
+            }
+          ],
+          "place": "Kansas City, Jackson, Missouri, USA",
+          "sort_key": "1950-00-00",
+          "type": "RESI",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
                 "https://www.newspapers.com/image/656778586/?article=c883c835-4146-434a-985d-88225d9e6277&focus=0.15430519,0.04271059,0.26988953,0.26303017&xid=3398"
               ],
               "media_ids": [],
@@ -75160,6 +75195,41 @@
           "address": null,
           "citations": [
             {
+              "external_refs": [
+                "https://1950census.archives.gov/iiif/2/1950census%2F43290879-South_Dakota%2F43290879-South_Dakota-065304%2F43290879-South_Dakota-065304-0004.jpg/full/full/0/default.jpg",
+                "https://www.familysearch.org/ark:/61903/1:1:6F9J-W2RH"
+              ],
+              "media_ids": [],
+              "page": "1950 United States Census, Fairfax, Gregory County, SD, enumeration district 27-10, sheet 3, line 5; Ferdinand H. Wiebelhaus, head, 70, married, born Nebraska; wife Anna M., 69, born Arkansas, on line 6. (image read). FamilySearch index",
+              "source_id": "patten:S_NARA_1950",
+              "text": null
+            }
+          ],
+          "date": "1950",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1950"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Relation to Head of House: Head; Marital Status: Married"
+            }
+          ],
+          "place": "Fairfax, Gregory, South Dakota, USA",
+          "sort_key": "1950-00-00",
+          "type": "RESI",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
               "external_refs": [],
               "media_ids": [],
               "page": "U.S., Social Security Death Index (index only): Ferdinand Wiebelhaus, born 25 Jul 1879, died Jun 1966; ancestry-archive/patten/people/Wiebelhaus_Ferdinand-H._1879_162221326849/record-3693-67140363.txt",
@@ -76542,6 +76612,41 @@
           "notes": [],
           "place": "Fowler, Otero, Colorado, USA",
           "sort_key": "1920-00-00",
+          "type": "RESI",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://1950census.archives.gov/iiif/2/1950census%2F43290879-Colorado%2F43290879-Colorado-085482%2F43290879-Colorado-085482-0003.jpg/full/full/0/default.jpg",
+                "https://www.familysearch.org/ark:/61903/1:1:6FMD-RHZM"
+              ],
+              "media_ids": [],
+              "page": "1950 United States Census, Crowley, Otero County, CO, enumeration district 13-2, sheet 1, line 10; William H. Bray, head, 70, married, born Iowa; wife Minnie D. on line 11. (image read). FamilySearch index",
+              "source_id": "patten:S_NARA_1950",
+              "text": null
+            }
+          ],
+          "date": "1950",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1950"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Relation to Head of House: Head; Marital Status: Married"
+            }
+          ],
+          "place": "Crowley, Otero, Colorado, USA",
+          "sort_key": "1950-00-00",
           "type": "RESI",
           "value": null
         },
@@ -81443,8 +81548,11 @@
       "publication": "National Archives and Records Administration",
       "repository_ids": [],
       "supports": [
+        "patten:I162221323987",
         "patten:I162221326692",
-        "patten:I1836730555"
+        "patten:I1836730555",
+        "patten:I_PAT_FW",
+        "patten:I_PAT_WHB"
       ],
       "text": null,
       "title": "1950 United States Federal Census, National Archives",

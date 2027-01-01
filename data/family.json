@@ -1531,35 +1531,6 @@
     {
       "children": [
         {
-          "citations": [],
-          "id": "buff:I_ESTE_17",
-          "pedigree": "birth"
-        },
-        {
-          "citations": [],
-          "id": "buff:I_ESTE_18",
-          "pedigree": "birth"
-        }
-      ],
-      "citations": [],
-      "events": [],
-      "has_living_spouse": false,
-      "husband": "buff:I_ESTE_16",
-      "id": "buff:F_ESTE_5",
-      "media_ids": [],
-      "notes": [
-        {
-          "kind": "general",
-          "text": "Children: the will of James Adair, 21 Sep 1778, names my daughter Saraanna McTyre, my daughter Elizabeth Hobson Cade, and my daughter Agnes Gibson. Agnes is not added. James's wife is notnamed in the will and is not proposed."
-        }
-      ],
-      "tree": "buff",
-      "wife": null,
-      "xref": "@F_ESTE_5@"
-    },
-    {
-      "children": [
-        {
           "citations": [
             {
               "external_refs": [
@@ -5502,58 +5473,6 @@
       "date": null,
       "description": null,
       "external_refs": [],
-      "format": "htm",
-      "id": "buff:O_ESTE_126",
-      "lfs": false,
-      "path": "ancestry-archive/buff/people/Adair_Dr.-James-Robert_1709_212220316984/media-ce5b856a-08eb-4fa9-a2b7-2e56f238d3f9.htm",
-      "title": "Last will and testament of James Adair, 1778, transcription",
-      "tree": "buff",
-      "xref": "@O_ESTE_126@"
-    },
-    {
-      "available": true,
-      "date": null,
-      "description": null,
-      "external_refs": [],
-      "format": "jpg",
-      "id": "buff:O_ESTE_127",
-      "lfs": true,
-      "path": "ancestry-archive/buff/people/Adair_Dr.-James-Robert_1709_212220316984/media-a292bec4-6eff-4cf8-9c0b-9a0c71886cfc.jpg",
-      "title": "James Robert Adair marker, Colonial Dames",
-      "tree": "buff",
-      "xref": "@O_ESTE_127@"
-    },
-    {
-      "available": true,
-      "date": null,
-      "description": null,
-      "external_refs": [],
-      "format": "jpg",
-      "id": "buff:O_ESTE_128",
-      "lfs": true,
-      "path": "ancestry-archive/buff/people/Adair_Dr.-James-Robert_1709_212220316984/media-2a863a3f-db8e-4d2b-8677-fd1c1c7f8f8f.jpg",
-      "title": "James Robert Adair marker",
-      "tree": "buff",
-      "xref": "@O_ESTE_128@"
-    },
-    {
-      "available": true,
-      "date": null,
-      "description": null,
-      "external_refs": [],
-      "format": "jpg",
-      "id": "buff:O_ESTE_129",
-      "lfs": true,
-      "path": "ancestry-archive/buff/people/Adair_Dr.-James-Robert_1709_212220316984/media-ebf03944-ea4d-46aa-8256-f1f2cfd28d3c.jpg",
-      "title": "James R. Adair tombstone",
-      "tree": "buff",
-      "xref": "@O_ESTE_129@"
-    },
-    {
-      "available": true,
-      "date": null,
-      "description": null,
-      "external_refs": [],
       "format": "jpg",
       "id": "buff:O_ESTE_13",
       "lfs": true,
@@ -5561,136 +5480,6 @@
       "title": "1910 US census, Piedmont, Estes household",
       "tree": "buff",
       "xref": "@O_ESTE_13@"
-    },
-    {
-      "available": true,
-      "date": null,
-      "description": null,
-      "external_refs": [],
-      "format": "jpg",
-      "id": "buff:O_ESTE_130",
-      "lfs": true,
-      "path": "ancestry-archive/buff/people/Adair_Dr.-James-Robert_1709_212220316984/media-1f390762-cf85-445a-8035-ea87dfde947e.jpg",
-      "title": "James Robert Adair MD, Ashpole Presbyterian Church Cemetery",
-      "tree": "buff",
-      "xref": "@O_ESTE_130@"
-    },
-    {
-      "available": true,
-      "date": null,
-      "description": null,
-      "external_refs": [],
-      "format": "jpg",
-      "id": "buff:O_ESTE_131",
-      "lfs": true,
-      "path": "ancestry-archive/buff/people/Adair_Dr.-James-Robert_1709_212220316984/media-786b9d9d-f2b4-4785-9d10-f9fa7103b481.jpg",
-      "title": "Adair, James Robert",
-      "tree": "buff",
-      "xref": "@O_ESTE_131@"
-    },
-    {
-      "available": true,
-      "date": null,
-      "description": null,
-      "external_refs": [],
-      "format": "jpg",
-      "id": "buff:O_ESTE_132",
-      "lfs": true,
-      "path": "ancestry-archive/buff/people/Adair_Dr.-James-Robert_1709_212220316984/media-e66f0b29-0e4d-4a07-ac81-f8ab251901cd.jpg",
-      "title": "James Robert Adair",
-      "tree": "buff",
-      "xref": "@O_ESTE_132@"
-    },
-    {
-      "available": true,
-      "date": null,
-      "description": null,
-      "external_refs": [],
-      "format": "jpg",
-      "id": "buff:O_ESTE_133",
-      "lfs": true,
-      "path": "ancestry-archive/buff/people/Adair_Dr.-James-Robert_1709_212220316984/media-28811279-b3ef-47ab-aef6-6a71ba9f8553.jpg",
-      "title": "James Robert Adair",
-      "tree": "buff",
-      "xref": "@O_ESTE_133@"
-    },
-    {
-      "available": true,
-      "date": null,
-      "description": null,
-      "external_refs": [],
-      "format": "jpg",
-      "id": "buff:O_ESTE_134",
-      "lfs": true,
-      "path": "ancestry-archive/buff/people/Adair_Dr.-James-Robert_1709_212220316984/media-0e9f2753-cc90-4a6f-85fb-4c34a43b4adb.jpg",
-      "title": "The History of the American Indians, 1775",
-      "tree": "buff",
-      "xref": "@O_ESTE_134@"
-    },
-    {
-      "available": true,
-      "date": null,
-      "description": null,
-      "external_refs": [],
-      "format": "jpg",
-      "id": "buff:O_ESTE_135",
-      "lfs": true,
-      "path": "ancestry-archive/buff/people/Adair_Dr.-James-Robert_1709_212220316984/media-185190ef-7aaa-43ca-9775-03fc81314a3f.jpg",
-      "title": "The History of the American Indians",
-      "tree": "buff",
-      "xref": "@O_ESTE_135@"
-    },
-    {
-      "available": true,
-      "date": null,
-      "description": null,
-      "external_refs": [],
-      "format": "jpg",
-      "id": "buff:O_ESTE_136",
-      "lfs": true,
-      "path": "ancestry-archive/buff/people/Adair_Dr.-James-Robert_1709_212220316984/media-fd45f131-5261-47f4-ae34-0639cfcd80b7.jpg",
-      "title": "Star in the West",
-      "tree": "buff",
-      "xref": "@O_ESTE_136@"
-    },
-    {
-      "available": true,
-      "date": null,
-      "description": null,
-      "external_refs": [],
-      "format": "jpg",
-      "id": "buff:O_ESTE_137",
-      "lfs": true,
-      "path": "ancestry-archive/buff/people/Adair_Sarah-Anna_1743_212220297486/record-11593-1294.jpg",
-      "title": "Kinfolks vol. 2 p. 1261, Dobbs County deed abstract, 1764",
-      "tree": "buff",
-      "xref": "@O_ESTE_137@"
-    },
-    {
-      "available": true,
-      "date": null,
-      "description": null,
-      "external_refs": [],
-      "format": "pdf",
-      "id": "buff:O_ESTE_138",
-      "lfs": true,
-      "path": "ancestry-archive/buff/people/Adair_Sarah-Anna_1743_212220297486/media-ba52a230-bc21-49b7-8173-fdf27d726ef3.pdf",
-      "title": "Shalom, and Hey Y'all, includes copy of James Adair's will",
-      "tree": "buff",
-      "xref": "@O_ESTE_138@"
-    },
-    {
-      "available": true,
-      "date": null,
-      "description": null,
-      "external_refs": [],
-      "format": "jpg",
-      "id": "buff:O_ESTE_139",
-      "lfs": true,
-      "path": "ancestry-archive/buff/people/Adair_Sarah-Anna_1743_212220297486/media-4440c539-a3a9-4b12-bc68-c4438a30feb7.jpg",
-      "title": "Adair family marker (Joseph Adair and others; not Sarah Anna's own stone)",
-      "tree": "buff",
-      "xref": "@O_ESTE_139@"
     },
     {
       "available": false,
@@ -9920,16 +9709,16 @@
   ],
   "meta": {
     "counts": {
-      "citations": 3046,
-      "events": 1097,
-      "families": 78,
+      "citations": 3038,
+      "events": 1094,
+      "families": 77,
       "living_placeholders": 52,
       "living_published": 0,
-      "media": 394,
-      "media_available": 291,
-      "people": 267,
+      "media": 380,
+      "media_available": 277,
+      "people": 264,
       "repositories": 3,
-      "sources": 242
+      "sources": 241
     },
     "generated": "2026-12-30",
     "generated_note": "Date from the GEDCOM headers, not the clock, so output is reproducible.",
@@ -9939,7 +9728,7 @@
       {
         "file": "gedcom/Buff-verified.ged",
         "header_date": "2026-12-30",
-        "sha256": "7a90cb01c723f816889b871fd8aa2cb8ef8d6a31de441dba9842f840b22c2b6c",
+        "sha256": "d032ccc46c2418e604f19d21b007964a4f068f90726b580cb762ab9ad0bcec7c",
         "tree": "buff"
       },
       {
@@ -33760,350 +33549,6 @@
       ],
       "tree": "buff",
       "xref": "@I_ESTE_15@"
-    },
-    {
-      "alternate_names": [],
-      "birth": null,
-      "burial": null,
-      "citations": [],
-      "death": {
-        "citations": [
-          {
-            "external_refs": [],
-            "media_ids": [],
-            "page": "Will of James Adair of Bladen County, North Carolina, dated 21 Sep 1778 (Bladen Co. Record of Wills No. 1, p. 476, reprinted in Kinfolks pp. 1245-1247)",
-            "source_id": "buff:S_ESTE_9",
-            "text": null
-          }
-        ],
-        "date": null,
-        "date_parsed": {
-          "end": null,
-          "precision": "unknown",
-          "qualifier": "exact",
-          "sort": null
-        },
-        "place": null
-      },
-      "id": "buff:I_ESTE_16",
-      "links": [],
-      "living_placeholder": false,
-      "living_published": false,
-      "media_ids": [
-        "buff:O_ESTE_126",
-        "buff:O_ESTE_127",
-        "buff:O_ESTE_128",
-        "buff:O_ESTE_129",
-        "buff:O_ESTE_130",
-        "buff:O_ESTE_131",
-        "buff:O_ESTE_132",
-        "buff:O_ESTE_133",
-        "buff:O_ESTE_134",
-        "buff:O_ESTE_135",
-        "buff:O_ESTE_136"
-      ],
-      "name": {
-        "citations": [
-          {
-            "external_refs": [],
-            "media_ids": [],
-            "page": "Will of James Adair of Bladen County, North Carolina, dated 21 Sep 1778 (Bladen Co. Record of Wills No. 1, p. 476, reprinted in Kinfolks pp. 1245-1247), transcription: appoints my lovingdaughter Saraanna McTyre executor; names my daughter Elizabeth Hobson Cade and my daughter Agnes Gibson; archiveAdair_Dr.-James-Robert_1709_212220316984/media-ce5b856a-08eb-4fa9-a2b7-2e56f238d3f9.htm",
-            "source_id": "buff:S_ESTE_9",
-            "text": null
-          }
-        ],
-        "full": "James Adair",
-        "gedcom": "James /Adair/",
-        "given": "James",
-        "nickname": null,
-        "suffix": null,
-        "surname": "Adair",
-        "type": null
-      },
-      "notes": [
-        {
-          "kind": "general",
-          "text": "Added 2026-12-31 from the Ancestry Buff archive. Father of Sarah Anna (McTyre) and Elizabeth Hobson (Cade), named as his daughters in his will of 21 Sep 1778. Birth 1709 and death 1778 or1783 are not proposed: the Find a Grave indexes conflict and the marker gives no dates. The middle name Robert is not in the will."
-        }
-      ],
-      "parent_families": [],
-      "sex": "M",
-      "spouse_families": [
-        "buff:F_ESTE_5"
-      ],
-      "timeline": [
-        {
-          "address": null,
-          "citations": [
-            {
-              "external_refs": [],
-              "media_ids": [],
-              "page": "Will of James Adair of Bladen County, North Carolina, dated 21 Sep 1778 (Bladen Co. Record of Wills No. 1, p. 476, reprinted in Kinfolks pp. 1245-1247)",
-              "source_id": "buff:S_ESTE_9",
-              "text": null
-            }
-          ],
-          "date": null,
-          "date_parsed": {
-            "end": null,
-            "precision": "unknown",
-            "qualifier": "exact",
-            "sort": null
-          },
-          "event_type": null,
-          "label": "Death",
-          "media_ids": [],
-          "notes": [
-            {
-              "kind": "general",
-              "text": "Deceased, date unknown (2026-12-31): his will of 21 Sep 1778 (Bladen County, North Carolina) names his daughters. An 18th-century testator is necessarily deceased. The death years 1778 and 1783 in the Ancestry tree are unsourced and not entered."
-            }
-          ],
-          "place": null,
-          "sort_key": null,
-          "type": "DEAT",
-          "value": "Y"
-        }
-      ],
-      "tree": "buff",
-      "xref": "@I_ESTE_16@"
-    },
-    {
-      "alternate_names": [
-        {
-          "citations": [
-            {
-              "external_refs": [],
-              "media_ids": [],
-              "page": "Will of James Adair of Bladen County, North Carolina, dated 21 Sep 1778 (Bladen Co. Record of Wills No. 1, p. 476, reprinted in Kinfolks pp. 1245-1247), transcription: appoints my lovingdaughter Saraanna McTyre executor; names my daughter Elizabeth Hobson Cade and my daughter Agnes Gibson; archiveAdair_Dr.-James-Robert_1709_212220316984/media-ce5b856a-08eb-4fa9-a2b7-2e56f238d3f9.htm",
-              "source_id": "buff:S_ESTE_9",
-              "text": null
-            }
-          ],
-          "full": "Saraanna Adair",
-          "gedcom": "Saraanna /Adair/",
-          "given": "Saraanna",
-          "nickname": null,
-          "suffix": null,
-          "surname": "Adair",
-          "type": "aka"
-        }
-      ],
-      "birth": null,
-      "burial": null,
-      "citations": [],
-      "death": {
-        "citations": [
-          {
-            "external_refs": [],
-            "media_ids": [],
-            "page": "Will of James Adair of Bladen County, North Carolina, dated 21 Sep 1778, names my daughter Saraanna McTyre",
-            "source_id": "buff:S_ESTE_9",
-            "text": null
-          },
-          {
-            "external_refs": [],
-            "media_ids": [],
-            "page": "Kinfolks, vol. 2, p. 1261, abstract of Dobbs County deed, 22 Nov 1764: William McTyer and Sarah Ann McTyer his wife",
-            "source_id": "buff:S_ESTE_11",
-            "text": null
-          }
-        ],
-        "date": null,
-        "date_parsed": {
-          "end": null,
-          "precision": "unknown",
-          "qualifier": "exact",
-          "sort": null
-        },
-        "place": null
-      },
-      "id": "buff:I_ESTE_17",
-      "links": [],
-      "living_placeholder": false,
-      "living_published": false,
-      "media_ids": [
-        "buff:O_ESTE_137",
-        "buff:O_ESTE_138",
-        "buff:O_ESTE_139"
-      ],
-      "name": {
-        "citations": [
-          {
-            "external_refs": [],
-            "media_ids": [
-              "buff:O_ESTE_137"
-            ],
-            "page": "Kinfolks, vol. 2, p. 1261, abstract of Dobbs County deed, 22 Nov 1764: William McTyer and Sarah Ann McTyer his wife conveyed land granted 5 Dec 1763 to Sarah Ann McTyre by James Adair (imageread); archive Adair_Sarah-Anna_1743_212220297486/record-11593-1294.jpg",
-            "source_id": "buff:S_ESTE_11",
-            "text": null
-          }
-        ],
-        "full": "Sarah Anna Adair",
-        "gedcom": "Sarah Anna /Adair/",
-        "given": "Sarah Anna",
-        "nickname": null,
-        "suffix": null,
-        "surname": "Adair",
-        "type": null
-      },
-      "notes": [
-        {
-          "kind": "general",
-          "text": "Added 2026-12-31 from the Ancestry Buff archive. Daughter of James Adair, named in his will as my daughter Saraanna McTyre. The 1764 Dobbs County deed names Sarah Ann McTyer as wife ofWilliam McTyer. Her birth and death dates in the Ancestry tree are unsourced in the archive and are not proposed. Her husband William Andrew McTyre is left to the McTyer line."
-        }
-      ],
-      "parent_families": [
-        {
-          "citations": [],
-          "family_id": "buff:F_ESTE_5",
-          "pedigree": "birth"
-        }
-      ],
-      "sex": "F",
-      "spouse_families": [],
-      "timeline": [
-        {
-          "address": null,
-          "citations": [
-            {
-              "external_refs": [],
-              "media_ids": [],
-              "page": "Will of James Adair of Bladen County, North Carolina, dated 21 Sep 1778, names my daughter Saraanna McTyre",
-              "source_id": "buff:S_ESTE_9",
-              "text": null
-            },
-            {
-              "external_refs": [],
-              "media_ids": [],
-              "page": "Kinfolks, vol. 2, p. 1261, abstract of Dobbs County deed, 22 Nov 1764: William McTyer and Sarah Ann McTyer his wife",
-              "source_id": "buff:S_ESTE_11",
-              "text": null
-            }
-          ],
-          "date": null,
-          "date_parsed": {
-            "end": null,
-            "precision": "unknown",
-            "qualifier": "exact",
-            "sort": null
-          },
-          "event_type": null,
-          "label": "Death",
-          "media_ids": [],
-          "notes": [
-            {
-              "kind": "general",
-              "text": "Deceased, date unknown (2026-12-31): daughter of James Adair, named in his will of 21 Sep 1778, and named as wife of William McTyer in a Dobbs County deed of 22 Nov 1764. A person recorded as an adult in the 1760s is necessarily deceased. Her dates in the Ancestry tree are unsourced and not entered."
-            }
-          ],
-          "place": null,
-          "sort_key": null,
-          "type": "DEAT",
-          "value": "Y"
-        }
-      ],
-      "tree": "buff",
-      "xref": "@I_ESTE_17@"
-    },
-    {
-      "alternate_names": [],
-      "birth": null,
-      "burial": null,
-      "citations": [],
-      "death": {
-        "citations": [
-          {
-            "external_refs": [],
-            "media_ids": [],
-            "page": "Will of James Adair of Bladen County, North Carolina, dated 21 Sep 1778, names my daughter Elizabeth Hobson Cade",
-            "source_id": "buff:S_ESTE_9",
-            "text": null
-          }
-        ],
-        "date": null,
-        "date_parsed": {
-          "end": null,
-          "precision": "unknown",
-          "qualifier": "exact",
-          "sort": null
-        },
-        "place": null
-      },
-      "id": "buff:I_ESTE_18",
-      "links": [],
-      "living_placeholder": false,
-      "living_published": false,
-      "media_ids": [],
-      "name": {
-        "citations": [
-          {
-            "external_refs": [],
-            "media_ids": [],
-            "page": "Will of James Adair of Bladen County, North Carolina, dated 21 Sep 1778 (Bladen Co. Record of Wills No. 1, p. 476, reprinted in Kinfolks pp. 1245-1247), transcription: appoints my lovingdaughter Saraanna McTyre executor; names my daughter Elizabeth Hobson Cade and my daughter Agnes Gibson; archiveAdair_Dr.-James-Robert_1709_212220316984/media-ce5b856a-08eb-4fa9-a2b7-2e56f238d3f9.htm",
-            "source_id": "buff:S_ESTE_9",
-            "text": null
-          }
-        ],
-        "full": "Elizabeth Hobson Adair",
-        "gedcom": "Elizabeth Hobson /Adair/",
-        "given": "Elizabeth Hobson",
-        "nickname": null,
-        "suffix": null,
-        "surname": "Adair",
-        "type": null
-      },
-      "notes": [
-        {
-          "kind": "general",
-          "text": "Added 2026-12-31 from the Ancestry Buff archive. Daughter of James Adair, named in his will as my daughter Elizabeth Hobson Cade. Her dates in the Ancestry tree are unsourced in the archiveand are not proposed."
-        }
-      ],
-      "parent_families": [
-        {
-          "citations": [],
-          "family_id": "buff:F_ESTE_5",
-          "pedigree": "birth"
-        }
-      ],
-      "sex": "F",
-      "spouse_families": [],
-      "timeline": [
-        {
-          "address": null,
-          "citations": [
-            {
-              "external_refs": [],
-              "media_ids": [],
-              "page": "Will of James Adair of Bladen County, North Carolina, dated 21 Sep 1778, names my daughter Elizabeth Hobson Cade",
-              "source_id": "buff:S_ESTE_9",
-              "text": null
-            }
-          ],
-          "date": null,
-          "date_parsed": {
-            "end": null,
-            "precision": "unknown",
-            "qualifier": "exact",
-            "sort": null
-          },
-          "event_type": null,
-          "label": "Death",
-          "media_ids": [],
-          "notes": [
-            {
-              "kind": "general",
-              "text": "Deceased, date unknown (2026-12-31): daughter of James Adair, named in his will of 21 Sep 1778 as my daughter Elizabeth Hobson Cade. A daughter named in an 18th-century will is necessarily deceased. Her dates in the Ancestry tree are unsourced and not entered."
-            }
-          ],
-          "place": null,
-          "sort_key": null,
-          "type": "DEAT",
-          "value": "Y"
-        }
-      ],
-      "tree": "buff",
-      "xref": "@I_ESTE_18@"
     },
     {
       "alternate_names": [
@@ -79731,21 +79176,6 @@
     {
       "author": null,
       "external_refs": [],
-      "id": "buff:S_ESTE_11",
-      "notes": [],
-      "publication": null,
-      "repository_ids": [],
-      "supports": [
-        "buff:I_ESTE_17"
-      ],
-      "text": null,
-      "title": "Kinfolks: a genealogical and biographical record (Wm. Harllee), Ancestry coll. 11593, scanned book image",
-      "tree": "buff",
-      "xref": "@S_ESTE_11@"
-    },
-    {
-      "author": null,
-      "external_refs": [],
       "id": "buff:S_ESTE_12",
       "notes": [],
       "publication": null,
@@ -79874,9 +79304,6 @@
         "buff:I_ESTE_10",
         "buff:I_ESTE_12",
         "buff:I_ESTE_13",
-        "buff:I_ESTE_16",
-        "buff:I_ESTE_17",
-        "buff:I_ESTE_18",
         "buff:I_WOOD_2"
       ],
       "text": null,

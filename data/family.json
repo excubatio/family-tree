@@ -2192,6 +2192,34 @@
               "page": "Florida, U.S., Marriage Indexes; E. B. Woodbury and M. E. Jones, 12 Mar 1868, Gadsden; archive Woodbery_Edward-Benson_1846_212202102741/record-8784-5626",
               "source_id": "buff:S598775880",
               "text": null
+            },
+            {
+              "external_refs": [],
+              "media_ids": [],
+              "page": "Image 2, widow's 1909 claim: married E. B. Woodbery under the name Mary E. Jones, 12th March 1868, Gadsden County, Florida",
+              "source_id": "buff:S_WOOD_PENSION_A00329",
+              "text": null
+            },
+            {
+              "external_refs": [],
+              "media_ids": [],
+              "page": "Image 6, widow's 1907 application: married 12 March 1868, Gadsden County, Florida",
+              "source_id": "buff:S_WOOD_PENSION_A00329",
+              "text": null
+            },
+            {
+              "external_refs": [],
+              "media_ids": [],
+              "page": "Image 7, widow's sworn answers, 15 Jul 1907: 12th day of March 1868",
+              "source_id": "buff:S_WOOD_PENSION_A00329",
+              "text": null
+            },
+            {
+              "external_refs": [],
+              "media_ids": [],
+              "page": "Image 8, witnesses T. J. Davis and Lycurgus B. Gregory: married in Gadsden County, Florida, to Edward B. Woodbery",
+              "source_id": "buff:S_WOOD_PENSION_A00329",
+              "text": null
             }
           ],
           "date": "12 MAR 1868",
@@ -2204,7 +2232,12 @@
           "event_type": null,
           "label": "Marriage",
           "media_ids": [],
-          "notes": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "The pension file agrees with the existing marriage record: images 2 and 6 give 12 Mar 1868. On close reading, the handwritten day on image 7 also appears to be 12th, although it could be mistaken for 17th. The contemporary 1868 marriage records give 12 Mar 1868, which is retained."
+            }
+          ],
           "place": "Gadsden, Florida, USA",
           "sort_key": "1868-03-12",
           "type": "MARR",
@@ -9761,8 +9794,8 @@
   ],
   "meta": {
     "counts": {
-      "citations": 3065,
-      "events": 1108,
+      "citations": 3086,
+      "events": 1113,
       "families": 77,
       "living_placeholders": 52,
       "living_published": 0,
@@ -9770,7 +9803,7 @@
       "media_available": 277,
       "people": 266,
       "repositories": 3,
-      "sources": 243
+      "sources": 244
     },
     "generated": "2026-12-30",
     "generated_note": "Date from the GEDCOM headers, not the clock, so output is reproducible.",
@@ -9780,7 +9813,7 @@
       {
         "file": "gedcom/Buff-verified.ged",
         "header_date": "2026-12-30",
-        "sha256": "b1c1f03ae6270216ca35c79bc9fcdd4bb2eab7e3207fd20b19902b8bb04cb936",
+        "sha256": "57bbecb786fc2c5f62ed9ff425af63f7fe96bf3ad59a4a49652e2f94c7f3d6bd",
         "tree": "buff"
       },
       {
@@ -43007,19 +43040,40 @@
           {
             "external_refs": [],
             "media_ids": [],
+            "page": "Image 6, widow's 1907 application: Edward B. Woodberry died 16 Oct 1892, Gadsden County, Florida",
+            "source_id": "buff:S_WOOD_PENSION_A00329",
+            "text": null
+          },
+          {
+            "external_refs": [],
+            "media_ids": [],
+            "page": "Image 7, widow's sworn answers, 15 Jul 1907: 16th of October 1892",
+            "source_id": "buff:S_WOOD_PENSION_A00329",
+            "text": null
+          },
+          {
+            "external_refs": [],
+            "media_ids": [],
+            "page": "Image 8, testimony of T. J. Davis and Lycurgus B. Gregory, 1907: died in Quincy, Florida, Oct. 16th, 1892",
+            "source_id": "buff:S_WOOD_PENSION_A00329",
+            "text": null
+          },
+          {
+            "external_refs": [],
+            "media_ids": [],
             "page": "1900 US Census, Quincy, Gadsden, Florida, ED 0032, p. 4, family 82, Mary E Woodberry, mother, widowed; archive Woodbery_Edward-Banks_1870_212219754004/record-7602-34014812.jpg",
             "source_id": "buff:S_WOOD_10",
             "text": null
           }
         ],
-        "date": "BEF 1900",
+        "date": "16 OCT 1892",
         "date_parsed": {
           "end": null,
-          "precision": "year",
-          "qualifier": "BEF",
-          "sort": "1900"
+          "precision": "day",
+          "qualifier": "exact",
+          "sort": "1892-10-16"
         },
-        "place": null
+        "place": "Quincy, Gadsden, Florida, USA"
       },
       "id": "buff:I_WOOD_5",
       "links": [],
@@ -43103,6 +43157,98 @@
           "place": "Florida, USA",
           "sort_key": "1846-00-00",
           "type": "BIRT",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [],
+              "media_ids": [],
+              "page": "Image 6, widow's 1907 application: Edward B. Woodberry served in Confederate States service",
+              "source_id": "buff:S_WOOD_PENSION_A00329",
+              "text": null
+            },
+            {
+              "external_refs": [],
+              "media_ids": [],
+              "page": "Image 7, widow's sworn answers, 15 Jul 1907: enlisted in Capt. C. E. Dykes' artillery",
+              "source_id": "buff:S_WOOD_PENSION_A00329",
+              "text": null
+            },
+            {
+              "external_refs": [],
+              "media_ids": [],
+              "page": "Image 8, witnesses T. J. Davis and Lycurgus B. Gregory: soldier, Confederate service; enlisted January 1864 in Dykes Battery",
+              "source_id": "buff:S_WOOD_PENSION_A00329",
+              "text": null
+            },
+            {
+              "external_refs": [],
+              "media_ids": [],
+              "page": "Image 9, same witnesses, members of the same company: served till close of war; East Florida and Andersonville, Georgia",
+              "source_id": "buff:S_WOOD_PENSION_A00329",
+              "text": null
+            }
+          ],
+          "date": "FROM JAN 1864 TO 1865",
+          "date_parsed": {
+            "end": "1865",
+            "precision": "range",
+            "qualifier": "FROM",
+            "sort": "1864-01"
+          },
+          "event_type": "Military service",
+          "label": "Confederate States Army",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Enlisted in January 1864 in Dykes' Battery (Capt. C. E. Dykes's artillery), Confederate States, and served in East Florida and at Andersonville, Georgia, until the close of the war."
+            }
+          ],
+          "place": null,
+          "sort_key": "1864-01-00",
+          "type": "EVEN",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [],
+              "media_ids": [],
+              "page": "Image 2, widow's 1909 claim, 28 Jul 1909: honorably discharged at Andersonville, Georgia, 1865, at close of the war",
+              "source_id": "buff:S_WOOD_PENSION_A00329",
+              "text": null
+            },
+            {
+              "external_refs": [],
+              "media_ids": [],
+              "page": "Image 9, witnesses T. J. Davis and Lycurgus B. Gregory, 1907: was not discharged; served till close of war",
+              "source_id": "buff:S_WOOD_PENSION_A00329",
+              "text": null
+            }
+          ],
+          "date": "1865",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1865"
+          },
+          "event_type": "Military discharge",
+          "label": "Discharge",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "His widow's 1909 claim states that he was honorably discharged at Andersonville, Georgia, in 1865 because the war closed. In 1907, witnesses who served in the same company stated that he was not discharged and served until the close of the war. Both accounts agree that his service ended with the war; they differ on whether he received a formal discharge."
+            }
+          ],
+          "place": "Andersonville, Georgia, USA",
+          "sort_key": "1865-00-00",
+          "type": "EVEN",
           "value": null
         },
         {
@@ -43251,24 +43397,50 @@
             {
               "external_refs": [],
               "media_ids": [],
+              "page": "Image 6, widow's 1907 application: Edward B. Woodberry died 16 Oct 1892, Gadsden County, Florida",
+              "source_id": "buff:S_WOOD_PENSION_A00329",
+              "text": null
+            },
+            {
+              "external_refs": [],
+              "media_ids": [],
+              "page": "Image 7, widow's sworn answers, 15 Jul 1907: 16th of October 1892",
+              "source_id": "buff:S_WOOD_PENSION_A00329",
+              "text": null
+            },
+            {
+              "external_refs": [],
+              "media_ids": [],
+              "page": "Image 8, testimony of T. J. Davis and Lycurgus B. Gregory, 1907: died in Quincy, Florida, Oct. 16th, 1892",
+              "source_id": "buff:S_WOOD_PENSION_A00329",
+              "text": null
+            },
+            {
+              "external_refs": [],
+              "media_ids": [],
               "page": "1900 US Census, Quincy, Gadsden, Florida, ED 0032, p. 4, family 82, Mary E Woodberry, mother, widowed; archive Woodbery_Edward-Banks_1870_212219754004/record-7602-34014812.jpg",
               "source_id": "buff:S_WOOD_10",
               "text": null
             }
           ],
-          "date": "BEF 1900",
+          "date": "16 OCT 1892",
           "date_parsed": {
             "end": null,
-            "precision": "year",
-            "qualifier": "BEF",
-            "sort": "1900"
+            "precision": "day",
+            "qualifier": "exact",
+            "sort": "1892-10-16"
           },
           "event_type": null,
           "label": "Death",
           "media_ids": [],
-          "notes": [],
-          "place": null,
-          "sort_key": "1900-00-00",
+          "notes": [
+            {
+              "kind": "general",
+              "text": "The previous verified death entry, before 1900, came from Mary's widowhood in the 1900 census. The earlier estimate of about 24 Oct 1892 was based on the unverified Find a Grave transcription of his gravestone (OCT. 24, 1892); it was only an estimate and conflicts with the 16 Oct 1892 date given by his widow and two witnesses in the 1907 pension application."
+            }
+          ],
+          "place": "Quincy, Gadsden, Florida, USA",
+          "sort_key": "1892-10-16",
           "type": "DEAT",
           "value": null
         },
@@ -43333,19 +43505,26 @@
           {
             "external_refs": [],
             "media_ids": [],
+            "page": "Image 7, Mary E. Woodberry's sworn answer, 15 Jul 1907: born Gadsden County, Florida, Oct. 4, 1847",
+            "source_id": "buff:S_WOOD_PENSION_A00329",
+            "text": null
+          },
+          {
+            "external_refs": [],
+            "media_ids": [],
             "page": "1900 US Census, Quincy, Gadsden, Florida, ED 0032, p. 4, family 82, Mary E Woodberry, 53, b. 1847, Florida; archive Woodbery_Edward-Banks_1870_212219754004/record-7602-34014812.jpg",
             "source_id": "buff:S_WOOD_10",
             "text": null
           }
         ],
-        "date": "1847",
+        "date": "4 OCT 1847",
         "date_parsed": {
           "end": null,
-          "precision": "year",
+          "precision": "day",
           "qualifier": "exact",
-          "sort": "1847"
+          "sort": "1847-10-04"
         },
-        "place": "Florida, USA"
+        "place": "Gadsden, Florida, USA"
       },
       "burial": {
         "citations": [
@@ -43396,7 +43575,7 @@
       "notes": [
         {
           "kind": "unverified",
-          "text": "Unverified: Find a Grave memorial 33285654 transcribes the inscription as MOTHER M.E. WOODBERRY OCT. 4, 1847 JUNE 18, 1918. These exact dates are not verified. The memorial title also gives the name Mary Elisabeth Woodbery."
+          "text": "Unverified: Find a Grave memorial 33285654 transcribes the inscription as MOTHER M.E. WOODBERRY OCT. 4, 1847 JUNE 18, 1918. The birth date 4 Oct 1847 is now confirmed by her own sworn answer on image 7 of Florida Confederate pension file A00329; the death date 18 Jun 1918 remains unverified. The memorial title also gives the name Mary Elisabeth Woodbery."
         },
         {
           "kind": "general",
@@ -43415,24 +43594,31 @@
             {
               "external_refs": [],
               "media_ids": [],
+              "page": "Image 7, Mary E. Woodberry's sworn answer, 15 Jul 1907: born Gadsden County, Florida, Oct. 4, 1847",
+              "source_id": "buff:S_WOOD_PENSION_A00329",
+              "text": null
+            },
+            {
+              "external_refs": [],
+              "media_ids": [],
               "page": "1900 US Census, Quincy, Gadsden, Florida, ED 0032, p. 4, family 82, Mary E Woodberry, 53, b. 1847, Florida; archive Woodbery_Edward-Banks_1870_212219754004/record-7602-34014812.jpg",
               "source_id": "buff:S_WOOD_10",
               "text": null
             }
           ],
-          "date": "1847",
+          "date": "4 OCT 1847",
           "date_parsed": {
             "end": null,
-            "precision": "year",
+            "precision": "day",
             "qualifier": "exact",
-            "sort": "1847"
+            "sort": "1847-10-04"
           },
           "event_type": null,
           "label": "Birth",
           "media_ids": [],
           "notes": [],
-          "place": "Florida, USA",
-          "sort_key": "1847-00-00",
+          "place": "Gadsden, Florida, USA",
+          "sort_key": "1847-10-04",
           "type": "BIRT",
           "value": null
         },
@@ -43460,6 +43646,115 @@
           "notes": [],
           "place": "Quincy, Gadsden, Florida, USA",
           "sort_key": "1900-00-00",
+          "type": "RESI",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [],
+              "media_ids": [],
+              "page": "Image 6, widow's 1907 application, 15 Jul 1907: post office Quincy; Gadsden County, Florida",
+              "source_id": "buff:S_WOOD_PENSION_A00329",
+              "text": null
+            },
+            {
+              "external_refs": [],
+              "media_ids": [],
+              "page": "Image 11, cover of 1907 pension claim: Mrs. Mary E. Woodberry of Quincy, Gadsden County",
+              "source_id": "buff:S_WOOD_PENSION_A00329",
+              "text": null
+            }
+          ],
+          "date": "1907",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1907"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [],
+          "place": "Quincy, Gadsden, Florida, USA",
+          "sort_key": "1907-00-00",
+          "type": "RESI",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [],
+              "media_ids": [],
+              "page": "Image 11, cover of 1907 widow's pension claim: approved Jan. 11, 1908",
+              "source_id": "buff:S_WOOD_PENSION_A00329",
+              "text": null
+            },
+            {
+              "external_refs": [],
+              "media_ids": [],
+              "page": "Image 5, cover of 1909 widow's pension claim: Pensioner No. 3647, Mrs. Mary E. Woodberry, widow of E. B. Woodberry; renewal approved Sep. 9, 1909",
+              "source_id": "buff:S_WOOD_PENSION_A00329",
+              "text": null
+            }
+          ],
+          "date": "11 JAN 1908",
+          "date_parsed": {
+            "end": null,
+            "precision": "day",
+            "qualifier": "exact",
+            "sort": "1908-01-11"
+          },
+          "event_type": "Pension",
+          "label": "Confederate widow's pension approved, Pensioner No. 3647",
+          "media_ids": [],
+          "notes": [],
+          "place": "Florida, USA",
+          "sort_key": "1908-01-11",
+          "type": "EVEN",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [],
+              "media_ids": [],
+              "page": "Image 2, widow's 1909 claim: resident of Gadsden County, Florida",
+              "source_id": "buff:S_WOOD_PENSION_A00329",
+              "text": null
+            },
+            {
+              "external_refs": [],
+              "media_ids": [],
+              "page": "Image 3, widow's 1909 claim, sworn 28 Jul 1909: post office address Quincy, Gadsden County, Florida",
+              "source_id": "buff:S_WOOD_PENSION_A00329",
+              "text": null
+            },
+            {
+              "external_refs": [],
+              "media_ids": [],
+              "page": "Image 5, cover of 1909 pension claim: Mrs. Mary E. Woodberry of Quincy, Gadsden County",
+              "source_id": "buff:S_WOOD_PENSION_A00329",
+              "text": null
+            }
+          ],
+          "date": "1909",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1909"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [],
+          "place": "Quincy, Gadsden, Florida, USA",
+          "sort_key": "1909-00-00",
           "type": "RESI",
           "value": null
         },
@@ -80546,6 +80841,30 @@
       "title": "1880 United States Federal Census (Ancestry coll. 6742; scanned census image)",
       "tree": "buff",
       "xref": "@S_WOOD_8@"
+    },
+    {
+      "author": "State Archives of Florida",
+      "external_refs": [
+        "https://www.floridamemory.com/items/show/172553"
+      ],
+      "id": "buff:S_WOOD_PENSION_A00329",
+      "notes": [
+        {
+          "kind": "general",
+          "text": "Gadsden County, Florida; widow's applications of 1907 and 1909; 11 images. Page numbers in citations refer to the order of the images."
+        }
+      ],
+      "publication": "Florida Memory, State Archives of Florida",
+      "repository_ids": [],
+      "supports": [
+        "buff:F_WOOD_3",
+        "buff:I_WOOD_5",
+        "buff:I_WOOD_6"
+      ],
+      "text": null,
+      "title": "Florida Confederate Pension Application File A00329, Edward B. Woodbery (widow Mary E. Woodberry, née Jones)",
+      "tree": "buff",
+      "xref": "@S_WOOD_PENSION_A00329@"
     },
     {
       "author": "Ancestry.com",

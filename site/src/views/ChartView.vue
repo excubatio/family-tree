@@ -110,6 +110,7 @@ const transform = reactive({ x: 0, y: 0, k: 1 });
 
 let selection = null;
 let zoomBehavior = null;
+let zoomEl = null;
 let suppressClick = false;
 let resizeObserver = null;
 let centeredFor = null;
@@ -134,9 +135,9 @@ const zoomControls = [
 
 function edgeClass(kind) {
   if (kind === 'adopted') {
-    return 'stroke-rust-700/60 [stroke-dasharray:6_5]';
+    return 'chart-edge-adopted [stroke-dasharray:6_5]';
   }
-  return 'stroke-[#b9a884]';
+  return 'chart-edge';
 }
 
 function reducedMotion() {
@@ -266,7 +267,17 @@ function reload() {
   window.location.reload();
 }
 
-onMounted(() => {
+/**
+ * Attaches d3-zoom and the canvas listeners. Called both from onMounted and
+ * from the wrapEl watcher, because the canvas lives inside a v-else that
+ * renders only after data/tree.json resolves — at first mount the element
+ * may not exist yet, and attaching to nothing silently killed pan, zoom,
+ * pinch, keyboard, and the zoom buttons.
+ */
+function attachZoom(el) {
+  if (selection || !el) {
+    return;
+  }
   zoomBehavior = d3zoom()
     .scaleExtent([0.3, 2.5])
     .on('start', () => {
@@ -280,18 +291,27 @@ onMounted(() => {
       transform.y = event.transform.y;
       transform.k = event.transform.k;
     });
-  selection = select(wrapEl.value);
+  zoomEl = el;
+  selection = select(el);
   selection.call(zoomBehavior).on('dblclick.zoom', null);
-  wrapEl.value.addEventListener('keydown', onKeydown);
+  el.addEventListener('keydown', onKeydown);
   measure();
   if (typeof ResizeObserver !== 'undefined') {
     resizeObserver = new ResizeObserver(measure);
-    resizeObserver.observe(wrapEl.value);
+    resizeObserver.observe(el);
   }
   window.addEventListener('resize', measure);
   if (chartState.status === 'loaded') {
     applyInitialFocus();
   }
+}
+
+onMounted(() => {
+  attachZoom(wrapEl.value);
+});
+
+watch(wrapEl, (el) => {
+  attachZoom(el);
 });
 
 watch(
@@ -333,7 +353,7 @@ onBeforeUnmount(() => {
   if (selection) {
     selection.on('.zoom', null);
   }
-  wrapEl.value?.removeEventListener('keydown', onKeydown);
+  zoomEl?.removeEventListener('keydown', onKeydown);
   resizeObserver?.disconnect();
   window.removeEventListener('resize', measure);
   closeDrawer();

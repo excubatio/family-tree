@@ -8,11 +8,29 @@
       name="description"
       content="A family archive for the Buff and Patten family lines: browse the family tree, read life timelines, and see the source behind every fact."
     />
-    <meta name="color-scheme" content="light" />
+    <meta name="color-scheme" content="light dark" />
     <link
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23f3ecdc'/%3E%3Cpath d='M50 14 30 44h14L28 72h18v14h8V72h18L56 44h14z' fill='%234c6b35'/%3E%3C/svg%3E"
     />
+    <script>
+      // Pre-paint theme: default to the device preference (or a stored
+      // choice) before the app mounts, so there is no flash of the wrong
+      // theme. Inline only — nothing phones home (PRIVACY.md).
+      (function () {
+        try {
+          var stored = window.localStorage.getItem('family-theme');
+          var dark = stored
+            ? stored === 'dark'
+            : window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (dark) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (error) {
+          /* storage unavailable — light default */
+        }
+      })();
+    </script>
   </head>
   <body>
     <div id="app"></div>

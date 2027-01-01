@@ -38,6 +38,17 @@
           >
             {{ chip.label }} tree
           </button>
+          <button
+            type="button"
+            class="flex h-9 w-9 items-center justify-center rounded-full border border-paper-300 bg-paper-50 text-base text-ink-700 hover:border-moss-600/50 hover:text-moss-700"
+            :aria-label="
+              resolvedTheme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'
+            "
+            :title="resolvedTheme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'"
+            @click="toggleTheme"
+          >
+            <span aria-hidden="true">{{ resolvedTheme === 'dark' ? '☀' : '☾' }}</span>
+          </button>
         </nav>
       </div>
     </header>
@@ -73,16 +84,20 @@ import HeaderSearch from '@/components/HeaderSearch.vue';
 import { chartState, loadTreeData, useChart } from '@/data/chartStore';
 import { loadFamilyData, useFamily } from '@/data/family';
 import { useRouteAnnouncer } from '@/composables/useRouteAnnouncer';
+import { useTheme } from '@/composables/useTheme';
 import { setPageTitle } from '@/lib/title';
 
 const route = useRoute();
 const { dataState } = useFamily();
 const { setFocus, closeDrawer } = useChart();
 const { announcement, announce } = useRouteAnnouncer();
+const { resolved: resolvedTheme, init: initTheme, toggle: toggleTheme } = useTheme();
 
 onMounted(() => {
-  // Chart-first loading: the slim tree renders the chart immediately while
+  // Follow the device's light/dark preference by default (useTheme), then
+  // load the chart-first payloads: the slim tree renders immediately while
   // the full archive loads in the background for drawer details and profiles.
+  initTheme();
   loadTreeData();
   loadFamilyData();
 });

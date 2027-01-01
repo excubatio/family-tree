@@ -1,0 +1,820 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "data/schema.json",
+  "title": "family.json",
+  "description": "Deceased-only family data generated from gedcom/Buff-verified.ged and gedcom/Patten-verified.ged by scripts/gedcom-to-json.py. Schema version 1.0.0.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "meta",
+    "people",
+    "families",
+    "sources",
+    "media",
+    "repositories"
+  ],
+  "properties": {
+    "meta": {
+      "$ref": "#/$defs/meta"
+    },
+    "people": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/person"
+      }
+    },
+    "families": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/family"
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source"
+      }
+    },
+    "media": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/media"
+      }
+    },
+    "repositories": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/repository"
+      }
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^(buff|patten):[^:]+$",
+      "description": "Tree prefix plus the GEDCOM xref without @ signs, for example buff:I_WOOD_1."
+    },
+    "idOrNull": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/id"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "stringOrNull": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "tree": {
+      "enum": [
+        "buff",
+        "patten"
+      ]
+    },
+    "externalRefs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "External URLs moved out of display text. Reference only; do not hotlink or fetch them."
+    },
+    "dateParsed": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sort",
+        "end",
+        "precision",
+        "qualifier"
+      ],
+      "properties": {
+        "sort": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "YYYY, YYYY-MM, or YYYY-MM-DD. Null when the date is missing or unparsed."
+        },
+        "end": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "End of a range (BET/AND, FROM/TO, or YYYY-YYYY)."
+        },
+        "precision": {
+          "enum": [
+            "day",
+            "month",
+            "year",
+            "range",
+            "unknown"
+          ]
+        },
+        "qualifier": {
+          "enum": [
+            "exact",
+            "ABT",
+            "BEF",
+            "AFT",
+            "BET",
+            "FROM",
+            "CAL",
+            "EST"
+          ]
+        }
+      }
+    },
+    "note": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "text"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "general",
+            "conflict",
+            "unverified",
+            "flagged",
+            "verification"
+          ]
+        },
+        "text": {
+          "type": "string"
+        },
+        "external_refs": {
+          "$ref": "#/$defs/externalRefs"
+        }
+      }
+    },
+    "citation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_id",
+        "page",
+        "text",
+        "media_ids",
+        "external_refs"
+      ],
+      "properties": {
+        "source_id": {
+          "$ref": "#/$defs/idOrNull"
+        },
+        "source_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "page": {
+          "$ref": "#/$defs/stringOrNull",
+          "description": "GEDCOM PAGE: the citation detail."
+        },
+        "text": {
+          "$ref": "#/$defs/stringOrNull",
+          "description": "GEDCOM DATA/TEXT transcription, if any."
+        },
+        "media_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "external_refs": {
+          "$ref": "#/$defs/externalRefs"
+        }
+      }
+    },
+    "citations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/citation"
+      }
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/note"
+      }
+    },
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "label",
+        "event_type",
+        "value",
+        "date",
+        "date_parsed",
+        "sort_key",
+        "place",
+        "address",
+        "notes",
+        "citations",
+        "media_ids"
+      ],
+      "properties": {
+        "type": {
+          "type": "string",
+          "description": "GEDCOM tag without a leading underscore, e.g. BIRT, DEAT, BURI, RESI, OCCU, MARR, EVEN, MILT."
+        },
+        "label": {
+          "type": "string",
+          "description": "Display label. For EVEN this is the GEDCOM event value when present."
+        },
+        "event_type": {
+          "$ref": "#/$defs/stringOrNull",
+          "description": "GEDCOM TYPE, e.g. Arrival, Military."
+        },
+        "value": {
+          "$ref": "#/$defs/stringOrNull",
+          "description": "Event value, e.g. an occupation."
+        },
+        "date": {
+          "$ref": "#/$defs/stringOrNull",
+          "description": "Original GEDCOM date string."
+        },
+        "date_parsed": {
+          "$ref": "#/$defs/dateParsed"
+        },
+        "sort_key": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "date_parsed.sort padded to YYYY-MM-DD. Null sorts last."
+        },
+        "place": {
+          "$ref": "#/$defs/stringOrNull"
+        },
+        "address": {
+          "$ref": "#/$defs/stringOrNull"
+        },
+        "notes": {
+          "$ref": "#/$defs/notes"
+        },
+        "citations": {
+          "$ref": "#/$defs/citations"
+        },
+        "media_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "external_refs": {
+          "$ref": "#/$defs/externalRefs"
+        }
+      }
+    },
+    "summary": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "date",
+            "date_parsed",
+            "place",
+            "citations"
+          ],
+          "properties": {
+            "date": {
+              "$ref": "#/$defs/stringOrNull"
+            },
+            "date_parsed": {
+              "$ref": "#/$defs/dateParsed"
+            },
+            "place": {
+              "$ref": "#/$defs/stringOrNull"
+            },
+            "citations": {
+              "$ref": "#/$defs/citations"
+            }
+          }
+        }
+      ]
+    },
+    "name": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "full",
+        "gedcom",
+        "given",
+        "surname",
+        "suffix",
+        "nickname",
+        "type",
+        "citations"
+      ],
+      "properties": {
+        "full": {
+          "type": "string",
+          "description": "Display name. Living placeholders are exactly 'Living /Private/'."
+        },
+        "gedcom": {
+          "type": "string",
+          "description": "Original GEDCOM NAME value."
+        },
+        "given": {
+          "$ref": "#/$defs/stringOrNull"
+        },
+        "surname": {
+          "$ref": "#/$defs/stringOrNull"
+        },
+        "suffix": {
+          "$ref": "#/$defs/stringOrNull"
+        },
+        "nickname": {
+          "$ref": "#/$defs/stringOrNull"
+        },
+        "type": {
+          "$ref": "#/$defs/stringOrNull",
+          "description": "GEDCOM name TYPE, e.g. aka, birth, married."
+        },
+        "citations": {
+          "$ref": "#/$defs/citations"
+        }
+      }
+    },
+    "parentFamily": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "family_id",
+        "pedigree",
+        "citations"
+      ],
+      "properties": {
+        "family_id": {
+          "$ref": "#/$defs/id"
+        },
+        "pedigree": {
+          "type": "string",
+          "description": "Lowercase GEDCOM PEDI, usually birth or adopted. Defaults to birth when PEDI is absent."
+        },
+        "citations": {
+          "$ref": "#/$defs/citations"
+        }
+      }
+    },
+    "link": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "external_refs"
+      ],
+      "properties": {
+        "title": {
+          "$ref": "#/$defs/stringOrNull"
+        },
+        "external_refs": {
+          "$ref": "#/$defs/externalRefs"
+        }
+      }
+    },
+    "person": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "tree",
+        "xref",
+        "living_placeholder",
+        "name",
+        "alternate_names",
+        "sex",
+        "birth",
+        "death",
+        "burial",
+        "timeline",
+        "parent_families",
+        "spouse_families",
+        "media_ids",
+        "notes",
+        "citations",
+        "links"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "tree": {
+          "$ref": "#/$defs/tree"
+        },
+        "xref": {
+          "type": "string"
+        },
+        "living_placeholder": {
+          "type": "boolean"
+        },
+        "name": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/name"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "alternate_names": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/name"
+          }
+        },
+        "sex": {
+          "$ref": "#/$defs/stringOrNull"
+        },
+        "birth": {
+          "$ref": "#/$defs/summary"
+        },
+        "death": {
+          "$ref": "#/$defs/summary"
+        },
+        "burial": {
+          "$ref": "#/$defs/summary"
+        },
+        "timeline": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/event"
+          }
+        },
+        "parent_families": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/parentFamily"
+          }
+        },
+        "spouse_families": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "media_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "notes": {
+          "$ref": "#/$defs/notes"
+        },
+        "citations": {
+          "$ref": "#/$defs/citations"
+        },
+        "links": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/link"
+          }
+        }
+      }
+    },
+    "child": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "pedigree",
+        "citations"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "pedigree": {
+          "type": "string"
+        },
+        "citations": {
+          "$ref": "#/$defs/citations"
+        }
+      }
+    },
+    "family": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "tree",
+        "xref",
+        "husband",
+        "wife",
+        "children",
+        "events",
+        "notes",
+        "citations",
+        "media_ids",
+        "has_living_spouse"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "tree": {
+          "$ref": "#/$defs/tree"
+        },
+        "xref": {
+          "type": "string"
+        },
+        "husband": {
+          "$ref": "#/$defs/idOrNull"
+        },
+        "wife": {
+          "$ref": "#/$defs/idOrNull"
+        },
+        "children": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/child"
+          }
+        },
+        "events": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/event"
+          }
+        },
+        "notes": {
+          "$ref": "#/$defs/notes"
+        },
+        "citations": {
+          "$ref": "#/$defs/citations"
+        },
+        "media_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "has_living_spouse": {
+          "type": "boolean"
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "tree",
+        "xref",
+        "title",
+        "author",
+        "publication",
+        "text",
+        "repository_ids",
+        "notes",
+        "external_refs",
+        "supports"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "tree": {
+          "$ref": "#/$defs/tree"
+        },
+        "xref": {
+          "type": "string"
+        },
+        "title": {
+          "$ref": "#/$defs/stringOrNull"
+        },
+        "author": {
+          "$ref": "#/$defs/stringOrNull"
+        },
+        "publication": {
+          "$ref": "#/$defs/stringOrNull"
+        },
+        "text": {
+          "$ref": "#/$defs/stringOrNull"
+        },
+        "repository_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "notes": {
+          "$ref": "#/$defs/notes"
+        },
+        "external_refs": {
+          "$ref": "#/$defs/externalRefs"
+        },
+        "supports": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "description": "Person and family ids that cite this source."
+        }
+      }
+    },
+    "media": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "tree",
+        "xref",
+        "path",
+        "available",
+        "lfs",
+        "title",
+        "description",
+        "format",
+        "date",
+        "external_refs"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "tree": {
+          "$ref": "#/$defs/tree"
+        },
+        "xref": {
+          "type": "string"
+        },
+        "path": {
+          "$ref": "#/$defs/stringOrNull",
+          "description": "Repo-relative path. Null when the file is not published."
+        },
+        "available": {
+          "type": "boolean"
+        },
+        "lfs": {
+          "type": "boolean",
+          "description": "True when the published file is tracked by Git LFS."
+        },
+        "title": {
+          "$ref": "#/$defs/stringOrNull"
+        },
+        "description": {
+          "$ref": "#/$defs/stringOrNull"
+        },
+        "format": {
+          "$ref": "#/$defs/stringOrNull"
+        },
+        "date": {
+          "$ref": "#/$defs/stringOrNull"
+        },
+        "external_refs": {
+          "$ref": "#/$defs/externalRefs"
+        }
+      }
+    },
+    "repository": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "tree",
+        "xref",
+        "name",
+        "external_refs"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "tree": {
+          "$ref": "#/$defs/tree"
+        },
+        "xref": {
+          "type": "string"
+        },
+        "name": {
+          "$ref": "#/$defs/stringOrNull"
+        },
+        "external_refs": {
+          "$ref": "#/$defs/externalRefs"
+        }
+      }
+    },
+    "meta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "generator",
+        "generated",
+        "generated_note",
+        "sources",
+        "counts"
+      ],
+      "properties": {
+        "schema_version": {
+          "type": "string"
+        },
+        "generator": {
+          "type": "string"
+        },
+        "generated": {
+          "$ref": "#/$defs/stringOrNull",
+          "description": "Latest GEDCOM header date (YYYY-MM-DD), not the clock time, so regeneration is deterministic."
+        },
+        "generated_note": {
+          "type": "string"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "tree",
+              "file",
+              "sha256",
+              "header_date"
+            ],
+            "properties": {
+              "tree": {
+                "$ref": "#/$defs/tree"
+              },
+              "file": {
+                "type": "string"
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "header_date": {
+                "$ref": "#/$defs/stringOrNull"
+              }
+            }
+          }
+        },
+        "counts": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "people",
+            "living_placeholders",
+            "families",
+            "events",
+            "sources",
+            "citations",
+            "media",
+            "media_available",
+            "repositories"
+          ],
+          "properties": {
+            "people": {
+              "type": "integer"
+            },
+            "living_placeholders": {
+              "type": "integer"
+            },
+            "families": {
+              "type": "integer"
+            },
+            "events": {
+              "type": "integer"
+            },
+            "sources": {
+              "type": "integer"
+            },
+            "citations": {
+              "type": "integer"
+            },
+            "media": {
+              "type": "integer"
+            },
+            "media_available": {
+              "type": "integer"
+            },
+            "repositories": {
+              "type": "integer"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -106,3 +106,19 @@ Only commit when the user asks. Do not commit secrets.
 Whenever a GitHub workflow is added, all GitHub Action pins in that workflow
 should be updated to point to the full-length commit SHA of the most recent
 release.
+
+## Family tree data rules
+
+This repository publishes deceased-only genealogy data and is the source for a static family viewer. These rules apply to every coding agent working here.
+
+- **Data is read-only.** Never edit `gedcom/`, `data/family.json`, `ancestry-archive/`, `records/`, or `media/` by hand. `data/family.json` is produced by `scripts/gedcom-to-json.py`. If the data looks wrong, report it; do not patch the output.
+- **Living people stay hidden.** Never un-hide, rename, date, or infer living people. Placeholders named `Living /Private/` stay placeholders. Do not try to identify them from family links, notes, or outside sources.
+- **No tracking.** Never add analytics, third-party trackers, tracking pixels, or external fonts and scripts that phone home.
+- **Don't hotlink Ancestry.** `external_refs` holds URLs for reference only. Do not load images or pages from Ancestry or other external sites. Show media from repo-relative paths only.
+- **Show sources with facts.** Every displayed fact that has citations must show them. Show uncertainty and conflicts honestly: keep approximate dates approximate, and show notes labeled `conflict`, `unverified`, or `flagged` instead of hiding them.
+- **Regenerate the JSON when the GEDCOM changes.** Run `python3 scripts/gedcom-to-json.py`. CI (`.github/workflows/check-family-json.yml`) fails if the committed JSON differs from a fresh conversion.
+- **Media paths and LFS.** Use repo-relative media paths from the JSON. Skip media whose `available` flag is false. Images and binary documents are Git LFS objects, so builds that need media must check out with LFS.
+- **Static site only.** Keep the site static, with no backend, database, accounts, or server-side code.
+- **Accessibility basics.** Use semantic HTML, a logical heading order, keyboard access for every control, visible focus, sufficient contrast, alt text for images, and labels for form fields. Do not rely on color alone to show adopted links, conflicts, or placeholders.
+
+Read [docs/DATA-GUIDE.md](./docs/DATA-GUIDE.md) before using the data, and [docs/UI-BRIEF.md](./docs/UI-BRIEF.md) before building the viewer.

@@ -1,0 +1,62 @@
+# Example only. This file is NOT an active workflow.
+# Copy it to .github/workflows/deploy-pages.yml when the viewer site exists,
+# then adjust the build command and output directory to match the site.
+#
+# It regenerates data/family.json from the published GEDCOMs during the build,
+# so every push to master deploys fresh data. It is host-neutral in spirit:
+# the same build steps work on Cloudflare Pages or any static host, which only
+# need "python3 scripts/gedcom-to-json.py" followed by the site build.
+#
+# ---
+# name: Deploy family viewer
+#
+# on:
+#   push:
+#     branches: [master]
+#   workflow_dispatch:
+#
+# permissions:
+#   contents: read
+#   pages: write
+#   id-token: write
+#
+# concurrency:
+#   group: pages
+#   cancel-in-progress: false
+#
+# jobs:
+#   build:
+#     runs-on: ubuntu-latest
+#     steps:
+#       - name: Check out repository with media
+#         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+#         with:
+#           lfs: true
+#
+#       - name: Set up Python
+#         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+#         with:
+#           python-version: '3.12'
+#
+#       - name: Regenerate family JSON
+#         run: python3 scripts/gedcom-to-json.py
+#
+#       # Replace the next two steps with the site's own build.
+#       # - name: Build site
+#       #   run: npm ci && npm run build
+#       #
+#       # - name: Upload Pages artifact
+#       #   uses: actions/upload-pages-artifact@<full commit SHA> # pin latest release
+#       #   with:
+#       #     path: <build output directory>
+#
+#   deploy:
+#     needs: build
+#     runs-on: ubuntu-latest
+#     environment:
+#       name: github-pages
+#       url: ${{ steps.deployment.outputs.page_url }}
+#     steps:
+#       - name: Deploy to GitHub Pages
+#         id: deployment
+#         uses: actions/deploy-pages@<full commit SHA> # pin latest release

@@ -1242,7 +1242,9 @@
               "external_refs": [
                 "https://www.ancestry.com/search/collections/6224/records/46121018"
               ],
-              "media_ids": [],
+              "media_ids": [
+                "buff:O_BUFJ_8"
+              ],
               "page": "1930 United States Federal Census; Schenectady, Schenectady, New York; ED 44, sheet 1A; 721 Albany St, Samuel Amazon head, Bessie F wife, Anna Leah daughter 7; archivepeople/Maistelman_Bessie_1895_212218918843/record-6224-46121018.jpg (939bd03c3cc9)",
               "source_id": "buff:S_ARCH_B12",
               "text": null
@@ -1267,7 +1269,8 @@
           "event_type": null,
           "label": "Marriage",
           "media_ids": [
-            "buff:O_BUFJ_7"
+            "buff:O_BUFJ_7",
+            "buff:O_BUFJ_8"
           ],
           "notes": [],
           "place": "Albany, Albany, New York, USA",
@@ -2993,7 +2996,9 @@
         },
         {
           "external_refs": [],
-          "media_ids": [],
+          "media_ids": [
+            "patten:O_PATN_19"
+          ],
           "page": "1880 US census, Danielsville, Madison Co., GA, ED 74, page 7, dwelling 40: Patten Susan E, 46, widowed; James P, 19, Son; Henry T, 17, Son; archive Evans_Susan_1832_27574783125/record-6742-12853170.jpg",
           "source_id": "patten:S_GEN_USCENS",
           "text": null
@@ -3932,7 +3937,9 @@
       "citations": [
         {
           "external_refs": [],
-          "media_ids": [],
+          "media_ids": [
+            "patten:O_GERM_25"
+          ],
           "page": "Cedar County, Nebraska, Marriage Record p. 262, 20 May 1903: Ferdinand Wiebelhaus and Anna Mueller; groom father Herman Wiebelhaus, mother Mary A. Peitz; ancestry-archive/patten/people/Mueller_Anna-Maria_1881_162221326851/record-61335-900025813.jpg (image read)",
           "source_id": "patten:S_IRSH_NEMARR",
           "text": null
@@ -3980,7 +3987,9 @@
       "citations": [
         {
           "external_refs": [],
-          "media_ids": [],
+          "media_ids": [
+            "patten:O_GERM_25"
+          ],
           "page": "Cedar County, Nebraska, Marriage Record p. 262, 20 May 1903: Ferdinand Wiebelhaus and Anna Mueller; bride father William Mueller, mother Anna Hachen; ancestry-archive/patten/people/Mueller_Anna-Maria_1881_162221326851/record-61335-900025813.jpg (image read)",
           "source_id": "patten:S_IRSH_NEMARR",
           "text": null
@@ -4620,7 +4629,9 @@
           "citations": [
             {
               "external_refs": [],
-              "media_ids": [],
+              "media_ids": [
+                "patten:O_GERM_25"
+              ],
               "page": "Cedar County, Nebraska, Marriage Record p. 262: Ferdinand Wiebelhaus and Miss Anna Mueller married 20 May 1903 at Constance; witnesses Fred Wiebelhaus and Theresa Mueller; ancestry-archive/patten/people/Mueller_Anna-Maria_1881_162221326851/record-61335-900025813.jpg (image read)",
               "source_id": "patten:S_IRSH_NEMARR",
               "text": null
@@ -4635,7 +4646,9 @@
           },
           "event_type": null,
           "label": "Marriage",
-          "media_ids": [],
+          "media_ids": [
+            "patten:O_GERM_25"
+          ],
           "notes": [
             {
               "kind": "general",
@@ -5000,14 +5013,14 @@
       "xref": "@O_ABER_1@"
     },
     {
-      "available": false,
+      "available": true,
       "date": null,
       "description": null,
       "external_refs": [],
       "format": "jpg",
       "id": "buff:O_BUFJ_10",
-      "lfs": false,
-      "path": null,
+      "lfs": true,
+      "path": "ancestry-archive/buff/people/Maistelman_Herbert-Marvin_1926_212218917654/record-6224-31712470.jpg",
       "title": "1930 census, Albany, Meyer Maistelman household",
       "tree": "buff",
       "xref": "@O_BUFJ_10@"
@@ -5026,14 +5039,14 @@
       "xref": "@O_BUFJ_11@"
     },
     {
-      "available": false,
+      "available": true,
       "date": null,
       "description": null,
       "external_refs": [],
       "format": "jpg",
       "id": "buff:O_BUFJ_12",
-      "lfs": false,
-      "path": null,
+      "lfs": true,
+      "path": "ancestry-archive/buff/people/Maistelman_Herbert-Marvin_1926_212218917654/record-2238-303723047.jpg",
       "title": "WWII draft card, Herbert Marvin Maistelman",
       "tree": "buff",
       "xref": "@O_BUFJ_12@"
@@ -5130,14 +5143,14 @@
       "xref": "@O_BUFJ_7@"
     },
     {
-      "available": false,
+      "available": true,
       "date": null,
       "description": null,
       "external_refs": [],
       "format": "jpg",
       "id": "buff:O_BUFJ_8",
-      "lfs": false,
-      "path": null,
+      "lfs": true,
+      "path": "ancestry-archive/buff/people/Maistelman_Bessie_1895_212218918843/record-6224-46121018.jpg",
       "title": "1930 census, Schenectady, Samuel Amazon household",
       "tree": "buff",
       "xref": "@O_BUFJ_8@"
@@ -5364,14 +5377,14 @@
       "xref": "@O_ESTE_12@"
     },
     {
-      "available": false,
+      "available": true,
       "date": null,
       "description": null,
       "external_refs": [],
       "format": "htm",
       "id": "buff:O_ESTE_126",
       "lfs": false,
-      "path": null,
+      "path": "ancestry-archive/buff/people/Adair_Dr.-James-Robert_1709_212220316984/media-ce5b856a-08eb-4fa9-a2b7-2e56f238d3f9.htm",
       "title": "Last will and testament of James Adair, 1778, transcription",
       "tree": "buff",
       "xref": "@O_ESTE_126@"
@@ -5481,27 +5494,27 @@
       "xref": "@O_ESTE_133@"
     },
     {
-      "available": false,
+      "available": true,
       "date": null,
       "description": null,
       "external_refs": [],
       "format": "jpg",
       "id": "buff:O_ESTE_134",
-      "lfs": false,
-      "path": null,
+      "lfs": true,
+      "path": "ancestry-archive/buff/people/Adair_Dr.-James-Robert_1709_212220316984/media-0e9f2753-cc90-4a6f-85fb-4c34a43b4adb.jpg",
       "title": "The History of the American Indians, 1775",
       "tree": "buff",
       "xref": "@O_ESTE_134@"
     },
     {
-      "available": false,
+      "available": true,
       "date": null,
       "description": null,
       "external_refs": [],
       "format": "jpg",
       "id": "buff:O_ESTE_135",
-      "lfs": false,
-      "path": null,
+      "lfs": true,
+      "path": "ancestry-archive/buff/people/Adair_Dr.-James-Robert_1709_212220316984/media-185190ef-7aaa-43ca-9775-03fc81314a3f.jpg",
       "title": "The History of the American Indians",
       "tree": "buff",
       "xref": "@O_ESTE_135@"
@@ -5520,40 +5533,40 @@
       "xref": "@O_ESTE_136@"
     },
     {
-      "available": false,
+      "available": true,
       "date": null,
       "description": null,
       "external_refs": [],
       "format": "jpg",
       "id": "buff:O_ESTE_137",
-      "lfs": false,
-      "path": null,
+      "lfs": true,
+      "path": "ancestry-archive/buff/people/Adair_Sarah-Anna_1743_212220297486/record-11593-1294.jpg",
       "title": "Kinfolks vol. 2 p. 1261, Dobbs County deed abstract, 1764",
       "tree": "buff",
       "xref": "@O_ESTE_137@"
     },
     {
-      "available": false,
+      "available": true,
       "date": null,
       "description": null,
       "external_refs": [],
       "format": "pdf",
       "id": "buff:O_ESTE_138",
-      "lfs": false,
-      "path": null,
+      "lfs": true,
+      "path": "ancestry-archive/buff/people/Adair_Sarah-Anna_1743_212220297486/media-ba52a230-bc21-49b7-8173-fdf27d726ef3.pdf",
       "title": "Shalom, and Hey Y'all, includes copy of James Adair's will",
       "tree": "buff",
       "xref": "@O_ESTE_138@"
     },
     {
-      "available": false,
+      "available": true,
       "date": null,
       "description": null,
       "external_refs": [],
       "format": "jpg",
       "id": "buff:O_ESTE_139",
-      "lfs": false,
-      "path": null,
+      "lfs": true,
+      "path": "ancestry-archive/buff/people/Adair_Sarah-Anna_1743_212220297486/media-4440c539-a3a9-4b12-bc68-c4438a30feb7.jpg",
       "title": "Adair family marker (Joseph Adair and others; not Sarah Anna's own stone)",
       "tree": "buff",
       "xref": "@O_ESTE_139@"
@@ -7119,27 +7132,27 @@
       "xref": "@O_MCTY_90@"
     },
     {
-      "available": false,
+      "available": true,
       "date": null,
       "description": null,
       "external_refs": [],
       "format": "htm",
       "id": "buff:O_MCTY_92",
       "lfs": false,
-      "path": null,
+      "path": "ancestry-archive/buff/people/Linebarger_Frederick-Middleton_1824_212453420757/media-83a28b57-accb-4711-8c88-e1aa0e248cd0.htm",
       "title": "Youngest children (story)",
       "tree": "buff",
       "xref": "@O_MCTY_92@"
     },
     {
-      "available": false,
+      "available": true,
       "date": null,
       "description": null,
       "external_refs": [],
       "format": "jpg",
       "id": "buff:O_MCTY_93",
-      "lfs": false,
-      "path": null,
+      "lfs": true,
+      "path": "ancestry-archive/buff/people/Linebarger_Frederick-Middleton_1824_212453420757/record-60090-556964.jpg",
       "title": "NC death certificate of daughter Marry Ann L. Blalock, 1928 (same image filed under Frederick and Lavina)",
       "tree": "buff",
       "xref": "@O_MCTY_93@"
@@ -8861,14 +8874,14 @@
       "xref": "@O_GERM_24@"
     },
     {
-      "available": false,
+      "available": true,
       "date": null,
       "description": null,
       "external_refs": [],
       "format": "jpg",
       "id": "patten:O_GERM_25",
-      "lfs": false,
-      "path": null,
+      "lfs": true,
+      "path": "ancestry-archive/patten/people/Mueller_Anna-Maria_1881_162221326851/record-61335-900025813.jpg",
       "title": "Cedar County, Nebraska, marriage record p. 262, Ferdinand Wiebelhaus and Anna Mueller, 20 May 1903",
       "tree": "patten",
       "xref": "@O_GERM_25@"
@@ -9173,14 +9186,14 @@
       "xref": "@O_IRSH_11@"
     },
     {
-      "available": false,
+      "available": true,
       "date": null,
       "description": null,
       "external_refs": [],
       "format": "jpg",
       "id": "patten:O_IRSH_12",
-      "lfs": false,
-      "path": null,
+      "lfs": true,
+      "path": "records/ancestry/patten/john-j-duggan/John_J_Duggan_1880_United_States_Federal_Census_4242288-00028.jpg",
       "title": "1880 US Census, South Amboy, NJ, ED 144, p. 34, John Dugan household",
       "tree": "patten",
       "xref": "@O_IRSH_12@"
@@ -9498,14 +9511,14 @@
       "xref": "@O_PATN_18@"
     },
     {
-      "available": false,
+      "available": true,
       "date": null,
       "description": null,
       "external_refs": [],
       "format": "jpg",
       "id": "patten:O_PATN_19",
-      "lfs": false,
-      "path": null,
+      "lfs": true,
+      "path": "ancestry-archive/patten/people/Evans_Susan_1832_27574783125/record-6742-12853170.jpg",
       "title": "1880 census, Susan E Patten household",
       "tree": "patten",
       "xref": "@O_PATN_19@"
@@ -9576,14 +9589,14 @@
       "xref": "@O_PATN_25@"
     },
     {
-      "available": false,
+      "available": true,
       "date": null,
       "description": null,
       "external_refs": [],
       "format": "jpg",
       "id": "patten:O_PATN_26",
-      "lfs": false,
-      "path": null,
+      "lfs": true,
+      "path": "ancestry-archive/patten/people/Carithers_Walton-Walt-Monroe_1849_1836718292/record-2562-217850.jpg",
       "title": "Georgia death certificate 8991, W M Carithers",
       "tree": "patten",
       "xref": "@O_PATN_26@"
@@ -9779,7 +9792,7 @@
       "living_placeholders": 52,
       "living_published": 0,
       "media": 393,
-      "media_available": 275,
+      "media_available": 290,
       "people": 266,
       "repositories": 3,
       "sources": 228
@@ -30301,7 +30314,9 @@
             "external_refs": [
               "https://www.ancestry.com/search/collections/6224/records/46121018"
             ],
-            "media_ids": [],
+            "media_ids": [
+              "buff:O_BUFJ_8"
+            ],
             "page": "1930 United States Federal Census; Schenectady, Schenectady, New York; ED 44, sheet 1A; 721 Albany St, Samuel Amazon head, Bessie F wife, Anna Leah daughter 7; archivepeople/Maistelman_Bessie_1895_212218918843/record-6224-46121018.jpg (939bd03c3cc9); Anna Leah Amazon, daughter, age 7, b.New York",
             "source_id": "buff:S_ARCH_B12",
             "text": null
@@ -30351,7 +30366,9 @@
             "external_refs": [
               "https://www.ancestry.com/search/collections/6224/records/46121018"
             ],
-            "media_ids": [],
+            "media_ids": [
+              "buff:O_BUFJ_8"
+            ],
             "page": "1930 United States Federal Census; Schenectady, Schenectady, New York; ED 44, sheet 1A; 721 Albany St, Samuel Amazon head, Bessie F wife, Anna Leah daughter 7; archivepeople/Maistelman_Bessie_1895_212218918843/record-6224-46121018.jpg (939bd03c3cc9); Anna Leah Amazon, daughter, age 7, b.New York",
             "source_id": "buff:S_ARCH_B12",
             "text": null
@@ -30388,7 +30405,9 @@
               "external_refs": [
                 "https://www.ancestry.com/search/collections/6224/records/46121018"
               ],
-              "media_ids": [],
+              "media_ids": [
+                "buff:O_BUFJ_8"
+              ],
               "page": "1930 United States Federal Census; Schenectady, Schenectady, New York; ED 44, sheet 1A; 721 Albany St, Samuel Amazon head, Bessie F wife, Anna Leah daughter 7; archivepeople/Maistelman_Bessie_1895_212218918843/record-6224-46121018.jpg (939bd03c3cc9); Anna Leah Amazon, daughter, age 7, b.New York",
               "source_id": "buff:S_ARCH_B12",
               "text": null
@@ -30403,7 +30422,9 @@
           },
           "event_type": null,
           "label": "Birth",
-          "media_ids": [],
+          "media_ids": [
+            "buff:O_BUFJ_8"
+          ],
           "notes": [],
           "place": "New York, USA",
           "sort_key": "1923-00-00",
@@ -30483,7 +30504,9 @@
             "external_refs": [
               "https://www.ancestry.com/search/collections/2238/records/303723047"
             ],
-            "media_ids": [],
+            "media_ids": [
+              "buff:O_BUFJ_12"
+            ],
             "page": "U.S., World War II Draft Cards Young Men, 1940-1947; Herbert Marvin Maistelman, born 6 Dec 1926, Albany, N.Y.; 925 Third St, Rensselaer; person who will always know his address: MeyerMaistelman, same address; archive people/Maistelman_Herbert-Marvin_1926_212218917654/record-2238-303723047.jpg (e96d22497625)",
             "source_id": "buff:S_ARCH_B09",
             "text": null
@@ -30534,7 +30557,9 @@
             "external_refs": [
               "https://www.ancestry.com/search/collections/2238/records/303723047"
             ],
-            "media_ids": [],
+            "media_ids": [
+              "buff:O_BUFJ_12"
+            ],
             "page": "U.S., World War II Draft Cards Young Men, 1940-1947; Herbert Marvin Maistelman, born 6 Dec 1926, Albany, N.Y.; 925 Third St, Rensselaer; person who will always know his address: MeyerMaistelman, same address; archive people/Maistelman_Herbert-Marvin_1926_212218917654/record-2238-303723047.jpg (e96d22497625)",
             "source_id": "buff:S_ARCH_B09",
             "text": null
@@ -30571,7 +30596,9 @@
               "external_refs": [
                 "https://www.ancestry.com/search/collections/2238/records/303723047"
               ],
-              "media_ids": [],
+              "media_ids": [
+                "buff:O_BUFJ_12"
+              ],
               "page": "U.S., World War II Draft Cards Young Men, 1940-1947; Herbert Marvin Maistelman, born 6 Dec 1926, Albany, N.Y.; 925 Third St, Rensselaer; person who will always know his address: MeyerMaistelman, same address; archive people/Maistelman_Herbert-Marvin_1926_212218917654/record-2238-303723047.jpg (e96d22497625)",
               "source_id": "buff:S_ARCH_B09",
               "text": null
@@ -30586,7 +30613,9 @@
           },
           "event_type": null,
           "label": "Birth",
-          "media_ids": [],
+          "media_ids": [
+            "buff:O_BUFJ_12"
+          ],
           "notes": [],
           "place": "Albany, Albany, New York, USA",
           "sort_key": "1926-12-06",
@@ -30600,7 +30629,9 @@
               "external_refs": [
                 "https://www.ancestry.com/search/collections/6224/records/31712470"
               ],
-              "media_ids": [],
+              "media_ids": [
+                "buff:O_BUFJ_10"
+              ],
               "page": "1930 United States Federal Census; Albany, Albany, New York; ED 89, sheet 10B; 299 Central Ave, Meyer Maistelman head, Marian wife, Evelyn daughter, Moe son 3, Ruth Rosenberg sister-in-law;archive people/Maistelman_Herbert-Marvin_1926_212218917654/record-6224-31712470.jpg (0191d8f9d265); listed as Moe, son,age 3",
               "source_id": "buff:S_ARCH_B12",
               "text": null
@@ -30615,7 +30646,9 @@
           },
           "event_type": null,
           "label": "Residence",
-          "media_ids": [],
+          "media_ids": [
+            "buff:O_BUFJ_10"
+          ],
           "notes": [],
           "place": "Albany, Albany, New York, USA",
           "sort_key": "1930-00-00",
@@ -31713,7 +31746,9 @@
             "external_refs": [
               "https://www.ancestry.com/search/collections/6224/records/46121018"
             ],
-            "media_ids": [],
+            "media_ids": [
+              "buff:O_BUFJ_8"
+            ],
             "page": "1930 United States Federal Census; Schenectady, Schenectady, New York; ED 44, sheet 1A; 721 Albany St, Samuel Amazon head, Bessie F wife, Anna Leah daughter 7; archivepeople/Maistelman_Bessie_1895_212218918843/record-6224-46121018.jpg (939bd03c3cc9); Samuel Amazon, head, age 31, b. Poland",
             "source_id": "buff:S_ARCH_B12",
             "text": null
@@ -31746,7 +31781,9 @@
             "external_refs": [
               "https://www.ancestry.com/search/collections/6224/records/46121018"
             ],
-            "media_ids": [],
+            "media_ids": [
+              "buff:O_BUFJ_8"
+            ],
             "page": "1930 United States Federal Census; Schenectady, Schenectady, New York; ED 44, sheet 1A; 721 Albany St, Samuel Amazon head, Bessie F wife, Anna Leah daughter 7; archivepeople/Maistelman_Bessie_1895_212218918843/record-6224-46121018.jpg (939bd03c3cc9); Samuel Amazon, head, age 31, b. Poland",
             "source_id": "buff:S_ARCH_B12",
             "text": null
@@ -31779,7 +31816,9 @@
               "external_refs": [
                 "https://www.ancestry.com/search/collections/6224/records/46121018"
               ],
-              "media_ids": [],
+              "media_ids": [
+                "buff:O_BUFJ_8"
+              ],
               "page": "1930 United States Federal Census; Schenectady, Schenectady, New York; ED 44, sheet 1A; 721 Albany St, Samuel Amazon head, Bessie F wife, Anna Leah daughter 7; archivepeople/Maistelman_Bessie_1895_212218918843/record-6224-46121018.jpg (939bd03c3cc9); Samuel Amazon, head, age 31, b. Poland",
               "source_id": "buff:S_ARCH_B12",
               "text": null
@@ -31794,7 +31833,9 @@
           },
           "event_type": null,
           "label": "Birth",
-          "media_ids": [],
+          "media_ids": [
+            "buff:O_BUFJ_8"
+          ],
           "notes": [],
           "place": "Poland",
           "sort_key": "1899-00-00",
@@ -33074,7 +33115,9 @@
         "citations": [
           {
             "external_refs": [],
-            "media_ids": [],
+            "media_ids": [
+              "buff:O_ESTE_137"
+            ],
             "page": "Kinfolks, vol. 2, p. 1261, abstract of Dobbs County deed, 22 Nov 1764: William McTyer and Sarah Ann McTyer his wife conveyed land granted 5 Dec 1763 to Sarah Ann McTyre by James Adair (imageread); archive Adair_Sarah-Anna_1743_212220297486/record-11593-1294.jpg",
             "source_id": "buff:S_ESTE_11",
             "text": null
@@ -65907,7 +65950,9 @@
         "citations": [
           {
             "external_refs": [],
-            "media_ids": [],
+            "media_ids": [
+              "patten:O_GERM_25"
+            ],
             "page": "Cedar County, Nebraska, marriage record, 20 May 1903, Ferdinand Wiebelhaus and Anna Mueller, Marriage Record p. 262: groom father's name Herman Wiebelhaus; ancestry-archive/patten/people/Mueller_Anna-Maria_1881_162221326851/record-61335-900025813.jpg (image read)",
             "source_id": "patten:S_IRSH_NEMARR",
             "text": null
@@ -66079,7 +66124,9 @@
           "citations": [
             {
               "external_refs": [],
-              "media_ids": [],
+              "media_ids": [
+                "patten:O_GERM_25"
+              ],
               "page": "Cedar County, Nebraska, marriage record, 20 May 1903, p. 262: mother's maiden name Mary A. Peitz; ancestry-archive/patten/people/Mueller_Anna-Maria_1881_162221326851/record-61335-900025813.jpg (image read)",
               "source_id": "patten:S_IRSH_NEMARR",
               "text": null
@@ -66250,7 +66297,9 @@
           },
           {
             "external_refs": [],
-            "media_ids": [],
+            "media_ids": [
+              "patten:O_GERM_25"
+            ],
             "page": "Cedar County, Nebraska, marriage record, 20 May 1903, Ferdinand Wiebelhaus and Anna Mueller, p. 262: groom mother's maiden name Mary A. Peitz; ancestry-archive/patten/people/Mueller_Anna-Maria_1881_162221326851/record-61335-900025813.jpg (image read)",
             "source_id": "patten:S_IRSH_NEMARR",
             "text": null
@@ -66554,7 +66603,9 @@
         "citations": [
           {
             "external_refs": [],
-            "media_ids": [],
+            "media_ids": [
+              "patten:O_GERM_25"
+            ],
             "page": "Cedar County, Nebraska, marriage record, 20 May 1903, Ferdinand Wiebelhaus and Anna Mueller, p. 262: bride father's name William Mueller; ancestry-archive/patten/people/Mueller_Anna-Maria_1881_162221326851/record-61335-900025813.jpg (image read)",
             "source_id": "patten:S_IRSH_NEMARR",
             "text": null
@@ -66600,7 +66651,9 @@
         "citations": [
           {
             "external_refs": [],
-            "media_ids": [],
+            "media_ids": [
+              "patten:O_GERM_25"
+            ],
             "page": "Cedar County, Nebraska, marriage record, 20 May 1903, Ferdinand Wiebelhaus and Anna Mueller, p. 262: bride mother's maiden name Anna Hachen; ancestry-archive/patten/people/Mueller_Anna-Maria_1881_162221326851/record-61335-900025813.jpg (image read)",
             "source_id": "patten:S_IRSH_NEMARR",
             "text": null
@@ -67021,8 +67074,10 @@
         "citations": [
           {
             "external_refs": [],
-            "media_ids": [],
-            "page": "1880 US Census, South Amboy, Middlesex, NJ, ED 144, p. 34, line 18: Timothy Dugan, 12, born New Jersey. Image: [local file not published]",
+            "media_ids": [
+              "patten:O_IRSH_12"
+            ],
+            "page": "1880 US Census, South Amboy, Middlesex, NJ, ED 144, p. 34, line 18: Timothy Dugan, 12, born New Jersey. Image: records/ancestry/patten/john-j-duggan/John_J_Duggan_1880_United_States_Federal_Census_4242288-00028.jpg",
             "source_id": "patten:S_2081925444",
             "text": null
           }
@@ -67050,8 +67105,10 @@
         "citations": [
           {
             "external_refs": [],
-            "media_ids": [],
-            "page": "1880 US Census, South Amboy, Middlesex, NJ, ED 144, p. 34 (p. 498B stamped), dwelling 284, family 347, line 18: Timothy Dugan, 12, son. Image: [local file not published]",
+            "media_ids": [
+              "patten:O_IRSH_12"
+            ],
+            "page": "1880 US Census, South Amboy, Middlesex, NJ, ED 144, p. 34 (p. 498B stamped), dwelling 284, family 347, line 18: Timothy Dugan, 12, son. Image: records/ancestry/patten/john-j-duggan/John_J_Duggan_1880_United_States_Federal_Census_4242288-00028.jpg",
             "source_id": "patten:S_2081925444",
             "text": null
           }
@@ -67093,8 +67150,10 @@
           "citations": [
             {
               "external_refs": [],
-              "media_ids": [],
-              "page": "1880 US Census, South Amboy, Middlesex, NJ, ED 144, p. 34, line 18: Timothy Dugan, 12, born New Jersey. Image: [local file not published]",
+              "media_ids": [
+                "patten:O_IRSH_12"
+              ],
+              "page": "1880 US Census, South Amboy, Middlesex, NJ, ED 144, p. 34, line 18: Timothy Dugan, 12, born New Jersey. Image: records/ancestry/patten/john-j-duggan/John_J_Duggan_1880_United_States_Federal_Census_4242288-00028.jpg",
               "source_id": "patten:S_2081925444",
               "text": null
             }
@@ -67108,7 +67167,9 @@
           },
           "event_type": null,
           "label": "Birth",
-          "media_ids": [],
+          "media_ids": [
+            "patten:O_IRSH_12"
+          ],
           "notes": [],
           "place": "New Jersey, USA",
           "sort_key": "1868-00-00",
@@ -70418,7 +70479,9 @@
           "citations": [
             {
               "external_refs": [],
-              "media_ids": [],
+              "media_ids": [
+                "patten:O_PATN_19"
+              ],
               "page": "1880 US census, Danielsville (204th Militia District), Madison Co., GA, ED 74, page 7, dwelling 40: Patten Susan E, 46, head, widowed; James P, 19, Son; Henry T, 17, Son; archive Evans_Susan_1832_27574783125/record-6742-12853170.jpg(image read); James P, 19, Son",
               "source_id": "patten:S_GEN_USCENS",
               "text": null
@@ -70433,7 +70496,9 @@
           },
           "event_type": null,
           "label": "Residence",
-          "media_ids": [],
+          "media_ids": [
+            "patten:O_PATN_19"
+          ],
           "notes": [],
           "place": "Danielsville, Madison County, Georgia, USA",
           "sort_key": "1880-00-00",
@@ -73929,7 +73994,9 @@
         "citations": [
           {
             "external_refs": [],
-            "media_ids": [],
+            "media_ids": [
+              "patten:O_GERM_25"
+            ],
             "page": "Cedar County, Nebraska, Marriage Record p. 262, 20 May 1903: Ferdinand Wiebelhaus and Anna Mueller; bride Anna Mueller; ancestry-archive/patten/people/Mueller_Anna-Maria_1881_162221326851/record-61335-900025813.jpg (image read)",
             "source_id": "patten:S_IRSH_NEMARR",
             "text": null

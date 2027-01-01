@@ -267,6 +267,7 @@ export function makeFixture() {
     }),
     person('buff:I_GGF_16', 'buff', {
       sex: 'M',
+      spouse_families: ['buff:F_GP_1'],
       name: {
         full: 'Grandfather Woodbery',
         gedcom: 'Grandfather /Woodbery/',
@@ -468,6 +469,7 @@ export function makeFixture() {
     }),
     family('buff:F_GP_1', 'buff', {
       husband: 'buff:I_GGF_16',
+      children: [{ id: 'buff:I_GF_6', pedigree: 'birth', citations: [] }],
     }),
     family('patten:F_PAT_1', 'patten', {
       husband: 'patten:I_PAT_R',

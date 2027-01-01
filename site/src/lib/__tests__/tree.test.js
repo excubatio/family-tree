@@ -83,7 +83,8 @@ describe('descendantCount', () => {
 describe('findTreeRoot', () => {
   it('picks the person with the most descendants, skipping placeholders', () => {
     const buffPeople = data.people.filter((p) => p.tree === 'buff');
-    expect(findTreeRoot(buffPeople, getPerson, getFamily).id).toBe('buff:I_GF_6');
+    // Grandfather Woodbery tops the buff counts with three descendants.
+    expect(findTreeRoot(buffPeople, getPerson, getFamily).id).toBe('buff:I_GGF_16');
   });
 
   it('breaks ties by earliest birth', () => {

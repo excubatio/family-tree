@@ -1,0 +1,97 @@
+import { describe, expect, it } from 'vitest';
+import { makeFixture } from '@/test/fixture';
+import { toSlimTree } from '@/lib/slimTree';
+import {
+  buildChartLayout,
+  centerTransform,
+  NODE_H,
+  NODE_W,
+  ROW_GAP,
+  STUB_W,
+} from '@/lib/chartLayout';
+
+const tree = toSlimTree(makeFixture().data);
+const maps = {
+  people: new Map(tree.people.map((person) => [person.i, person])),
+  families: new Map(tree.families.map((family) => [family.i, family])),
+};
+
+function layoutFor(focusId) {
+  return buildChartLayout(focusId, maps);
+}
+
+describe('buildChartLayout', () => {
+  it('places ancestors above, spouses beside, and children below the focus', () => {
+    const layout = layoutFor('buff:I_EDW_1');
+    const node = (id) => layout.nodes.find((candidate) => candidate.id === id);
+
+    const focus = node('buff:I_EDW_1');
+    const father = node('buff:I_GF_6');
+    const mother = node('buff:I_GM_7');
+    const grandfather = node('buff:I_GGF_16');
+    const spouse = node('buff:I_PRIV_9');
+    const child = node('buff:I_LIV_3');
+
+    expect(focus).toBeTruthy();
+    expect(father.cy).toBeLessThan(focus.cy);
+    expect(mother.cy).toBeLessThan(focus.cy);
+    expect(grandfather.cy).toBeLessThan(father.cy);
+    expect(spouse.cy).toBe(focus.cy);
+    expect(child.cy).toBeGreaterThan(focus.cy);
+
+    // Couples sit side by side; parents sit apart in their generation row.
+    expect(Math.abs(spouse.cx - focus.cx)).toBeGreaterThan(NODE_W / 2);
+    expect(Math.abs(mother.cx - father.cx)).toBeGreaterThan(NODE_W);
+  });
+
+  it('renders living placeholders as small unnamed stubs with no years', () => {
+    const layout = layoutFor('buff:I_EDW_1');
+    const spouse = layout.nodes.find((candidate) => candidate.id === 'buff:I_PRIV_9');
+    expect(spouse.stub).toBe(true);
+    expect(spouse.w).toBe(STUB_W);
+    expect(spouse.person.n).toBe('Living');
+    expect(spouse.person.y).toBeNull();
+  });
+
+  it('keeps adopted parents on the canvas with adopted edges', () => {
+    const layout = layoutFor('buff:I_JEN_2');
+    const adoptive = layout.nodes.find((candidate) => candidate.id === 'buff:I_AF_12');
+    expect(adoptive).toBeTruthy();
+    expect(layout.edges.some((edge) => edge.kind === 'adopted')).toBe(true);
+  });
+
+  it('normalizes every node into non-negative coordinates', () => {
+    const layout = layoutFor('buff:I_EDW_1');
+    expect(layout.nodes.length).toBeGreaterThan(3);
+    for (const node of layout.nodes) {
+      expect(node.x).toBeGreaterThanOrEqual(0);
+      expect(node.y).toBeGreaterThanOrEqual(0);
+    }
+    expect(layout.bounds.width).toBeGreaterThan(NODE_W);
+    expect(layout.bounds.height).toBeGreaterThan(NODE_H + ROW_GAP);
+    for (const edge of layout.edges) {
+      expect(edge.d).toMatch(/^M /);
+    }
+  });
+
+  it('returns null for an unknown focus person', () => {
+    expect(layoutFor('buff:NOPE')).toBeNull();
+    expect(layoutFor(null)).toBeNull();
+  });
+});
+
+describe('centerTransform', () => {
+  it('centers a node in the viewport at the given scale', () => {
+    const node = { cx: 100, cy: 50 };
+    expect(centerTransform(node, 800, 600, 2)).toEqual({
+      x: 800 / 2 - 200,
+      y: 600 / 2 - 100,
+      k: 2,
+    });
+  });
+
+  it('keeps scale 1 by default', () => {
+    const node = { cx: 0, cy: 0 };
+    expect(centerTransform(node, 1000, 500)).toEqual({ x: 500, y: 250, k: 1 });
+  });
+});

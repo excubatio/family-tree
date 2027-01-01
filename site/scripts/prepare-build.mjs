@@ -5,9 +5,10 @@
  * static folder that any host can serve — GitHub Pages project paths or
  * Cloudflare Pages at a domain root (issue #1: host-neutral build).
  */
-import { cp, mkdir, readFile, stat } from 'node:fs/promises';
+import { cp, mkdir, readFile, stat, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { toSlimTree } from '../src/lib/slimTree.js';
 
 const siteDir = fileURLToPath(new URL('..', import.meta.url));
 const repoRoot = path.resolve(siteDir, '..');
@@ -22,6 +23,10 @@ const family = JSON.parse(await readFile(path.join(repoRoot, 'data', 'family.jso
 
 await mkdir(path.join(distDir, 'data'), { recursive: true });
 await cp(path.join(repoRoot, 'data', 'family.json'), path.join(distDir, 'data', 'family.json'));
+
+// The slim tree payload the chart renders from on first paint (~30 KB raw,
+// ~5 KB gzipped) — chart-first loading (issue #15).
+await writeFile(path.join(distDir, 'data', 'tree.json'), JSON.stringify(toSlimTree(family)));
 
 let copied = 0;
 let skippedMissing = 0;

@@ -9863,8 +9863,8 @@
   ],
   "meta": {
     "counts": {
-      "citations": 3015,
-      "events": 1086,
+      "citations": 3017,
+      "events": 1087,
       "families": 77,
       "living_placeholders": 52,
       "living_published": 0,
@@ -9872,7 +9872,7 @@
       "media_available": 291,
       "people": 267,
       "repositories": 3,
-      "sources": 234
+      "sources": 235
     },
     "generated": "2026-12-30",
     "generated_note": "Date from the GEDCOM headers, not the clock, so output is reproducible.",
@@ -9882,7 +9882,7 @@
       {
         "file": "gedcom/Buff-verified.ged",
         "header_date": "2026-12-30",
-        "sha256": "2c03511fa96c3c42ca4a33d7f99556ae6875fe9595efe0f012599ff9a1cee0df",
+        "sha256": "9459e6a50260dc1703c007a6338db5a068663abf1e854cc95c16f2ece8fbd384",
         "tree": "buff"
       },
       {
@@ -14202,6 +14202,15 @@
             "page": "Jacob Buff, 22 Feb 1940, age 86, certificate 8472",
             "source_id": "buff:S-NY-death-1940",
             "text": null
+          },
+          {
+            "external_refs": [
+              "https://images.findagrave.com/photos/2026/310/124810354_a428a16c-c198-41b8-b01d-f27bfb03d28e.jpeg"
+            ],
+            "media_ids": [],
+            "page": "Newspaper clipping \"Funeral Conducted For Veteran Tailor\", inferred date 22 Feb 1940; newspaper and page not shown; Find a Grave memorial 124810354, photo 353978851. Jacob Buff, retired veteran Rochester tailor, died at 6:30 a.m. today at Highland Hospital after a brief illness; funeral this afternoon at his home, 129 Kelly (street print resembles \"Keily\").",
+            "source_id": "buff:S_JACOB_FUNERAL_1940",
+            "text": null
           }
         ],
         "date": "22 Feb 1940",
@@ -14620,6 +14629,40 @@
           "value": "Coat finisher"
         },
         {
+          "address": "129 Kelly",
+          "citations": [
+            {
+              "external_refs": [
+                "https://images.findagrave.com/photos/2026/310/124810354_a428a16c-c198-41b8-b01d-f27bfb03d28e.jpeg"
+              ],
+              "media_ids": [],
+              "page": "Newspaper clipping \"Funeral Conducted For Veteran Tailor\", inferred date 22 Feb 1940; newspaper and page not shown; Find a Grave memorial 124810354, photo 353978851. Jacob Buff, retired veteran Rochester tailor, died at 6:30 a.m. today at Highland Hospital after a brief illness; funeral this afternoon at his home, 129 Kelly (street print resembles \"Keily\").",
+              "source_id": "buff:S_JACOB_FUNERAL_1940",
+              "text": null
+            }
+          ],
+          "date": "22 Feb 1940",
+          "date_parsed": {
+            "end": null,
+            "precision": "day",
+            "qualifier": "exact",
+            "sort": "1940-02-22"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Funeral clipping calls this his home, where the funeral was to be held. The house number 129 is clear; the printed street name resembles \"Keily\" and is read as Kelly, where Jacob previously lived at 121 and 127."
+            }
+          ],
+          "place": "Rochester, Monroe, New York, USA",
+          "sort_key": "1940-02-22",
+          "type": "RESI",
+          "value": null
+        },
+        {
           "address": null,
           "citations": [
             {
@@ -14656,6 +14699,15 @@
               "page": "Jacob Buff, 22 Feb 1940, age 86, certificate 8472",
               "source_id": "buff:S-NY-death-1940",
               "text": null
+            },
+            {
+              "external_refs": [
+                "https://images.findagrave.com/photos/2026/310/124810354_a428a16c-c198-41b8-b01d-f27bfb03d28e.jpeg"
+              ],
+              "media_ids": [],
+              "page": "Newspaper clipping \"Funeral Conducted For Veteran Tailor\", inferred date 22 Feb 1940; newspaper and page not shown; Find a Grave memorial 124810354, photo 353978851. Jacob Buff, retired veteran Rochester tailor, died at 6:30 a.m. today at Highland Hospital after a brief illness; funeral this afternoon at his home, 129 Kelly (street print resembles \"Keily\").",
+              "source_id": "buff:S_JACOB_FUNERAL_1940",
+              "text": null
             }
           ],
           "date": "22 Feb 1940",
@@ -14668,7 +14720,12 @@
           "event_type": null,
           "label": "Death",
           "media_ids": [],
-          "notes": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Died at 6:30 a.m. at Highland Hospital, Rochester, after a brief illness. His funeral was to be held that afternoon at his home. Contemporary newspaper clipping; newspaper and page unidentified."
+            }
+          ],
           "place": "Rochester, New York, USA",
           "sort_key": "1940-02-22",
           "type": "DEAT",
@@ -79135,6 +79192,21 @@
       "title": "New York, Monroe County, Declarations of Intention, 1904-1906",
       "tree": "buff",
       "xref": "@S_HYMAN_1906@"
+    },
+    {
+      "author": null,
+      "external_refs": [],
+      "id": "buff:S_JACOB_FUNERAL_1940",
+      "notes": [],
+      "publication": "Unidentified newspaper and page; inferred publication date 22 Feb 1940; photograph on Find a Grave memorial 124810354",
+      "repository_ids": [],
+      "supports": [
+        "buff:I212202000719"
+      ],
+      "text": null,
+      "title": "Newspaper clipping \"Funeral Conducted For Veteran Tailor\", Jacob Buff, 1940",
+      "tree": "buff",
+      "xref": "@S_JACOB_FUNERAL_1940@"
     },
     {
       "author": "JewishGen International Jewish Cemetery Project",

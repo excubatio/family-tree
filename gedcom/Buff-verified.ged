@@ -1076,6 +1076,9 @@
 3 PAGE Hebrew inscription 'Yaakov bar Avraham Binyamin', d. 12 Adar I 5700 (Feb 1940); English 'Father Jacob Buff 1854-1940'; photo from [Private]; Find a Grave memorial 124810354
 2 SOUR @S-NY-death-1940@
 3 PAGE Jacob Buff, 22 Feb 1940, age 86, certificate 8472
+2 NOTE Died at 6:30 a.m. at Highland Hospital, Rochester, after a brief illness. His funeral was to be held that afternoon at his home. Contemporary newspaper clipping; newspaper and page unidentified.
+2 SOUR @S_JACOB_FUNERAL_1940@
+3 PAGE Newspaper clipping "Funeral Conducted For Veteran Tailor", inferred date 22 Feb 1940; newspaper and page not shown; Find a Grave memorial 124810354, photo 353978851. Jacob Buff, retired veteran Rochester tailor, died at 6:30 a.m. today at Highland Hospital after a brief illness; funeral this afternoon at his home, 129 Kelly (street print resembles "Keily"). https://images.findagrave.com/photos/2026/310/124810354_a428a16c-c198-41b8-b01d-f27bfb03d28e.jpeg
 1 BURI
 2 PLAC Rochester, Monroe County, New York, United States of America
 2 SOUR @S598763290@
@@ -1131,6 +1134,13 @@
 2 NOTE Listed as Yacov Buff, storekeeper at 240 Joseph Ave, res 29 Edward.
 2 SOUR @S_ARCH_B15@
 3 PAGE 1927 Rochester, NY City Directory, p. 608 (record-2469-1210585637 image)
+1 RESI
+2 DATE 22 Feb 1940
+2 PLAC Rochester, Monroe, New York, USA
+2 ADDR 129 Kelly
+2 NOTE Funeral clipping calls this his home, where the funeral was to be held. The house number 129 is clear; the printed street name resembles "Keily" and is read as Kelly, where Jacob previously lived at 121 and 127.
+2 SOUR @S_JACOB_FUNERAL_1940@
+3 PAGE Newspaper clipping "Funeral Conducted For Veteran Tailor", inferred date 22 Feb 1940; newspaper and page not shown; Find a Grave memorial 124810354, photo 353978851. Jacob Buff, retired veteran Rochester tailor, died at 6:30 a.m. today at Highland Hospital after a brief illness; funeral this afternoon at his home, 129 Kelly (street print resembles "Keily"). https://images.findagrave.com/photos/2026/310/124810354_a428a16c-c198-41b8-b01d-f27bfb03d28e.jpeg
 0 @I212202000721@ INDI
 1 NAME Mariam /Buff/
 2 GIVN Mariam
@@ -9765,4 +9775,8 @@
 1 TITL JewishGen Online Worldwide Burial Registry (JOWBR)
 1 AUTH JewishGen International Jewish Cemetery Project
 1 PUBL JewishGen, https://www.jewishgen.org/
+0 @S_JACOB_FUNERAL_1940@ SOUR
+1 TITL Newspaper clipping "Funeral Conducted For Veteran Tailor", Jacob Buff, 1940
+1 PUBL Unidentified newspaper and page; inferred publication date 22 Feb 1940; photograph on Find a Grave memorial 124810354
+1 _URL https://images.findagrave.com/photos/2026/310/124810354_a428a16c-c198-41b8-b01d-f27bfb03d28e.jpeg
 0 TRLR

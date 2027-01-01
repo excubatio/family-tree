@@ -8,3 +8,10 @@ package-lock.json
 
 # Generated JSON is written by scripts/gedcom-to-json.py; keep its exact formatting.
 data/*.json
+
+# Read-only archive content (AGENTS.md): generated data, records, and media
+# are never edited by hand, including by formatters.
+ancestry-archive
+gedcom
+media
+records

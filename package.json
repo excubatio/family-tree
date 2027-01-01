@@ -1,11 +1,19 @@
 {
+  "type": "module",
   "scripts": {
-    "lint": "npm run lint:prettier && npm run lint:markdown && npm run lint:yaml",
+    "lint": "npm run lint:prettier && npm run lint:markdown && npm run lint:yaml && npm run lint:eslint",
     "lint:prettier": "prettier --check .",
     "lint:markdown": "markdownlint-cli2 \"**/*.md\" \"#node_modules\"",
-    "lint:yaml": "yamllint .github .yamllint .markdownlint.yaml"
+    "lint:yaml": "yamllint .github .yamllint .markdownlint.yaml",
+    "lint:eslint": "eslint site"
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.14.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-vue": "^10.12.1",
+    "eslint-plugin-vuejs-accessibility": "^2.6.3",
+    "globals": "^17.14.0",
     "markdownlint-cli2": "^0.24.0",
     "prettier": "^3.6.2"
   },

@@ -11,3 +11,14 @@ updates:
     commit-message:
       prefix: 'build'
       include: 'scope'
+  # site/ npm lockfile: version-update evaluation only, no automatic PRs
+  # (github-standards dependabot: lockfile ecosystems may add an entry in
+  # the same shape with open-pull-requests-limit: 0).
+  - package-ecosystem: 'npm'
+    directory: '/site'
+    schedule:
+      interval: 'weekly'
+    open-pull-requests-limit: 0
+    commit-message:
+      prefix: 'build'
+      include: 'scope'

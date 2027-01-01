@@ -9863,8 +9863,8 @@
   ],
   "meta": {
     "counts": {
-      "citations": 3020,
-      "events": 1090,
+      "citations": 3028,
+      "events": 1095,
       "families": 77,
       "living_placeholders": 52,
       "living_published": 0,
@@ -9872,7 +9872,7 @@
       "media_available": 291,
       "people": 267,
       "repositories": 3,
-      "sources": 235
+      "sources": 237
     },
     "generated": "2026-12-30",
     "generated_note": "Date from the GEDCOM headers, not the clock, so output is reproducible.",
@@ -9882,13 +9882,13 @@
       {
         "file": "gedcom/Buff-verified.ged",
         "header_date": "2026-12-30",
-        "sha256": "9459e6a50260dc1703c007a6338db5a068663abf1e854cc95c16f2ece8fbd384",
+        "sha256": "a7b130fa3ec3c0ab7ae9bd9962fbfbf53cb9d8b1a65db34cb546496459804191",
         "tree": "buff"
       },
       {
         "file": "gedcom/Patten-verified.ged",
         "header_date": "2026-10-01",
-        "sha256": "d51fe381c9138ecee5ef6a309883ca5d49961fcbb02f1d0b67bac07228a32fef",
+        "sha256": "2a0ca42eba22d46b1770c802e2d2a39d141e1f8a3a28e00d2b866c7f40111736",
         "tree": "patten"
       }
     ]
@@ -21558,6 +21558,10 @@
         {
           "kind": "general",
           "text": "SSA Applications and Claims Index (record-60901-37286735, official index) records later names Rachel B. Kleiman (Feb 1964) and Rachel B. Barkin (Oct 1982)."
+        },
+        {
+          "kind": "general",
+          "text": "Married names: Rachael Kleiman; also Rachel B. Kleiman, Rachel Barkin, and Rachel B. Barkin."
         }
       ],
       "parent_families": [
@@ -21806,6 +21810,50 @@
           "sort_key": "1948-00-00",
           "type": "OCCU",
           "value": "Teacher"
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-175643%2F43290879-New_York-175643-0018.jpg/full/full/0/default.jpg",
+                "https://www.familysearch.org/ark:/61903/1:1:6XY7-N6VS"
+              ],
+              "media_ids": [],
+              "page": "1950 United States Census, Rochester, Monroe County, NY, enumeration district 69-216, sheet 17, line 2; Rachael Kleiman, wife, 24, married, born New York; household headed by her husband, a grocery clerk, with one child. (image read). FamilySearch index",
+              "source_id": "buff:S_NARA_1950",
+              "text": null
+            },
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:6K9Q-HCZG"
+              ],
+              "media_ids": [],
+              "page": "FamilySearch index only: SSA claims record for Rachael Buff matches her birth, lists aliases Rachel B Kleiman, Rachel Barkin, and Rachel B Barkin, and names parents Louis Buff and Jennie Zimmerman.",
+              "source_id": "buff:S_FS_INDEX_20270101",
+              "text": null
+            }
+          ],
+          "date": "1950",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1950"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Relation to Head of House: Wife; Marital Status: Married"
+            }
+          ],
+          "place": "Rochester, Monroe, New York, USA",
+          "sort_key": "1950-00-00",
+          "type": "RESI",
+          "value": null
         },
         {
           "address": null,
@@ -24283,7 +24331,12 @@
         "surname": "Buff",
         "type": null
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "general",
+          "text": "Married name: Betty (Buff) Alpert."
+        }
+      ],
       "parent_families": [
         {
           "citations": [],
@@ -24467,6 +24520,50 @@
           ],
           "place": "Herkimer, Herkimer",
           "sort_key": "1925-00-00",
+          "type": "RESI",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-190933%2F43290879-New_York-190933-0003.jpg/full/full/0/default.jpg",
+                "https://www.familysearch.org/ark:/61903/1:1:6XPB-3GX8"
+              ],
+              "media_ids": [],
+              "page": "1950 United States Census, Rochester, Monroe County, NY, enumeration district 69-460, sheet 2, line 5; Betty Alpert, wife, 41, married, born New York; household headed by her husband, a dentist born in Russia, with three children. (image read). FamilySearch index",
+              "source_id": "buff:S_NARA_1950",
+              "text": null
+            },
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:QVGR-5N66"
+              ],
+              "media_ids": [],
+              "page": "FamilySearch index only, Find a Grave: Betty Buff Alpert, 5 Oct 1908 - 27 Apr 2003; the supplied report identifies her parents as Hyman Buff and Jennie Sclare.",
+              "source_id": "buff:S_FS_INDEX_20270101",
+              "text": null
+            }
+          ],
+          "date": "1950",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1950"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Relation to Head of House: Wife; Marital Status: Married"
+            }
+          ],
+          "place": "Rochester, Monroe, New York, USA",
+          "sort_key": "1950-00-00",
           "type": "RESI",
           "value": null
         },
@@ -36146,6 +36243,10 @@
         {
           "kind": "general",
           "text": "Added 2026-12-31 from the Ancestry Buff archive. Daughter of Samuel Bumpus Estes and Ella: the 1900 and 1910 censuses list her as daughter in their household. Married [Private], 26 Jun1912, Calhoun County, Alabama; that family is not added."
+        },
+        {
+          "kind": "general",
+          "text": "Married name: Tommie (Estes) Wright."
         }
       ],
       "parent_families": [
@@ -36249,6 +36350,50 @@
           "notes": [],
           "place": "Piedmont, Calhoun, Alabama, USA",
           "sort_key": "1910-00-00",
+          "type": "RESI",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://1950census.archives.gov/iiif/2/1950census%2F43290879-Alabama%2F43290879-Alabama-178034%2F43290879-Alabama-178034-0052.jpg/full/full/0/default.jpg",
+                "https://www.familysearch.org/ark:/61903/1:1:6F7K-T2K9"
+              ],
+              "media_ids": [],
+              "page": "1950 United States Census, Gadsden, Etowah County, AL, enumeration district 28-26, sheet 51, line 12; Tommie Wright, wife, 56, married, born Alabama; living with her husband. (image read). FamilySearch index",
+              "source_id": "buff:S_NARA_1950",
+              "text": null
+            },
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:QKZS-34H1"
+              ],
+              "media_ids": [],
+              "page": "FamilySearch index only: Tommie married [Private] in Calhoun County, Alabama, in 1912.",
+              "source_id": "buff:S_FS_INDEX_20270101",
+              "text": null
+            }
+          ],
+          "date": "1950",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1950"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Relation to Head of House: Wife; Marital Status: Married"
+            }
+          ],
+          "place": "Gadsden, Etowah, Alabama, USA",
+          "sort_key": "1950-00-00",
           "type": "RESI",
           "value": null
         },
@@ -77427,6 +77572,10 @@
         {
           "kind": "general",
           "text": "Both parents were recorded as born in New Jersey in the 1930 census. Their names have not been identified."
+        },
+        {
+          "kind": "general",
+          "text": "The 1910 and 1920 FamilySearch census indexes place Edwin in the household of George E. and Ellen Scully as their son. The 1910 index gives George's birthplace as England, conflicting with the 1930 census statement that both of Edwin's parents were born in New Jersey. Parents not added pending death evidence for Ellen and further verification."
         }
       ],
       "parent_families": [],
@@ -77460,6 +77609,74 @@
           "place": "Perth Amboy, Middlesex, New Jersey, USA",
           "sort_key": "1908-02-16",
           "type": "BIRT",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:MKBW-RQ1"
+              ],
+              "media_ids": [],
+              "page": "1910 United States Census, Perth Amboy Ward 1, Middlesex, New Jersey, FamilySearch index only (image not viewed): Edwin P. Scully, 2, son, in the household of George E. Scully, 32, father, born England, and Ellen Scully, 32, mother, born New Jersey, with three other children.",
+              "source_id": "patten:S_LOU_3",
+              "text": null
+            }
+          ],
+          "date": "1910",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1910"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Relation to Head of House: Son"
+            }
+          ],
+          "place": "Perth Amboy Ward 1, Middlesex, New Jersey, USA",
+          "sort_key": "1910-00-00",
+          "type": "RESI",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/1:1:M4TG-Z88"
+              ],
+              "media_ids": [],
+              "page": "1920 United States Census, South Amboy, Middlesex, New Jersey, FamilySearch index only (image not viewed): Edwin Parker Scully in the household of George E. Scully, 42, and Ellen Scully, 42.",
+              "source_id": "patten:S_FS_1920_SCULLY",
+              "text": null
+            }
+          ],
+          "date": "1920",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1920"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Indexed in the household of George E. and Ellen Scully"
+            }
+          ],
+          "place": "South Amboy, Middlesex, New Jersey, USA",
+          "sort_key": "1920-00-00",
+          "type": "RESI",
           "value": null
         },
         {
@@ -79282,6 +79499,25 @@
       "xref": "@S_ESTE_9@"
     },
     {
+      "author": null,
+      "external_refs": [
+        "https://www.familysearch.org/"
+      ],
+      "id": "buff:S_FS_INDEX_20270101",
+      "notes": [],
+      "publication": "FamilySearch",
+      "repository_ids": [],
+      "supports": [
+        "buff:I212219739923",
+        "buff:I212219740691",
+        "buff:I_ESTE_7"
+      ],
+      "text": null,
+      "title": "FamilySearch indexes (supplied 2027-01-01)",
+      "tree": "buff",
+      "xref": "@S_FS_INDEX_20270101@"
+    },
+    {
       "author": "Monroe County Court (Monroe County, New York)",
       "external_refs": [
         "https://www.familysearch.org/"
@@ -79489,7 +79725,9 @@
         "buff:I212219738457",
         "buff:I212219738464",
         "buff:I212219739841",
+        "buff:I212219739923",
         "buff:I212219740552",
+        "buff:I212219740691",
         "buff:I212219740696",
         "buff:I212548111854",
         "buff:I212548111857",
@@ -79497,6 +79735,7 @@
         "buff:I_BUFJ_5",
         "buff:I_ESTE_2",
         "buff:I_ESTE_4",
+        "buff:I_ESTE_7",
         "buff:I_ESTE_8",
         "buff:I_WOOD_10",
         "buff:I_WOOD_7",
@@ -81895,6 +82134,23 @@
     {
       "author": null,
       "external_refs": [
+        "https://www.familysearch.org/"
+      ],
+      "id": "patten:S_FS_1920_SCULLY",
+      "notes": [],
+      "publication": "FamilySearch",
+      "repository_ids": [],
+      "supports": [
+        "patten:I_SCULLY_EP"
+      ],
+      "text": null,
+      "title": "1920 United States Federal Census, FamilySearch index",
+      "tree": "patten",
+      "xref": "@S_FS_1920_SCULLY@"
+    },
+    {
+      "author": null,
+      "external_refs": [
         "https://gahistoricnewspapers.galileo.usg.edu/"
       ],
       "id": "patten:S_GEN_ABH",
@@ -82312,7 +82568,8 @@
       "supports": [
         "patten:F_LOU_1",
         "patten:I_LOU_1",
-        "patten:I_PATN_16"
+        "patten:I_PATN_16",
+        "patten:I_SCULLY_EP"
       ],
       "text": null,
       "title": "1910 United States Federal Census, FamilySearch",

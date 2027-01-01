@@ -10219,6 +10219,28 @@
 2 SOUR @S_2081921299@
 3 PAGE 1930 US Census, South Amboy, Middlesex County, NJ, ED 12-111, sheet 13B; 375 Fifth Street, William Duggan household: Parker Scully, son-in-law, 21, married, age at first marriage 20, born New Jersey, both parents born New Jersey; Anna Scu
 4 CONC lly, daughter, 22, married, age at first marriage 21. Saved Ancestry archive, record-6224-18815392 (image read).
+1 RESI
+2 DATE 1910
+2 PLAC Perth Amboy Ward 1, Middlesex, New Jersey, USA
+2 SOUR @S_LOU_3@
+3 PAGE 1910 United States Census, Perth Amboy Ward 1, Middlesex, New Jersey, FamilySearch index only (image not viewed): Edwin P. Scully, 2, son, in the household of George E. Scully, 32, father, born England, and Ellen Scully, 32, mother, bor
+4 CONC n New Jersey, with three other children. https://www.familysearch.org/ark:/61903/1:1:MKBW-RQ1
+2 NOTE Relation to Head of House: Son
+1 RESI
+2 DATE 1920
+2 PLAC South Amboy, Middlesex, New Jersey, USA
+2 SOUR @S_FS_1920_SCULLY@
+3 PAGE 1920 United States Census, South Amboy, Middlesex, New Jersey, FamilySearch index only (image not viewed): Edwin Parker Scully in the household of George E. Scully, 42, and Ellen Scully, 42. https://www.familysearch.org/ark:/61903/1:1:M4T
+4 CONC G-Z88
+2 NOTE Indexed in the household of George E. and Ellen Scully
+1 NOTE The 1910 and 1920 FamilySearch census indexes place Edwin in the household of George E. and Ellen Scully as their son. The 1910 index gives George's birthplace as England, conflicting with the 1930 census statement that both of Edwin's pa
+2 CONC rents were born in New Jersey. Parents not added pending death evidence for Ellen and further verification.
+2 SOUR @S_LOU_3@
+3 PAGE 1910 United States Census, Perth Amboy Ward 1, Middlesex, New Jersey, FamilySearch index only (image not viewed): Edwin P. Scully, 2, son, in the household of George E. Scully, 32, father, born England, and Ellen Scully, 32, mother, bor
+4 CONC n New Jersey, with three other children. https://www.familysearch.org/ark:/61903/1:1:MKBW-RQ1
+2 SOUR @S_FS_1920_SCULLY@
+3 PAGE 1920 United States Census, South Amboy, Middlesex, New Jersey, FamilySearch index only (image not viewed): Edwin Parker Scully in the household of George E. Scully, 42, and Ellen Scully, 42. https://www.familysearch.org/ark:/61903/1:1:M4T
+4 CONC G-Z88
 0 @F_SCULLY_EP@ FAM
 1 HUSB @I_SCULLY_EP@
 1 WIFE @I162220699601@
@@ -10235,4 +10257,7 @@
 1 SOUR @S_2081921299@
 2 PAGE 1930 US Census, South Amboy, Middlesex County, NJ, ED 12-111, sheet 13B; 375 Fifth Street, William Duggan household: Parker Scully, son-in-law, 21, married, age at first marriage 20, born New Jersey, both parents born New Jersey; Anna Scu
 3 CONC lly, daughter, 22, married, age at first marriage 21. Saved Ancestry archive, record-6224-18815392 (image read).
+0 @S_FS_1920_SCULLY@ SOUR
+1 TITL 1920 United States Federal Census, FamilySearch index
+1 PUBL FamilySearch, https://www.familysearch.org/
 0 TRLR

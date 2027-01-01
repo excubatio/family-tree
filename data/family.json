@@ -9799,8 +9799,8 @@
   ],
   "meta": {
     "counts": {
-      "citations": 2981,
-      "events": 1063,
+      "citations": 2993,
+      "events": 1068,
       "families": 76,
       "living_placeholders": 52,
       "living_published": 0,
@@ -9808,7 +9808,7 @@
       "media_available": 291,
       "people": 266,
       "repositories": 3,
-      "sources": 231
+      "sources": 232
     },
     "generated": "2026-12-30",
     "generated_note": "Date from the GEDCOM headers, not the clock, so output is reproducible.",
@@ -9818,7 +9818,7 @@
       {
         "file": "gedcom/Buff-verified.ged",
         "header_date": "2026-12-30",
-        "sha256": "6f1388a0c0bf705118cc4b836236d716cfea8dc17e6b749d8c5b04dde5dfd7bf",
+        "sha256": "ad7a56d7f870265f1ea235cc3e7ee277ef49290eacc715ed9c6a46b46f3539ae",
         "tree": "buff"
       },
       {
@@ -14015,6 +14015,15 @@
             "page": "Hebrew inscription 'Yaakov bar Avraham Binyamin', d. 12 Adar I 5700 (Feb 1940); English 'Father Jacob Buff 1854-1940'; photo from [Private]; Find a Grave memorial 124810354",
             "source_id": "buff:S-Jacob-stone",
             "text": null
+          },
+          {
+            "external_refs": [
+              "https://www.jewishgen.org/search/jowbr-record.php?rec=J_NY_0224648"
+            ],
+            "media_ids": [],
+            "page": "JewishGen International Jewish Cemetery Project JOWBR, Waad Hakolel Stone Road Cemetery, Rochester (USA-10595); Jacob Buff, 1854-1940. (searched 2027-01-01)",
+            "source_id": "buff:S_JOWBR",
+            "text": null
           }
         ],
         "date": null,
@@ -14617,6 +14626,15 @@
               "page": "Hebrew inscription 'Yaakov bar Avraham Binyamin', d. 12 Adar I 5700 (Feb 1940); English 'Father Jacob Buff 1854-1940'; photo from [Private]; Find a Grave memorial 124810354",
               "source_id": "buff:S-Jacob-stone",
               "text": null
+            },
+            {
+              "external_refs": [
+                "https://www.jewishgen.org/search/jowbr-record.php?rec=J_NY_0224648"
+              ],
+              "media_ids": [],
+              "page": "JewishGen International Jewish Cemetery Project JOWBR, Waad Hakolel Stone Road Cemetery, Rochester (USA-10595); Jacob Buff, 1854-1940. (searched 2027-01-01)",
+              "source_id": "buff:S_JOWBR",
+              "text": null
             }
           ],
           "date": null,
@@ -14629,7 +14647,12 @@
           "event_type": null,
           "label": "Burial",
           "media_ids": [],
-          "notes": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Cemetery: Waad Hakolel (Stone Road) Cemetery, Rochester, Monroe County, New York, USA."
+            }
+          ],
           "place": "Rochester, Monroe County, New York, United States of America",
           "sort_key": null,
           "type": "BURI",
@@ -14799,6 +14822,15 @@
             "media_ids": [],
             "page": "English panel: MOTHER MARY BUFF 1862 - 1922; Find a Grave memorial 124810352",
             "source_id": "buff:S-Mary-stone",
+            "text": null
+          },
+          {
+            "external_refs": [
+              "https://www.jewishgen.org/search/jowbr-record.php?rec=J_NY_0224651"
+            ],
+            "media_ids": [],
+            "page": "JewishGen International Jewish Cemetery Project JOWBR, Waad Hakolel Stone Road Cemetery, Rochester (USA-10595); Mary Buff, 1862-1922. (searched 2027-01-01)",
+            "source_id": "buff:S_JOWBR",
             "text": null
           }
         ],
@@ -15128,6 +15160,15 @@
               "media_ids": [],
               "page": "English panel: MOTHER MARY BUFF 1862 - 1922; Find a Grave memorial 124810352",
               "source_id": "buff:S-Mary-stone",
+              "text": null
+            },
+            {
+              "external_refs": [
+                "https://www.jewishgen.org/search/jowbr-record.php?rec=J_NY_0224651"
+              ],
+              "media_ids": [],
+              "page": "JewishGen International Jewish Cemetery Project JOWBR, Waad Hakolel Stone Road Cemetery, Rochester (USA-10595); Mary Buff, 1862-1922. (searched 2027-01-01)",
+              "source_id": "buff:S_JOWBR",
               "text": null
             }
           ],
@@ -18106,6 +18147,15 @@
             "page": "U.S., Find A Grave Index, 1600s-Current; William Buff, 1903-1944, Waad Hakolel Cemetery, Rochester",
             "source_id": "buff:S598763290",
             "text": null
+          },
+          {
+            "external_refs": [
+              "https://www.jewishgen.org/search/jowbr-record.php?rec=J_NY_0224653"
+            ],
+            "media_ids": [],
+            "page": "JewishGen International Jewish Cemetery Project JOWBR, Waad Hakolel Stone Road Cemetery, Rochester (USA-10595); William Buff, 1903-1944. (searched 2027-01-01)",
+            "source_id": "buff:S_JOWBR",
+            "text": null
           }
         ],
         "date": null,
@@ -18783,6 +18833,15 @@
               "page": "U.S., Find A Grave Index, 1600s-Current; William Buff, 1903-1944, Waad Hakolel Cemetery, Rochester",
               "source_id": "buff:S598763290",
               "text": null
+            },
+            {
+              "external_refs": [
+                "https://www.jewishgen.org/search/jowbr-record.php?rec=J_NY_0224653"
+              ],
+              "media_ids": [],
+              "page": "JewishGen International Jewish Cemetery Project JOWBR, Waad Hakolel Stone Road Cemetery, Rochester (USA-10595); William Buff, 1903-1944. (searched 2027-01-01)",
+              "source_id": "buff:S_JOWBR",
+              "text": null
             }
           ],
           "date": null,
@@ -18863,6 +18922,15 @@
             "media_ids": [],
             "page": "U.S., Find A Grave Index, 1600s-Current; Bessie Buff, 1901-1919, Waad Hakolel Cemetery, Rochester",
             "source_id": "buff:S598763290",
+            "text": null
+          },
+          {
+            "external_refs": [
+              "https://www.jewishgen.org/search/jowbr-record.php?rec=J_NY_0224644"
+            ],
+            "media_ids": [],
+            "page": "JewishGen International Jewish Cemetery Project JOWBR, Waad Hakolel Stone Road Cemetery, Rochester (USA-10595); Bessie Buff, 1901-1919. (searched 2027-01-01)",
+            "source_id": "buff:S_JOWBR",
             "text": null
           }
         ],
@@ -19202,6 +19270,15 @@
               "media_ids": [],
               "page": "U.S., Find A Grave Index, 1600s-Current; Bessie Buff, 1901-1919, Waad Hakolel Cemetery, Rochester",
               "source_id": "buff:S598763290",
+              "text": null
+            },
+            {
+              "external_refs": [
+                "https://www.jewishgen.org/search/jowbr-record.php?rec=J_NY_0224644"
+              ],
+              "media_ids": [],
+              "page": "JewishGen International Jewish Cemetery Project JOWBR, Waad Hakolel Stone Road Cemetery, Rochester (USA-10595); Bessie Buff, 1901-1919. (searched 2027-01-01)",
+              "source_id": "buff:S_JOWBR",
               "text": null
             }
           ],
@@ -21235,7 +21312,27 @@
         },
         "place": "Rochester, Monroe, New York, USA"
       },
-      "burial": null,
+      "burial": {
+        "citations": [
+          {
+            "external_refs": [
+              "https://www.jewishgen.org/search/jowbr-record.php?rec=J_NY_0222271"
+            ],
+            "media_ids": [],
+            "page": "JewishGen International Jewish Cemetery Project JOWBR, Britton Road Cemetery, Greece (USA-10585); Rachel Buff, 1924-2004; Beth Hakneses West section, Row 26, Grave 55. (searched 2027-01-01)",
+            "source_id": "buff:S_JOWBR",
+            "text": null
+          }
+        ],
+        "date": null,
+        "date_parsed": {
+          "end": null,
+          "precision": "unknown",
+          "qualifier": "exact",
+          "sort": null
+        },
+        "place": "Britton Road Cemetery, Greece, Monroe County, New York, USA"
+      },
       "citations": [
         {
           "external_refs": [],
@@ -21614,6 +21711,40 @@
           "place": null,
           "sort_key": "2004-02-16",
           "type": "DEAT",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.jewishgen.org/search/jowbr-record.php?rec=J_NY_0222271"
+              ],
+              "media_ids": [],
+              "page": "JewishGen International Jewish Cemetery Project JOWBR, Britton Road Cemetery, Greece (USA-10585); Rachel Buff, 1924-2004; Beth Hakneses West section, Row 26, Grave 55. (searched 2027-01-01)",
+              "source_id": "buff:S_JOWBR",
+              "text": null
+            }
+          ],
+          "date": null,
+          "date_parsed": {
+            "end": null,
+            "precision": "unknown",
+            "qualifier": "exact",
+            "sort": null
+          },
+          "event_type": null,
+          "label": "Burial",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Beth Hakneses West section, Row 26, Grave 55."
+            }
+          ],
+          "place": "Britton Road Cemetery, Greece, Monroe County, New York, USA",
+          "sort_key": null,
+          "type": "BURI",
           "value": null
         }
       ],
@@ -22861,7 +22992,27 @@
         },
         "place": "New York"
       },
-      "burial": null,
+      "burial": {
+        "citations": [
+          {
+            "external_refs": [
+              "https://www.jewishgen.org/search/jowbr-record.php?rec=J_NY_0222247"
+            ],
+            "media_ids": [],
+            "page": "JewishGen International Jewish Cemetery Project JOWBR, Britton Road Cemetery, Greece (USA-10585); Joseph D. Buff, 1923-1998; Beth Hakneses West section, Row 25, Grave 55. (searched 2027-01-01)",
+            "source_id": "buff:S_JOWBR",
+            "text": null
+          }
+        ],
+        "date": null,
+        "date_parsed": {
+          "end": null,
+          "precision": "unknown",
+          "qualifier": "exact",
+          "sort": null
+        },
+        "place": "Britton Road Cemetery, Greece, Monroe County, New York, USA"
+      },
       "citations": [
         {
           "external_refs": [],
@@ -22879,7 +23030,17 @@
         }
       ],
       "death": {
-        "citations": [],
+        "citations": [
+          {
+            "external_refs": [
+              "https://www.jewishgen.org/search/jowbr-record.php?rec=J_NY_0222247"
+            ],
+            "media_ids": [],
+            "page": "JewishGen International Jewish Cemetery Project JOWBR, Britton Road Cemetery, Greece (USA-10585); Joseph D. Buff, 1923-1998; Beth Hakneses West section, Row 25, Grave 55. (searched 2027-01-01)",
+            "source_id": "buff:S_JOWBR",
+            "text": null
+          }
+        ],
         "date": "2 Mar 1998",
         "date_parsed": {
           "end": null,
@@ -23046,7 +23207,17 @@
         },
         {
           "address": null,
-          "citations": [],
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.jewishgen.org/search/jowbr-record.php?rec=J_NY_0222247"
+              ],
+              "media_ids": [],
+              "page": "JewishGen International Jewish Cemetery Project JOWBR, Britton Road Cemetery, Greece (USA-10585); Joseph D. Buff, 1923-1998; Beth Hakneses West section, Row 25, Grave 55. (searched 2027-01-01)",
+              "source_id": "buff:S_JOWBR",
+              "text": null
+            }
+          ],
           "date": "2 Mar 1998",
           "date_parsed": {
             "end": null,
@@ -23061,6 +23232,40 @@
           "place": "Rochester, Monroe, New York, USA",
           "sort_key": "1998-03-02",
           "type": "DEAT",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.jewishgen.org/search/jowbr-record.php?rec=J_NY_0222247"
+              ],
+              "media_ids": [],
+              "page": "JewishGen International Jewish Cemetery Project JOWBR, Britton Road Cemetery, Greece (USA-10585); Joseph D. Buff, 1923-1998; Beth Hakneses West section, Row 25, Grave 55. (searched 2027-01-01)",
+              "source_id": "buff:S_JOWBR",
+              "text": null
+            }
+          ],
+          "date": null,
+          "date_parsed": {
+            "end": null,
+            "precision": "unknown",
+            "qualifier": "exact",
+            "sort": null
+          },
+          "event_type": null,
+          "label": "Burial",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Beth Hakneses West section, Row 25, Grave 55."
+            }
+          ],
+          "place": "Britton Road Cemetery, Greece, Monroe County, New York, USA",
+          "sort_key": null,
+          "type": "BURI",
           "value": null
         }
       ],
@@ -25568,6 +25773,41 @@
           "value": null
         },
         {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-043924%2F43290879-New_York-043924-0007.jpg/full/full/0/default.jpg",
+                "https://www.familysearch.org/ark:/61903/1:1:6XR7-S31K"
+              ],
+              "media_ids": [],
+              "page": "1950 United States Census, Albany, Albany County, NY, enumeration district 63-116, sheet 6, line 5; Sol Buff, head, 35, married, born New York, store manager; wife Mollie on line 6. (image read). FamilySearch index",
+              "source_id": "buff:S_NARA_1950",
+              "text": null
+            }
+          ],
+          "date": "1950",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1950"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Relation to Head of House: Head"
+            }
+          ],
+          "place": "Albany, Albany, New York, USA",
+          "sort_key": "1950-00-00",
+          "type": "RESI",
+          "value": null
+        },
+        {
           "address": "127 Winthrop Ave",
           "citations": [
             {
@@ -26558,6 +26798,15 @@
             "page": "'Yitzchak ben Avraham Binyamin', d. 25 Nisan 5686 (8-9 Apr 1926); 'Father Isaac Buff 1868-1926'; Find a Grave 124810355",
             "source_id": "buff:S-Isaac-stone",
             "text": null
+          },
+          {
+            "external_refs": [
+              "https://www.jewishgen.org/search/jowbr-record.php?rec=J_NY_0224647"
+            ],
+            "media_ids": [],
+            "page": "JewishGen International Jewish Cemetery Project JOWBR, Waad Hakolel Stone Road Cemetery, Rochester (USA-10595); Isaac Buff, 1868-1926. (searched 2027-01-01)",
+            "source_id": "buff:S_JOWBR",
+            "text": null
           }
         ],
         "date": null,
@@ -27255,6 +27504,15 @@
               "page": "'Yitzchak ben Avraham Binyamin', d. 25 Nisan 5686 (8-9 Apr 1926); 'Father Isaac Buff 1868-1926'; Find a Grave 124810355",
               "source_id": "buff:S-Isaac-stone",
               "text": null
+            },
+            {
+              "external_refs": [
+                "https://www.jewishgen.org/search/jowbr-record.php?rec=J_NY_0224647"
+              ],
+              "media_ids": [],
+              "page": "JewishGen International Jewish Cemetery Project JOWBR, Waad Hakolel Stone Road Cemetery, Rochester (USA-10595); Isaac Buff, 1868-1926. (searched 2027-01-01)",
+              "source_id": "buff:S_JOWBR",
+              "text": null
             }
           ],
           "date": null,
@@ -27267,7 +27525,12 @@
           "event_type": null,
           "label": "Burial",
           "media_ids": [],
-          "notes": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Cemetery: Waad Hakolel (Stone Road) Cemetery, Rochester, Monroe County, New York, USA."
+            }
+          ],
           "place": "Rochester, Monroe County, New York, United States of America",
           "sort_key": null,
           "type": "BURI",
@@ -29469,7 +29732,27 @@
         },
         "place": "Russia"
       },
-      "burial": null,
+      "burial": {
+        "citations": [
+          {
+            "external_refs": [
+              "https://www.jewishgen.org/search/jowbr-record.php?rec=J_NY_0224649"
+            ],
+            "media_ids": [],
+            "page": "JewishGen International Jewish Cemetery Project JOWBR, Waad Hakolel Stone Road Cemetery, Rochester (USA-10595); Jacob Buff, 1881-1970, spouse Anna. (searched 2027-01-01)",
+            "source_id": "buff:S_JOWBR",
+            "text": null
+          }
+        ],
+        "date": null,
+        "date_parsed": {
+          "end": null,
+          "precision": "unknown",
+          "qualifier": "exact",
+          "sort": null
+        },
+        "place": "Waad Hakolel (Stone Road) Cemetery, Rochester, Monroe County, New York, USA"
+      },
       "citations": [
         {
           "external_refs": [],
@@ -29480,7 +29763,17 @@
         }
       ],
       "death": {
-        "citations": [],
+        "citations": [
+          {
+            "external_refs": [
+              "https://www.jewishgen.org/search/jowbr-record.php?rec=J_NY_0224649"
+            ],
+            "media_ids": [],
+            "page": "JewishGen International Jewish Cemetery Project JOWBR, Waad Hakolel Stone Road Cemetery, Rochester (USA-10595); Jacob Buff, 1881-1970, spouse Anna. (searched 2027-01-01)",
+            "source_id": "buff:S_JOWBR",
+            "text": null
+          }
+        ],
         "date": "Jul 1970",
         "date_parsed": {
           "end": null,
@@ -29537,7 +29830,52 @@
         },
         {
           "address": null,
-          "citations": [],
+          "citations": [
+            {
+              "external_refs": [
+                "https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-175723%2F43290879-New_York-175723-0015.jpg/full/full/0/default.jpg",
+                "https://www.familysearch.org/ark:/61903/1:1:6XTP-Q2CZ"
+              ],
+              "media_ids": [],
+              "page": "1950 United States Census, Rochester, Monroe County, NY, enumeration district 69-296, sheet 14, line 9; Jacob Buff, head, 68, married, born Russia, tailor. (image read). FamilySearch index",
+              "source_id": "buff:S_NARA_1950",
+              "text": null
+            }
+          ],
+          "date": "1950",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1950"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Relation to Head of House: Head"
+            }
+          ],
+          "place": "Rochester, Monroe, New York, USA",
+          "sort_key": "1950-00-00",
+          "type": "RESI",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.jewishgen.org/search/jowbr-record.php?rec=J_NY_0224649"
+              ],
+              "media_ids": [],
+              "page": "JewishGen International Jewish Cemetery Project JOWBR, Waad Hakolel Stone Road Cemetery, Rochester (USA-10595); Jacob Buff, 1881-1970, spouse Anna. (searched 2027-01-01)",
+              "source_id": "buff:S_JOWBR",
+              "text": null
+            }
+          ],
           "date": "Jul 1970",
           "date_parsed": {
             "end": null,
@@ -29552,6 +29890,35 @@
           "place": "Rochester, Monroe, New York, USA",
           "sort_key": "1970-07-00",
           "type": "DEAT",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.jewishgen.org/search/jowbr-record.php?rec=J_NY_0224649"
+              ],
+              "media_ids": [],
+              "page": "JewishGen International Jewish Cemetery Project JOWBR, Waad Hakolel Stone Road Cemetery, Rochester (USA-10595); Jacob Buff, 1881-1970, spouse Anna. (searched 2027-01-01)",
+              "source_id": "buff:S_JOWBR",
+              "text": null
+            }
+          ],
+          "date": null,
+          "date_parsed": {
+            "end": null,
+            "precision": "unknown",
+            "qualifier": "exact",
+            "sort": null
+          },
+          "event_type": null,
+          "label": "Burial",
+          "media_ids": [],
+          "notes": [],
+          "place": "Waad Hakolel (Stone Road) Cemetery, Rochester, Monroe County, New York, USA",
+          "sort_key": null,
+          "type": "BURI",
           "value": null
         }
       ],
@@ -78054,6 +78421,30 @@
       "xref": "@S_HYMAN_1906@"
     },
     {
+      "author": "JewishGen International Jewish Cemetery Project",
+      "external_refs": [
+        "https://www.jewishgen.org/"
+      ],
+      "id": "buff:S_JOWBR",
+      "notes": [],
+      "publication": "JewishGen",
+      "repository_ids": [],
+      "supports": [
+        "buff:I212202000719",
+        "buff:I212202000721",
+        "buff:I212219738460",
+        "buff:I212219738461",
+        "buff:I212219739923",
+        "buff:I212219740552",
+        "buff:I212548111272",
+        "buff:I212636189803"
+      ],
+      "text": null,
+      "title": "JewishGen Online Worldwide Burial Registry (JOWBR)",
+      "tree": "buff",
+      "xref": "@S_JOWBR@"
+    },
+    {
       "author": null,
       "external_refs": [],
       "id": "buff:S_MCTY_10",
@@ -78206,8 +78597,10 @@
         "buff:I212219738464",
         "buff:I212219739841",
         "buff:I212219740552",
+        "buff:I212219740696",
         "buff:I212548111854",
-        "buff:I212548111857"
+        "buff:I212548111857",
+        "buff:I212636189803"
       ],
       "text": null,
       "title": "1950 United States Federal Census, National Archives",

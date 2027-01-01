@@ -7,6 +7,7 @@ import {
   NODE_H,
   NODE_W,
   ROW_GAP,
+  STUB_H,
   STUB_W,
 } from '@/lib/chartLayout';
 
@@ -44,11 +45,49 @@ describe('buildChartLayout', () => {
     expect(Math.abs(mother.cx - father.cx)).toBeGreaterThan(NODE_W);
   });
 
+  it('tracks generation depth for color coding', () => {
+    const layout = layoutFor('buff:I_GF_6');
+    const node = (id) => layout.nodes.find((candidate) => candidate.id === id);
+
+    expect(node('buff:I_GF_6').depth).toBe(0);
+    expect(node('buff:I_GGF_16').depth).toBe(-1);
+    expect(node('buff:I_EDW_1').depth).toBe(1);
+    expect(node('buff:I_LIV_3').depth).toBe(2);
+    expect(node('buff:I_EDW_1').kind).toBe('child');
+    expect(node('buff:I_LIV_3').kind).toBe('grandchild');
+  });
+
+  it('shows grandchildren in a second row below the children', () => {
+    const layout = layoutFor('buff:I_GF_6');
+    const child = layout.nodes.find((candidate) => candidate.id === 'buff:I_EDW_1');
+    const grandchild = layout.nodes.find((candidate) => candidate.id === 'buff:I_LIV_3');
+    expect(grandchild.cy).toBeGreaterThan(child.cy);
+    expect(grandchild.cy - child.cy).toBeGreaterThanOrEqual(NODE_H + ROW_GAP);
+  });
+
+  it('draws smooth bezier connectors and generation bands', () => {
+    const layout = layoutFor('buff:I_GF_6');
+    expect(layout.bands.length).toBeGreaterThanOrEqual(3);
+    for (const band of layout.bands) {
+      expect(band.width).toBeGreaterThan(0);
+      expect(band.height).toBeGreaterThan(0);
+      expect(band.depth).toBeGreaterThanOrEqual(-4);
+    }
+    for (const edge of layout.edges) {
+      if (edge.kind === 'couple') {
+        expect(edge.d).toMatch(/^M [\d.]+ [\d.]+ H /);
+      } else {
+        expect(edge.d).toMatch(/^M [\d.]+ [\d.]+ C /);
+      }
+    }
+  });
+
   it('renders living placeholders as small unnamed stubs with no years', () => {
     const layout = layoutFor('buff:I_EDW_1');
     const spouse = layout.nodes.find((candidate) => candidate.id === 'buff:I_PRIV_9');
     expect(spouse.stub).toBe(true);
     expect(spouse.w).toBe(STUB_W);
+    expect(spouse.h).toBe(STUB_H);
     expect(spouse.person.n).toBe('Living');
     expect(spouse.person.y).toBeNull();
   });
@@ -60,18 +99,19 @@ describe('buildChartLayout', () => {
     expect(layout.edges.some((edge) => edge.kind === 'adopted')).toBe(true);
   });
 
-  it('normalizes every node into non-negative coordinates', () => {
+  it('normalizes every node and band into non-negative coordinates', () => {
     const layout = layoutFor('buff:I_EDW_1');
     expect(layout.nodes.length).toBeGreaterThan(3);
     for (const node of layout.nodes) {
       expect(node.x).toBeGreaterThanOrEqual(0);
       expect(node.y).toBeGreaterThanOrEqual(0);
     }
+    for (const band of layout.bands) {
+      expect(band.x).toBeGreaterThanOrEqual(0);
+      expect(band.y).toBeGreaterThanOrEqual(0);
+    }
     expect(layout.bounds.width).toBeGreaterThan(NODE_W);
     expect(layout.bounds.height).toBeGreaterThan(NODE_H + ROW_GAP);
-    for (const edge of layout.edges) {
-      expect(edge.d).toMatch(/^M /);
-    }
   });
 
   it('returns null for an unknown focus person', () => {

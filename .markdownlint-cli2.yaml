@@ -1,0 +1,9 @@
+# markdownlint-cli2 discovery rules. Read-only archive content (AGENTS.md):
+# generated records and media are never edited by hand, so they are not
+# linted. Dependency trees (root or nested, e.g. site/) are skipped too.
+ignores:
+  - '**/node_modules/**'
+  - 'ancestry-archive/**'
+  - 'gedcom/**'
+  - 'media/**'
+  - 'records/**'

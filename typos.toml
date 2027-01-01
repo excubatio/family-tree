@@ -1,0 +1,5 @@
+# Words the typos spell checker must accept in this repository: family
+# surnames and project vocabulary. CI (excubatio/quality-checks) runs typos
+# on changed prose files, including site/*.html.
+[default.extend-words]
+Patten = "Patten"

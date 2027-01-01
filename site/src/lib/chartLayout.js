@@ -1,9 +1,9 @@
 /**
  * Layout engine for the family chart: a custom, small, agent-legible layout
- * (issue #15). Fixed generation rows — ancestors above the focus person,
- * spouses beside, children and grandchildren below — with couples kept side
- * by side and smooth bezier connectors drawn beneath the portrait-circle
- * nodes (issue #22, warm album rework).
+ * (issue #15). Fixed generation rows above the focus person (binary ancestor
+ * slots, couples side by side) and a recursive tidy descendant tree below,
+ * driven by an "expanded" set so branches grow and fold in place (issue #25).
+ * Smooth bezier connectors beneath the portrait-circle nodes (issue #22).
  *
  * Pure module over the slim tree payload; fully unit-tested.
  */
@@ -15,9 +15,8 @@ export const STUB_W = 96;
 export const STUB_H = 64;
 export const ROW_GAP = 118;
 export const COUPLE_GAP = 24;
-export const CHILD_SPACING = NODE_W + 24;
-export const GRANDCHILD_SPACING = NODE_W + 10;
 export const ANCESTOR_SPACING = 260;
+export const DESC_GAP = 44;
 const PADDING = 150;
 const BAND_PAD = 26;
 
@@ -62,6 +61,14 @@ function familiesOfPerson(personId, families) {
   return out;
 }
 
+function byYear(tree) {
+  return (a, b) => {
+    const ya = tree.people.get(a.i)?.y;
+    const yb = tree.people.get(b.i)?.y;
+    return (ya ?? '9999') < (yb ?? '9999') ? -1 : 1;
+  };
+}
+
 /** Smooth, hand-drawn-feel connector between a child top and a parent bottom. */
 function curve(x1, y1, x2, y2) {
   const midY = (y1 + y2) / 2;
@@ -78,11 +85,12 @@ function coupleLine(left, right) {
  *
  * @param {string} focusId focus person id
  * @param {object} tree slim tree: { people: Map, families: Map }
- * @param {object} [options] { generationsUp = 4 }
+ * @param {object} [options] { generationsUp = 4, expanded = Set of ids whose
+ *   children are shown below the focus }
  * @returns {object|null} { nodes, edges, bands, bounds, focusId } or null
  *   when the focus person is unknown.
  */
-export function buildChartLayout(focusId, tree, { generationsUp = 4 } = {}) {
+export function buildChartLayout(focusId, tree, { generationsUp = 4, expanded = new Set() } = {}) {
   const focus = tree.people.get(focusId);
   if (!focus) {
     return null;
@@ -99,10 +107,10 @@ export function buildChartLayout(focusId, tree, { generationsUp = 4 } = {}) {
     return node;
   }
 
-  function parentEdge(childNode, parentNode, kind) {
+  function parentEdge(childNode, parentNode, kind, anchorX = parentNode.cx) {
     edges.push({
-      from: { x: childNode.cx, y: childNode.cy - childNode.h / 2 },
-      to: { x: parentNode.cx, y: parentNode.cy + parentNode.h / 2 },
+      from: { x: anchorX, y: parentNode.cy + parentNode.h / 2 },
+      to: { x: childNode.cx, y: childNode.cy - childNode.h / 2 },
       type: 'curve',
       kind,
     });
@@ -196,91 +204,119 @@ export function buildChartLayout(focusId, tree, { generationsUp = 4 } = {}) {
     }
   });
 
-  // --- Children: one row below, centered on the focus, with their spouses ---
-  const allChildren = [];
-  for (const { family } of familyAnchors) {
-    for (const child of family.c) {
-      allChildren.push(child);
-    }
-  }
-  allChildren.sort((a, b) => {
-    const ya = tree.people.get(a.i)?.y;
-    const yb = tree.people.get(b.i)?.y;
-    return (ya ?? '9999') < (yb ?? '9999') ? -1 : 1;
-  });
-  const childRowY = NODE_H + ROW_GAP;
-  const childNodes = [];
-  allChildren.forEach((childLink, index) => {
-    const child = tree.people.get(childLink.i);
-    if (!child || nodes.has(childLink.i)) {
-      return;
-    }
-    const cx = (index - (allChildren.length - 1) / 2) * CHILD_SPACING;
-    const childNode = addNode(child, cx, childRowY, 'child', 1, { pedigree: childLink.p });
-    childNodes.push(childNode);
-    const anchor =
-      familyAnchors.find(({ family }) => family.c.some((c) => c.i === childLink.i))?.anchor ??
-      focusNode.cx;
-    edges.push({
-      from: { x: anchor, y: focusNode.cy + focusNode.h / 2 },
-      to: { x: childNode.cx, y: childNode.cy - childNode.h / 2 },
-      type: 'curve',
-      kind: childLink.p === 'adopted' ? 'adopted' : 'parent',
-    });
-    // The child's own first spouse, beside them.
-    const childSpouseFamilies = familiesOfPerson(childLink.i, tree.families);
-    const firstSpouseId =
-      childSpouseFamilies.length > 0 ? spouseOf(childSpouseFamilies[0], childLink.i) : null;
-    const childSpouse = firstSpouseId ? tree.people.get(firstSpouseId) : null;
-    if (childSpouse && !nodes.has(firstSpouseId)) {
-      const spouseNode = addNode(
-        childSpouse,
-        cx + NODE_W + COUPLE_GAP,
-        childRowY,
-        'child-spouse',
-        1,
-      );
-      edges.push({ from: childNode, to: spouseNode, type: 'couple', kind: 'couple' });
-    }
-  });
-
-  // --- Grandchildren: a second row below, centered on the focus ---
-  const grandchildren = [];
-  for (const childNode of childNodes) {
-    for (const family of familiesOfPerson(childNode.id, tree.families)) {
+  // --- Descendants: a tidy subtree below the focus, driven by `expanded` ---
+  function unplacedChildren(personId) {
+    const kids = [];
+    const seen = new Set();
+    for (const family of familiesOfPerson(personId, tree.families)) {
       for (const child of family.c) {
-        if (!nodes.has(child.i)) {
-          grandchildren.push(child);
+        if (!seen.has(child.i) && !nodes.has(child.i) && child.i !== focusId) {
+          seen.add(child.i);
+          kids.push(child);
         }
       }
     }
+    kids.sort(byYear(tree));
+    return kids;
   }
-  grandchildren.sort((a, b) => {
-    const ya = tree.people.get(a.i)?.y;
-    const yb = tree.people.get(b.i)?.y;
-    return (ya ?? '9999') < (yb ?? '9999') ? -1 : 1;
-  });
-  const grandchildRowY = 2 * (NODE_H + ROW_GAP);
-  const grandchildParents = new Map();
-  for (const childNode of childNodes) {
-    for (const family of familiesOfPerson(childNode.id, tree.families)) {
-      for (const child of family.c) {
-        grandchildParents.set(child.i, childNode);
+
+  function spouseFor(personId) {
+    for (const family of familiesOfPerson(personId, tree.families)) {
+      const spouseId = spouseOf(family, personId);
+      if (spouseId && spouseId !== focusId && !nodes.has(spouseId)) {
+        const spouse = tree.people.get(spouseId);
+        if (spouse) {
+          return spouse;
+        }
+      }
+    }
+    return null;
+  }
+
+  const widthMemo = new Map();
+  function widthOf(personId) {
+    if (widthMemo.has(personId)) {
+      return widthMemo.get(personId);
+    }
+    let width = 0;
+    const person = tree.people.get(personId);
+    if (person && !nodes.has(personId) && personId !== focusId) {
+      const ownW = stub(person) ? STUB_W : NODE_W;
+      width = spouseFor(personId) ? ownW + COUPLE_GAP + NODE_W : ownW;
+      if (expanded.has(personId)) {
+        const kids = unplacedChildren(personId);
+        let kidsW = 0;
+        for (const kid of kids) {
+          kidsW += widthOf(kid.i);
+        }
+        kidsW += Math.max(0, kids.length - 1) * DESC_GAP;
+        width = Math.max(width, kidsW);
+      }
+    }
+    widthMemo.set(personId, width);
+    return width;
+  }
+
+  /**
+   * Places a descendant unit (person + first spouse) at `left` within its
+   * allocated width, then its children when expanded.
+   */
+  function placeDescendant(childLink, depth, left, parentNode) {
+    const person = tree.people.get(childLink.i);
+    if (!person || nodes.has(childLink.i)) {
+      return;
+    }
+    const width = widthOf(childLink.i);
+    const ownW = stub(person) ? STUB_W : NODE_W;
+    const spouse = spouseFor(childLink.i);
+    const centerX = left + width / 2;
+    const selfCx = spouse ? centerX - (COUPLE_GAP + NODE_W) / 2 : centerX;
+    const rowY = depth * (NODE_H + ROW_GAP);
+    const childCount = unplacedChildren(childLink.i).length;
+    const node = addNode(person, selfCx, rowY, 'descendant', depth, {
+      pedigree: childLink.p,
+      childCount,
+    });
+    let spouseNode = null;
+    if (spouse) {
+      spouseNode = addNode(spouse, selfCx + ownW + COUPLE_GAP, rowY, 'descendant-spouse', depth, {
+        childCount: 0,
+      });
+      edges.push({ from: node, to: spouseNode, type: 'couple', kind: 'couple' });
+    }
+    if (parentNode) {
+      const anchorX = spouseNode ? (node.cx + spouseNode.cx) / 2 : node.cx;
+      parentEdge(node, parentNode, childLink.p === 'adopted' ? 'adopted' : 'parent', anchorX);
+    }
+    if (expanded.has(childLink.i)) {
+      const kids = unplacedChildren(childLink.i);
+      let kidsW = 0;
+      for (const kid of kids) {
+        kidsW += widthOf(kid.i);
+      }
+      kidsW += Math.max(0, kids.length - 1) * DESC_GAP;
+      let cursor = left + (width - kidsW) / 2;
+      for (const kid of kids) {
+        placeDescendant(kid, depth + 1, cursor, node);
+        cursor += widthOf(kid.i) + DESC_GAP;
       }
     }
   }
-  grandchildren.forEach((childLink, index) => {
-    const grandchild = tree.people.get(childLink.i);
-    if (!grandchild) {
-      return;
+
+  const focusKids = unplacedChildren(focusId);
+  focusNode.childCount = focusKids.length;
+  if (expanded.has(focusId)) {
+    let kidsW = 0;
+    for (const kid of focusKids) {
+      kidsW += widthOf(kid.i);
     }
-    const cx = (index - (grandchildren.length - 1) / 2) * GRANDCHILD_SPACING;
-    const node = addNode(grandchild, cx, grandchildRowY, 'grandchild', 2);
-    const parentNode = grandchildParents.get(childLink.i);
-    if (parentNode) {
-      parentEdge(parentNode, node, childLink.p === 'adopted' ? 'adopted' : 'parent');
+    kidsW += Math.max(0, focusKids.length - 1) * DESC_GAP;
+    let cursor = focusNode.cx - kidsW / 2;
+    for (const kid of focusKids) {
+      placeDescendant(kid, 1, cursor, focusNode);
+      cursor += widthOf(kid.i) + DESC_GAP;
     }
-  });
+  }
 
   // --- Generation bands: soft color washes behind each row ---
   const rowsByDepth = new Map();

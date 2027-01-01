@@ -17,8 +17,24 @@ const maps = {
   families: new Map(tree.families.map((family) => [family.i, family])),
 };
 
-function layoutFor(focusId) {
-  return buildChartLayout(focusId, maps);
+function layoutFor(focusId, expanded) {
+  // Default mimics the store's seeding: the focus plus their children.
+  const set = expanded ?? new Set([focusId, ...childrenOf(focusId)]);
+  return buildChartLayout(focusId, maps, { expanded: set });
+}
+
+function childrenOf(personId) {
+  const kids = [];
+  for (const family of maps.families.values()) {
+    if (family.h === personId || family.w === personId) {
+      for (const child of family.c) {
+        if (!kids.includes(child.i)) {
+          kids.push(child.i);
+        }
+      }
+    }
+  }
+  return kids;
 }
 
 describe('buildChartLayout', () => {
@@ -53,8 +69,26 @@ describe('buildChartLayout', () => {
     expect(node('buff:I_GGF_16').depth).toBe(-1);
     expect(node('buff:I_EDW_1').depth).toBe(1);
     expect(node('buff:I_LIV_3').depth).toBe(2);
-    expect(node('buff:I_EDW_1').kind).toBe('child');
-    expect(node('buff:I_LIV_3').kind).toBe('grandchild');
+    expect(node('buff:I_EDW_1').kind).toBe('descendant');
+    expect(node('buff:I_LIV_3').kind).toBe('descendant');
+  });
+
+  it('folds branches that are not expanded, with a child count for the chip', () => {
+    const layout = layoutFor('buff:I_GF_6', new Set(['buff:I_GF_6']));
+    const node = (id) => layout.nodes.find((candidate) => candidate.id === id);
+
+    expect(node('buff:I_EDW_1')).toBeTruthy();
+    expect(node('buff:I_EDW_1').childCount).toBe(1);
+    expect(node('buff:I_LIV_3')).toBeUndefined();
+    expect(layout.nodes.find((n) => n.id === 'buff:I_GF_6').childCount).toBe(1);
+  });
+
+  it('grows deeper branches when more ids are expanded', () => {
+    const layout = layoutFor(
+      'buff:I_GF_6',
+      new Set(['buff:I_GF_6', 'buff:I_EDW_1', 'buff:I_LIV_3']),
+    );
+    expect(layout.nodes.some((n) => n.id === 'buff:I_LIV_3')).toBe(true);
   });
 
   it('shows grandchildren in a second row below the children', () => {

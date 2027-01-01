@@ -17,12 +17,18 @@ function mountApp() {
 }
 
 async function nodeButton(wrapper, text) {
-  const buttons = wrapper.findAll('button');
+  // Scoped to the chart canvas so breadcrumb chips (which render earlier in
+  // the DOM and carry the same names) never shadow the actual nodes.
+  const canvas = wrapper.find('[role="application"]');
+  const buttons = canvas.exists() ? canvas.findAll('button') : wrapper.findAll('button');
   return buttons.find((button) => button.text().includes(text));
 }
 
 beforeEach(() => {
   window.localStorage.clear();
+  // jsdom shares one URL across tests in a file; hash routing would
+  // otherwise leak the previous test's ?focus deep link into the next one.
+  window.location.hash = '';
   document.documentElement.classList.remove('dark');
   seedFamilyData(fixture.data);
   seedTreeData(toSlimTree(fixture.data));
@@ -44,7 +50,7 @@ describe('App integration (chart-first)', () => {
     expect(document.title).toContain('family tree');
   });
 
-  it('recenters and opens the drawer when a node is clicked, with a breadcrumb', async () => {
+  it('navigates on click without opening the drawer; tapping the focus opens it', async () => {
     const { router, wrapper } = mountApp();
     await router.isReady();
     await flushPromises();
@@ -54,8 +60,13 @@ describe('App integration (chart-first)', () => {
     await flushPromises();
 
     expect(chartState.focusId).toBe('buff:I_GF_6');
-    expect(chartState.drawerId).toBe('buff:I_GF_6');
+    expect(chartState.drawerId).toBeNull();
 
+    // Tapping the person now in focus opens their details. The canvas
+    // re-rendered around the recenter, so re-find the node first.
+    const richardAgain = await nodeButton(wrapper, 'Richard Woodbery Sr');
+    await richardAgain.trigger('click');
+    await flushPromises();
     const drawer = wrapper.find('aside[role="dialog"]');
     expect(drawer.exists()).toBe(true);
     expect(drawer.text()).toContain('Richard Woodbery Sr');
@@ -68,16 +79,57 @@ describe('App integration (chart-first)', () => {
     expect(crumbs.text()).toContain('Richard Woodbery Sr');
   });
 
-  it('shows a placeholder drawer with no facts', async () => {
+  it('grows and folds branches in place with the expand chip', async () => {
     const { router, wrapper } = mountApp();
     await router.isReady();
     await flushPromises();
 
-    // Center on Maureen: her placeholder parent appears as a Living stub.
+    // Initial focus Grandfather Woodbery: Richard and Edward visible,
+    // Maureen folded behind Edward's +1 chip.
+    expect(await nodeButton(wrapper, 'Edward Harrell Woodbery')).toBeTruthy();
+    expect(await nodeButton(wrapper, 'Maureen Example')).toBeFalsy();
+
+    const chip = wrapper
+      .findAll('button')
+      .find(
+        (button) => button.attributes('aria-label') === 'Expand 1 child of Edward Harrell Woodbery',
+      );
+    expect(chip).toBeTruthy();
+    await chip.trigger('click');
+    await flushPromises();
+
+    expect(await nodeButton(wrapper, 'Maureen Example')).toBeTruthy();
+    expect(chartState.focusId).toBe('buff:I_GGF_16');
+    expect(chartState.drawerId).toBeNull();
+
+    const collapse = wrapper
+      .findAll('button')
+      .find(
+        (button) =>
+          button.attributes('aria-label') === 'Collapse children of Edward Harrell Woodbery',
+      );
+    await collapse.trigger('click');
+    await flushPromises();
+    expect(await nodeButton(wrapper, 'Maureen Example')).toBeFalsy();
+  });
+
+  it('shows a placeholder drawer with no facts via the details button', async () => {
+    const { router, wrapper } = mountApp();
+    await router.isReady();
+    await flushPromises();
+
+    // Center on Maureen: her placeholder parent shows as a Living stub.
     await router.push('/?focus=buff:I_LIV_3');
     await flushPromises();
-    const stub = await nodeButton(wrapper, 'Living');
-    await stub.trigger('click');
+
+    const close = wrapper.findAll('button').find((button) => button.text() === 'Close');
+    await close.trigger('click');
+    await flushPromises();
+
+    const details = wrapper
+      .findAll('button')
+      .find((button) => button.attributes('aria-label') === 'Open details for Living');
+    await details.trigger('click');
     await flushPromises();
 
     expect(chartState.drawerId).toBe('buff:I_PRIV_9');

@@ -13,6 +13,8 @@ export const chartState = reactive({
   focusId: null,
   /** Person whose detail drawer is open, or null. */
   drawerId: null,
+  /** Ids whose children are shown below the focus (in-place expansion). */
+  expanded: new Set(),
   /** Breadcrumb history of focus people, most recent first, capped. */
   history: [],
 });
@@ -32,6 +34,34 @@ function buildIndex(tree) {
 
 const REMEMBERED_FOCUS =
   typeof window !== 'undefined' ? window.localStorage.getItem(LAST_FOCUS_KEY) : null;
+
+/** All distinct children of a person across their families. */
+function childrenIdsOf(personId) {
+  if (!index) {
+    return [];
+  }
+  const out = [];
+  const seen = new Set();
+  for (const family of index.families.values()) {
+    if (family.h === personId || family.w === personId) {
+      for (const child of family.c) {
+        if (!seen.has(child.i)) {
+          seen.add(child.i);
+          out.push(child.i);
+        }
+      }
+    }
+  }
+  return out;
+}
+
+/** Shows two descendant levels by default: the person and their children. */
+function seedExpansionFor(personId) {
+  chartState.expanded.add(personId);
+  for (const childId of childrenIdsOf(personId)) {
+    chartState.expanded.add(childId);
+  }
+}
 
 /** Fetches data/tree.json once per page load; later calls share the promise. */
 export function loadTreeData() {
@@ -56,6 +86,7 @@ export function loadTreeData() {
       chartState.focusId = initial;
       if (initial) {
         chartState.history = [initial];
+        seedExpansionFor(initial);
       }
       chartState.status = 'loaded';
     })
@@ -73,8 +104,10 @@ export function seedTreeData(tree) {
   index = buildIndex(tree);
   chartState.error = null;
   chartState.drawerId = null;
+  chartState.expanded = new Set();
   chartState.focusId = tree.roots.buff || tree.roots.patten;
   chartState.history = [chartState.focusId];
+  seedExpansionFor(chartState.focusId);
   chartState.status = 'loaded';
   loadPromise = Promise.resolve();
 }
@@ -94,6 +127,7 @@ export function useChart() {
       return false;
     }
     chartState.focusId = personId;
+    seedExpansionFor(personId);
     if (record) {
       chartState.history = [personId, ...chartState.history.filter((id) => id !== personId)].slice(
         0,
@@ -106,6 +140,18 @@ export function useChart() {
       // Private browsing or storage disabled — remembering is optional.
     }
     return true;
+  }
+
+  /** Grows or folds a branch in place, without changing the focus. */
+  function toggleExpansion(personId) {
+    if (!index || !index.people.has(personId)) {
+      return;
+    }
+    if (chartState.expanded.has(personId)) {
+      chartState.expanded.delete(personId);
+    } else {
+      chartState.expanded.add(personId);
+    }
   }
 
   function openDrawer(personId) {
@@ -127,6 +173,7 @@ export function useChart() {
     peopleMap,
     familiesMap,
     setFocus,
+    toggleExpansion,
     openDrawer,
     closeDrawer,
   };

@@ -67,7 +67,10 @@
             :key="`${chartState.focusId}:${node.id}`"
             :node="node"
             :focus="node.id === chartState.focusId"
-            @select="onNodeSelect"
+            :node-expanded="chartState.expanded.has(node.id)"
+            @navigate="onNodeNavigate"
+            @details="onNodeDetails"
+            @toggle="onNodeToggle"
           />
         </div>
       </div>
@@ -90,7 +93,7 @@
           v-if="chartState.drawerId"
           :person-id="chartState.drawerId"
           @close="closeDrawer"
-          @select="onNodeSelect"
+          @select="onDrawerSelect"
         />
       </Transition>
     </template>
@@ -113,7 +116,8 @@ import { setPageTitle } from '@/lib/title';
 
 const route = useRoute();
 const router = useRouter();
-const { personOf, peopleMap, familiesMap, setFocus, openDrawer, closeDrawer } = useChart();
+const { personOf, peopleMap, familiesMap, setFocus, toggleExpansion, openDrawer, closeDrawer } =
+  useChart();
 const { announce } = useRouteAnnouncer();
 
 const wrapEl = ref(null);
@@ -130,7 +134,11 @@ let nextK = null;
 
 const layout = computed(() =>
   chartState.status === 'loaded'
-    ? buildChartLayout(chartState.focusId, { people: peopleMap(), families: familiesMap() })
+    ? buildChartLayout(
+        chartState.focusId,
+        { people: peopleMap(), families: familiesMap() },
+        { expanded: chartState.expanded },
+      )
     : null,
 );
 
@@ -255,7 +263,7 @@ function onKeydown(event) {
   panBy(move[0], move[1]);
 }
 
-function onNodeSelect(payload) {
+function onNodeNavigate(payload) {
   if (suppressClick) {
     return;
   }
@@ -263,13 +271,40 @@ function onNodeSelect(payload) {
   if (!id || !personOf(id)) {
     return;
   }
-  if (id !== chartState.focusId) {
-    // Gentle auto-zoom-in: recentring on a tapped person lifts a zoomed-out
-    // view closer to the person (issue #22 lively motion).
-    nextK = Math.max(transform.k, 0.9);
-    setFocus(id);
+  if (id === chartState.focusId) {
+    // Tapping the person already in focus shows their details.
+    openDrawer(id);
+    return;
   }
-  openDrawer(id);
+  // Tapping anyone else is pure navigation: recenter, no drawer (issue #25).
+  nextK = Math.max(transform.k, 0.9);
+  setFocus(id);
+}
+
+function onNodeDetails(payload) {
+  if (suppressClick) {
+    return;
+  }
+  const id = typeof payload === 'string' ? payload : payload?.id;
+  if (id && personOf(id)) {
+    openDrawer(id);
+  }
+}
+
+function onNodeToggle(payload) {
+  const id = typeof payload === 'string' ? payload : payload?.id;
+  if (id) {
+    toggleExpansion(id);
+  }
+}
+
+function onDrawerSelect(personId) {
+  // Family rows inside the drawer navigate and keep the drawer open.
+  if (personId && personId !== chartState.focusId) {
+    nextK = Math.max(transform.k, 0.9);
+    setFocus(personId);
+  }
+  openDrawer(personId);
 }
 
 function announceFocus() {

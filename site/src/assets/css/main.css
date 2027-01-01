@@ -3,6 +3,66 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+    color-scheme: light;
+
+    /* Light: warm archival paper tones. */
+    --c-paper-50: 250 247 239;
+    --c-paper-100: 243 236 220;
+    --c-paper-200: 231 220 195;
+    --c-paper-300: 216 201 166;
+    --c-ink-500: 107 99 83;
+    --c-ink-700: 69 62 51;
+    --c-ink-900: 42 37 29;
+    --c-moss-100: 230 236 216;
+    --c-moss-200: 205 216 184;
+    --c-moss-600: 76 107 53;
+    --c-moss-700: 63 90 44;
+    --c-moss-800: 51 72 35;
+    --c-rust-100: 243 226 215;
+    --c-rust-700: 147 64 31;
+    --c-rust-800: 124 53 24;
+    --c-gold-100: 240 228 189;
+    --c-gold-200: 229 210 154;
+    --c-gold-800: 122 95 22;
+    --c-sage-100: 226 230 212;
+    --c-sage-200: 200 209 177;
+    --c-sage-800: 85 96 60;
+
+    --chart-edge: #b9a884;
+    --chart-edge-adopted: rgb(147 64 31 / 0.6);
+  }
+
+  .dark {
+    color-scheme: dark;
+
+    /* Dark: deep warm charcoal with candlelit cream text. */
+    --c-paper-50: 32 28 23;
+    --c-paper-100: 42 37 30;
+    --c-paper-200: 59 52 42;
+    --c-paper-300: 82 72 57;
+    --c-ink-500: 163 147 125;
+    --c-ink-700: 196 182 161;
+    --c-ink-900: 236 227 209;
+    --c-moss-100: 46 55 34;
+    --c-moss-200: 74 90 52;
+    --c-moss-600: 143 174 109;
+    --c-moss-700: 166 197 132;
+    --c-moss-800: 207 224 176;
+    --c-rust-100: 58 42 31;
+    --c-rust-700: 200 120 77;
+    --c-rust-800: 219 165 118;
+    --c-gold-100: 55 48 26;
+    --c-gold-200: 85 74 37;
+    --c-gold-800: 214 189 114;
+    --c-sage-100: 43 49 36;
+    --c-sage-200: 71 82 56;
+    --c-sage-800: 188 199 169;
+
+    --chart-edge: #6b5f49;
+    --chart-edge-adopted: rgb(200 120 77 / 0.6);
+  }
+
   body {
     @apply bg-paper-50 text-ink-900 font-sans antialiased;
   }
@@ -20,10 +80,19 @@
 
 @layer components {
   .card {
-    @apply rounded-lg border border-paper-200 bg-paper-100 shadow-card;
+    @apply rounded-lg border border-paper-200 bg-paper-100 shadow-card dark:shadow-card-dark;
   }
 
   .badge {
     @apply inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 text-xs font-medium;
+  }
+
+  /* Chart connector lines (see ChartView). */
+  .chart-edge {
+    stroke: var(--chart-edge);
+  }
+
+  .chart-edge-adopted {
+    stroke: var(--chart-edge-adopted);
   }
 }

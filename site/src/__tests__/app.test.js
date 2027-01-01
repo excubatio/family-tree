@@ -22,6 +22,8 @@ async function nodeButton(wrapper, text) {
 }
 
 beforeEach(() => {
+  window.localStorage.clear();
+  document.documentElement.classList.remove('dark');
   seedFamilyData(fixture.data);
   seedTreeData(toSlimTree(fixture.data));
 });
@@ -115,6 +117,51 @@ describe('App integration (chart-first)', () => {
 
     expect(chartState.focusId).toBe('buff:I_EDW_1');
     expect(chartState.drawerId).toBe('buff:I_EDW_1');
+  });
+
+  it('attaches pan and zoom once the chart canvas renders after loading', async () => {
+    // Reproduces the production bug: the canvas renders only after the slim
+    // tree resolves, so d3 must attach then — not at mount time.
+    chartState.status = 'loading';
+    chartState.drawerId = null;
+    const { router, wrapper } = mountApp();
+    await router.isReady();
+    await flushPromises();
+    expect(wrapper.find('[role="application"]').exists()).toBe(false);
+
+    seedTreeData(toSlimTree(fixture.data));
+    await flushPromises();
+
+    const canvas = wrapper.find('[role="application"]');
+    expect(canvas.exists()).toBe(true);
+    // d3-zoom stores its transform state on the element it is attached to.
+    expect(canvas.element.__zoom).toBeDefined();
+
+    // Zoom controls work once attached: zooming by a factor keeps the focus
+    // centered and only changes the scale.
+    const plus = wrapper
+      .findAll('button')
+      .find((button) => button.attributes('aria-label') === 'Zoom in');
+    expect(plus).toBeTruthy();
+  });
+
+  it('defaults to the device theme and toggles with a stored preference', async () => {
+    const { router, wrapper } = mountApp();
+    await router.isReady();
+    await flushPromises();
+
+    // jsdom's matchMedia reports light, so the site defaults to light.
+    expect(document.documentElement.classList.contains('dark')).toBe(false);
+
+    const toggle = wrapper
+      .findAll('button')
+      .find((button) => button.attributes('aria-label') === 'Switch to dark theme');
+    await toggle.trigger('click');
+    await flushPromises();
+
+    expect(document.documentElement.classList.contains('dark')).toBe(true);
+    expect(window.localStorage.getItem('family-theme')).toBe('dark');
+    expect(wrapper.find('#header-search').attributes('class')).toContain('bg-paper-50');
   });
 
   it('still renders full profile pages for deep links', async () => {

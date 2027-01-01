@@ -9863,7 +9863,7 @@
   ],
   "meta": {
     "counts": {
-      "citations": 3028,
+      "citations": 3033,
       "events": 1095,
       "families": 77,
       "living_placeholders": 52,
@@ -9872,7 +9872,7 @@
       "media_available": 291,
       "people": 267,
       "repositories": 3,
-      "sources": 237
+      "sources": 238
     },
     "generated": "2026-12-30",
     "generated_note": "Date from the GEDCOM headers, not the clock, so output is reproducible.",
@@ -9882,7 +9882,7 @@
       {
         "file": "gedcom/Buff-verified.ged",
         "header_date": "2026-12-30",
-        "sha256": "a7b130fa3ec3c0ab7ae9bd9962fbfbf53cb9d8b1a65db34cb546496459804191",
+        "sha256": "291f2ccf475a49b5e7b7141108c7eb7daee9075b3da5adff42eddab8a6595777",
         "tree": "buff"
       },
       {
@@ -16148,6 +16148,15 @@
             "page": null,
             "source_id": "buff:S598763290",
             "text": null
+          },
+          {
+            "external_refs": [
+              "https://roccitylibrary.org/death-records/"
+            ],
+            "media_ids": [],
+            "page": "Rochester Public Library Death Records index, BUFF, LOUIS, death 7 Apr 1973, notice published 8 Apr 1973, Democrat and Chronicle (searched 2027-01-01)",
+            "source_id": "buff:S_RPL_DEATHS",
+            "text": null
           }
         ],
         "date": "7 April 1973",
@@ -17344,6 +17353,15 @@
               "media_ids": [],
               "page": null,
               "source_id": "buff:S598763290",
+              "text": null
+            },
+            {
+              "external_refs": [
+                "https://roccitylibrary.org/death-records/"
+              ],
+              "media_ids": [],
+              "page": "Rochester Public Library Death Records index, BUFF, LOUIS, death 7 Apr 1973, notice published 8 Apr 1973, Democrat and Chronicle (searched 2027-01-01)",
+              "source_id": "buff:S_RPL_DEATHS",
               "text": null
             }
           ],
@@ -19648,6 +19666,15 @@
             "page": "U.S., Social Security Death Index, 1935-2014; Rose Buff, born 19 May 1893, died 6 Sep 1989",
             "source_id": "buff:S598762116",
             "text": null
+          },
+          {
+            "external_refs": [
+              "https://roccitylibrary.org/death-records/"
+            ],
+            "media_ids": [],
+            "page": "Rochester Public Library Death Records index, BUFF, ROSE, death 6 Sep 1989, notice published 7 Sep 1989, Democrat and Chronicle (searched 2027-01-01)",
+            "source_id": "buff:S_RPL_DEATHS",
+            "text": null
           }
         ],
         "date": "6 Sep 1989",
@@ -20304,6 +20331,15 @@
               "media_ids": [],
               "page": "U.S., Social Security Death Index, 1935-2014; Rose Buff, born 19 May 1893, died 6 Sep 1989",
               "source_id": "buff:S598762116",
+              "text": null
+            },
+            {
+              "external_refs": [
+                "https://roccitylibrary.org/death-records/"
+              ],
+              "media_ids": [],
+              "page": "Rochester Public Library Death Records index, BUFF, ROSE, death 6 Sep 1989, notice published 7 Sep 1989, Democrat and Chronicle (searched 2027-01-01)",
+              "source_id": "buff:S_RPL_DEATHS",
               "text": null
             }
           ],
@@ -21499,6 +21535,15 @@
             "page": null,
             "source_id": "buff:S598762103",
             "text": null
+          },
+          {
+            "external_refs": [
+              "https://roccitylibrary.org/death-records/"
+            ],
+            "media_ids": [],
+            "page": "Rochester Public Library Death Records index, Buff, Rachel, death 16 Feb 2004, notice published 18 Feb 2004, Democrat and Chronicle (searched 2027-01-01)",
+            "source_id": "buff:S_RPL_DEATHS",
+            "text": null
           }
         ],
         "date": "16 Feb 2004",
@@ -21863,6 +21908,15 @@
               "media_ids": [],
               "page": null,
               "source_id": "buff:S598762103",
+              "text": null
+            },
+            {
+              "external_refs": [
+                "https://roccitylibrary.org/death-records/"
+              ],
+              "media_ids": [],
+              "page": "Rochester Public Library Death Records index, Buff, Rachel, death 16 Feb 2004, notice published 18 Feb 2004, Democrat and Chronicle (searched 2027-01-01)",
+              "source_id": "buff:S_RPL_DEATHS",
               "text": null
             }
           ],
@@ -23208,6 +23262,15 @@
             "page": "JewishGen International Jewish Cemetery Project JOWBR, Britton Road Cemetery, Greece (USA-10585); Joseph D. Buff, 1923-1998; Beth Hakneses West section, Row 25, Grave 55. (searched 2027-01-01)",
             "source_id": "buff:S_JOWBR",
             "text": null
+          },
+          {
+            "external_refs": [
+              "https://roccitylibrary.org/death-records/"
+            ],
+            "media_ids": [],
+            "page": "Rochester Public Library Death Records index, BUFF, JOSEPH D., death 2 Mar 1998, notice published 3 Mar 1998, Democrat and Chronicle (searched 2027-01-01)",
+            "source_id": "buff:S_RPL_DEATHS",
+            "text": null
           }
         ],
         "date": "2 Mar 1998",
@@ -23384,6 +23447,15 @@
               "media_ids": [],
               "page": "JewishGen International Jewish Cemetery Project JOWBR, Britton Road Cemetery, Greece (USA-10585); Joseph D. Buff, 1923-1998; Beth Hakneses West section, Row 25, Grave 55. (searched 2027-01-01)",
               "source_id": "buff:S_JOWBR",
+              "text": null
+            },
+            {
+              "external_refs": [
+                "https://roccitylibrary.org/death-records/"
+              ],
+              "media_ids": [],
+              "page": "Rochester Public Library Death Records index, BUFF, JOSEPH D., death 2 Mar 1998, notice published 3 Mar 1998, Democrat and Chronicle (searched 2027-01-01)",
+              "source_id": "buff:S_RPL_DEATHS",
               "text": null
             }
           ],
@@ -26316,7 +26388,12 @@
           "event_type": null,
           "label": "Death",
           "media_ids": [],
-          "notes": [],
+          "notes": [
+            {
+              "kind": "conflict",
+              "text": "Death year conflict: the tree records Mildred Lehrer's death as 1981. The Rochester Public Library index lists a death notice for Mildred Buff published 15 Apr 1982, and the FamilySearch Find a Grave index lists Mildred S Buff, 1927-1982, Britton Road. The 1982 notice and the Find a Grave index support 1982, but neither gives an exact death date; the tree's 1981 was left unchanged pending verification."
+            }
+          ],
           "place": null,
           "sort_key": "1981-00-00",
           "type": "DEAT",
@@ -29990,14 +30067,23 @@
             "page": "JewishGen International Jewish Cemetery Project JOWBR, Waad Hakolel Stone Road Cemetery, Rochester (USA-10595); Jacob Buff, 1881-1970, spouse Anna. (searched 2027-01-01)",
             "source_id": "buff:S_JOWBR",
             "text": null
+          },
+          {
+            "external_refs": [
+              "https://roccitylibrary.org/death-records/"
+            ],
+            "media_ids": [],
+            "page": "Rochester Public Library Death Records index, Buff, Jacob, death 29 Jul 1970, notice published 30 Jul 1970, Democrat and Chronicle and Times-Union (searched 2027-01-01)",
+            "source_id": "buff:S_RPL_DEATHS",
+            "text": null
           }
         ],
-        "date": "Jul 1970",
+        "date": "29 Jul 1970",
         "date_parsed": {
           "end": null,
-          "precision": "month",
+          "precision": "day",
           "qualifier": "exact",
-          "sort": "1970-07"
+          "sort": "1970-07-29"
         },
         "place": "Rochester, Monroe, New York, USA"
       },
@@ -30092,21 +30178,30 @@
               "page": "JewishGen International Jewish Cemetery Project JOWBR, Waad Hakolel Stone Road Cemetery, Rochester (USA-10595); Jacob Buff, 1881-1970, spouse Anna. (searched 2027-01-01)",
               "source_id": "buff:S_JOWBR",
               "text": null
+            },
+            {
+              "external_refs": [
+                "https://roccitylibrary.org/death-records/"
+              ],
+              "media_ids": [],
+              "page": "Rochester Public Library Death Records index, Buff, Jacob, death 29 Jul 1970, notice published 30 Jul 1970, Democrat and Chronicle and Times-Union (searched 2027-01-01)",
+              "source_id": "buff:S_RPL_DEATHS",
+              "text": null
             }
           ],
-          "date": "Jul 1970",
+          "date": "29 Jul 1970",
           "date_parsed": {
             "end": null,
-            "precision": "month",
+            "precision": "day",
             "qualifier": "exact",
-            "sort": "1970-07"
+            "sort": "1970-07-29"
           },
           "event_type": null,
           "label": "Death",
           "media_ids": [],
           "notes": [],
           "place": "Rochester, Monroe, New York, USA",
-          "sort_key": "1970-07-00",
+          "sort_key": "1970-07-29",
           "type": "DEAT",
           "value": null
         },
@@ -79745,6 +79840,25 @@
       "title": "1950 United States Federal Census, National Archives",
       "tree": "buff",
       "xref": "@S_NARA_1950@"
+    },
+    {
+      "author": "Rochester Public Library",
+      "external_refs": [],
+      "id": "buff:S_RPL_DEATHS",
+      "notes": [],
+      "publication": null,
+      "repository_ids": [],
+      "supports": [
+        "buff:I212219738457",
+        "buff:I212219738464",
+        "buff:I212219739923",
+        "buff:I212219740552",
+        "buff:I212636189803"
+      ],
+      "text": null,
+      "title": "Rochester Public Library Death Records index",
+      "tree": "buff",
+      "xref": "@S_RPL_DEATHS@"
     },
     {
       "author": null,

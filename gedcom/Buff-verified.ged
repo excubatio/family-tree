@@ -1629,6 +1629,8 @@
 3 _APID 1,3693::7926947
 2 SOUR @S598763290@
 3 _APID 1,60525::28727439
+2 SOUR @S_RPL_DEATHS@
+3 PAGE Rochester Public Library Death Records index, BUFF, LOUIS, death 7 Apr 1973, notice published 8 Apr 1973, Democrat and Chronicle https://roccitylibrary.org/death-records/ (searched 2027-01-01)
 1 BURI
 2 PLAC Greece, Monroe County, New York, United States of America
 2 SOUR @S598763290@
@@ -2381,6 +2383,8 @@
 3 PAGE U.S., Social Security Applications and Claims Index, 1936-2007; Rose Buff, born 19 May 1892, died 6 Sep 1989; https://www.ancestry.com/search/collections/60901/records/801675146
 2 SOUR @S598762116@
 3 PAGE U.S., Social Security Death Index, 1935-2014; Rose Buff, born 19 May 1893, died 6 Sep 1989; https://www.ancestry.com/search/collections/3693/records/7927094
+2 SOUR @S_RPL_DEATHS@
+3 PAGE Rochester Public Library Death Records index, BUFF, ROSE, death 6 Sep 1989, notice published 7 Sep 1989, Democrat and Chronicle https://roccitylibrary.org/death-records/ (searched 2027-01-01)
 1 BURI
 2 PLAC Greece, Monroe County, New York, United States of America
 2 SOUR @S598763290@
@@ -2752,6 +2756,8 @@
 2 DATE 16 Feb 2004
 2 SOUR @S598762103@
 3 _APID 1,60901::37286735
+2 SOUR @S_RPL_DEATHS@
+3 PAGE Rochester Public Library Death Records index, Buff, Rachel, death 16 Feb 2004, notice published 18 Feb 2004, Democrat and Chronicle https://roccitylibrary.org/death-records/ (searched 2027-01-01)
 1 SOUR @S598763379@
 2 PAGE Ancestry Family Tree
 2 _APID 40530703224:1030:85716845
@@ -3139,6 +3145,8 @@
 2 SOUR @S_JOWBR@
 3 PAGE JewishGen International Jewish Cemetery Project JOWBR, Britton Road Cemetery, Greece (USA-10585); Joseph D. Buff, 1923-1998; Beth Hakneses West section, Row 25, Grave 55. https://www.jewishgen.org/search/jowbr-record.php?rec=J_NY_022224
 4 CONC 7 (searched 2027-01-01)
+2 SOUR @S_RPL_DEATHS@
+3 PAGE Rochester Public Library Death Records index, BUFF, JOSEPH D., death 2 Mar 1998, notice published 3 Mar 1998, Democrat and Chronicle https://roccitylibrary.org/death-records/ (searched 2027-01-01)
 1 SOUR @S598763379@
 2 PAGE Ancestry Family Tree
 2 _APID 40530703223:1030:85716845
@@ -3822,6 +3830,10 @@
 2 PLAC Rochester, Monroe, New York, USA
 1 DEAT
 2 DATE 1981
+2 NOTE Death year conflict: the tree records Mildred Lehrer's death as 1981. The Rochester Public Library index lists a death notice for Mildred Buff published 15 Apr 1982, and the FamilySearch Find a Grave index lists Mildred S Buff, 1927-1982
+3 CONC , Britton Road. The 1982 notice and the Find a Grave index support 1982, but neither gives an exact death date; the tree's 1981 was left unchanged pending verification.
+3 SOUR @S_RPL_DEATHS@
+4 PAGE Rochester Public Library Death Records index, BUFF, MILDRED, death unknown, notice published 15 Apr 1982, Democrat and Chronicle and Times-Union https://roccitylibrary.org/death-records/ (searched 2027-01-01)
 1 SOUR @S598763379@
 2 PAGE Ancestry Family Tree
 2 _APID 77012420319:1030:90366893
@@ -4595,10 +4607,12 @@
 2 DATE 20 Sep 1881
 2 PLAC Russia
 1 DEAT
-2 DATE Jul 1970
+2 DATE 29 Jul 1970
 2 PLAC Rochester, Monroe, New York, USA
 2 SOUR @S_JOWBR@
 3 PAGE JewishGen International Jewish Cemetery Project JOWBR, Waad Hakolel Stone Road Cemetery, Rochester (USA-10595); Jacob Buff, 1881-1970, spouse Anna. https://www.jewishgen.org/search/jowbr-record.php?rec=J_NY_0224649 (searched 2027-01-01)
+2 SOUR @S_RPL_DEATHS@
+3 PAGE Rochester Public Library Death Records index, Buff, Jacob, death 29 Jul 1970, notice published 30 Jul 1970, Democrat and Chronicle and Times-Union https://roccitylibrary.org/death-records/ (searched 2027-01-01)
 1 SOUR @S598763379@
 2 PAGE Ancestry Family Tree
 2 _APID 242628951335:1030:201837478
@@ -9833,4 +9847,8 @@
 0 @S_FS_INDEX_20270101@ SOUR
 1 TITL FamilySearch indexes (supplied 2027-01-01)
 1 PUBL FamilySearch, https://www.familysearch.org/
+0 @S_RPL_DEATHS@ SOUR
+1 TITL Rochester Public Library Death Records index
+1 AUTH Rochester Public Library
+1 _URL https://roccitylibrary.org/death-records/
 0 TRLR

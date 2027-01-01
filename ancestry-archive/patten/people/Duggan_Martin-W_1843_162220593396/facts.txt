@@ -1,0 +1,276 @@
+Name: Martin W Duggan
+Person ID: 162220593396
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162220593396/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Martin W Duggan
+
+BIRTH 1843 • County Laois, Ireland (Queen's)
+
+DEATH 11 MAY 1912 • Waterford City, Waterford, Ireland
+
+2nd great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1843
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1843 • County Laois, Ireland (Queen's)
+
+Description
+5 sources
+
+1843
+
+Select fact
+Baptism
+
+7 May 1843 • Kilkenny and Laois, Ireland
+
+Description
+1 source
+
+1850
+Age
+7
+
+Death of father Timothy Duggan (1805–1850)
+
+1850 • Durrow, Laois, Ireland
+
+1867
+Age
+24
+
+Select fact
+Military
+
+1867
+
+Description
+1 source
+
+1876
+Age
+33
+
+Death of mother Mary Kelly (1805–1876)
+
+8 Feb 1876
+
+1883
+Age
+40
+
+Select fact
+Marriage
+
+13 Aug 1883 • Kilmoremoy, Mayo, Ireland
+
+Lucie Ferdinande Joseph Delmer
+
+1859–1935
+
+1 source
+
+1893
+Age
+50
+
+Death of brother John J Duggan (1833–1893)
+
+17 May 1893 • New Jersey
+
+1901
+Age
+58
+
+Select fact
+Residence
+
+31 Mar 1901 • Waterford Urban No. 5, Waterford, Ireland
+
+Marital Status: Married; Relation to Head: Head of Family
+
+1 source
+
+1911
+Age
+68
+
+Select fact
+Residence
+
+2 April 1911 • Waterford No. 2 Urban, Waterford, Ireland
+
+Relation to Head: Head; Residence Marital Status: Married
+
+1 source
+
+1912
+Age
+69
+
+Select fact
+Death
+
+11 May 1912 • Waterford City, Waterford, Ireland
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ireland, Catholic Parish Registers, 1655-1915
+
+Select source
+
+Ireland, Civil Registration Deaths Index, 1864-1958
+
+Select source
+
+Ireland, Select Catholic Marriage Registers, 1778-1942
+
+Select source
+
+Ireland, The Royal Irish Constabulary 1816-1921
+
+Select source
+
+Web: Ireland, Census, 1901
+
+Select source
+
+Web: Ireland, Census, 1911
+
+Search on Ancestry
+Add source
+Web links
+Select source
+
+Martin Duggan WikiTree
+
+https://www.wikitree.com/wiki/Duggan-652#_note-1
+
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Timothy Duggan
+
+1805–1850
+
+Mary Kelly
+
+1805–1876
+
+Siblings
+Spouse
+Lucie Ferdinande Joseph Delmer
+
+1859–1935
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Martin W /Duggan/
+  2 GIVN Martin W
+  2 SURN Duggan
+  2 SOUR @S306571647@
+  3 _APID 1,2534::5178436
+  2 SOUR @S350040910@
+  3 _APID 1,6087::7111
+  2 SOUR @S349862230@
+  3 PAGE Digital images provided by E-Celtic Ltd; Dublin, Ireland; Irish Catholic Registers
+  3 _APID 1,9054::476042
+  2 SOUR @S308595254@
+  3 PAGE National Library of Ireland; Dublin, Ireland; Microfilm Number: Microfilm 05013 / 05
+  3 _APID 1,61039::4380283
+  2 SOUR @S349862248@
+  3 PAGE Class: RG14
+  3 _APID 1,70564::14044624
+  2 SOUR @S349862217@
+  3 PAGE Class: RG14
+  3 _APID 1,70667::9414996
+  1 SEX M
+  1 FAMC @F102@
+  1 FAMS @F136@
+  1 BIRT
+  2 DATE 1843
+  2 PLAC County Laois, Ireland (Queen's)
+  2 SOUR @S306571647@
+  3 _APID 1,2534::5178436
+  2 SOUR @S350040910@
+  3 _APID 1,6087::7111
+  2 SOUR @S308595254@
+  3 PAGE National Library of Ireland; Dublin, Ireland; Microfilm Number: Microfilm 05013 / 05
+  3 _APID 1,61039::4380283
+  2 SOUR @S349862248@
+  3 PAGE Class: RG14
+  3 _APID 1,70564::14044624
+  2 SOUR @S349862217@
+  3 PAGE Class: RG14
+  3 _APID 1,70667::9414996
+  1 BAPM
+  2 DATE 7 May 1843
+  2 PLAC Kilkenny and Laois, Ireland
+  2 SOUR @S308595254@
+  3 PAGE National Library of Ireland; Dublin, Ireland; Microfilm Number: Microfilm 05013 / 05
+  3 _APID 1,61039::4380283
+  1 _MILT
+  2 DATE 1867
+  2 SOUR @S350040910@
+  3 _APID 1,6087::7111
+  1 RESI
+  2 DATE 31 Mar 1901
+  2 PLAC Waterford Urban No. 5, Waterford, Ireland
+  2 SOUR @S349862217@
+  3 PAGE Class: RG14
+  3 _APID 1,70667::9414996
+  2 NOTE Marital Status: Married; Relation to Head: Head of Family
+  1 RESI
+  2 DATE 2 April 1911
+  2 PLAC Waterford No. 2 Urban, Waterford, Ireland
+  2 SOUR @S349862248@
+  3 PAGE Class: RG14
+  3 _APID 1,70564::14044624
+  2 NOTE Relation to Head: Head; Residence Marital Status: Married
+  1 _WLNK
+  2 TITL Martin Duggan WikiTree
+  2 NOTE https://www.wikitree.com/wiki/Duggan-652#_note-1
+  1 DEAT
+  2 DATE 11 May 1912
+  2 PLAC Waterford City, Waterford, Ireland
+  2 SOUR @S306571647@
+  3 _APID 1,2534::5178436
+  1 SOUR @S306571647@
+  2 _APID 1,2534::5178436
+  1 SOUR @S350040910@
+  2 _APID 1,6087::7111
+  1 SOUR @S349862230@
+  2 PAGE Digital images provided by E-Celtic Ltd; Dublin, Ireland; Irish Catholic Registers
+  2 _APID 1,9054::476042
+  1 SOUR @S308595254@
+  2 PAGE National Library of Ireland; Dublin, Ireland; Microfilm Number: Microfilm 05013 / 05
+  2 _APID 1,61039::4380283
+  1 SOUR @S349862248@
+  2 PAGE Class: RG14
+  2 _APID 1,70564::14044624
+  1 SOUR @S349862217@
+  2 PAGE Class: RG14
+  2 _APID 1,70667::9414996
+  1 OBJE @O161@

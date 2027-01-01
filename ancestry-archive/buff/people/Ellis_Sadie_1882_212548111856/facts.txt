@@ -1,0 +1,177 @@
+Name: Sadie Ellis
+Person ID: 212548111856
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212548111856/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Sadie Ellis
+
+BIRTH 1882 • New York, USA
+
+DEATH 12 MAY 1925 • Utica, Oneida County, New York, United States of America
+
+1st cousin 3x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1882
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1882 • New York, USA
+
+Description
+1 source
+
+1885
+Age
+3
+
+Birth of sister Eva Copeland (1885–1974)
+
+1885 • Utica, Oneida, New York
+
+1886
+Age
+4
+
+Birth of brother Arthur Boff (1886–1959)
+
+1886 • Utica, Oneida County, New York, United States of America
+
+1889
+Age
+7
+
+Birth of sister Anna Boff (1889–1925)
+
+Jul 1889 • Utica, Oneida, New York
+
+1891
+Age
+9
+
+Birth of brother Meyer Boff (1891–1980)
+
+4 April 1891 • Utica, Oneida County, New York, United States of America
+
+1897
+Age
+15
+
+Birth of sister Esther Boff (1897–1981)
+
+06 Oct 1897 • Utica New York
+
+1901
+Age
+19
+
+Birth of sister Harriet Boff (1901–1971)
+
+1901 • Utica, Oneida, New York
+
+Possible marriage records
+Search
+Close
+
+1905
+Age
+23
+
+Birth of brother Joseph Buff (1905–1982)
+
+1905 • Utica, Oneida, New York
+
+1923
+Age
+41
+
+Death of mother Ruth Lena Boff (1855–1923)
+
+26 June 1923 • Utica, Oneida County, New York, United States of America
+
+1925
+Age
+43
+
+Select fact
+Death
+
+12 May 1925 • Utica, Oneida County, New York, United States of America
+
+1 source
+Select fact
+Burial
+
+Whitesboro, Oneida County, New York, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+William "Movsha Vulf" Boff
+
+1862–1938
+
+Ruth Lena Boff
+
+1855–1923
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Sadie /Ellis/
+    GIVN: Sadie
+    SURN: Ellis
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::186184470
+  SEX: F
+  FAMC: @F14@
+  BIRT: 
+    DATE: 1882
+    PLAC: New York, USA
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::186184470
+  DEAT: 
+    DATE: 12 May 1925
+    PLAC: Utica, Oneida County, New York, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::186184470
+  BURI: 
+    PLAC: Whitesboro, Oneida County, New York, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::186184470
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 242628951362:1030:201837478
+    _APID: 382429212551:1030:35263978
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    _APID: 1,60525::186184470

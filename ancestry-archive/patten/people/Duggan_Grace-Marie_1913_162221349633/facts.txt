@@ -1,0 +1,256 @@
+Name: Grace Marie Duggan
+Person ID: 162221349633
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162221349633/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Grace Marie Duggan
+
+BIRTH 16 MAY 1913 • New Jersey
+
+DEATH 11 JUL 1991 • San Mateo
+
+grandauntAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1913
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+16 May 1913 • New Jersey
+
+Description
+5 sources
+
+1917
+Age
+4
+
+Birth of brother 1st Lt. Gerald Charles Duggan (1917–1970)
+
+29 June 1917 • South Amboy, Middlesex, New Jersey, USA
+
+1920
+Age
+7
+
+Select fact
+Residence
+
+1920 • South Amboy Ward 1, Middlesex, New Jersey, USA
+
+Marital Status: Single; Relation to Head: Daughter
+
+1 source
+
+1924
+Age
+11
+
+Death of brother John J Duggan (1899–1924)
+
+24 Aug 1924 • New York City, New York, USA
+
+1930
+Age
+17
+
+Select fact
+Residence
+
+1930 • South Amboy, Middlesex, New Jersey, USA
+
+Marital Status: Single; Relation to Head: Daughter
+
+1 source
+Possible marriage records
+Hints
+Close
+
+1938
+
+Death of father Michael William Duggan (1876–1938)
+
+18/10/1938
+
+1951
+Age
+38
+
+Select fact
+Residence
+
+Before 1951 • New Jersey
+
+Description
+1 source
+
+1970
+Age
+57
+
+Death of brother 1st Lt. Gerald Charles Duggan (1917–1970)
+
+27 September 1970 • Suffolk County, Massachusetts, USA
+
+1976
+Age
+63
+
+Death of sister Louisa C Duggan (1901–1976)
+
+26 Nov 1976 • South Amboy, Middlesex, New Jersey, USA
+
+1981
+Age
+67
+
+Death of sister Anna Josephine Duggan (1908–1981)
+
+24 Mar 1981 • South Amboy, Middlesex, New Jersey, USA
+
+1991
+Age
+78
+
+Select fact
+Death
+
+11 Jul 1991 • San Mateo
+
+3 sources
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1920 United States Federal Census
+
+Select source
+
+1930 United States Federal Census
+
+Select source
+
+California, Death Index, 1940-1997
+
+Select source
+
+Social Security Death Index
+
+Select source
+
+U.S., Social Security Applications and Claims Index, 1936-2007
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Michael William Duggan
+
+1876–1938
+
+Marion Barry
+
+1874–1951
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Grace Marie /Duggan/
+  2 GIVN Grace Marie
+  2 SURN Duggan
+  2 SOUR @S_2081920567@
+  3 PAGE Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+  3 _APID 1,3693::30809357
+  2 SOUR @S306595837@
+  3 PAGE Date: 1991-07-11
+  3 _APID 1,5180::3676555
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T625_1057; Page: 9A; Enumeration District: 66
+  3 _APID 1,6061::30508821
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: South Amboy, Middlesex, New Jersey; Page: 13B; Enumeration District: 0111; FHL microfilm: 2341104
+  3 _APID 1,6224::18815398
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::42657686
+  1 SEX F
+  1 FAMC @F16@
+  1 BIRT
+  2 DATE 16 May 1913
+  2 PLAC New Jersey
+  2 SOUR @S_2081920567@
+  3 PAGE Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+  3 _APID 1,3693::30809357
+  2 SOUR @S306595837@
+  3 PAGE Date: 1991-07-11
+  3 _APID 1,5180::3676555
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T625_1057; Page: 9A; Enumeration District: 66
+  3 _APID 1,6061::30508821
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: South Amboy, Middlesex, New Jersey; Page: 13B; Enumeration District: 0111; FHL microfilm: 2341104
+  3 _APID 1,6224::18815398
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::42657686
+  1 RESI
+  2 DATE 1920
+  2 PLAC South Amboy Ward 1, Middlesex, New Jersey, USA
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T625_1057; Page: 9A; Enumeration District: 66
+  3 _APID 1,6061::30508821
+  2 NOTE Marital Status: Single; Relation to Head: Daughter
+  1 RESI
+  2 DATE 1930
+  2 PLAC South Amboy, Middlesex, New Jersey, USA
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: South Amboy, Middlesex, New Jersey; Page: 13B; Enumeration District: 0111; FHL microfilm: 2341104
+  3 _APID 1,6224::18815398
+  2 NOTE Marital Status: Single; Relation to Head: Daughter
+  1 RESI
+  2 DATE Before 1951
+  2 PLAC New Jersey
+  2 SOUR @S_2081920567@
+  3 PAGE Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+  3 _APID 1,3693::30809357
+  1 DEAT
+  2 DATE 11 Jul 1991
+  2 PLAC San Mateo
+  2 SOUR @S_2081920567@
+  3 PAGE Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+  3 _APID 1,3693::30809357
+  2 SOUR @S306595837@
+  3 PAGE Date: 1991-07-11
+  3 _APID 1,5180::3676555
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::42657686
+  1 SOUR @S_2081920567@
+  2 PAGE Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+  2 _APID 1,3693::30809357
+  1 SOUR @S306595837@
+  2 PAGE Date: 1991-07-11
+  2 _APID 1,5180::3676555
+  1 SOUR @S_2082833031@
+  2 PAGE Year: 1920; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T625_1057; Page: 9A; Enumeration District: 66
+  2 _APID 1,6061::30508821
+  1 SOUR @S_2081921299@
+  2 PAGE Year: 1930; Census Place: South Amboy, Middlesex, New Jersey; Page: 13B; Enumeration District: 0111; FHL microfilm: 2341104
+  2 _APID 1,6224::18815398
+  1 SOUR @S_964090844@
+  2 _APID 1,60901::42657686

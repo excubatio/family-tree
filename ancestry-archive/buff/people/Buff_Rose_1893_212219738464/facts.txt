@@ -1,0 +1,434 @@
+Name: Rose Buff
+Person ID: 212219738464
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212219738464/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Rose Buff
+
+BIRTH 19 MAY 1893 • Ostryna, Grodno, Belarus
+
+DEATH 6 SEP 1989 • Rochester, Monroe, New York, USA
+
+great-grandauntAdd tags
+Hints1Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1893
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+19 May 1893 • Ostryna, Grodno, Belarus
+
+Description
+6 sources
+
+1893
+
+Birth of brother Morris Buff (1893–1966)
+
+15 Dec 1893 • Russia
+
+1898
+Age
+5
+
+Birth of brother Morrie Buff (1898–1966)
+
+abt 1898 • Russia
+
+1901
+Age
+8
+
+Birth of sister Bessie (Pescha) Buff (1901–1919)
+
+1901 • Vilnius, Lithuania
+
+1902
+Age
+8
+
+Birth of brother William (Ze'ev Wolf) Buff (1902–1944)
+
+7 Mar 1902 • Ostryna, Grodno, Belarus
+
+1908
+Age
+15
+
+Select fact
+Arrival
+
+1908
+
+Description
+1 source
+
+1910
+Age
+17
+
+Select fact
+Residence
+
+1910 • Rochester Ward 7, Monroe, New York, USA
+
+Marital Status: Single; Relation to Head of House: Daughter
+
+1 source
+
+1910
+Age
+17
+
+Select fact
+Arrival
+
+1910
+
+Description
+1 source
+
+1913
+Age
+20
+
+Death of brother Abraham (Avraham Asher) Buff (1886–1913)
+
+20 Jun 1913 • Rochester , Monroe, New York
+
+Possible marriage records
+Search
+Close
+
+1919
+Age
+26
+
+Death of sister Bessie (Pescha) Buff (1901–1919)
+
+13 Jun 1919 • Rochester, New York, USA
+
+1920
+Age
+27
+
+Select fact
+Residence
+
+1920 • Rochester Ward 17, Monroe, New York, USA
+
+Marital Status: Single; Relation to Head: Daughter
+
+1 source
+
+1922
+Age
+29
+
+Death of mother Mariam H Goldstein (1862–1922)
+
+1922 • Rochester, Monroe, New York
+
+1933
+Age
+40
+
+Death of brother Hyman Benjamin (Chaim) Buff (1882–1933)
+
+7 Jun 1933 • Herkimer, New York, USA
+
+1935
+Age
+42
+
+Select fact
+Residence
+
+1935 • Rochester, Monroe, New York
+
+Description
+1 source
+
+1940
+Age
+46
+
+Death of father Jacob "Yacov" Buff (1854–1940)
+
+22 Feb 1940 • Rochester, New York, USA
+
+1940
+Age
+47
+
+Select fact
+Residence
+
+1940 • Rochester, Monroe, New York, USA
+
+Marital Status: Single; Relation to Head: Sister
+
+1 source
+
+1944
+Age
+51
+
+Death of brother William (Ze'ev Wolf) Buff (1902–1944)
+
+3 Jun 1944 • Brighton, New York, USA
+
+1951
+Age
+58
+
+Select fact
+Residence
+
+Before 1951 • New York
+
+Description
+1 source
+
+1966
+Age
+73
+
+Death of brother Morris Buff (1893–1966)
+
+1966 • Rochester, Monroe, New York
+
+1966
+Age
+73
+
+Death of brother Morrie Buff (1898–1966)
+
+1966
+
+1970
+Age
+77
+
+Death of brother Jacob Buff (1881–1970)
+
+Jul 1970 • Rochester, Monroe, New York, USA
+
+1973
+Age
+79
+
+Death of brother Louis (Leib) Buff (1890–1973)
+
+7 April 1973 • Rochester, Monroe, New York, USA
+
+1983
+Age
+90
+
+Death of sister Sarah Buff (1885–1983)
+
+1983 • Silver Spring, Montgomery, Maryland
+
+1989
+Age
+96
+
+Select fact
+Death
+
+6 Sep 1989 • Rochester, Monroe, New York, USA
+
+3 sources
+Select fact
+Burial
+
+Greece, Monroe County, New York, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+1920 United States Federal Census
+
+Select source
+
+1940 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Select source
+
+U.S., Social Security Applications and Claims Index, 1936-2007
+
+Select source
+
+U.S., Social Security Death Index, 1935-2014
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Jacob "Yacov" Buff
+
+1854–1940
+
+Mariam H Goldstein
+
+1862–1922
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Rose /Buff/
+    GIVN: Rose
+    SURN: Buff
+    SOUR: 1940 United States Federal Census @S598775716@
+      PAGE: Year: 1940; Census Place: Rochester, Monroe, New York; Roll: m-t0627-02843; Page: 3B; Enumeration District: 65-64
+      _APID: 1,2442::12448802
+    SOUR: U.S., Social Security Death Index, 1935-2014 @S598762116@
+      PAGE: Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+      _APID: 1,3693::7927094
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Rochester Ward 17, Monroe, New York; Roll: T625_1124; Page: 19A; Enumeration District: 197
+      _APID: 1,6061::61251045
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Rochester Ward 7, Monroe, New York; Roll: T624_990; Page: 2B; Enumeration District: 0081; FHL microfilm: 1375003
+      _APID: 1,7884::110045014
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::147513953
+    SOUR: U.S., Social Security Applications and Claims Index, 1936-2007 @S598762103@
+      _APID: 1,60901::801675146
+  SEX: F
+  FAMC: @F36@
+  BIRT: 
+    DATE: 19 May 1893
+    PLAC: Ostryna, Grodno, Belarus
+    SOUR: 1940 United States Federal Census @S598775716@
+      PAGE: Year: 1940; Census Place: Rochester, Monroe, New York; Roll: m-t0627-02843; Page: 3B; Enumeration District: 65-64
+      _APID: 1,2442::12448802
+    SOUR: U.S., Social Security Death Index, 1935-2014 @S598762116@
+      PAGE: Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+      _APID: 1,3693::7927094
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Rochester Ward 17, Monroe, New York; Roll: T625_1124; Page: 19A; Enumeration District: 197
+      _APID: 1,6061::61251045
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Rochester Ward 7, Monroe, New York; Roll: T624_990; Page: 2B; Enumeration District: 0081; FHL microfilm: 1375003
+      _APID: 1,7884::110045014
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::147513953
+    SOUR: U.S., Social Security Applications and Claims Index, 1936-2007 @S598762103@
+      _APID: 1,60901::801675146
+  EVEN: 
+    TYPE: Arrival
+    DATE: 1908
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Rochester Ward 7, Monroe, New York; Roll: T624_990; Page: 2B; Enumeration District: 0081; FHL microfilm: 1375003
+      _APID: 1,7884::110045014
+  EVEN: 
+    TYPE: Arrival
+    DATE: 1910
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Rochester Ward 17, Monroe, New York; Roll: T625_1124; Page: 19A; Enumeration District: 197
+      _APID: 1,6061::61251045
+  RESI: 
+    DATE: 1910
+    PLAC: Rochester Ward 7, Monroe, New York, USA
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Rochester Ward 7, Monroe, New York; Roll: T624_990; Page: 2B; Enumeration District: 0081; FHL microfilm: 1375003
+      _APID: 1,7884::110045014
+    NOTE: Marital Status: Single; Relation to Head of House: Daughter
+  RESI: 
+    DATE: 1920
+    PLAC: Rochester Ward 17, Monroe, New York, USA
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Rochester Ward 17, Monroe, New York; Roll: T625_1124; Page: 19A; Enumeration District: 197
+      _APID: 1,6061::61251045
+    NOTE: Marital Status: Single; Relation to Head: Daughter
+  RESI: 
+    DATE: 1935
+    PLAC: Rochester, Monroe, New York
+    SOUR: 1940 United States Federal Census @S598775716@
+      PAGE: Year: 1940; Census Place: Rochester, Monroe, New York; Roll: m-t0627-02843; Page: 3B; Enumeration District: 65-64
+      _APID: 1,2442::12448802
+  RESI: 
+    DATE: 1940
+    PLAC: Rochester, Monroe, New York, USA
+    SOUR: 1940 United States Federal Census @S598775716@
+      PAGE: Year: 1940; Census Place: Rochester, Monroe, New York; Roll: m-t0627-02843; Page: 3B; Enumeration District: 65-64
+      _APID: 1,2442::12448802
+    NOTE: Marital Status: Single; Relation to Head: Sister
+  RESI: 
+    DATE: Before 1951
+    PLAC: New York
+    SOUR: U.S., Social Security Death Index, 1935-2014 @S598762116@
+      PAGE: Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+      _APID: 1,3693::7927094
+  DEAT: 
+    DATE: 6 Sep 1989
+    PLAC: Rochester, Monroe, New York, USA
+    SOUR: U.S., Social Security Death Index, 1935-2014 @S598762116@
+      PAGE: Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+      _APID: 1,3693::7927094
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::147513953
+    SOUR: U.S., Social Security Applications and Claims Index, 1936-2007 @S598762103@
+      _APID: 1,60901::801675146
+  BURI: 
+    PLAC: Greece, Monroe County, New York, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::147513953
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 40530696536:1030:85716845
+    _APID: 152225585389:1030:163403631
+    _APID: 202073309718:1030:158150262
+    _APID: 242628951329:1030:201837478
+    _APID: 372641176841:1030:201385971
+    _APID: 432202031969:1030:82097079
+  SOUR: 1940 United States Federal Census @S598775716@
+    PAGE: Year: 1940; Census Place: Rochester, Monroe, New York; Roll: m-t0627-02843; Page: 3B; Enumeration District: 65-64
+    _APID: 1,2442::12448802
+  SOUR: U.S., Social Security Death Index, 1935-2014 @S598762116@
+    PAGE: Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+    _APID: 1,3693::7927094
+  SOUR: 1920 United States Federal Census @S598762338@
+    PAGE: Year: 1920; Census Place: Rochester Ward 17, Monroe, New York; Roll: T625_1124; Page: 19A; Enumeration District: 197
+    _APID: 1,6061::61251045
+  SOUR: 1910 United States Federal Census @S598763223@
+    PAGE: Year: 1910; Census Place: Rochester Ward 7, Monroe, New York; Roll: T624_990; Page: 2B; Enumeration District: 0081; FHL microfilm: 1375003
+    _APID: 1,7884::110045014
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    _APID: 1,60525::147513953
+  SOUR: U.S., Social Security Applications and Claims Index, 1936-2007 @S598762103@
+    _APID: 1,60901::801675146

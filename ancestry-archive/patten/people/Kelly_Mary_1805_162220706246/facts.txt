@@ -1,0 +1,168 @@
+Name: Mary Kelly
+Person ID: 162220706246
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162220706246/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Mary Kelly
+
+BIRTH 1805 • Ireland
+
+DEATH 8 FEB 1876
+
+3rd great-grandmotherAdd tags
+Hints1Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1805
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1805 • Ireland
+
+Possible marriage records
+Search
+Close
+
+1833
+Age
+28
+
+Birth of son John J Duggan (1833–1893)
+
+1833 • Ireland
+
+1843
+Age
+38
+
+Birth of son Martin W Duggan (1843–1912)
+
+1843 • County Laois, Ireland (Queen's)
+
+1850
+Age
+45
+
+Death of husband Timothy Duggan (1805–1850)
+
+1850 • Durrow, Laois, Ireland
+
+1865
+Age
+60
+
+Death of father Michael Kelly (1786–1865)
+
+1865 • Laois, Ireland
+
+1865
+Age
+60
+
+Death of mother Mary Gaffney (1788–1865)
+
+1865 • Offerlane, Laois, Ireland
+
+1876
+Age
+71
+
+Select fact
+Death
+
+8 Feb 1876
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ireland, Catholic Parish Registers, 1655-1915
+
+Select source
+
+Ireland, Catholic Parish Registers, 1655-1915
+
+Select source
+
+Ireland, Select Catholic Marriage Registers, 1778-1942
+
+Search on Ancestry
+Add source
+Web links
+Select source
+
+Mary Kelly WikiTree
+
+https://www.wikitree.com/wiki/Kelly-10979
+
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Michael Kelly
+
+1786–1865
+
+Mary Gaffney
+
+1788–1865
+
+Spouse and children
+Timothy Duggan
+
+1805–1850
+
+John J Duggan
+
+1833–1893
+
+Martin W Duggan
+
+1843–1912
+
+Timothy Duggan
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Mary /Kelly/
+  2 GIVN Mary
+  2 SURN Kelly
+  2 SOUR @S308595254@
+  3 PAGE National Library of Ireland; Dublin, Ireland; Microfilm Number: Microfilm 05013 / 05
+  3 _APID 1,61039::304380283
+  1 NAME Maria /Kelly/
+  2 GIVN Maria
+  2 SURN Kelly
+  2 SOUR @S349862230@
+  3 PAGE Digital images provided by E-Celtic Ltd; Dublin, Ireland; Irish Catholic Registers
+  3 _APID 1,9054::120476042
+  1 SEX F
+  1 FAMC @F68@
+  1 FAMS @F102@
+  1 BIRT
+  2 DATE 1805
+  2 PLAC Ireland
+  1 _WLNK
+  2 TITL Mary Kelly WikiTree
+  2 NOTE https://www.wikitree.com/wiki/Kelly-10979
+  1 DEAT
+  2 DATE 8 Feb 1876
+  1 SOUR @S349862230@
+  2 PAGE Digital images provided by E-Celtic Ltd; Dublin, Ireland; Irish Catholic Registers
+  2 _APID 1,9054::120476042
+  1 SOUR @S308595254@
+  2 PAGE National Library of Ireland; Dublin, Ireland; Microfilm Number: Microfilm 05013 / 05
+  2 _APID 1,61039::304378040
+  2 _APID 1,61039::304380283

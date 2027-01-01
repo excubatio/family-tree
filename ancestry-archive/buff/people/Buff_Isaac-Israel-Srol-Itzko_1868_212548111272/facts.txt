@@ -1,0 +1,439 @@
+Name: Isaac Israel "Srol Itzko" Buff
+Person ID: 212548111272
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212548111272/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Isaac Israel "Srol Itzko" Buff
+
+BIRTH 1868 • Ostryna, Grodno, Belarus
+
+DEATH 8 APR 1926 • Rochester, New York, USA
+
+2nd great-granduncleAdd tags
+Hints2Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1868
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1868 • Ostryna, Grodno, Belarus
+
+Description
+5 sources
+
+1872
+Age
+4
+
+Birth of sister Tsirlya Berezovski (1872–1880)
+
+1872 • Ostryna, Grodno, Belarus
+
+1874
+Age
+6
+
+Birth of brother Shaya Berezovski (1874–1876)
+
+1874 • Ostryna, Grodno, Belarus
+
+1876
+Age
+8
+
+Death of brother Shaya Berezovski (1874–1876)
+
+1876 • Ostryna, Grodno, Belarus
+
+1880
+Age
+12
+
+Death of sister Tsirlya Berezovski (1872–1880)
+
+1880 • Ostryna, Grodno, Belarus
+
+1885
+Age
+17
+
+Select fact
+Arrival
+
+1885
+
+Description
+1 source
+
+1886
+Age
+18
+
+Birth of son Abraham Buff (1886–)
+
+1886 • Russia
+
+1887
+Age
+19
+
+Select fact
+Arrival
+
+1887
+
+Description
+1 source
+Possible marriage records
+Hints
+Close
+
+1891
+Age
+23
+
+Birth of daughter Flora Buff (1891–)
+
+1891 • New York
+
+1891
+Age
+23
+
+Death of sister Ruth (Rachel) Buff (1852–1891)
+
+1891 • Vilnius, Vilniaus, Lithuania
+
+1892
+Age
+24
+
+Birth of daughter Bessie Buff (1892–)
+
+1892 • New York
+
+1895
+Age
+27
+
+Death of mother Anna (Chana) Cohen (1835–1895)
+
+21 Jun 1895 • Utica, Oneida, New York
+
+1896
+Age
+28
+
+Birth of daughter Eva Buff (1896–)
+
+1896 • New York
+
+1905
+Age
+37
+
+Select fact
+Residence
+
+1905 • Rochester Ward 07, Monroe, New York, USA
+
+Description
+1 source
+
+1910
+Age
+42
+
+Select fact
+Residence
+
+1910 • Rochester Ward 7, Monroe, New York, USA
+
+Description
+1 source
+
+1912
+Age
+44
+
+Death of father Abraham Benjamin (Abram Binyamin) Berezovski (1835–1912)
+
+After 1912 • Šiauliai, Siauliu, Lithuania
+
+1920
+Age
+52
+
+Select fact
+Residence
+
+1920 • Rochester Ward 7, Monroe, New York, USA
+
+Description
+1 source
+
+1925
+Age
+57
+
+Select fact
+Residence
+
+1925 • Rochester Ward 07, Monroe
+
+Relation to Head: Head
+
+1 source
+
+1926
+Age
+58
+
+Select fact
+Death
+
+8 Apr 1926 • Rochester, New York, USA
+
+3 sources
+Select fact
+Burial
+
+Rochester, Monroe County, New York, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+1920 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+New York, County Marriage Records, 1847-1849, 1907-1936
+
+Select source
+
+New York, Death Index, 1852-1956
+
+Select source
+
+New York, State Census, 1925
+
+Select source
+
+New York, U.S., State Census, 1905
+
+Select source
+
+U.S. City Directories, 1822-1995
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+SUGGESTED
+Hunt through the headlines—see if Isaac's story awaits in Newspapers.com
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Abraham Benjamin (Abram Binyamin) Berezovski
+
+1835–1912
+
+Anna (Chana) Cohen
+
+1835–1895
+
+Siblings
+Spouse and children
+Hannah (Annie) Buff
+
+1862–
+
+Abraham Buff
+
+1886–
+
+Flora Buff
+
+1891–
+
+Bessie Buff
+
+1892–
+
+Eva Buff
+
+1896–
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Isaac Israel "Srol Itzko" /Buff/
+    GIVN: Isaac Israel "Srol Itzko"
+    SURN: Buff
+    SOUR: U.S. City Directories, 1822-1995 @S598762372@
+      _APID: 1,2469::119531581
+    SOUR: New York, State Census, 1925 @S598762277@
+      PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1925; Election District: 03; Assembly District: 03; City: Rochester Ward 07; County: Monroe; Page: 37
+      _APID: 1,2704::15076226
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Rochester Ward 7, Monroe, New York; Roll: T625_1121; Page: 7A; Enumeration District: 84
+      _APID: 1,6061::90944204
+    SOUR: New York, U.S., State Census, 1905 @S661350251@
+      PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1905; Election District: E.D. 03; City: Rochester Ward 07; County: Monroe; Page: 25
+      _APID: 1,7364::5475888
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Rochester Ward 7, Monroe, New York; Roll: T624_990; Page: 2b; Enumeration District: 0081; FHL microfilm: 1375003
+      _APID: 1,7884::18242206
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/124810355/isaac-buff
+      _APID: 1,60525::101609333
+    SOUR: New York, County Marriage Records, 1847-1849, 1907-1936 @S598763308@
+      _APID: 1,61377::1350850717
+    SOUR: New York, Death Index, 1852-1956 @S598763295@
+      PAGE: New York Department of Health; Albany, NY; NY State Death Index
+      DATA: 
+        WWW: https://www.health.ny.gov/vital_records/
+      _APID: 1,61535::3710002
+  SEX: M
+  FAMC: @F34@
+  FAMS: @F32@
+  BIRT: 
+    DATE: 1868
+    PLAC: Ostryna, Grodno, Belarus
+    SOUR: New York, State Census, 1925 @S598762277@
+      PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1925; Election District: 03; Assembly District: 03; City: Rochester Ward 07; County: Monroe; Page: 37
+      _APID: 1,2704::15076226
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Rochester Ward 7, Monroe, New York; Roll: T625_1121; Page: 7A; Enumeration District: 84
+      _APID: 1,6061::90944204
+    SOUR: New York, U.S., State Census, 1905 @S661350251@
+      PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1905; Election District: E.D. 03; City: Rochester Ward 07; County: Monroe; Page: 25
+      _APID: 1,7364::5475888
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Rochester Ward 7, Monroe, New York; Roll: T624_990; Page: 2b; Enumeration District: 0081; FHL microfilm: 1375003
+      _APID: 1,7884::18242206
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/124810355/isaac-buff
+      _APID: 1,60525::101609333
+  EVEN: 
+    TYPE: Arrival
+    DATE: 1885
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Rochester Ward 7, Monroe, New York; Roll: T624_990; Page: 2b; Enumeration District: 0081; FHL microfilm: 1375003
+      _APID: 1,7884::18242206
+  EVEN: 
+    TYPE: Arrival
+    DATE: 1887
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Rochester Ward 7, Monroe, New York; Roll: T625_1121; Page: 7A; Enumeration District: 84
+      _APID: 1,6061::90944204
+  RESI: 
+    DATE: 1905
+    PLAC: Rochester Ward 07, Monroe, New York, USA
+    SOUR: New York, U.S., State Census, 1905 @S661350251@
+      PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1905; Election District: E.D. 03; City: Rochester Ward 07; County: Monroe; Page: 25
+      _APID: 1,7364::5475888
+  RESI: 
+    DATE: 1910
+    PLAC: Rochester Ward 7, Monroe, New York, USA
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Rochester Ward 7, Monroe, New York; Roll: T624_990; Page: 2b; Enumeration District: 0081; FHL microfilm: 1375003
+      _APID: 1,7884::18242206
+  RESI: 
+    DATE: 1920
+    PLAC: Rochester Ward 7, Monroe, New York, USA
+    SOUR: 1920 United States Federal Census @S598762338@
+      PAGE: Year: 1920; Census Place: Rochester Ward 7, Monroe, New York; Roll: T625_1121; Page: 7A; Enumeration District: 84
+      _APID: 1,6061::90944204
+  RESI: 
+    DATE: 1925
+    PLAC: Rochester Ward 07, Monroe
+    SOUR: New York, State Census, 1925 @S598762277@
+      PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1925; Election District: 03; Assembly District: 03; City: Rochester Ward 07; County: Monroe; Page: 37
+      _APID: 1,2704::15076226
+    NOTE: Relation to Head: Head
+  DEAT: 
+    DATE: 8 Apr 1926
+    PLAC: Rochester, New York, USA
+    SOUR: U.S. City Directories, 1822-1995 @S598762372@
+      _APID: 1,2469::119531581
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/124810355/isaac-buff
+      _APID: 1,60525::101609333
+    SOUR: New York, Death Index, 1852-1956 @S598763295@
+      PAGE: New York Department of Health; Albany, NY; NY State Death Index
+      DATA: 
+        WWW: https://www.health.ny.gov/vital_records/
+      _APID: 1,61535::3710002
+  BURI: 
+    PLAC: Rochester, Monroe County, New York, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/124810355/isaac-buff
+      _APID: 1,60525::101609333
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 152184380138:1030:163403631
+    _APID: 202073311196:1030:158150262
+    _APID: 220010093568:1030:87279474
+    _APID: 242628951324:1030:201837478
+    _APID: 302161388495:1030:88408520
+    _APID: 372426016877:1030:15011435
+    _APID: 382098849811:1030:101777192
+    _APID: 432202037488:1030:82097079
+  SOUR: U.S. City Directories, 1822-1995 @S598762372@
+    _APID: 1,2469::119531581
+  SOUR: New York, State Census, 1925 @S598762277@
+    PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1925; Election District: 03; Assembly District: 03; City: Rochester Ward 07; County: Monroe; Page: 37
+    _APID: 1,2704::15076226
+  SOUR: 1920 United States Federal Census @S598762338@
+    PAGE: Year: 1920; Census Place: Rochester Ward 7, Monroe, New York; Roll: T625_1121; Page: 7A; Enumeration District: 84
+    _APID: 1,6061::90944204
+  SOUR: New York, U.S., State Census, 1905 @S661350251@
+    PAGE: New York State Archives; Albany, New York; State Population Census Schedules, 1905; Election District: E.D. 03; City: Rochester Ward 07; County: Monroe; Page: 25
+    _APID: 1,7364::5475888
+  SOUR: 1910 United States Federal Census @S598763223@
+    PAGE: Year: 1910; Census Place: Rochester Ward 7, Monroe, New York; Roll: T624_990; Page: 2b; Enumeration District: 0081; FHL microfilm: 1375003
+    _APID: 1,7884::18242206
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    DATA: 
+      WWW: https://www.findagrave.com/memorial/124810355/isaac-buff
+    _APID: 1,60525::101609333
+  SOUR: New York, County Marriage Records, 1847-1849, 1907-1936 @S598763308@
+    _APID: 1,61377::1350850717
+  SOUR: New York, Death Index, 1852-1956 @S598763295@
+    PAGE: New York Department of Health; Albany, NY; NY State Death Index
+    DATA: 
+      WWW: https://www.health.ny.gov/vital_records/
+    _APID: 1,61535::3710002
+  OBJE: @O244@ (Isaac Buff)
+    _PRIM: Y

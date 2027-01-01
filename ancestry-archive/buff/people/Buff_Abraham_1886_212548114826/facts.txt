@@ -1,0 +1,172 @@
+Name: Abraham Buff
+Person ID: 212548114826
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212548114826/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Abraham Buff
+
+BIRTH 1886 • Russia
+
+DEATH Unknown
+
+1st cousin 3x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1886
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1886 • Russia
+
+Description
+2 sources
+
+1887
+Age
+1
+
+Select fact
+Arrival
+
+1887
+
+Description
+1 source
+
+1891
+Age
+5
+
+Birth of sister Flora Buff (1891–)
+
+1891 • New York
+
+1892
+Age
+6
+
+Birth of sister Bessie Buff (1892–)
+
+1892 • New York
+
+1896
+Age
+10
+
+Birth of sister Eva Buff (1896–)
+
+1896 • New York
+
+1905
+Age
+19
+
+Select fact
+Residence
+
+1905 • Rochester Ward 07, Monroe, New York, USA
+
+Description
+1 source
+Possible marriage records
+Search
+Close
+
+1910
+Age
+24
+
+Select fact
+Residence
+
+1910 • Rochester Ward 7, Monroe, New York, USA
+
+Description
+1 source
+
+1926
+Age
+40
+
+Death of father Isaac Israel "Srol Itzko" Buff (1868–1926)
+
+8 Apr 1926 • Rochester, New York, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+New York, U.S., State Census, 1905
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Isaac Israel "Srol Itzko" Buff
+
+1868–1926
+
+Hannah (Annie) Buff
+
+1862–
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Abraham /Buff/
+    GIVN: Abraham
+    SURN: Buff
+    SOUR: New York, U.S., State Census, 1905 @S661350251@
+      _APID: 1,7364::5475993
+    SOUR: 1910 United States Federal Census @S598763223@
+      _APID: 1,7884::110045036
+  SEX: M
+  FAMC: @F32@
+  BIRT: 
+    DATE: 1886
+    PLAC: Russia
+    SOUR: New York, U.S., State Census, 1905 @S661350251@
+      _APID: 1,7364::5475993
+    SOUR: 1910 United States Federal Census @S598763223@
+      _APID: 1,7884::110045036
+  EVEN: 
+    TYPE: Arrival
+    DATE: 1887
+    SOUR: 1910 United States Federal Census @S598763223@
+      _APID: 1,7884::110045036
+  RESI: 
+    DATE: 1905
+    PLAC: Rochester Ward 07, Monroe, New York, USA
+    SOUR: New York, U.S., State Census, 1905 @S661350251@
+      _APID: 1,7364::5475993
+  RESI: 
+    DATE: 1910
+    PLAC: Rochester Ward 7, Monroe, New York, USA
+    SOUR: 1910 United States Federal Census @S598763223@
+      _APID: 1,7884::110045036
+  SOUR: New York, U.S., State Census, 1905 @S661350251@
+    _APID: 1,7364::5475993
+  SOUR: 1910 United States Federal Census @S598763223@
+    _APID: 1,7884::110045036

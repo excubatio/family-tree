@@ -1,0 +1,226 @@
+Name: Ruth Lena Boff
+Person ID: 212548111858
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212548111858/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Ruth Lena Boff
+
+BIRTH 1855 • Russia
+
+DEATH 26 JUNE 1923 • Utica, Oneida County, New York, United States of America
+
+wife of 2nd great-granduncleAdd tags
+Hints6Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1855
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1855 • Russia
+
+Description
+1 source
+
+1882
+Age
+27
+
+Select fact
+Marriage
+
+1882 • Rossija
+
+William "Movsha Vulf" Boff
+
+1862–1938
+
+1882
+Age
+27
+
+Birth of daughter Sadie Ellis (1882–1925)
+
+1882 • New York, USA
+
+1885
+Age
+30
+
+Birth of daughter Eva Copeland (1885–1974)
+
+1885 • Utica, Oneida, New York
+
+1886
+Age
+31
+
+Birth of son Arthur Boff (1886–1959)
+
+1886 • Utica, Oneida County, New York, United States of America
+
+1889
+Age
+34
+
+Birth of daughter Anna Boff (1889–1925)
+
+Jul 1889 • Utica, Oneida, New York
+
+1891
+Age
+36
+
+Birth of son Meyer Boff (1891–1980)
+
+4 April 1891 • Utica, Oneida County, New York, United States of America
+
+1897
+Age
+42
+
+Birth of daughter Esther Boff (1897–1981)
+
+06 Oct 1897 • Utica New York
+
+1901
+Age
+46
+
+Birth of daughter Harriet Boff (1901–1971)
+
+1901 • Utica, Oneida, New York
+
+1905
+Age
+50
+
+Birth of son Joseph Buff (1905–1982)
+
+1905 • Utica, Oneida, New York
+
+1923
+Age
+68
+
+Select fact
+Death
+
+26 June 1923 • Utica, Oneida County, New York, United States of America
+
+1 source
+
+1925
+
+Select fact
+Marriage
+
+8 Jul 1925 • Utica, New York, USA
+
+William "Movsha Vulf" Boff
+
+1862–1938
+
+Select fact
+Burial
+
+Whitesboro, Oneida County, New York, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+William "Movsha Vulf" Boff
+
+1862–1938
+
+Sadie Ellis
+
+1882–1925
+
+Eva Copeland
+
+1885–1974
+
+Arthur Boff
+
+1886–1959
+
+Anna Boff
+
+1889–1925
+
+Meyer Boff
+
+1891–1980
+
+Esther Boff
+
+1897–1981
+
+Harriet Boff
+
+1901–1971
+
+Joseph Buff
+
+1905–1982
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Ruth Lena /Boff/
+    GIVN: Ruth Lena
+    SURN: Boff
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::184578373
+  SEX: F
+  FAMS: @F14@
+  BIRT: 
+    DATE: 1855
+    PLAC: Russia
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::184578373
+  DEAT: 
+    DATE: 26 June 1923
+    PLAC: Utica, Oneida County, New York, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::184578373
+  BURI: 
+    PLAC: Whitesboro, Oneida County, New York, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::184578373
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 242628951360:1030:201837478
+    _APID: 382448096826:1030:35263978
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    _APID: 1,60525::184578373

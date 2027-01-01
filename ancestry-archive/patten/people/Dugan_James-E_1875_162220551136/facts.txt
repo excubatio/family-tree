@@ -1,0 +1,338 @@
+Name: James E Dugan
+Person ID: 162220551136
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162220551136/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+James E Dugan
+
+BIRTH JUL 1875 • New Jersey
+
+DEATH Unknown
+
+great-granduncleAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1875
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+Jul 1875 • New Jersey
+
+Description
+7 sources
+
+1876
+Age
+1
+
+Birth of brother Michael William Duggan (1876–1938)
+
+9 Oct 1876 • South Amboy, New Jersey
+
+1880
+Age
+4
+
+Death of mother Julia Whelan (1847–1880)
+
+Mar 1880 • South Amboy, Middlesex, New Jersey
+
+1880
+Age
+5
+
+Select fact
+Residence
+
+1880 • South Amboy, Middlesex, New Jersey, USA
+
+Marital Status: Single; Relation to Head: Son
+
+1 source
+
+1893
+Age
+17
+
+Death of father John J Duggan (1833–1893)
+
+17 May 1893 • New Jersey
+
+Possible marriage records
+Search
+Close
+
+1905
+Age
+30
+
+Select fact
+Residence
+
+1905 • South Amboy, Middlesex, New Jersey, USA
+
+Marital Status: Married
+
+2 sources
+
+1910
+Age
+35
+
+Select fact
+Residence
+
+1910 • South Amboy Ward 1, Middlesex, New Jersey, USA
+
+Marital Status: Widowed; Relation to Head of House: Brother-in-law
+
+1 source
+
+1915
+Age
+40
+
+Select fact
+Residence
+
+1915 • Bordentown Township, New Jersey, USA
+
+Marital Status: Single
+
+1 source
+
+1920
+Age
+45
+
+Select fact
+Residence
+
+1920 • Montclair Ward 3, Essex, New Jersey, USA
+
+Marital Status: Single; Relation to Head: Brother
+
+1 source
+
+1930
+Age
+55
+
+Select fact
+Residence
+
+1930 • Montclair, Essex, New Jersey, USA
+
+Marital Status: Single; Relation to Head: Brother-in-law
+
+1 source
+
+1935
+Age
+60
+
+Select fact
+Residence
+
+1935 • Perth Amboy, New Jersey, USA
+
+Description
+1 source
+
+1938
+
+Death of brother Michael William Duggan (1876–1938)
+
+18/10/1938
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1880 United States Federal Census
+
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+1920 United States Federal Census
+
+Select source
+
+1930 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+New Jersey, State Census, 1905
+
+Select source
+
+New Jersey, State Census, 1905
+
+Select source
+
+New Jersey, State Census, 1915
+
+Select source
+
+U.S. City Directories, 1821-1989
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+John J Duggan
+
+1833–1893
+
+Julia Whelan
+
+1847–1880
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME James E /Dugan/
+  2 GIVN James E
+  2 SURN Dugan
+  2 SOUR @S_964091527@
+  3 _APID 1,2469::583533909
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Montclair Ward 3, Essex, New Jersey; Roll: T625_1030; Page: 9A; Enumeration District: 83
+  3 _APID 1,6061::75350420
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: Montclair, Essex, New Jersey; Page: 4A; Enumeration District: 0535; FHL microfilm: 2341067
+  3 _APID 1,6224::20734302
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: South Amboy, Middlesex, New Jersey; Roll: 791; Page: 498B; Enumeration District: 144
+  3 _APID 1,6742::28201226
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T624_898; Page: 15B; Enumeration District: 0045; FHL microfilm: 1374911
+  3 _APID 1,7884::16555283
+  2 SOUR @S340086998@
+  3 PAGE New Jersey State Archive; Trenton, NJ, USA; State Census of New Jersey, 1905; Reference Number: L-17; Film Number: 30
+  3 _APID 1,61557::1397135
+  3 _APID 1,61557::1420660
+  2 SOUR @S340086968@
+  3 PAGE New Jersey State Archive; Trenton, NJ, USA; State Census of New Jersey, 1915; Reference Number: L-12; Film Number: 7
+  3 _APID 1,61558::2529057
+  1 SEX M
+  1 FAMC @F13@
+  1 BIRT
+  2 DATE Jul 1875
+  2 PLAC New Jersey
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Montclair Ward 3, Essex, New Jersey; Roll: T625_1030; Page: 9A; Enumeration District: 83
+  3 _APID 1,6061::75350420
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: Montclair, Essex, New Jersey; Page: 4A; Enumeration District: 0535; FHL microfilm: 2341067
+  3 _APID 1,6224::20734302
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: South Amboy, Middlesex, New Jersey; Roll: 791; Page: 498B; Enumeration District: 144
+  3 _APID 1,6742::28201226
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T624_898; Page: 15B; Enumeration District: 0045; FHL microfilm: 1374911
+  3 _APID 1,7884::16555283
+  2 SOUR @S340086998@
+  3 PAGE New Jersey State Archive; Trenton, NJ, USA; State Census of New Jersey, 1905; Reference Number: L-17; Film Number: 30
+  3 _APID 1,61557::1397135
+  3 _APID 1,61557::1420660
+  2 SOUR @S340086968@
+  3 PAGE New Jersey State Archive; Trenton, NJ, USA; State Census of New Jersey, 1915; Reference Number: L-12; Film Number: 7
+  3 _APID 1,61558::2529057
+  1 RESI
+  2 DATE 1880
+  2 PLAC South Amboy, Middlesex, New Jersey, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: South Amboy, Middlesex, New Jersey; Roll: 791; Page: 498B; Enumeration District: 144
+  3 _APID 1,6742::28201226
+  2 NOTE Marital Status: Single; Relation to Head: Son
+  1 RESI
+  2 DATE 1905
+  2 PLAC South Amboy, Middlesex, New Jersey, USA
+  2 SOUR @S340086998@
+  3 PAGE New Jersey State Archive; Trenton, NJ, USA; State Census of New Jersey, 1905; Reference Number: L-17; Film Number: 30
+  3 _APID 1,61557::1397135
+  3 _APID 1,61557::1420660
+  2 NOTE Marital Status: Married
+  1 RESI
+  2 DATE 1910
+  2 PLAC South Amboy Ward 1, Middlesex, New Jersey, USA
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T624_898; Page: 15B; Enumeration District: 0045; FHL microfilm: 1374911
+  3 _APID 1,7884::16555283
+  2 NOTE Marital Status: Widowed; Relation to Head of House: Brother-in-law
+  1 RESI
+  2 DATE 1915
+  2 PLAC Bordentown Township, New Jersey, USA
+  2 SOUR @S340086968@
+  3 PAGE New Jersey State Archive; Trenton, NJ, USA; State Census of New Jersey, 1915; Reference Number: L-12; Film Number: 7
+  3 _APID 1,61558::2529057
+  2 NOTE Marital Status: Single
+  1 RESI
+  2 DATE 1920
+  2 PLAC Montclair Ward 3, Essex, New Jersey, USA
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: Montclair Ward 3, Essex, New Jersey; Roll: T625_1030; Page: 9A; Enumeration District: 83
+  3 _APID 1,6061::75350420
+  2 NOTE Marital Status: Single; Relation to Head: Brother
+  1 RESI
+  2 DATE 1930
+  2 PLAC Montclair, Essex, New Jersey, USA
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: Montclair, Essex, New Jersey; Page: 4A; Enumeration District: 0535; FHL microfilm: 2341067
+  3 _APID 1,6224::20734302
+  2 NOTE Marital Status: Single; Relation to Head: Brother-in-law
+  1 RESI
+  2 DATE 1935
+  2 PLAC Perth Amboy, New Jersey, USA
+  2 SOUR @S_964091527@
+  3 _APID 1,2469::583533909
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 211000414840:1030:120104365
+  1 SOUR @S_964091527@
+  2 _APID 1,2469::583533909
+  1 SOUR @S_2082833031@
+  2 PAGE Year: 1920; Census Place: Montclair Ward 3, Essex, New Jersey; Roll: T625_1030; Page: 9A; Enumeration District: 83
+  2 _APID 1,6061::75350420
+  1 SOUR @S_2081921299@
+  2 PAGE Year: 1930; Census Place: Montclair, Essex, New Jersey; Page: 4A; Enumeration District: 0535; FHL microfilm: 2341067
+  2 _APID 1,6224::20734302
+  1 SOUR @S_2081925444@
+  2 PAGE Year: 1880; Census Place: South Amboy, Middlesex, New Jersey; Roll: 791; Page: 498B; Enumeration District: 144
+  2 _APID 1,6742::28201226
+  1 SOUR @S_2081925528@
+  2 PAGE Year: 1910; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T624_898; Page: 15B; Enumeration District: 0045; FHL microfilm: 1374911
+  2 _APID 1,7884::16555283
+  1 SOUR @S340086998@
+  2 PAGE New Jersey State Archive; Trenton, NJ, USA; State Census of New Jersey, 1905; Reference Number: L-17; Film Number: 30
+  2 _APID 1,61557::1397135
+  2 _APID 1,61557::1420660
+  1 SOUR @S340086968@
+  2 PAGE New Jersey State Archive; Trenton, NJ, USA; State Census of New Jersey, 1915; Reference Number: L-12; Film Number: 7
+  2 _APID 1,61558::2529057

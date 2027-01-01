@@ -1,0 +1,425 @@
+Name: John J Duggan
+Person ID: 27574927285
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574927285/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+John J Duggan
+
+BIRTH 1833 • Ireland
+
+DEATH 17 MAY 1893 • New Jersey
+
+2nd great-grandfatherAdd tags
+Hints7Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1833
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1833 • Ireland
+
+Description
+4 sources
+
+1833
+
+Select fact
+Baptism
+
+12 Jan 1833 • Kilkenny and Laois, Ireland
+
+Description
+1 source
+
+1843
+Age
+10
+
+Birth of brother Martin W Duggan (1843–1912)
+
+1843 • County Laois, Ireland (Queen's)
+
+1850
+Age
+17
+
+Death of father Timothy Duggan (1805–1850)
+
+1850 • Durrow, Laois, Ireland
+
+1855
+Age
+22
+
+Select fact
+Arrival
+
+1855
+
+1863
+Age
+30
+
+Select fact
+Residence
+
+1 Jul 1863 • Jersey, New Jersey, USA
+
+Marital Status: Married
+
+1 source
+
+1867
+Age
+34
+
+Select fact
+Marriage
+
+2 Jan 1867 • Hudson County, New Jersey, USA
+
+Julia Whelan
+
+1847–1880
+
+1868
+Age
+35
+
+Birth of son Timothy Duggan (1868–)
+
+Nov 1868 • New Jersey
+
+1870
+Age
+37
+
+Birth of daughter Catharine A Duggan (1870–)
+
+Oct 1870 • New Jersey
+
+1870
+Age
+37
+
+Select fact
+Residence
+
+1870 • South Amboy, Middlesex, New Jersey, United States
+
+Residence Post Office: South Amboy
+
+1 source
+
+1873
+Age
+40
+
+Birth of son John Joseph Dugan (1873–)
+
+7 May 1873 • South Amboy, New Jersey
+
+1875
+Age
+42
+
+Birth of son James E Dugan (1875–)
+
+Jul 1875 • New Jersey
+
+1876
+Age
+43
+
+Death of mother Mary Kelly (1805–1876)
+
+8 Feb 1876
+
+1876
+Age
+43
+
+Birth of son Michael William Duggan (1876–1938)
+
+9 Oct 1876 • South Amboy, New Jersey
+
+1880
+Age
+47
+
+Death of wife Julia Whelan (1847–1880)
+
+Mar 1880 • South Amboy, Middlesex, New Jersey
+
+1880
+Age
+47
+
+Select fact
+Residence
+
+1880 • South Amboy, Middlesex, New Jersey, USA
+
+Marital Status: Widower; Relation to Head of House: Self
+
+1 source
+
+1893
+Age
+60
+
+Select fact
+Death
+
+17 May 1893 • New Jersey
+
+1 source
+
+1900
+
+Select fact
+Residence
+
+1900 • Jersey City Ward 2, Hudson, New Jersey, USA
+
+Marital Status: Widowed
+
+Select fact
+Residence
+
+New Jersey
+
+Marital Status: Widowed
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1870 United States Federal Census
+
+Select source
+
+1880 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Ireland, Catholic Parish Registers, 1655-1915
+
+Select source
+
+New Jersey, Births and Christenings Index, 1660-1931
+
+Select source
+
+New Jersey, Deaths and Burials Index, 1798-1971
+
+Select source
+
+U.S., Civil War Draft Registrations Records, 1863-1865
+
+Select source
+
+U.S., Social Security Applications and Claims Index, 1936-2007
+
+Select source
+
+U.S., Social Security Applications and Claims Index, 1936-2007
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Timothy Duggan
+
+1805–1850
+
+Mary Kelly
+
+1805–1876
+
+Siblings
+Spouse and children
+Julia Whelan
+
+1847–1880
+
+Timothy Duggan
+
+1868–
+
+Catharine A Duggan
+
+1870–
+
+John Joseph Dugan
+
+1873–
+
+James E Dugan
+
+1875–
+
+Michael William Duggan
+
+1876–1938
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME John J /Duggan/
+  2 GIVN John J
+  2 SURN Duggan
+  2 SOUR @S423167728@
+  3 PAGE The National Archives in Washington, DC; Washington, DC, USA; Consolidated Lists of Civil War Draft Registration Records (Provost Marshal General's Bureau; Consolidated Enrollment Lists, 1863-1865); Record Group: 110; Collection Name: Consolidate
+  4 CONC d Enrollme
+  3 _APID 1,1666::478506
+  2 SOUR @S340087555@
+  3 _APID 1,2539::150248053
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: South Amboy, Middlesex, New Jersey; Roll: 791; Family History Film: 1254791; Page: 498B; Enumeration District: 144; Image: 0026
+  3 _APID 1,6742::49676185
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: South Amboy, Middlesex, New Jersey; Roll: M593_874; Page: 470A; Image: 334; Family History Library Film: 552373
+  3 _APID 1,7163::24460794
+  2 SOUR @S_964090844@
+  3 _APID 1,60901::609640793
+  3 _APID 1,60901::611935836
+  2 SOUR @S308595254@
+  3 PAGE National Library of Ireland; Dublin, Ireland; Microfilm Number: Microfilm 05013 / 05
+  3 _APID 1,61039::4378040
+  1 NAME John /Dugan/
+  2 GIVN John
+  2 SURN Dugan
+  1 NAME John J /Duggan/
+  2 GIVN John J
+  2 SURN Duggan
+  2 SOUR @S347888363@
+  3 _APID 1,2540::587368162
+  1 NAME John /Dorgan/
+  2 GIVN John
+  2 SURN Dorgan
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: South Amboy, Middlesex, New Jersey; Roll: M593_874; Page: 470A; Image: 334; Family History Library Film: 552373
+  3 _APID 1,7163::24460794
+  1 NAME John /Dorgan/
+  2 GIVN John
+  2 SURN Dorgan
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: South Amboy, Middlesex, New Jersey; Roll: M593_874; Page: 470A; Image: 334; Family History Library Film: 552373
+  3 _APID 1,7163::24460794
+  1 NAME John /Dugan/
+  2 GIVN John
+  2 SURN Dugan
+  1 SEX M
+  1 FAMC @F102@
+  1 FAMS @F13@
+  1 BIRT
+  2 DATE 1833
+  2 PLAC Ireland
+  2 SOUR @S423167728@
+  3 PAGE The National Archives in Washington, DC; Washington, DC, USA; Consolidated Lists of Civil War Draft Registration Records (Provost Marshal General's Bureau; Consolidated Enrollment Lists, 1863-1865); Record Group: 110; Collection Name: Consolidate
+  4 CONC d Enrollme
+  3 _APID 1,1666::478506
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: South Amboy, Middlesex, New Jersey; Roll: 791; Family History Film: 1254791; Page: 498B; Enumeration District: 144; Image: 0026
+  3 _APID 1,6742::49676185
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: South Amboy, Middlesex, New Jersey; Roll: M593_874; Page: 470A; Image: 334; Family History Library Film: 552373
+  3 _APID 1,7163::24460794
+  2 SOUR @S308595254@
+  3 PAGE National Library of Ireland; Dublin, Ireland; Microfilm Number: Microfilm 05013 / 05
+  3 _APID 1,61039::4378040
+  1 BIRT
+  2 DATE abt 1838
+  2 PLAC Ireland
+  2 SOUR @S347888363@
+  3 _APID 1,2540::587368162
+  1 BAPM
+  2 DATE 12 Jan 1833
+  2 PLAC Kilkenny and Laois, Ireland
+  2 SOUR @S308595254@
+  3 PAGE National Library of Ireland; Dublin, Ireland; Microfilm Number: Microfilm 05013 / 05
+  3 _APID 1,61039::4378040
+  1 EVEN
+  2 TYPE Arrival
+  2 DATE 1855
+  1 RESI
+  2 DATE 1 Jul 1863
+  2 PLAC Jersey, New Jersey, USA
+  2 SOUR @S423167728@
+  3 PAGE The National Archives in Washington, DC; Washington, DC, USA; Consolidated Lists of Civil War Draft Registration Records (Provost Marshal General's Bureau; Consolidated Enrollment Lists, 1863-1865); Record Group: 110; Collection Name: Consolidate
+  4 CONC d Enrollme
+  3 _APID 1,1666::478506
+  2 NOTE Marital Status: Married
+  1 RESI
+  2 DATE 1870
+  2 PLAC South Amboy, Middlesex, New Jersey, United States
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: South Amboy, Middlesex, New Jersey; Roll: M593_874; Page: 470A; Image: 334; Family History Library Film: 552373
+  3 _APID 1,7163::24460794
+  2 NOTE Residence Post Office: South Amboy
+  1 RESI
+  2 DATE 1880
+  2 PLAC South Amboy, Middlesex, New Jersey, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: South Amboy, Middlesex, New Jersey; Roll: 791; Family History Film: 1254791; Page: 498B; Enumeration District: 144; Image: 0026
+  3 _APID 1,6742::49676185
+  2 NOTE Marital Status: Widower; Relation to Head of House: Self
+  1 RESI
+  2 DATE 1900
+  2 PLAC Jersey City Ward 2, Hudson, New Jersey, USA
+  2 NOTE Marital Status: Widowed
+  1 RESI
+  2 PLAC New Jersey
+  2 SOUR @S347888363@
+  3 _APID 1,2540::587368162
+  2 NOTE Marital Status: Widowed
+  1 DEAT
+  2 DATE 17 May 1893
+  2 PLAC New Jersey
+  2 SOUR @S347888363@
+  3 _APID 1,2540::587368162
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 13199672082:1030:51398489
+  2 _APID 211000416655:1030:120104365
+  1 SOUR @S423167728@
+  2 PAGE The National Archives in Washington, DC; Washington, DC, USA; Consolidated Lists of Civil War Draft Registration Records (Provost Marshal General's Bureau; Consolidated Enrollment Lists, 1863-1865); Record Group: 110; Collection Name: Consolidate
+  3 CONC d Enrollme
+  2 _APID 1,1666::478506
+  1 SOUR @S340087555@
+  2 _APID 1,2539::150248053
+  1 SOUR @S347888363@
+  2 _APID 1,2540::587368162
+  1 SOUR @S_2081925444@
+  2 PAGE Year: 1880; Census Place: South Amboy, Middlesex, New Jersey; Roll: 791; Family History Film: 1254791; Page: 498B; Enumeration District: 144; Image: 0026
+  2 _APID 1,6742::49676185
+  1 SOUR @S_964072434@
+  2 PAGE Year: 1870; Census Place: South Amboy, Middlesex, New Jersey; Roll: M593_874; Page: 470A; Image: 334; Family History Library Film: 552373
+  2 _APID 1,7163::24460794
+  1 SOUR @S_964090844@
+  2 _APID 1,60901::609640793
+  2 _APID 1,60901::611935836
+  1 SOUR @S308595254@
+  2 PAGE National Library of Ireland; Dublin, Ireland; Microfilm Number: Microfilm 05013 / 05
+  2 _APID 1,61039::4378040

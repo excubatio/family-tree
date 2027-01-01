@@ -1,0 +1,265 @@
+Name: Regina Duggan
+Person ID: 162220699602
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162220699602/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Regina Duggan
+
+BIRTH ABT 1910 • New Jersey
+
+DEATH Unknown
+
+grandauntAdd tags
+Hints2Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1910
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+abt 1910 • New Jersey
+
+Description
+3 sources
+
+1910
+
+Select fact
+Residence
+
+1910 • South Amboy Ward 1, Middlesex, New Jersey, USA
+
+Marital Status: Single; Relation to Head of House: Daughter
+
+1 source
+
+1913
+Age
+3
+
+Birth of sister Grace Marie Duggan (1913–1991)
+
+16 May 1913 • New Jersey
+
+1917
+Age
+7
+
+Birth of brother 1st Lt. Gerald Charles Duggan (1917–1970)
+
+29 June 1917 • South Amboy, Middlesex, New Jersey, USA
+
+1920
+Age
+10
+
+Select fact
+Residence
+
+1920 • South Amboy Ward 1, Middlesex, New Jersey, USA
+
+Marital Status: Single; Relation to Head: Daughter
+
+1 source
+
+1924
+Age
+14
+
+Death of brother John J Duggan (1899–1924)
+
+24 Aug 1924 • New York City, New York, USA
+
+1926
+Age
+16
+
+Select fact
+Residence
+
+1926 • New Brunswick; Highland Park; Metuchen; Milltown; Sayreville; South Amboy; South River, New Jersey, USA
+
+Description
+2 sources
+
+1930
+Age
+20
+
+Select fact
+Residence
+
+1930 • South Amboy, Middlesex, New Jersey, USA
+
+Marital Status: Single; Relation to Head: Daughter
+
+1 source
+Possible marriage records
+Search
+Close
+
+1938
+Age
+28
+
+Death of father Michael William Duggan (1876–1938)
+
+18/10/1938
+
+1970
+Age
+60
+
+Death of brother 1st Lt. Gerald Charles Duggan (1917–1970)
+
+27 September 1970 • Suffolk County, Massachusetts, USA
+
+1976
+Age
+66
+
+Death of sister Louisa C Duggan (1901–1976)
+
+26 Nov 1976 • South Amboy, Middlesex, New Jersey, USA
+
+1981
+Age
+71
+
+Death of sister Anna Josephine Duggan (1908–1981)
+
+24 Mar 1981 • South Amboy, Middlesex, New Jersey, USA
+
+1991
+Age
+81
+
+Death of sister Grace Marie Duggan (1913–1991)
+
+11 Jul 1991 • San Mateo
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+1920 United States Federal Census
+
+Select source
+
+1930 United States Federal Census
+
+Select source
+
+U.S. City Directories, 1821-1989
+
+Select source
+
+U.S. City Directories, 1821-1989
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Michael William Duggan
+
+1876–1938
+
+Marion Barry
+
+1874–1951
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Regina /Duggan/
+  2 GIVN Regina
+  2 SURN Duggan
+  2 SOUR @S_964091527@
+  3 _APID 1,2469::702994418
+  3 _APID 1,2469::1371544826
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T625_1057; Page: 9A; Enumeration District: 66
+  3 _APID 1,6061::30508820
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T624_898; Page: 20A; Enumeration District: 0045; FHL microfilm: 1374911
+  3 _APID 1,7884::172078409
+  1 NAME Jean /Duggan/
+  2 GIVN Jean
+  2 SURN Duggan
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: South Amboy, Middlesex, New Jersey; Page: 13B; Enumeration District: 0111; FHL microfilm: 2341104
+  3 _APID 1,6224::18815412
+  1 SEX F
+  1 FAMC @F16@
+  1 BIRT
+  2 DATE abt 1910
+  2 PLAC New Jersey
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T625_1057; Page: 9A; Enumeration District: 66
+  3 _APID 1,6061::30508820
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: South Amboy, Middlesex, New Jersey; Page: 13B; Enumeration District: 0111; FHL microfilm: 2341104
+  3 _APID 1,6224::18815412
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T624_898; Page: 20A; Enumeration District: 0045; FHL microfilm: 1374911
+  3 _APID 1,7884::172078409
+  1 RESI
+  2 DATE 1910
+  2 PLAC South Amboy Ward 1, Middlesex, New Jersey, USA
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T624_898; Page: 20A; Enumeration District: 0045; FHL microfilm: 1374911
+  3 _APID 1,7884::172078409
+  2 NOTE Marital Status: Single; Relation to Head of House: Daughter
+  1 RESI
+  2 DATE 1920
+  2 PLAC South Amboy Ward 1, Middlesex, New Jersey, USA
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T625_1057; Page: 9A; Enumeration District: 66
+  3 _APID 1,6061::30508820
+  2 NOTE Marital Status: Single; Relation to Head: Daughter
+  1 RESI
+  2 DATE 1926
+  2 PLAC New Brunswick; Highland Park; Metuchen; Milltown; Sayreville; South Amboy; South River, New Jersey, USA
+  2 SOUR @S_964091527@
+  3 _APID 1,2469::702994418
+  3 _APID 1,2469::1371544826
+  1 RESI
+  2 DATE 1930
+  2 PLAC South Amboy, Middlesex, New Jersey, USA
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: South Amboy, Middlesex, New Jersey; Page: 13B; Enumeration District: 0111; FHL microfilm: 2341104
+  3 _APID 1,6224::18815412
+  2 NOTE Marital Status: Single; Relation to Head: Daughter
+  1 SOUR @S_964091527@
+  2 _APID 1,2469::702994418
+  2 _APID 1,2469::1371544826
+  1 SOUR @S_2082833031@
+  2 PAGE Year: 1920; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T625_1057; Page: 9A; Enumeration District: 66
+  2 _APID 1,6061::30508820
+  1 SOUR @S_2081921299@
+  2 PAGE Year: 1930; Census Place: South Amboy, Middlesex, New Jersey; Page: 13B; Enumeration District: 0111; FHL microfilm: 2341104
+  2 _APID 1,6224::18815412
+  1 SOUR @S_2081925528@
+  2 PAGE Year: 1910; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T624_898; Page: 20A; Enumeration District: 0045; FHL microfilm: 1374911
+  2 _APID 1,7884::172078409

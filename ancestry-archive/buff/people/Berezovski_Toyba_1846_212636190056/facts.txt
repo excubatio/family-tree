@@ -1,0 +1,114 @@
+Name: Toyba Berezovski
+Person ID: 212636190056
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212636190056/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Toyba Berezovski
+
+BIRTH 1846 • Ostryna, Grodno, Belarus
+
+DEATH Unknown
+
+3rd great-grandauntAdd tags
+Hints1Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1846
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1846 • Ostryna, Grodno, Belarus
+
+1847
+Age
+1
+
+Birth of brother Morris Benjamin "Max" Buff (1847–1927)
+
+1847 • Ostryna, Lida, Grodno, Belarus
+
+1851
+Age
+5
+
+Birth of sister Dvora Rivka Berezovski (1851–)
+
+1851 • Ostryna, Grodno, Belarus
+
+1854
+Age
+8
+
+Death of brother Zalman Berezovski (1841–1854)
+
+1854
+
+Possible marriage records
+Search
+Close
+
+1912
+Age
+66
+
+Death of brother Abraham Benjamin (Abram Binyamin) Berezovski (1835–1912)
+
+After 1912 • Šiauliai, Siauliu, Lithuania
+
+1927
+Age
+81
+
+Death of brother Morris Benjamin "Max" Buff (1847–1927)
+
+12 March 1927 • B'nai Jacob Cemetery, Charleston, Kanawha County, West Virginia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Yuda Leib Berezovski
+
+1808–
+
+Sora
+
+1809–
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Toyba /Berezovski/
+    GIVN: Toyba
+    SURN: Berezovski
+  SEX: F
+  FAMC: @F39@
+  BIRT: 
+    DATE: 1846
+    PLAC: Ostryna, Grodno, Belarus
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 242629368936:1030:201837478

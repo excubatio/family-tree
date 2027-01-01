@@ -1,0 +1,277 @@
+Name: Yuda Leib Berezovski
+Person ID: 212636190047
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212636190047/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Yuda Leib Berezovski
+
+BIRTH 1808 • Ostryna, Grodno, Belarus
+
+DEATH Lithuania
+
+4th great-grandfatherAdd tags
+Hints3Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1808
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1808 • Ostryna, Grodno, Belarus
+
+1811
+Age
+3
+
+Birth of sister Zislya Berezovski (1811–)
+
+1811 • Ostryna, Grodno, Belarus
+
+1812
+Age
+4
+
+Death of brother Nochim Berezovski (1801–1812)
+
+1812 • Ostryna, Grodno, Belarus
+
+1813
+Age
+5
+
+Birth of sister Chana Berezovski (1813–)
+
+1813 • Ostryna, Grodno, Belarus
+
+1816
+Age
+8
+
+Birth of brother Morduch Itzko Berezovski (1816–)
+
+1816 • Ostryna, Grodno, Belarus
+
+1819
+Age
+11
+
+Birth of sister Golda Berezovski (1819–)
+
+1819 • Ostryna, Grodno, Belarus
+
+1824
+Age
+16
+
+Birth of half-brother Govsey Berezovski (1824–)
+
+1824 • Ostryna, Grodno, Belarus
+
+1826
+Age
+18
+
+Birth of half-sister Rivka Reyza Berezovski (1826–)
+
+1826 • Ostryna, Grodno, Belarus
+
+1828
+Age
+20
+
+Birth of half-brother Movsha Berezovski (1828–)
+
+1828 • Ostryna, Grodno, Belarus
+
+1830
+Age
+22
+
+Birth of son Kalman Berezovsky (1830–)
+
+abt 1830
+
+Possible marriage records
+Search
+Close
+
+1831
+Age
+23
+
+Birth of daughter Basha Berezovski (1831–)
+
+1831 • Ostryna, Grodno, Belarus
+
+1835
+Age
+27
+
+Birth of son Abraham Benjamin (Abram Binyamin) Berezovski (1835–1912)
+
+1835 • Ostryna, Grodno, Belarus
+
+1837
+Age
+29
+
+Death of father Benjamin Berezovski (1784–1837)
+
+1837
+
+1837
+Age
+29
+
+Birth of son Moses/Milton "Elya Meylach" Berezovski (1837–)
+
+1837 • Ostryna, Grodno, Belarus
+
+1841
+Age
+33
+
+Birth of son Zalman Berezovski (1841–1854)
+
+1841 • Ostryna, Grodno, Belarus
+
+1846
+Age
+38
+
+Birth of daughter Toyba Berezovski (1846–)
+
+1846 • Ostryna, Grodno, Belarus
+
+1847
+Age
+39
+
+Birth of son Morris Benjamin "Max" Buff (1847–1927)
+
+1847 • Ostryna, Lida, Grodno, Belarus
+
+1851
+Age
+43
+
+Birth of daughter Dvora Rivka Berezovski (1851–)
+
+1851 • Ostryna, Grodno, Belarus
+
+1854
+Age
+46
+
+Death of son Zalman Berezovski (1841–1854)
+
+1854
+
+1912
+Age
+104
+
+Death of son Abraham Benjamin (Abram Binyamin) Berezovski (1835–1912)
+
+After 1912 • Šiauliai, Siauliu, Lithuania
+
+1927
+Age
+119
+
+Death of son Morris Benjamin "Max" Buff (1847–1927)
+
+12 March 1927 • B'nai Jacob Cemetery, Charleston, Kanawha County, West Virginia, USA
+
+Select fact
+Death
+
+Lithuania
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Benjamin Berezovski
+
+1784–1837
+
+Rivka
+
+1783–
+
+Siblings
+Spouse and children
+Sora
+
+1809–
+
+Kalman Berezovsky
+
+1830–
+
+Basha Berezovski
+
+1831–
+
+Abraham Benjamin (Abram Binyamin) Berezovski
+
+1835–1912
+
+Moses/Milton "Elya Meylach" Berezovski
+
+1837–
+
+Zalman Berezovski
+
+1841–1854
+
+Toyba Berezovski
+
+1846–
+
+Morris Benjamin "Max" Buff
+
+1847–1927
+
+Dvora Rivka Berezovski
+
+1851–
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Yuda Leib /Berezovski/
+    GIVN: Yuda Leib
+    SURN: Berezovski
+  SEX: M
+  FAMC: @F82@
+  FAMS: @F39@
+  BIRT: 
+    DATE: 1808
+    PLAC: Ostryna, Grodno, Belarus
+  DEAT: 
+    PLAC: Lithuania
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 242628950953:1030:201837478

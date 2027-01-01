@@ -1,0 +1,185 @@
+Name: Arthur Boff
+Person ID: 212548111854
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212548111854/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Arthur Boff
+
+BIRTH 1886 • Utica, Oneida County, New York, United States of America
+
+DEATH 14 NOVEMBER 1959 • Syracuse, Onondaga County, New York, United States of America
+
+1st cousin 3x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1886
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1886 • Utica, Oneida County, New York, United States of America
+
+Description
+1 source
+
+1889
+Age
+3
+
+Birth of sister Anna Boff (1889–1925)
+
+Jul 1889 • Utica, Oneida, New York
+
+1891
+Age
+5
+
+Birth of brother Meyer Boff (1891–1980)
+
+4 April 1891 • Utica, Oneida County, New York, United States of America
+
+1897
+Age
+11
+
+Birth of sister Esther Boff (1897–1981)
+
+06 Oct 1897 • Utica New York
+
+1901
+Age
+15
+
+Birth of sister Harriet Boff (1901–1971)
+
+1901 • Utica, Oneida, New York
+
+1905
+Age
+19
+
+Birth of brother Joseph Buff (1905–1982)
+
+1905 • Utica, Oneida, New York
+
+Possible marriage records
+Search
+Close
+
+1923
+Age
+37
+
+Death of mother Ruth Lena Boff (1855–1923)
+
+26 June 1923 • Utica, Oneida County, New York, United States of America
+
+1925
+Age
+39
+
+Death of sister Sadie Ellis (1882–1925)
+
+12 May 1925 • Utica, Oneida County, New York, United States of America
+
+1925
+Age
+39
+
+Death of sister Anna Boff (1889–1925)
+
+1925 • Saranac Lake, New York
+
+1938
+Age
+52
+
+Death of father William "Movsha Vulf" Boff (1862–1938)
+
+13 October 1938 • Utica, Oneida County, New York, United States of America
+
+1959
+Age
+73
+
+Select fact
+Death
+
+14 November 1959 • Syracuse, Onondaga County, New York, United States of America
+
+1 source
+Select fact
+Burial
+
+Syracuse, Onondaga County, New York, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+William "Movsha Vulf" Boff
+
+1862–1938
+
+Ruth Lena Boff
+
+1855–1923
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Arthur /Boff/
+    GIVN: Arthur
+    SURN: Boff
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::175501742
+  SEX: M
+  FAMC: @F14@
+  BIRT: 
+    DATE: 1886
+    PLAC: Utica, Oneida County, New York, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::175501742
+  DEAT: 
+    DATE: 14 November 1959
+    PLAC: Syracuse, Onondaga County, New York, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::175501742
+  BURI: 
+    PLAC: Syracuse, Onondaga County, New York, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::175501742
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 242628951364:1030:201837478
+    _APID: 382457885083:1030:35263978
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    _APID: 1,60525::175501742

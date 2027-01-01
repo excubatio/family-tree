@@ -1,0 +1,139 @@
+Name: Timothy Duggan
+Person ID: 162220593193
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162220593193/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Timothy Duggan
+
+BIRTH 1805 • Ireland
+
+DEATH 1850 • Durrow, Laois, Ireland
+
+3rd great-grandfatherAdd tags
+Hints2Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1805
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1805 • Ireland
+
+Possible marriage records
+Search
+Close
+
+1833
+Age
+28
+
+Birth of son John J Duggan (1833–1893)
+
+1833 • Ireland
+
+1843
+Age
+38
+
+Birth of son Martin W Duggan (1843–1912)
+
+1843 • County Laois, Ireland (Queen's)
+
+1850
+Age
+45
+
+Select fact
+Death
+
+1850 • Durrow, Laois, Ireland
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ireland, Catholic Parish Registers, 1655-1915
+
+Select source
+
+Ireland, Catholic Parish Registers, 1655-1915
+
+Select source
+
+Ireland, Select Catholic Marriage Registers, 1778-1942
+
+Search on Ancestry
+Add source
+Web links
+Select source
+
+Timothy Duggan WikiTree
+
+https://www.wikitree.com/wiki/Duggan-798#_note-3
+
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+John Duggan
+Spouse and children
+Mary Kelly
+
+1805–1876
+
+John J Duggan
+
+1833–1893
+
+Martin W Duggan
+
+1843–1912
+
+Timothy Duggan
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Timothy /Duggan/
+  2 GIVN Timothy
+  2 SURN Duggan
+  2 SOUR @S308595254@
+  3 PAGE National Library of Ireland; Dublin, Ireland; Microfilm Number: Microfilm 05013 / 05
+  3 _APID 1,61039::154378040
+  3 _APID 1,61039::154380283
+  1 NAME Timotheas /Duggan/
+  2 GIVN Timotheas
+  2 SURN Duggan
+  2 SOUR @S349862230@
+  3 PAGE Digital images provided by E-Celtic Ltd; Dublin, Ireland; Irish Catholic Registers
+  3 _APID 1,9054::105476042
+  1 SEX M
+  1 FAMC @F166@
+  1 FAMS @F102@
+  1 BIRT
+  2 DATE 1805
+  2 PLAC Ireland
+  1 _WLNK
+  2 TITL Timothy Duggan WikiTree
+  2 NOTE https://www.wikitree.com/wiki/Duggan-798#_note-3
+  1 DEAT
+  2 DATE 1850
+  2 PLAC Durrow, Laois, Ireland
+  1 SOUR @S349862230@
+  2 PAGE Digital images provided by E-Celtic Ltd; Dublin, Ireland; Irish Catholic Registers
+  2 _APID 1,9054::105476042
+  1 SOUR @S308595254@
+  2 PAGE National Library of Ireland; Dublin, Ireland; Microfilm Number: Microfilm 05013 / 05
+  2 _APID 1,61039::154378040
+  2 _APID 1,61039::154380283

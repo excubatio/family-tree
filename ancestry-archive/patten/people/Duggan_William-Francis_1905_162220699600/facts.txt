@@ -1,0 +1,371 @@
+Name: William Francis Duggan
+Person ID: 162220699600
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162220699600/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+William Francis Duggan
+
+BIRTH 25 JAN 1905 • South Amboy, New Jersey
+
+DEATH Unknown
+
+granduncleAdd tags
+Hints15Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1905
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+25 Jan 1905 • South Amboy, New Jersey
+
+Description
+6 sources
+
+1905
+
+Select fact
+Residence
+
+1905 • South Amboy, Middlesex, New Jersey, USA
+
+Description
+1 source
+
+1908
+Age
+3
+
+Birth of sister Anna Josephine Duggan (1908–1981)
+
+24 Aug 1908 • New Jersey
+
+1910
+Age
+5
+
+Select fact
+Residence
+
+1910 • South Amboy Ward 1, Middlesex, New Jersey, USA
+
+Marital Status: Single; Relation to Head of House: Son
+
+1 source
+
+1910
+Age
+5
+
+Birth of sister Regina Duggan (1910–)
+
+abt 1910 • New Jersey
+
+1913
+Age
+8
+
+Birth of sister Grace Marie Duggan (1913–1991)
+
+16 May 1913 • New Jersey
+
+1917
+Age
+12
+
+Birth of brother 1st Lt. Gerald Charles Duggan (1917–1970)
+
+29 June 1917 • South Amboy, Middlesex, New Jersey, USA
+
+1920
+Age
+15
+
+Select fact
+Residence
+
+1920 • South Amboy Ward 1, Middlesex, New Jersey, USA
+
+Marital Status: Single; Relation to Head: Son
+
+1 source
+
+1924
+Age
+19
+
+Death of brother John J Duggan (1899–1924)
+
+24 Aug 1924 • New York City, New York, USA
+
+1930
+Age
+25
+
+Select fact
+Residence
+
+1930 • South Amboy, Middlesex, New Jersey, USA
+
+Marital Status: Single; Relation to Head: Son
+
+1 source
+
+1935
+Age
+30
+
+Select fact
+Residence
+
+1935 • South Amboy, Middlesex, New Jersey
+
+Description
+1 source
+
+1938
+
+Death of father Michael William Duggan (1876–1938)
+
+18/10/1938
+
+1940
+Age
+35
+
+Select fact
+Residence
+
+1940 • South Amboy, Middlesex, New Jersey, USA
+
+Marital Status: Married; Relation to Head: Head
+
+1 source
+
+1970
+Age
+65
+
+Death of brother 1st Lt. Gerald Charles Duggan (1917–1970)
+
+27 September 1970 • Suffolk County, Massachusetts, USA
+
+1976
+Age
+71
+
+Death of sister Louisa C Duggan (1901–1976)
+
+26 Nov 1976 • South Amboy, Middlesex, New Jersey, USA
+
+1981
+Age
+76
+
+Death of sister Anna Josephine Duggan (1908–1981)
+
+24 Mar 1981 • South Amboy, Middlesex, New Jersey, USA
+
+1991
+Age
+86
+
+Death of sister Grace Marie Duggan (1913–1991)
+
+11 Jul 1991 • San Mateo
+
+Select fact
+Residence
+
+South Amboy, Middlesex, NJ
+
+Description
+1 source
+Possible death records
+Hints
+Close
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+1920 United States Federal Census
+
+Select source
+
+1930 United States Federal Census
+
+Select source
+
+1940 United States Federal Census
+
+Select source
+
+Beta: Newspapers.com Obituary Index, 1940-1955
+
+Select source
+
+New Jersey, State Census, 1905
+
+Select source
+
+U.S. WWII Draft Cards Young Men, 1940-1947
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Michael William Duggan
+
+1876–1938
+
+Marion Barry
+
+1874–1951
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME William Francis /Duggan/
+  2 GIVN William Francis
+  2 SURN Duggan
+  2 SOUR @S305272065@
+  3 PAGE The National Archives in St. Louis, Missouri; St. Louis, Missouri; WWII Draft Registration Cards for New Jersey, 10/16/1940-03/31/1947; Record Group: Records of the Selective Service System, 147; Box: 180
+  3 _APID 1,2238::301714846
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: South Amboy, Middlesex, New Jersey; Roll: m-t0627-02363; Page: 7A; Enumeration District: 12-157
+  3 _APID 1,2442::132693801
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T625_1057; Page: 9A; Enumeration District: 66
+  3 _APID 1,6061::30508818
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: South Amboy, Middlesex, New Jersey; Page: 13B; Enumeration District: 0111; FHL microfilm: 2341104
+  3 _APID 1,6224::18815417
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T624_898; Page: 20A; Enumeration District: 0045; FHL microfilm: 1374911
+  3 _APID 1,7884::172078407
+  2 SOUR @S340086998@
+  3 PAGE New Jersey State Archive; Trenton, NJ, USA; State Census of New Jersey, 1905; Reference Number: L-17; Film Number: 30
+  3 _APID 1,61557::1416583
+  2 SOUR @S340086946@
+  3 PAGE The Courier-News; Publication Date: 14/ Mar/ 1951; Publication Place: Bridgewater, New Jersey, USA; URL: https://www.newspapers.com/image/220012302/?article=06e19a6a-143d-4256-b0fe-912857df33a9&focus=0.37365383,0.8564887,0.49205476,0.9708182&xid=23
+  4 CONC 78
+  3 _APID 1,61843::185322195
+  1 SEX M
+  1 FAMC @F16@
+  1 BIRT
+  2 DATE 25 Jan 1905
+  2 PLAC South Amboy, New Jersey
+  2 SOUR @S305272065@
+  3 PAGE The National Archives in St. Louis, Missouri; St. Louis, Missouri; WWII Draft Registration Cards for New Jersey, 10/16/1940-03/31/1947; Record Group: Records of the Selective Service System, 147; Box: 180
+  3 _APID 1,2238::301714846
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: South Amboy, Middlesex, New Jersey; Roll: m-t0627-02363; Page: 7A; Enumeration District: 12-157
+  3 _APID 1,2442::132693801
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T625_1057; Page: 9A; Enumeration District: 66
+  3 _APID 1,6061::30508818
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: South Amboy, Middlesex, New Jersey; Page: 13B; Enumeration District: 0111; FHL microfilm: 2341104
+  3 _APID 1,6224::18815417
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T624_898; Page: 20A; Enumeration District: 0045; FHL microfilm: 1374911
+  3 _APID 1,7884::172078407
+  2 SOUR @S340086998@
+  3 PAGE New Jersey State Archive; Trenton, NJ, USA; State Census of New Jersey, 1905; Reference Number: L-17; Film Number: 30
+  3 _APID 1,61557::1416583
+  1 RESI
+  2 DATE 1905
+  2 PLAC South Amboy, Middlesex, New Jersey, USA
+  2 SOUR @S340086998@
+  3 PAGE New Jersey State Archive; Trenton, NJ, USA; State Census of New Jersey, 1905; Reference Number: L-17; Film Number: 30
+  3 _APID 1,61557::1416583
+  1 RESI
+  2 DATE 1910
+  2 PLAC South Amboy Ward 1, Middlesex, New Jersey, USA
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T624_898; Page: 20A; Enumeration District: 0045; FHL microfilm: 1374911
+  3 _APID 1,7884::172078407
+  2 NOTE Marital Status: Single; Relation to Head of House: Son
+  1 RESI
+  2 DATE 1920
+  2 PLAC South Amboy Ward 1, Middlesex, New Jersey, USA
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T625_1057; Page: 9A; Enumeration District: 66
+  3 _APID 1,6061::30508818
+  2 NOTE Marital Status: Single; Relation to Head: Son
+  1 RESI
+  2 DATE 1930
+  2 PLAC South Amboy, Middlesex, New Jersey, USA
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: South Amboy, Middlesex, New Jersey; Page: 13B; Enumeration District: 0111; FHL microfilm: 2341104
+  3 _APID 1,6224::18815417
+  2 NOTE Marital Status: Single; Relation to Head: Son
+  1 RESI
+  2 DATE 1935
+  2 PLAC South Amboy, Middlesex, New Jersey
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: South Amboy, Middlesex, New Jersey; Roll: m-t0627-02363; Page: 7A; Enumeration District: 12-157
+  3 _APID 1,2442::132693801
+  1 RESI
+  2 DATE 1940
+  2 PLAC South Amboy, Middlesex, New Jersey, USA
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: South Amboy, Middlesex, New Jersey; Roll: m-t0627-02363; Page: 7A; Enumeration District: 12-157
+  3 _APID 1,2442::132693801
+  2 NOTE Marital Status: Married; Relation to Head: Head
+  1 RESI
+  2 PLAC South Amboy, Middlesex, NJ
+  2 SOUR @S305272065@
+  3 PAGE The National Archives in St. Louis, Missouri; St. Louis, Missouri; WWII Draft Registration Cards for New Jersey, 10/16/1940-03/31/1947; Record Group: Records of the Selective Service System, 147; Box: 180
+  3 _APID 1,2238::301714846
+  1 SOUR @S305272065@
+  2 PAGE The National Archives in St. Louis, Missouri; St. Louis, Missouri; WWII Draft Registration Cards for New Jersey, 10/16/1940-03/31/1947; Record Group: Records of the Selective Service System, 147; Box: 180
+  2 _APID 1,2238::301714846
+  1 SOUR @S_964090994@
+  2 PAGE Year: 1940; Census Place: South Amboy, Middlesex, New Jersey; Roll: m-t0627-02363; Page: 7A; Enumeration District: 12-157
+  2 _APID 1,2442::132693801
+  1 SOUR @S_2082833031@
+  2 PAGE Year: 1920; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T625_1057; Page: 9A; Enumeration District: 66
+  2 _APID 1,6061::30508818
+  1 SOUR @S_2081921299@
+  2 PAGE Year: 1930; Census Place: South Amboy, Middlesex, New Jersey; Page: 13B; Enumeration District: 0111; FHL microfilm: 2341104
+  2 _APID 1,6224::18815417
+  1 SOUR @S_2081925528@
+  2 PAGE Year: 1910; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T624_898; Page: 20A; Enumeration District: 0045; FHL microfilm: 1374911
+  2 _APID 1,7884::172078407
+  1 SOUR @S340086998@
+  2 PAGE New Jersey State Archive; Trenton, NJ, USA; State Census of New Jersey, 1905; Reference Number: L-17; Film Number: 30
+  2 _APID 1,61557::1416583
+  1 SOUR @S340086946@
+  2 PAGE The Courier-News; Publication Date: 14/ Mar/ 1951; Publication Place: Bridgewater, New Jersey, USA; URL: https://www.newspapers.com/image/220012302/?article=06e19a6a-143d-4256-b0fe-912857df33a9&focus=0.37365383,0.8564887,0.49205476,0.9708182&xid=23
+  3 CONC 78
+  2 _APID 1,61843::185322195
+  1 OBJE @O119@
+  2 _PRIM Y
+  2 _CROP
+  3 _LEFT 585
+  3 _TOP 182
+  3 _WDTH 306
+  3 _HGHT 306
+  3 _TYPE primary

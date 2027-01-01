@@ -1,0 +1,146 @@
+Name: Basha Berezovski
+Person ID: 212636190053
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212636190053/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Basha Berezovski
+
+BIRTH 1831 • Ostryna, Grodno, Belarus
+
+DEATH Unknown
+
+3rd great-grandauntAdd tags
+Hints1Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1831
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1831 • Ostryna, Grodno, Belarus
+
+1835
+Age
+4
+
+Birth of brother Abraham Benjamin (Abram Binyamin) Berezovski (1835–1912)
+
+1835 • Ostryna, Grodno, Belarus
+
+1837
+Age
+6
+
+Birth of brother Moses/Milton "Elya Meylach" Berezovski (1837–)
+
+1837 • Ostryna, Grodno, Belarus
+
+1841
+Age
+10
+
+Birth of brother Zalman Berezovski (1841–1854)
+
+1841 • Ostryna, Grodno, Belarus
+
+1846
+Age
+15
+
+Birth of sister Toyba Berezovski (1846–)
+
+1846 • Ostryna, Grodno, Belarus
+
+1847
+Age
+16
+
+Birth of brother Morris Benjamin "Max" Buff (1847–1927)
+
+1847 • Ostryna, Lida, Grodno, Belarus
+
+1851
+Age
+20
+
+Birth of sister Dvora Rivka Berezovski (1851–)
+
+1851 • Ostryna, Grodno, Belarus
+
+Possible marriage records
+Search
+Close
+
+1854
+Age
+23
+
+Death of brother Zalman Berezovski (1841–1854)
+
+1854
+
+1912
+Age
+81
+
+Death of brother Abraham Benjamin (Abram Binyamin) Berezovski (1835–1912)
+
+After 1912 • Šiauliai, Siauliu, Lithuania
+
+1927
+Age
+96
+
+Death of brother Morris Benjamin "Max" Buff (1847–1927)
+
+12 March 1927 • B'nai Jacob Cemetery, Charleston, Kanawha County, West Virginia, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Yuda Leib Berezovski
+
+1808–
+
+Sora
+
+1809–
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Basha /Berezovski/
+    GIVN: Basha
+    SURN: Berezovski
+  SEX: F
+  FAMC: @F39@
+  BIRT: 
+    DATE: 1831
+    PLAC: Ostryna, Grodno, Belarus
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 242628952567:1030:201837478

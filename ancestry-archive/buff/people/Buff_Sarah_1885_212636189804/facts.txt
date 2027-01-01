@@ -1,0 +1,222 @@
+Name: Sarah Buff
+Person ID: 212636189804
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212636189804/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Sarah Buff
+
+BIRTH 1885 • Ostryna, Grodno, Belarus
+
+DEATH 1983 • Silver Spring, Montgomery, Maryland
+
+great-grandauntAdd tags
+Hints2Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1885
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1885 • Ostryna, Grodno, Belarus
+
+1886
+Age
+1
+
+Birth of brother Abraham (Avraham Asher) Buff (1886–1913)
+
+1886 • Ostryna, Grodno, Belarus
+
+1890
+Age
+5
+
+Birth of brother Louis (Leib) Buff (1890–1973)
+
+15 May 1890 • Ostryna, Grodno, Belarus
+
+1893
+Age
+8
+
+Birth of sister Rose Buff (1893–1989)
+
+19 May 1893 • Ostryna, Grodno, Belarus
+
+1893
+Age
+8
+
+Birth of brother Morris Buff (1893–1966)
+
+15 Dec 1893 • Russia
+
+1898
+Age
+13
+
+Birth of brother Morrie Buff (1898–1966)
+
+abt 1898 • Russia
+
+1901
+Age
+16
+
+Birth of sister Bessie (Pescha) Buff (1901–1919)
+
+1901 • Vilnius, Lithuania
+
+1902
+Age
+17
+
+Birth of brother William (Ze'ev Wolf) Buff (1902–1944)
+
+7 Mar 1902 • Ostryna, Grodno, Belarus
+
+Possible marriage records
+Search
+Close
+
+1913
+Age
+28
+
+Death of brother Abraham (Avraham Asher) Buff (1886–1913)
+
+20 Jun 1913 • Rochester , Monroe, New York
+
+1919
+Age
+34
+
+Death of sister Bessie (Pescha) Buff (1901–1919)
+
+13 Jun 1919 • Rochester, New York, USA
+
+1922
+Age
+37
+
+Death of mother Mariam H Goldstein (1862–1922)
+
+1922 • Rochester, Monroe, New York
+
+1933
+Age
+48
+
+Death of brother Hyman Benjamin (Chaim) Buff (1882–1933)
+
+7 Jun 1933 • Herkimer, New York, USA
+
+1940
+Age
+55
+
+Death of father Jacob "Yacov" Buff (1854–1940)
+
+22 Feb 1940 • Rochester, New York, USA
+
+1944
+Age
+59
+
+Death of brother William (Ze'ev Wolf) Buff (1902–1944)
+
+3 Jun 1944 • Brighton, New York, USA
+
+1966
+Age
+81
+
+Death of brother Morris Buff (1893–1966)
+
+1966 • Rochester, Monroe, New York
+
+1966
+Age
+81
+
+Death of brother Morrie Buff (1898–1966)
+
+1966
+
+1970
+Age
+85
+
+Death of brother Jacob Buff (1881–1970)
+
+Jul 1970 • Rochester, Monroe, New York, USA
+
+1973
+Age
+88
+
+Death of brother Louis (Leib) Buff (1890–1973)
+
+7 April 1973 • Rochester, Monroe, New York, USA
+
+1983
+Age
+98
+
+Select fact
+Death
+
+1983 • Silver Spring, Montgomery, Maryland
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Jacob "Yacov" Buff
+
+1854–1940
+
+Mariam H Goldstein
+
+1862–1922
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Sarah /Buff/
+    GIVN: Sarah
+    SURN: Buff
+  SEX: F
+  FAMC: @F36@
+  BIRT: 
+    DATE: 1885
+    PLAC: Ostryna, Grodno, Belarus
+  DEAT: 
+    DATE: 1983
+    PLAC: Silver Spring, Montgomery, Maryland
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 242629740973:1030:201837478

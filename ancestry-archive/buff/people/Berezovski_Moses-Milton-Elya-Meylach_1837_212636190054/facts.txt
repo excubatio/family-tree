@@ -1,0 +1,129 @@
+Name: Moses\Milton "Elya Meylach" Berezovski
+Person ID: 212636190054
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212636190054/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Moses/Milton "Elya Meylach" Berezovski
+
+BIRTH 1837 • Ostryna, Grodno, Belarus
+
+DEATH Unknown
+
+3rd great-granduncleAdd tags
+Hints3Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1837
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1837 • Ostryna, Grodno, Belarus
+
+1841
+Age
+4
+
+Birth of brother Zalman Berezovski (1841–1854)
+
+1841 • Ostryna, Grodno, Belarus
+
+1846
+Age
+9
+
+Birth of sister Toyba Berezovski (1846–)
+
+1846 • Ostryna, Grodno, Belarus
+
+1847
+Age
+10
+
+Birth of brother Morris Benjamin "Max" Buff (1847–1927)
+
+1847 • Ostryna, Lida, Grodno, Belarus
+
+1851
+Age
+14
+
+Birth of sister Dvora Rivka Berezovski (1851–)
+
+1851 • Ostryna, Grodno, Belarus
+
+1854
+Age
+17
+
+Death of brother Zalman Berezovski (1841–1854)
+
+1854
+
+1912
+Age
+75
+
+Death of brother Abraham Benjamin (Abram Binyamin) Berezovski (1835–1912)
+
+After 1912 • Šiauliai, Siauliu, Lithuania
+
+1927
+Age
+90
+
+Death of brother Morris Benjamin "Max" Buff (1847–1927)
+
+12 March 1927 • B'nai Jacob Cemetery, Charleston, Kanawha County, West Virginia, USA
+
+Possible death records
+Hints
+Close
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Yuda Leib Berezovski
+
+1808–
+
+Sora
+
+1809–
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Moses\Milton "Elya Meylach" /Berezovski/
+    GIVN: Moses\Milton "Elya Meylach"
+    SURN: Berezovski
+  SEX: M
+  FAMC: @F39@
+  BIRT: 
+    DATE: 1837
+    PLAC: Ostryna, Grodno, Belarus
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 242628958586:1030:201837478

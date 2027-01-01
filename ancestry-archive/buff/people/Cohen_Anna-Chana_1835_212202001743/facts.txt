@@ -1,0 +1,265 @@
+Name: Anna (Chana) Cohen
+Person ID: 212202001743
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212202001743/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Anna (Chana) Cohen
+
+BIRTH 1835 • Ostryna, Grodno, Belarus
+
+DEATH 21 JUN 1895 • Utica, Oneida, New York
+
+3rd great-grandmotherAdd tags
+Hints2Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1835
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1835 • Ostryna, Grodno, Belarus
+
+1852
+Age
+17
+
+Birth of daughter Ruth (Rachel) Buff (1852–1891)
+
+1852 • Vilnius, Lithuania
+
+1854
+Age
+19
+
+Birth of son Jacob "Yacov" Buff (1854–1940)
+
+1854 • Ostryna, Grodno, Belarus
+
+Possible marriage records
+Search
+Close
+
+1862
+Age
+27
+
+Birth of son William "Movsha Vulf" Boff (1862–1938)
+
+Apr 1862 • Ostryna, Grodno, Belarus
+
+1862
+Age
+27
+
+Birth of son Louis "Eliezer Chaim" Buff (1862–1928)
+
+1862 • Ostryna, Grodno, Belarus
+
+1865
+Age
+30
+
+Birth of daughter Blyuma Riva Berezovski (1865–)
+
+1865 • Ostryna, Grodno, Belarus
+
+1868
+Age
+33
+
+Birth of son Isaac Israel "Srol Itzko" Buff (1868–1926)
+
+1868 • Ostryna, Grodno, Belarus
+
+1872
+Age
+37
+
+Birth of daughter Tsirlya Berezovski (1872–1880)
+
+1872 • Ostryna, Grodno, Belarus
+
+1874
+Age
+39
+
+Birth of son Shaya Berezovski (1874–1876)
+
+1874 • Ostryna, Grodno, Belarus
+
+1876
+Age
+41
+
+Death of son Shaya Berezovski (1874–1876)
+
+1876 • Ostryna, Grodno, Belarus
+
+1880
+Age
+45
+
+Death of daughter Tsirlya Berezovski (1872–1880)
+
+1880 • Ostryna, Grodno, Belarus
+
+1891
+Age
+56
+
+Death of daughter Ruth (Rachel) Buff (1852–1891)
+
+1891 • Vilnius, Vilniaus, Lithuania
+
+1895
+Age
+60
+
+Select fact
+Death
+
+21 Jun 1895 • Utica, Oneida, New York
+
+2 sources
+Select fact
+Burial
+
+New Hartford, Oneida County, New York, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+New York, County Marriage Records, 1847-1849, 1907-1936
+
+Select source
+
+New York, Death Index, 1852-1956
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse and children
+Abraham Benjamin (Abram Binyamin) Berezovski
+
+1835–1912
+
+Ruth (Rachel) Buff
+
+1852–1891
+
+Jacob "Yacov" Buff
+
+1854–1940
+
+William "Movsha Vulf" Boff
+
+1862–1938
+
+Louis "Eliezer Chaim" Buff
+
+1862–1928
+
+Blyuma Riva Berezovski
+
+1865–
+
+Isaac Israel "Srol Itzko" Buff
+
+1868–1926
+
+Tsirlya Berezovski
+
+1872–1880
+
+Shaya Berezovski
+
+1874–1876
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Anna (Chana) /Cohen/
+    GIVN: Anna (Chana)
+    SURN: Cohen
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/11771891/anna-boff
+      _APID: 1,60525::93282799
+    SOUR: New York, Death Index, 1852-1956 @S598763295@
+      PAGE: New York Department of Health; Albany, NY; NY State Death Index
+      _APID: 1,61535::1821217
+  NAME: Anna /Boff/
+    GIVN: Anna
+    SURN: Boff
+    SOUR: New York, County Marriage Records, 1847-1849, 1907-1936 @S598763308@
+      _APID: 1,61377::1200798212
+  SEX: F
+  FAMS: @F34@
+  BIRT: 
+    DATE: 1835
+    PLAC: Ostryna, Grodno, Belarus
+  DEAT: 
+    DATE: 21 Jun 1895
+    PLAC: Utica, Oneida, New York
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/11771891/anna-boff
+      _APID: 1,60525::93282799
+    SOUR: New York, Death Index, 1852-1956 @S598763295@
+      PAGE: New York Department of Health; Albany, NY; NY State Death Index
+      _APID: 1,61535::1821217
+  BURI: 
+    PLAC: New Hartford, Oneida County, New York, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      DATA: 
+        WWW: https://www.findagrave.com/memorial/11771891/anna-boff
+      _APID: 1,60525::93282799
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 38545556587:1030:87279474
+    _APID: 130151703907:1030:115875029
+    _APID: 142476288817:1030:187582696
+    _APID: 152184257270:1030:163403631
+    _APID: 202073313579:1030:158150262
+    _APID: 242628951321:1030:201837478
+    _APID: 302161388493:1030:88408520
+    _APID: 330045456016:1030:85716845
+    _APID: 372426016898:1030:15011435
+    _APID: 382098849807:1030:101777192
+    _APID: 432202037478:1030:82097079
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    DATA: 
+      WWW: https://www.findagrave.com/memorial/11771891/anna-boff
+    _APID: 1,60525::93282799
+  SOUR: New York, County Marriage Records, 1847-1849, 1907-1936 @S598763308@
+    _APID: 1,61377::1200798212
+  SOUR: New York, Death Index, 1852-1956 @S598763295@
+    PAGE: New York Department of Health; Albany, NY; NY State Death Index
+    _APID: 1,61535::1821217

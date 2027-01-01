@@ -756,6 +756,17 @@
 3 _WDTH 875
 3 _HGHT 874
 3 _TYPE primary
+1 OBJE @O214@
+1 OBJE @O8@
+1 OBJE @O45@
+1 OBJE @O216@
+2 _CROP
+3 _LEFT 82
+3 _TOP 193
+3 _WDTH 475
+3 _HGHT 475
+3 _TYPE primary
+1 OBJE @O123@
 1 NOTE JewishData headstone photo (515917190dc0) reads ABRAHAM BUFF BORN 1886 DIED 1913, Hebrew Avraham Asher bar Yaakov Buff (אברהם אשר בר יעקב באף), d. 15 Sivan 5673 (20 Jun 1913).
 2 SOUR @S_ARCH_B01@
 3 PAGE JewishData headstone photo (515917190dc0)
@@ -1240,10 +1251,50 @@
 2 PAGE New York, County Marriage Records, 1847-1849, 1907-1936; Monroe County, New York, registered no. 38225; Louis Buff and Jennie Zimmermann, 19 Mar 1922, Rochester; mother of Louis Bu
 3 CONC ff; Ancestry image 004541145_00330.jpg; https://www.ancestry.com/search/collections/61377/records/836699
 0 @I212202001742@ INDI
-1 NAME Living /Private/
+1 NAME Abraham Benjamin //
+2 GIVN Abraham Benjamin
+2 NOTE Hebrew: Avraham Binyamin. Original surname unknown; 'Berezovski' is an unproven claim (from a Ukrainian researcher and other Ancestry trees) - not verified.
+2 SOUR @S-Jacob-stone@
+3 PAGE Hebrew inscription 'Yaakov bar Avraham Binyamin', d. 12 Adar I 5700 (Feb 1940); English 'Father Jacob Buff 1854-1940'; photo from [Private]; Find a Grave memorial 124810354
+2 SOUR @S-Isaac-stone@
+3 PAGE 'Yitzchak ben Avraham Binyamin', d. 25 Nisan 5686 (8-9 Apr 1926); 'Father Isaac Buff 1868-1926'; Find a Grave 124810355
+2 SOUR @S-William-stone@
+3 PAGE 'HaRav Moshe Zev bar Avraham Binyamin'; 'William Boff 1859[?]-1938'; shared stone 'Anna, mother of William Boff' (Hebrew 'Marat Chana'); Find a Grave 210510578 (Forest Hill Cemetery, Utica; another memorial 'Rabbi William Boff' says House of Israel
+4 CONC Cemetery, New Hartford - burial place unresolved)
+2 SOUR @S-William-1925-marriage@
+3 PAGE William Boff and Laura Wineberg, 8 Jul 1925, Oneida Co., NY; groom's parents Abraham Boff and Anna; https://www.familysearch.org/ark:/61903/1:1:KZMT-GC6
+1 NAME Abraham /Boff/
+2 GIVN Abraham
+2 SURN Boff
+2 SOUR @S598763308@
+3 PAGE Oneida County, NY, marriage record registered no. 1318; William Boff and Laura Wineberg, 8 Jul 1925; film 000384888; Ancestry image 004541124_00339.jpg; https://www.ancestry.com/se
+4 CONC arch/collections/61377/records/1050798212; father Abraham Boff, born Russia; mother Anna (Don't know), born Russia
+3 _APID 1,61377::1050798212
 1 SEX M
 1 FAMS @F34@
+1 SOUR @S598763379@
+2 PAGE Ancestry Family Tree
+2 _APID 130162416582:1030:115875029
+2 _APID 142476288814:1030:187582696
+2 _APID 152184248876:1030:163403631
+2 _APID 202073309571:1030:158150262
+2 _APID 220010093397:1030:87279474
+2 _APID 242628951319:1030:201837478
+2 _APID 302161388492:1030:88408520
+2 _APID 330045456015:1030:85716845
+2 _APID 382098849805:1030:101777192
+2 _APID 432202037477:1030:82097079
+1 SOUR @S598763308@
+2 PAGE Oneida County, NY, marriage record registered no. 1318; William Boff and Laura Wineberg, 8 Jul 1925; film 000384888; Ancestry image 004541124_00339.jpg; https://www.ancestry.com/se
+3 CONC arch/collections/61377/records/1050798212; father Abraham Boff, born Russia; mother Anna (Don't know), born Russia
+2 _APID 1,61377::1050798212
 1 FAMS @F97@
+1 BIRT
+2 PLAC Russia
+2 SOUR @S598763308@
+3 PAGE Oneida County, NY, marriage record registered no. 1318; William Boff and Laura Wineberg, 8 Jul 1925; film 000384888; Ancestry image 004541124_00339.jpg; https://www.ancestry.com/se
+4 CONC arch/collections/61377/records/1050798212; father Abraham Boff, birthplace Russia
+3 _APID 1,61377::1050798212
 0 @I212202001743@ INDI
 1 NAME Anna //
 2 GIVN Anna
@@ -1252,13 +1303,13 @@
 3 PAGE 'HaRav Moshe Zev bar Avraham Binyamin'; 'William Boff 1859[?]-1938'; shared stone 'Anna, mother of William Boff' (Hebrew 'Marat Chana'); Find a Grave 210510578 (Forest Hill Cemetery, Utica; another memorial 'Rabbi William Boff' says House of Israel
 4 CONC Cemetery, New Hartford - burial place unresolved)
 2 SOUR @S-William-1925-marriage@
-3 PAGE William Boff and [Private], 8 Jul 1925, Oneida Co., NY; groom's parents Abraham Boff and Anna; https://www.familysearch.org/ark:/61903/1:1:KZMT-GC6
+3 PAGE William Boff and Laura Wineberg, 8 Jul 1925, Oneida Co., NY; groom's parents Abraham Boff and Anna; https://www.familysearch.org/ark:/61903/1:1:KZMT-GC6
 1 NAME Anna /Boff/
 2 GIVN Anna
 2 SURN Boff
 2 SOUR @S598763308@
-3 PAGE Oneida County, NY, marriage record registered no. 1318; William Boff and [Private], 8 Jul 1925; film 000384888; Ancestry image 004541124_00339.jpg; https://www.ancestry.com/search/collections/61377/re
-4 CONC cords/1050798212; father Abraham Boff, born Russia; mother Anna (Don't know), born Russia
+3 PAGE Oneida County, NY, marriage record registered no. 1318; William Boff and Laura Wineberg, 8 Jul 1925; film 000384888; Ancestry image 004541124_00339.jpg; https://www.ancestry.com/se
+4 CONC arch/collections/61377/records/1050798212; father Abraham Boff, born Russia; mother Anna (Don't know), born Russia
 3 _APID 1,61377::1200798212
 1 SEX F
 1 FAMS @F34@
@@ -1300,8 +1351,8 @@
 3 WWW https://www.findagrave.com/memorial/11771891/anna-boff
 2 _APID 1,60525::93282799
 1 SOUR @S598763308@
-2 PAGE Oneida County, NY, marriage record registered no. 1318; William Boff and [Private], 8 Jul 1925; film 000384888; Ancestry image 004541124_00339.jpg; https://www.ancestry.com/search/collections/61377/re
-3 CONC cords/1050798212; father Abraham Boff, born Russia; mother Anna (Don't know), born Russia
+2 PAGE Oneida County, NY, marriage record registered no. 1318; William Boff and Laura Wineberg, 8 Jul 1925; film 000384888; Ancestry image 004541124_00339.jpg; https://www.ancestry.com/se
+3 CONC arch/collections/61377/records/1050798212; father Abraham Boff, born Russia; mother Anna (Don't know), born Russia
 2 _APID 1,61377::1200798212
 1 SOUR @S598763295@
 2 PAGE Death index 1895; Boff Anna, 21 Jun, Utica, certificate 42435; Ancestry image 47952_554170-00065.jpg; https://www.ancestry.com/search/collections/61535/records/1821217; New York Department of Health; Albany, NY; NY State Death Index
@@ -1309,12 +1360,12 @@
 1 BIRT
 2 PLAC Russia
 2 SOUR @S598763308@
-3 PAGE Oneida County, NY, marriage record registered no. 1318; William Boff and [Private], 8 Jul 1925; film 000384888; Ancestry image 004541124_00339.jpg; https://www.ancestry.com/search/collections/61377/re
-4 CONC cords/1050798212; mother Anna (Don't know), birthplace Russia
+3 PAGE Oneida County, NY, marriage record registered no. 1318; William Boff and Laura Wineberg, 8 Jul 1925; film 000384888; Ancestry image 004541124_00339.jpg; https://www.ancestry.com/se
+4 CONC arch/collections/61377/records/1050798212; mother Anna (Don't know), birthplace Russia
 3 _APID 1,61377::1050798212
 1 SOUR @S598763308@
-2 PAGE Oneida County, NY, marriage record registered no. 1318; William Boff and [Private], 8 Jul 1925; film 000384888; Ancestry image 004541124_00339.jpg; https://www.ancestry.com/search/collections/61377/re
-3 CONC cords/1050798212; father Abraham Boff, born Russia; mother Anna (Don't know), born Russia
+2 PAGE Oneida County, NY, marriage record registered no. 1318; William Boff and Laura Wineberg, 8 Jul 1925; film 000384888; Ancestry image 004541124_00339.jpg; https://www.ancestry.com/se
+3 CONC arch/collections/61377/records/1050798212; father Abraham Boff, born Russia; mother Anna (Don't know), born Russia
 2 _APID 1,61377::1050798212
 1 NAME Chana //
 2 GIVN Chana
@@ -2905,6 +2956,25 @@
 3 PAGE 1930 United States Federal Census; Year: 1930; Census Place: Herkimer, Herkimer, New York; Page: 4B; Enumeration District: 0020; FHL microfilm: 2341176; Hyman Buff, line 79; Ancest
 4 CONC ry image 4661111_00899.jpg; https://www.ancestry.com/search/collections/6224/records/38130444
 1 NATU
+2 DATE 14 JUL 1906
+2 PLAC Monroe County Court, Rochester, Monroe, New York, USA
+2 NOTE Declaration of intention (first papers)
+2 SOUR @S_HYMAN_1906@
+3 PAGE Image 357 of 424, page 42 (bottom-left entry); Hyman Buff, Monroe County Court, Monroe County, New York; sworn 14 Jul 1906 before M. C. Roberts, Special Deputy Clerk; renounced allegiance to the Czar of Russia; formerly a resident of Russia; arrived 1 May 1905; signed in Hebrew script, apparently Chaim Buff. https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMV-F98D-D (image read)
+2 OBJE @O_HYMAN_1906@
+1 IMMI
+2 DATE 1 MAY 1905
+2 PLAC United States
+2 NOTE Date as he stated in his declaration of intention sworn 14 Jul 1906.
+2 SOUR @S_HYMAN_1906@
+3 PAGE Image 357 of 424, page 42 (bottom-left entry); Hyman Buff, Monroe County Court, Monroe County, New York; sworn 14 Jul 1906 before M. C. Roberts, Special Deputy Clerk; renounced allegiance to the Czar of Russia; formerly a resident of Russia; arrived 1 May 1905; signed in Hebrew script, apparently Chaim Buff. https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMV-F98D-D (image read)
+1 RESI
+2 DATE 14 JUL 1906
+2 PLAC Kelly Street, Rochester, Monroe, New York, USA
+2 NOTE House number 127 or 129; the last digit is uncertain.
+2 SOUR @S_HYMAN_1906@
+3 PAGE Image 357 of 424, page 42 (bottom-left entry); Hyman Buff, Monroe County Court, Monroe County, New York; sworn 14 Jul 1906 before M. C. Roberts, Special Deputy Clerk; renounced allegiance to the Czar of Russia; formerly a resident of Russia; arrived 1 May 1905; signed in Hebrew script, apparently Chaim Buff. https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMV-F98D-D (image read)
+1 NATU
 2 DATE 1911
 2 SOUR @S598762338@
 3 PAGE 1920 United States Federal Census; Year: 1920; Census Place: Herkimer, Herkimer, New York; Roll: T625_1115; Page: 9A; Enumeration District: 20; Hyman Buff, line 5; handwritten shee
@@ -2984,6 +3054,7 @@
 3 PAGE JewishData headstone photo (81136bf69355)
 2 SOUR @S_ARCH_B16@
 3 PAGE 1920 US Census, Herkimer Village, Herkimer Co., NY, ED 20, Sheet 18A
+1 OBJE @O_HYMAN_1906@
 0 @I212219740552@ INDI
 1 NAME Joseph David /Buff/
 2 GIVN Joseph David
@@ -3686,8 +3757,8 @@
 3 _APID 1,60525::175502007
 2 NOTE His 1925 marriage record gives his birthplace as Grodno, Russia, and his age as 59, which conflicts with the recorded birth in Apr 1862.
 2 SOUR @S598763308@
-3 PAGE Oneida County, NY, marriage record registered no. 1318; William Boff and [Private], 8 Jul 1925; film 000384888; Ancestry image 004541124_00339.jpg; https://www.ancestry.com/search/collections/61377/re
-4 CONC cords/1050798212; William Boff, age 59, born Grodno, Russia
+3 PAGE Oneida County, NY, marriage record registered no. 1318; William Boff and Laura Wineberg, 8 Jul 1925; film 000384888; Ancestry image 004541124_00339.jpg; https://www.ancestry.com/se
+4 CONC arch/collections/61377/records/1050798212; William Boff, age 59, born Grodno, Russia
 3 _APID 1,61377::1050798212
 2 NOTE His 1938 obituary says he was born in Poland, without naming a town, and gives his age as 64, implying a birth about 1873-1874. This conflicts with 1859 on his stone, Apr 1862 in t
 3 CONC he 1900 census, and age 59 in 1925. Grodno, given in 1925, was in Poland in 1938.
@@ -3738,7 +3809,7 @@
 2 PAGE Parentage: 'HaRav Moshe Zev bar Avraham Binyamin'; 'William Boff 1859[?]-1938'; shared stone 'Anna, mother of William Boff' (Hebrew 'Marat Chana'); Find a Grave 210510578 (Forest Hill Cemetery, Utica; another memorial 'Rabbi William Boff' says Hous
 3 CONC e of Israel Cemetery, New Hartford - burial place unresolved)
 1 SOUR @S-William-1925-marriage@
-2 PAGE Parentage: William Boff and [Private], 8 Jul 1925, Oneida Co., NY; groom's parents Abraham Boff and Anna; https://www.familysearch.org/ark:/61903/1:1:KZMT-GC6
+2 PAGE Parentage: William Boff and Laura Wineberg, 8 Jul 1925, Oneida Co., NY; groom's parents Abraham Boff and Anna; https://www.familysearch.org/ark:/61903/1:1:KZMT-GC6
 1 SOUR @S-William-stone@
 2 PAGE 'HaRav Moshe Zev bar Avraham Binyamin'; 'William Boff 1859[?]-1938'; shared stone 'Anna, mother of William Boff' (Hebrew 'Marat Chana'); Find a Grave 210510578 (Forest Hill Cemetery, Utica; another memorial 'Rabbi William Boff' says House of Israel
 3 CONC Cemetery, New Hartford - burial place unresolved)
@@ -3748,19 +3819,19 @@
 2 PLAC Utica, Oneida County, New York
 2 ADDR 704 Broadway
 2 SOUR @S598763308@
-3 PAGE Oneida County, NY, marriage record registered no. 1318; William Boff and [Private], 8 Jul 1925; film 000384888; Ancestry image 004541124_00339.jpg; https://www.ancestry.com/search/collections/61377/re
-4 CONC cords/1050798212; William Boff of Utica, N.Y., residence 704 Broadway
+3 PAGE Oneida County, NY, marriage record registered no. 1318; William Boff and Laura Wineberg, 8 Jul 1925; film 000384888; Ancestry image 004541124_00339.jpg; https://www.ancestry.com/se
+4 CONC arch/collections/61377/records/1050798212; William Boff of Utica, N.Y., residence 704 Broadway
 3 _APID 1,61377::1050798212
 1 OCCU Tailor
 2 DATE JUL 1925
 2 PLAC Utica, Oneida County, New York
 2 SOUR @S598763308@
-3 PAGE Oneida County, NY, marriage record registered no. 1318; William Boff and [Private], 8 Jul 1925; film 000384888; Ancestry image 004541124_00339.jpg; https://www.ancestry.com/search/collections/61377/re
-4 CONC cords/1050798212; William Boff, occupation tailor
+3 PAGE Oneida County, NY, marriage record registered no. 1318; William Boff and Laura Wineberg, 8 Jul 1925; film 000384888; Ancestry image 004541124_00339.jpg; https://www.ancestry.com/se
+4 CONC arch/collections/61377/records/1050798212; William Boff, occupation tailor
 3 _APID 1,61377::1050798212
 1 SOUR @S598763308@
-2 PAGE Oneida County, NY, marriage record registered no. 1318; William Boff and [Private], 8 Jul 1925; film 000384888; Ancestry image 004541124_00339.jpg; https://www.ancestry.com/search/collections/61377/re
-3 CONC cords/1050798212; father Abraham Boff, born Russia; mother Anna (Don't know), born Russia
+2 PAGE Oneida County, NY, marriage record registered no. 1318; William Boff and Laura Wineberg, 8 Jul 1925; film 000384888; Ancestry image 004541124_00339.jpg; https://www.ancestry.com/se
+3 CONC arch/collections/61377/records/1050798212; father Abraham Boff, born Russia; mother Anna (Don't know), born Russia
 2 _APID 1,61377::1050798212
 1 SOUR @S-William-obituary-1938@
 2 PAGE The Utica Daily Press, Friday, 14 October 1938, "William Boff, 64, dies; tailor"; photo on Find a Grave memorial 210510578, https://www.findagrave.com/memorial/210510578/william-boff; announced burial in Forest Hill Cemetery
@@ -3795,8 +3866,7 @@
 1 EVEN Survivors listed in obituary
 2 TYPE Obituary survivors
 2 DATE 14 OCT 1938
-2 NOTE Left a wife; three daughters, Mrs. [Private] of Herkimer, Mrs. [Private] of Utica, and Mrs. Ralph Paltrowitz of Syracuse; two sons, Arthur Boff of Syracuse and Myer Boff of Utica; 14 grandchildren and
-3 CONC  four great-grandchildren.
+2 NOTE Left a wife; three daughters, Mrs. Eva Copeland of Herkimer, Mrs. Harriet Wool of Utica, and Mrs. Ralph Paltrowitz of Syracuse; two sons, Arthur Boff of Syracuse and Myer Boff of Utica; 14 grandchildren and four great-grandchildren.
 2 SOUR @S-William-obituary-1938@
 3 PAGE The Utica Daily Press, Friday, 14 October 1938, "William Boff, 64, dies; tailor"; photo added by Frank K on 27 May 2020 to Find a Grave memorial 210510578, https://www.findagrave.com/memorial/210510578/william-boff; list of survivors
 1 SOUR @S-Boff-shared-stone-2016@
@@ -3846,8 +3916,7 @@
 3 PAGE 1927 Rochester directory: Israel (Hannah) died Apr 8 1926; Hannah widow Israel h 129 Kelly; image 2210965.jpg; https://www.ancestry.com/search/collections/2469/records/119531581
 3 _APID 1,2469::119531581
 2 SOUR @S598763308@
-3 PAGE Monroe County marriage, registered no. 50638, [Private] and Flora Buff, 28 Apr 1926, Rochester; bride's father Israel Buff, born Russia; bride of 129 Kelly St; image 004541152_00286.jpg; https://www.a
-4 CONC ncestry.com/search/collections/61377/records/1350850717
+3 PAGE Monroe County marriage, registered no. 50638, Maurice Freiberg and Flora Buff, 28 Apr 1926, Rochester; bride's father Israel Buff, born Russia; bride of 129 Kelly St; image 004541152_00286.jpg; https://www.ancestry.com/search/collections/61377/records/1350850717
 3 _APID 1,61377::1350850717
 1 NAME Isreal /Buff/
 2 GIVN Isreal
@@ -4148,8 +4217,7 @@
 2 SOUR @S598763223@
 3 _APID 1,7884::110045033
 2 SOUR @S598763308@
-3 PAGE Monroe County marriage, registered no. 50638, [Private] and Flora Buff, 28 Apr 1926, Rochester; bride Flora Buff, age 25, born Utica, N.Y.; image 004541152_00286.jpg; https://www.ancestry.com/search/c
-4 CONC ollections/61377/records/1350850717
+3 PAGE Monroe County marriage, registered no. 50638, Maurice Freiberg and Flora Buff, 28 Apr 1926, Rochester; bride Flora Buff, age 25, born Utica, N.Y.; image 004541152_00286.jpg; https://www.ancestry.com/search/collections/61377/records/1350850717
 3 _APID 1,61377::900850717
 1 RESI
 2 DATE 1905
@@ -4440,10 +4508,40 @@
 1 NAME Living /Private/
 1 SEX M
 1 FAMS @F25@
-0 @I_PRIV_003@ INDI
-1 NAME Living /Private/
+0 @I-Laura-Wineberg@ INDI
+1 NAME Laura /Wineberg/
+2 GIVN Laura
+2 SURN Wineberg
+2 SOUR @S-William-1925-marriage@
+3 PAGE William Boff and Laura Wineberg, 8 Jul 1925, Oneida Co., NY; groom's parents Abraham Boff and Anna; https://www.familysearch.org/ark:/61903/1:1:KZMT-GC6
 1 SEX F
 1 FAMS @F96@
+1 BIRT
+2 PLAC Grodno, Russia
+2 SOUR @S598763308@
+3 PAGE Oneida County, NY, marriage record registered no. 1318; William Boff and Laura Wineberg, 8 Jul 1925; film 000384888; Ancestry image 004541124_00339.jpg; https://www.ancestry.com/se
+4 CONC arch/collections/61377/records/1050798212; Laura Wineberg, age 59, born Grodno, Russia
+3 _APID 1,61377::1050798212
+1 RESI
+2 DATE 7 JUL 1925
+2 PLAC Utica, Oneida County, New York
+2 SOUR @S598763308@
+3 PAGE Oneida County, NY, marriage record registered no. 1318; William Boff and Laura Wineberg, 8 Jul 1925; film 000384888; Ancestry image 004541124_00339.jpg; https://www.ancestry.com/se
+4 CONC arch/collections/61377/records/1050798212; Laura Wineberg of Utica, N.Y., county of Oneida
+3 _APID 1,61377::1050798212
+1 EVEN Marriage license statement
+2 TYPE Marriage license statement
+2 DATE 7 JUL 1925
+2 PLAC Utica, Oneida County, New York
+2 NOTE Laura Wineberg, age 59; occupation Home; second marriage, former husband dead; father Jacob Wineberg, born Russia; mother Rachel Wineberg, born Russia. Rachel Wineberg is written in the maiden-name field and may be her married name.
+2 SOUR @S598763308@
+3 PAGE Oneida County, NY, marriage record registered no. 1318; William Boff and Laura Wineberg, 8 Jul 1925; film 000384888; Ancestry image 004541124_00339.jpg; https://www.ancestry.com/se
+4 CONC arch/collections/61377/records/1050798212; Laura Wineberg's statements and parents
+3 _APID 1,61377::1050798212
+1 SOUR @S598763308@
+2 PAGE Oneida County, NY, marriage record registered no. 1318; William Boff and Laura Wineberg, 8 Jul 1925; film 000384888; Ancestry image 004541124_00339.jpg; https://www.ancestry.com/se
+3 CONC arch/collections/61377/records/1050798212; bride Laura Wineberg
+2 _APID 1,61377::1050798212
 0 @F14@ FAM
 1 HUSB @I212548111271@
 1 WIFE @I212548111858@
@@ -4531,6 +4629,12 @@
 1 HUSB @I212202001742@
 1 WIFE @I212202001743@
 1 CHIL @I212548111271@
+1 SOUR @S-William-1925-marriage@
+2 PAGE William Boff and Laura Wineberg, 8 Jul 1925, Oneida Co., NY; groom's parents Abraham Boff and Anna; https://www.familysearch.org/ark:/61903/1:1:KZMT-GC6
+1 SOUR @S598763308@
+2 PAGE Oneida County, NY, marriage record registered no. 1318; William Boff and Laura Wineberg, 8 Jul 1925; film 000384888; Ancestry image 004541124_00339.jpg; https://www.ancestry.com/se
+3 CONC arch/collections/61377/records/1050798212; father Abraham Boff, born Russia; mother Anna (Don't know), born Russia
+2 _APID 1,61377::1050798212
 0 @F36@ FAM
 1 HUSB @I212202000719@
 1 WIFE @I212202000721@
@@ -4616,7 +4720,41 @@
 3 PAGE NY State Marriage Index 1950, Rochester, Cert 18092 (scanned image 8e82cf28157d: BUFF JOSEPH / LEHR / 6 25 / 18092)
 0 @F96@ FAM
 1 HUSB @I212548111271@
-1 WIFE @I_PRIV_003@
+1 WIFE @I-Laura-Wineberg@
+1 MARR
+2 DATE 8 JUL 1925
+2 PLAC Oneida, New York, USA
+2 SOUR @S-William-1925-marriage@
+3 PAGE William Boff and Laura Wineberg, 8 Jul 1925, Oneida Co., NY; groom's parents Abraham Boff and Anna; https://www.familysearch.org/ark:/61903/1:1:KZMT-GC6
+2 NOTE First wife Ruth Lena Boff died 26 Jun 1923, Utica, NY; https://www.familysearch.org/ark:/61903/1:1:QGX1-PM7L
+1 SOUR @S598763308@
+2 PAGE Oneida County, NY, marriage record registered no. 1318; William Boff and Laura Wineberg, 8 Jul 1925; film 000384888; Ancestry image 004541124_00339.jpg; https://www.ancestry.com/se
+3 CONC arch/collections/61377/records/1050798212; license issued at Utica 7 Jul 1925; signed at Utica 8 Jul 1925 by Rev. A. H. Dolgoff, rabbi
+2 _APID 1,61377::1050798212
+0 @O8@ OBJE
+1 FILE
+2 FORM jpg
+3 TYPE image
+3 _STYPE jpeg
+3 _SIZE 315439
+3 _WDTH 1024
+3 _HGHT 1366
+2 TITL Abraham (Avraham Asher) Buff and his brothers
+1 _OID 0abd58b3-56ad-43aa-9156-c1e6cf96985f
+1 _CREA 2025-01-29 03:09:31.296
+1 _USER ZWWBPRzXFddb228GlyNot0lAcB1cMOzF92ot9GsPf2MfK3PeSnX58MQLs/C4ItYVZTgqo5oYsH+/0JnvfJjoug==
+2 _ENCR 1
+1 _CLON
+2 _TID 201837478
+2 _PID 242628951336
+2 _OID 35cf028a-f14c-491f-a2bc-07a55c4dcb46
+2 _USER YwWxG41hv4iiD3dQlXTCV6ELC9WRMXGrQqPOX2ONTlNnbKNPuMoak49TLm+ze5bXQYbrXdiHVVwnBiQ+oPpquw==
+3 _ENCR 1
+2 _DATE 2025-01-09 23:42:49.609
+1 _ORIG acom
+1 _MSER
+2 _LKID 35cf028a-f14c-491f-a2bc-07a55c4dcb46
+1 _ATL N
 0 @O16@ OBJE
 1 FILE
 2 FORM jpg
@@ -4655,6 +4793,32 @@
 3 _ENCR 1
 2 _DATE 2019-01-30 17:17:33.000
 1 _ORIG u
+1 _ATL N
+0 @O45@ OBJE
+1 FILE
+2 FORM jpg
+3 TYPE image
+3 _MTYPE headstone
+3 _STYPE png
+3 _SIZE 630708
+3 _WDTH 480
+3 _HGHT 640
+2 TITL Abraham
+1 _OID 28e71df9-719c-4bce-b1c2-da4ce97749b0
+1 _META <metadataxml><personas><persona><pname></pname><bdate></bdate><bplace></bplace><ddate></ddate><dplace></dplace></persona></personas></metadataxml>
+1 _CREA 2021-10-04 01:53:59.000
+1 _USER elexCuBMvJA5iyPN1DnS9xnAlMdkyc9RHuQ1DHxEUjuaE8AROeVxBW7No8RckChgn3g58y6TjzbKhXRfQEsq/g==
+2 _ENCR 1
+1 _CLON
+2 _TID 158150262
+2 _PID 202073309708
+2 _OID 8484133c-9240-48e6-9741-bb08826ec301
+2 _USER HMLiBeMYr5u3PoIZmOoK3K84qbILyHmgxgHHKSmkXStpRqjdLTzJMEp4KHfltpwBeaA37v2fmSNpa6EwJiaZ/A==
+3 _ENCR 1
+2 _DATE 2019-01-30 18:07:55.000
+1 _ORIG u
+1 _MSER
+2 _LKID 8484133c-9240-48e6-9741-bb08826ec301
 1 _ATL N
 0 @O56@ OBJE
 1 FILE
@@ -4834,6 +4998,30 @@
 2 _DATE 2019-01-30 18:12:35.000
 1 _ORIG u
 1 _ATL N
+0 @O123@ OBJE
+1 FILE
+2 FORM jpg
+3 TYPE image
+3 _MTYPE headstone
+3 _STYPE png
+3 _SIZE 630708
+3 _WDTH 480
+3 _HGHT 640
+2 TITL Abraham
+1 _OID 701f51a0-a08f-40b1-92fe-e5d066150f1e
+1 _META <metadataxml><personas><persona><pname></pname><bdate></bdate><bplace></bplace><ddate></ddate><dplace></dplace></persona></personas></metadataxml>
+1 _CREA 2020-06-27 00:56:59.000
+1 _USER sjv3NomKEEwO3/lHMDh4OOs0zCficLMecGC334pRwTlzg2Ft6sJ+E6dXF1bxeBLUaFTkoItYxCFr4rW0zsx5OA==
+2 _ENCR 1
+1 _CLON
+2 _TID 158150262
+2 _PID 202073309708
+2 _OID 8484133c-9240-48e6-9741-bb08826ec301
+2 _USER Yr3iI1fgKgHJnVO+A/kr30TTKOmySVDPxqTAqV3G83NM91ZjZ3pBs1o8d+fYh2dEk0H51CPdIkEGK4mIyr+daw==
+3 _ENCR 1
+2 _DATE 2019-01-30 18:07:55.000
+1 _ORIG u
+1 _ATL N
 0 @O147@ OBJE
 1 FILE
 2 FORM jpg
@@ -4976,6 +5164,48 @@
 1 _ORIG acom
 1 _MSER
 2 _LKID 37e60177-463a-45db-8470-737acdc9cb4d
+1 _ATL N
+0 @O214@ OBJE
+1 FILE
+2 FORM jpg
+3 TYPE image
+3 _STYPE jpeg
+3 _SIZE 96341
+3 _WDTH 768
+3 _HGHT 1024
+2 TITL Abraham (Avraham Asher) Buff and his brothers
+1 _OID c1e8048a-e8a2-4eaf-a4e1-88283a80ce6d
+1 _CREA 2025-01-29 03:09:40.770
+1 _USER IYt4zGsU75GefCk8/0/OCgQpb170miV+c0ixT0d2XKOrDNz3ZzcxNmPHKckSM0oJNW/QEXzgAPtpWBIZSGsTeA==
+2 _ENCR 1
+1 _CLON
+2 _TID 201837478
+2 _PID 242628951336
+2 _OID aa6d6ef0-8293-4733-9bb9-23cd30007b6c
+2 _USER YXNCS6Ye0SCgcqmUbB9AiBFTjfNJtxOGGpnxVati+jAfft05/JIw9l0URLW8H6Q5MGQhFVU1yn+YgCMb5NMwlg==
+3 _ENCR 1
+2 _DATE 2025-01-09 23:42:49.609
+1 _ORIG acom
+1 _MSER
+2 _LKID aa6d6ef0-8293-4733-9bb9-23cd30007b6c
+1 _ATL N
+0 @O216@ OBJE
+1 FILE
+2 FORM jpg
+3 TYPE image
+3 _MTYPE portrait
+3 _STYPE jpg
+3 _SIZE 96341
+3 _WDTH 768
+3 _HGHT 1024
+2 TITL Abraham and his brothers
+1 _OID c26dbdd4-7a29-463b-96ff-8583626c7dfd
+1 DATE 06 Sep 2020
+1 _META <metadataxml />
+1 _CREA 2020-09-06 19:41:35.000
+1 _USER Uur7zlfxoH42Fqz4+ftH9jJQcWL9LwMxAB1npAvEo52ZTpyzCkpHbDXbp39jcIRIPj+seSdt/buIAOp2/wCwug==
+2 _ENCR 1
+1 _ORIG u
 1 _ATL N
 0 @O220@ OBJE
 1 FILE
@@ -5408,23 +5638,49 @@
 1 HUSB @I212202001742@
 1 CHIL @I212202000719@
 1 CHIL @I212548111272@
+1 SOUR @S-Jacob-stone@
+2 PAGE Jacob Buff gravestone: Yaakov bar Avraham Binyamin; Find a Grave memorial 124810354
+1 SOUR @S-Isaac-stone@
+2 PAGE Isaac Buff gravestone: Yitzchak ben Avraham Binyamin; Find a Grave memorial 124810355
 0 @S-Mary-stone@ SOUR
 1 TITL Gravestone of Mary Buff, Waad Hakolel Cemetery, Rochester, NY
-1 NOTE Find a Grave memorial 124810352, photo by Dick H. English panel: MOTHER MARY BUFF 1862 - 1922. Hebrew patronymic read as בת ר' חיים אשר, daughter of Reb [Private].
-0 @I_PRIV_004@ INDI
-1 NAME Living /Private/
+1 NOTE Find a Grave memorial 124810352, photo by Dick H. English panel: MOTHER MARY BUFF 1862 - 1922. Hebrew patronymic read as בת ר' חיים אשר, daughter of Reb Chaim Asher.
+0 @I-Mary-father@ INDI
+1 NAME Chaim Asher //
+2 GIVN Chaim Asher
+2 NOTE Surname unknown. Named only by the patronymic on his daughter Mary Buff's gravestone.
 1 SEX M
 1 FAMS @F-Mary-parents@
+1 SOUR @S-Mary-stone@
+2 PAGE Hebrew patronymic בת ר' חיים אשר; Find a Grave memorial 124810352
 0 @F-Mary-parents@ FAM
-1 HUSB @I_PRIV_004@
+1 HUSB @I-Mary-father@
 1 CHIL @I212202000721@
-0 @I_PRIV_005@ INDI
-1 NAME Living /Private/
+1 SOUR @S-Mary-stone@
+2 PAGE Hebrew patronymic בת ר' חיים אשר, daughter of Reb Chaim Asher; Find a Grave memorial 124810352
+0 @I-Maurice-Freiberg@ INDI
+1 NAME Maurice /Freiberg/
+2 GIVN Maurice
+2 SURN Freiberg
+2 SOUR @S598763308@
+3 PAGE Monroe County marriage, registered no. 50638, Maurice Freiberg and Flora Buff, married 28 Apr 1926, Rochester; image 004541152_00286.jpg; https://www.ancestry.com/search/collections/61377/records/1350850717
+3 _APID 1,61377::1350850717
 1 SEX M
 1 FAMS @F-Flora-Maurice@
+1 NOTE Of New York, county Manhattan; age 35; printer; born Austria. Father Harris Freiberg, mother Esther M. Milrod, both born Austria, as written on this marriage record.
 0 @F-Flora-Maurice@ FAM
-1 HUSB @I_PRIV_005@
+1 HUSB @I-Maurice-Freiberg@
 1 WIFE @I212548114705@
+1 MARR
+2 DATE 28 Apr 1926
+2 PLAC Rochester, Monroe, New York, USA
+2 SOUR @S598763308@
+3 PAGE Monroe County marriage, registered no. 50638; license dated April 28; married 28 April 1926, Rochester, by Solomon Sadowsky, Rabbi; groom Maurice Freiberg, bride Flora Buff of 129 Kelly St; father of 
+4 CONC bride Israel Buff, mother Anna Austin; witness [Private]; image 004541152_00286.jpg, film 000831358; https://www.ancestry.com/search/collections/61377/records/1350850717
+3 _APID 1,61377::900850717
+1 NOTE Marriage date note: Monroe Co., NY Marriage Record No. 50628 (scanned image a554fec6dac7) shows license/affidavit dated 28 Apr 1926 and solemnization on 2 May 1926 in Rochester, NY by Rabbi Solomon Sadowsky.
+2 SOUR @S_ARCH_B17@
+3 PAGE Monroe Co., NY Marriage Record No. 50628 (a554fec6dac7)
 0 @S-William-obituary-1938@ SOUR
 1 TITL The Utica Daily Press, 14 Oct 1938, obituary of William Boff
 1 NOTE Photo attached to Find a Grave memorial 210510578, https://images.findagrave.com/photos/2020/148/210510578_84f3eac4-af95-4a62-91a5-0c6ec0ded37e.jpeg
@@ -5432,34 +5688,94 @@
 0 @S-Boff-shared-stone-2016@ SOUR
 1 TITL Shared gravestone of Anna and William Boff, photo of 2016
 1 NOTE Full-resolution photo 11771891_1465136723.jpg, added by Frank R Williams on 5 Jun 2016 to Find a Grave memorial 11771891, https://www.findagrave.com/memorial/11771891/anna-boff
-0 @I_PRIV_001@ INDI
-1 NAME Living /Private/
+0 @I-Anna-father-Zev@ INDI
+1 NAME Zev //
+2 GIVN Zev
+2 NICK זאב
+2 NOTE Surname unknown. Named only by the patronymic on his daughter Anna's gravestone.
+2 SOUR @S-Boff-shared-stone-2016@
+3 PAGE Full-resolution photo 11771891_1465136723.jpg, added by Frank R Williams on 5 Jun 2016 to Find a Grave memorial 11771891, https://www.findagrave.com/memorial/11771891/anna-boff; בת ר זאב (marks over ר)
 1 SEX M
 1 FAMS @F-Anna-father@
+1 SOUR @S-Boff-shared-stone-2016@
+2 PAGE Full-resolution photo 11771891_1465136723.jpg, added by Frank R Williams on 5 Jun 2016 to Find a Grave memorial 11771891, https://www.findagrave.com/memorial/11771891/anna-boff; בת ר זאב, daughter of Reb Zev
+1 DEAT Y
+2 NOTE Deceased, date unknown (2026-12-31): father of Anna (Chana) Boff, whose gravestone calls her daughter of Reb Zev and dates her death to 21 Jun 1895. A father of a daughter who died in 1895 is necessarily deceased.
+2 SOUR @S-Boff-shared-stone-2016@
+3 PAGE Full-resolution photo 11771891_1465136723.jpg, Find a Grave memorial 11771891, https://www.findagrave.com/memorial/11771891/anna-boff; daughter of Reb Zev, died 29 Sivan 5655 (21 Jun 1895)
 0 @F-Anna-father@ FAM
-1 HUSB @I_PRIV_001@
+1 HUSB @I-Anna-father-Zev@
 1 CHIL @I212202001743@
+1 SOUR @S-Boff-shared-stone-2016@
+2 PAGE Full-resolution photo 11771891_1465136723.jpg, added by Frank R Williams on 5 Jun 2016 to Find a Grave memorial 11771891, https://www.findagrave.com/memorial/11771891/anna-boff; מרת חנה / בת ר זאב, Mrs. Chana, daughter of Reb Zev
 0 @I212548111855@ INDI
-1 NAME Living /Private/
+1 NAME Eva /Copeland/
+2 GIVN Eva
+2 SURN Copeland
+2 NOTE As named in her father's 1938 obituary: Mrs. Eva Copeland, Herkimer.
+2 SOUR @S-William-obituary-1938@
+3 PAGE The Utica Daily Press, Friday, 14 October 1938, "William Boff, 64, dies; tailor"; photo added by Frank K on 27 May 2020 to Find a Grave memorial 210510578, https://www.findagrave.c
+4 CONC om/memorial/210510578/william-boff; daughter Mrs. Eva Copeland, Herkimer
 1 SEX F
 1 FAMC @F-William-daughters@
-0 @I_PRIV_002@ INDI
-1 NAME Living /Private/
+2 NOTE Parentage cited in family F-William-daughters.
+1 RESI
+2 DATE 14 OCT 1938
+2 PLAC Herkimer, New York
+2 SOUR @S-William-obituary-1938@
+3 PAGE The Utica Daily Press, Friday, 14 October 1938, "William Boff, 64, dies; tailor"; photo added by Frank K on 27 May 2020 to Find a Grave memorial 210510578, https://www.findagrave.c
+4 CONC om/memorial/210510578/william-boff; daughter Mrs. Eva Copeland, Herkimer
+1 SOUR @S-William-obituary-1938@
+2 PAGE The Utica Daily Press, Friday, 14 October 1938, "William Boff, 64, dies; tailor"; photo added by Frank K on 27 May 2020 to Find a Grave memorial 210510578, https://www.findagrave.c
+3 CONC om/memorial/210510578/william-boff; daughter Mrs. Eva Copeland, Herkimer
+0 @I-Harriet-Wool@ INDI
+1 NAME Harriet /Wool/
+2 GIVN Harriet
+2 SURN Wool
+2 NOTE As named in her father's 1938 obituary: Mrs. Harriet Wool, Utica.
+2 SOUR @S-William-obituary-1938@
+3 PAGE The Utica Daily Press, Friday, 14 October 1938, "William Boff, 64, dies; tailor"; photo added by Frank K on 27 May 2020 to Find a Grave memorial 210510578, https://www.findagrave.c
+4 CONC om/memorial/210510578/william-boff; daughter Mrs. Harriet Wool, Utica
 1 SEX F
 1 FAMC @F-William-daughters@
-0 @I_PRIV_006@ INDI
-1 NAME Living /Private/
+2 NOTE Parentage cited in family F-William-daughters.
+1 RESI
+2 DATE 14 OCT 1938
+2 PLAC Utica, New York
+2 SOUR @S-William-obituary-1938@
+3 PAGE The Utica Daily Press, Friday, 14 October 1938, "William Boff, 64, dies; tailor"; photo added by Frank K on 27 May 2020 to Find a Grave memorial 210510578, https://www.findagrave.c
+4 CONC om/memorial/210510578/william-boff; daughter Mrs. Harriet Wool, Utica
+1 SOUR @S-William-obituary-1938@
+2 PAGE The Utica Daily Press, Friday, 14 October 1938, "William Boff, 64, dies; tailor"; photo added by Frank K on 27 May 2020 to Find a Grave memorial 210510578, https://www.findagrave.c
+3 CONC om/memorial/210510578/william-boff; daughter Mrs. Harriet Wool, Utica
+0 @I-William-daughter-Paltrowitz@ INDI
+1 NAME /Paltrowitz/
+2 SURN Paltrowitz
+2 NOTE As named in her father's 1938 obituary: Mrs. Ralph Paltrowitz, Syracuse.
+2 SOUR @S-William-obituary-1938@
+3 PAGE The Utica Daily Press, Friday, 14 October 1938, "William Boff, 64, dies; tailor"; photo added by Frank K on 27 May 2020 to Find a Grave memorial 210510578, https://www.findagrave.c
+4 CONC om/memorial/210510578/william-boff; daughter Mrs. Ralph Paltrowitz, Syracuse
 1 SEX F
 1 FAMC @F-William-daughters@
+2 NOTE Parentage cited in family F-William-daughters.
+1 RESI
+2 DATE 14 OCT 1938
+2 PLAC Syracuse, New York
+2 SOUR @S-William-obituary-1938@
+3 PAGE The Utica Daily Press, Friday, 14 October 1938, "William Boff, 64, dies; tailor"; photo added by Frank K on 27 May 2020 to Find a Grave memorial 210510578, https://www.findagrave.c
+4 CONC om/memorial/210510578/william-boff; daughter Mrs. Ralph Paltrowitz, Syracuse
+1 SOUR @S-William-obituary-1938@
+2 PAGE The Utica Daily Press, Friday, 14 October 1938, "William Boff, 64, dies; tailor"; photo added by Frank K on 27 May 2020 to Find a Grave memorial 210510578, https://www.findagrave.c
+3 CONC om/memorial/210510578/william-boff; daughter Mrs. Ralph Paltrowitz, Syracuse
 0 @F-William-daughters@ FAM
 1 HUSB @I212548111271@
-1 CHIL @I_PRIV_006@
-1 CHIL @I_PRIV_002@
+1 CHIL @I-William-daughter-Paltrowitz@
+1 CHIL @I-Harriet-Wool@
 1 CHIL @I212548111855@
 1 NOTE This family records only the father named by the 1938 obituary; the obituary does not name the daughters' mother.
 1 SOUR @S-William-obituary-1938@
-2 PAGE The Utica Daily Press, Friday, 14 October 1938, "William Boff, 64, dies; tailor"; photo added by Frank K on 27 May 2020 to Find a Grave memorial 210510578, https://www.findagrave.com/memorial/21051057
-3 CONC 8/william-boff; three daughters: Mrs. [Private], Herkimer; Mrs. [Private], Utica; Mrs. Ralph Paltrowitz, Syracuse
+2 PAGE The Utica Daily Press, Friday, 14 October 1938, "William Boff, 64, dies; tailor"; photo added by Frank K on 27 May 2020 to Find a Grave memorial 210510578, https://www.findagrave.c
+3 CONC om/memorial/210510578/william-boff; three daughters: Mrs. Eva Copeland, Herkimer; Mrs. Harriet Wool, Utica; Mrs. Ralph Paltrowitz, Syracuse
 0 @S-Korea-1908-manifest@ SOUR
 1 TITL New York, U.S., Arriving Passenger and Crew Lists (including Castle Garden and Ellis Island), 1820-1957, S.S. Korea, 1908
 1 AUTH Ancestry.com
@@ -5540,7 +5856,7 @@
 1 WIFE @I_BUFF_MR@
 1 CHIL @I212201937110@
 1 NOTE Parent-child relationship directly proved by 1925 NY Census, 1930 and 1940 US Censuses (stated Daughter), Evelyn's SSA Claims Index (60901-28446804), and Evelyn's triple headstone (Chava Reizel bat Shlomo Meir).
-1 CHIL @I_PRIV_008@
+1 CHIL @I_BUFJ_11@
 2 SOUR @S_ARCH_B13@
 3 PAGE 1940 United States Federal Census; Rensselaer, Rensselaer, New York; ED 42-39, sheet 4B; 925 Third St; Herbert M Maistelman, son, age 13, in Meyer S Maistelman household with Miram wife and Evelyn R daughter; archive people/Maistelman_Herbert-Marvin_1926_212218917654/record-2442-9054583.jpg (42a7220dfb07)
 2 SOUR @S_ARCH_B12@
@@ -5575,6 +5891,8 @@
 1 TITL U.S., City Directories, 1822-2026 (Ancestry coll. 2469; scanned directory image)
 0 @S_ARCH_B16@ SOUR
 1 TITL 1920 United States Federal Census (Ancestry coll. 6061; scanned census image)
+0 @S_ARCH_B17@ SOUR
+1 TITL New York, U.S., County Marriage Records, 1847-1849, 1907-1936 (Ancestry coll. 61377; scanned record image)
 0 @I_BUFJ_1@ INDI
 1 NAME Abram /Maistelman/
 2 GIVN Abram
@@ -5826,14 +6144,74 @@
 1 OBJE @O_BUFJ_7@
 1 OBJE @O_BUFJ_8@
 1 OBJE @O_BUFJ_9@
-0 @I_PRIV_007@ INDI
-1 NAME Living /Private/
+0 @I_BUFJ_10@ INDI
+1 NAME Anna Leah /Amazon/
+2 GIVN Anna Leah
+2 SURN Amazon
+2 SOUR @S_ARCH_B12@
+3 PAGE 1930 United States Federal Census; Schenectady, Schenectady, New York; ED 44, sheet 1A; 721 Albany St, Samuel Amazon head, Bessie F wife, Anna Leah daughter 7; archive
+4 CONC people/Maistelman_Bessie_1895_212218918843/record-6224-46121018.jpg (939bd03c3cc9); https://www.ancestry.com/search/collections/6224/records/46121018; Anna Leah Amazon, daughter, age 7, b.
+4 CONC New York
 1 SEX F
 1 FAMC @F_BUFJ_2@
-0 @I_PRIV_008@ INDI
-1 NAME Living /Private/
+1 BIRT
+2 DATE ABT 1923
+2 PLAC New York, USA
+2 SOUR @S_ARCH_B12@
+3 PAGE 1930 United States Federal Census; Schenectady, Schenectady, New York; ED 44, sheet 1A; 721 Albany St, Samuel Amazon head, Bessie F wife, Anna Leah daughter 7; archive
+4 CONC people/Maistelman_Bessie_1895_212218918843/record-6224-46121018.jpg (939bd03c3cc9); https://www.ancestry.com/search/collections/6224/records/46121018; Anna Leah Amazon, daughter, age 7, b.
+4 CONC New York
+1 RESI
+2 DATE 1940
+2 PLAC Schenectady, Schenectady, New York, USA
+2 SOUR @S_ARCH_B13@
+3 PAGE 1940 United States Federal Census; Schenectady, Schenectady, New York; ED 47-96, sheet 1A; 721 Albany St, Bessie F Amazan head, Smauel husband, Anna Leah daughter 17; archive
+4 CONC people/Maistelman_Bessie_1895_212218918843/record-2442-14854990.jpg (507c962e352f); https://www.ancestry.com/search/collections/2442/records/14854990
+1 NOTE Born more than 100 years ago. Later married name Ziffer appears only in the Find a Grave index, so it is not entered.
+1 OBJE @O_BUFJ_8@
+1 OBJE @O_BUFJ_9@
+1 DEAT Y
+2 NOTE Deceased, date unknown (2026-12-31): the U.S. Find a Grave Index (saved in the Ancestry Buff archive) lists Anna Leah Ziffer, maiden name Amazon, born 22 Feb 1923, daughter of Samuel Amazon and Bessie F. Amazon, died 29 Oct 2010. The index-only death date is not entered as a dated event.
+2 SOUR @S598763290@
+3 PAGE U.S., Find A Grave Index, 1600s-Current; Anna Leah Ziffer (maiden Amazon), b. 22 Feb 1923 Schenectady, d. 29 Oct 2010 Albany, parents Samuel Amazon and Bessie F. Amazon; memorial 98281527; archive people/Amazon_Anna-Leah_1923_212759195664/record-60525-66753986.txt
+0 @I_BUFJ_11@ INDI
+1 NAME Herbert Marvin /Maistelman/
+2 GIVN Herbert Marvin
+2 SURN Maistelman
+2 SOUR @S_ARCH_B09@
+3 PAGE U.S., World War II Draft Cards Young Men, 1940-1947; Herbert Marvin Maistelman, born 6 Dec 1926, Albany, N.Y.; 925 Third St, Rensselaer; person who will always know his address: Meyer
+4 CONC Maistelman, same address; archive people/Maistelman_Herbert-Marvin_1926_212218917654/record-2238-303723047.jpg (e96d22497625);
+4 CONC https://www.ancestry.com/search/collections/2238/records/303723047
 1 SEX M
 1 FAMC @F_BUFF_MAISTELMAN@
+1 BIRT
+2 DATE 6 DEC 1926
+2 PLAC Albany, Albany, New York, USA
+2 SOUR @S_ARCH_B09@
+3 PAGE U.S., World War II Draft Cards Young Men, 1940-1947; Herbert Marvin Maistelman, born 6 Dec 1926, Albany, N.Y.; 925 Third St, Rensselaer; person who will always know his address: Meyer
+4 CONC Maistelman, same address; archive people/Maistelman_Herbert-Marvin_1926_212218917654/record-2238-303723047.jpg (e96d22497625);
+4 CONC https://www.ancestry.com/search/collections/2238/records/303723047
+1 RESI
+2 DATE 1930
+2 PLAC Albany, Albany, New York, USA
+2 SOUR @S_ARCH_B12@
+3 PAGE 1930 United States Federal Census; Albany, Albany, New York; ED 89, sheet 10B; 299 Central Ave, Meyer Maistelman head, Marian wife, Evelyn daughter, Moe son 3, Ruth Rosenberg sister-in-law;
+4 CONC archive people/Maistelman_Herbert-Marvin_1926_212218917654/record-6224-31712470.jpg (0191d8f9d265); https://www.ancestry.com/search/collections/6224/records/31712470; listed as Moe, son,
+4 CONC age 3
+1 RESI
+2 DATE 1940
+2 PLAC Rensselaer, Rensselaer, New York, USA
+2 SOUR @S_ARCH_B13@
+3 PAGE 1940 United States Federal Census; Rensselaer, Rensselaer, New York; ED 42-39, sheet 4B; 925 Third St, Meyer S Maistelman head, Miram wife, Evelyn R daughter, Herbert M son 13; archive
+4 CONC people/Maistelman_Herbert-Marvin_1926_212218917654/record-2442-9054583.jpg (42a7220dfb07); https://www.ancestry.com/search/collections/2442/records/9054583
+1 NOTE Died 28 Dec 2010, Henrico County, Virginia, per the Find a Grave index only, so death is not entered. Spouse not added (no death record, treated as living).
+1 OBJE @O_BUFJ_10@
+1 OBJE @O_BUFJ_11@
+1 OBJE @O_BUFJ_12@
+1 DEAT Y
+2 NOTE Deceased, date unknown (2026-12-31): the U.S. Find a Grave Index (saved in the Ancestry Buff archive) lists Herbert Marvin Maistelman, born 6 Dec 1926 Albany, son of Meyer S. and Miriam Maistelman, died 28 Dec 2010 Henrico County, Virginia. The index-only death date is not entered as a dated event.
+2 SOUR @S598763290@
+3 PAGE U.S., Find A Grave Index, 1600s-Current; Herbert Marvin Maistelman, b. 6 Dec 1926 Albany, d. 28 Dec 2010 Henrico County, Virginia, parents Meyer S. Maistelman and Miriam Maistelman; memorial 196726511; archive people/Maistelman_Herbert-Marvin_1926_212218917654/record-60525-185668605.txt
 0 @F_BUFJ_1@ FAM
 1 HUSB @I_BUFJ_1@
 1 WIFE @I_BUFJ_2@
@@ -5862,7 +6240,7 @@
 0 @F_BUFJ_2@ FAM
 1 HUSB @I_BUFJ_9@
 1 WIFE @I_BUFJ_5@
-1 CHIL @I_PRIV_007@
+1 CHIL @I_BUFJ_10@
 1 MARR
 2 DATE 14 SEP 1919
 2 PLAC Albany, Albany, New York, USA
@@ -5926,6 +6304,24 @@
 3 TYPE image
 2 TITL 1940 census, Schenectady, Bessie F Amazan household
 1 _OID record-2442-14854990
+0 @O_BUFJ_10@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/buff/people/Maistelman_Herbert-Marvin_1926_212218917654/record-6224-31712470.jpg
+2 FORM jpg
+3 TYPE image
+2 TITL 1930 census, Albany, Meyer Maistelman household
+1 _OID record-6224-31712470
+0 @O_BUFJ_11@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/buff/people/Maistelman_Herbert-Marvin_1926_212218917654/record-2442-9054583.jpg
+2 FORM jpg
+3 TYPE image
+2 TITL 1940 census, Rensselaer, Meyer S Maistelman household
+1 _OID record-2442-9054583
+0 @O_BUFJ_12@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/buff/people/Maistelman_Herbert-Marvin_1926_212218917654/record-2238-303723047.jpg
+2 FORM jpg
+3 TYPE image
+2 TITL WWII draft card, Herbert Marvin Maistelman
+1 _OID record-2238-303723047
 0 @O_BUFJ_13@ OBJE
 1 FILE /home/box/genealogy/ancestry-archive/buff/people/Maistelman_Meyer-Stanley_1896_212201937257/record-2704-19821774.jpg
 2 FORM jpg
@@ -6326,10 +6722,16 @@
 2 CONC of kin, father.
 1 OBJE @O_WOOD_32@
 1 OBJE @O_WOOD_33@
-0 @I_PRIV_015@ INDI
-1 NAME Living /Private/
+0 @I_WOOD_8@ INDI
+1 NAME Mary /Woodbery/
+2 GIVN Mary
+2 SURN Woodbery
+2 SOUR @S598762654@
+3 PAGE 1930 US Census, Orlando, Orange, Florida, ED 0010, p. 16A, Mary Woodbury, 14, daughter; archive Woodbury_Mary_1915_212219754123/record-6224-103261842
 1 SEX F
 1 FAMC @F_WOOD_2@
+1 NOTE Added 2026-12-31 from the Ancestry Buff archive. Sister of Edward Harrell Woodbery, later Mary Woodbery Gill of Tampa per his 1994 obituary. Daughter in the household of Richard C and Evelyn Woodbery in the 1930 census and the 1935
+2 CONC Florida state census (father Richi C Woodberry, mother Evelyn Woodberry). Birth and death dates in the tree (9 Jun 1915 Georgia; 16 Dec 2016 Tampa) have no record in the archive, so they are left out.
 0 @I_WOOD_9@ INDI
 1 NAME Richard Collins /Woodbery/
 2 GIVN Richard Collins
@@ -6371,7 +6773,7 @@
 2 SOUR @S647630244@
 3 PAGE 1950 US Census, Orlando, Orange, Florida, Frances K Woodbury, 37, b. Kentucky, wife; archive King_Frances-Louise_1912_212685164599/record-62308-80470207
 1 NOTE Added 2026-12-31 from the Ancestry Buff archive. Wife of Robert McTyer Woodbery. Death (1 Aug 2000, Richmond, VA, in the tree) has no record in the archive and is left out.
-0 @I_PRIV_014@ INDI
+0 @I_PRIV_001@ INDI
 1 NAME Living /Private/
 1 SEX F
 1 FAMS @F_WOOD_5@
@@ -6551,7 +6953,7 @@
 1 HUSB @I_WOOD_3@
 1 WIFE @I_WOOD_4@
 1 CHIL @I_WOOD_7@
-1 CHIL @I_PRIV_015@
+1 CHIL @I_WOOD_8@
 1 CHIL @I_WOOD_9@
 1 CHIL @I_WOOD_1@
 1 MARR
@@ -6616,7 +7018,7 @@
 2 PAGE 1950 US Census, Orlando, Orange, Florida, 629 Robinson, Robert M Woodbury Sr and Frances K Woodbury, wife; archive King_Frances-Louise_1912_212685164599/record-62308-80470207.jpg
 0 @F_WOOD_5@ FAM
 1 HUSB @I_WOOD_9@
-1 WIFE @I_PRIV_014@
+1 WIFE @I_PRIV_001@
 0 @S_WOOD_1@ SOUR
 1 TITL Florida, U.S., State Census, 1867-1945 (Ancestry coll. 1506; scanned census image)
 0 @S_WOOD_2@ SOUR
@@ -7010,11 +7412,14 @@
 1 SEX M
 1 FAMS @F_MCTY_4@
 1 BIRT
-2 DATE ABT 1851
-2 PLAC North Carolina, USA
+2 DATE 6 JAN 1851
+2 PLAC Catawba County, North Carolina, USA
 2 SOUR @S_WOOD_8@
 3 PAGE 1880 US census, Ironton, Lincoln Co., NC, Coleman Linebarger, 29, born North Carolina; archive Lineberger_Adolphus-Coleman_1851_212261356663/record-6742-14660651.jpg
-2 NOTE The Ancestry tree gives 6 Jan 1851, Catawba County, which rests only on the Find a Grave index.
+2 SOUR @S_MCTY_15@
+3 PAGE North Carolina Deaths, 1931-1994, FamilySearch; death certificate of Adolphus Coleman Lineberger, Lincoln Co., Ironton Twp., Certificate No. 19: died 23 Jun 1940, aged 89y 5m 17d; born 6 Jan 1851, 
+4 CONC Catawba Co.; father Midleton Lineberger, born Catawba Co.; mother's maiden name Lavina Fish, born Catawba Co.; spouse Etta Reel Lineberger; informant Mrs. A.C. Lineberger, Iron Station; buried Asbury 
+4 CONC Cemetery, 24 Jun 1940. Record https://www.familysearch.org/ark:/61903/1:1:FG3T-MVQ ; image https://www.familysearch.org/ark:/61903/3:1:3QS7-89G8-G9RR-2 (image read).
 1 RESI
 2 DATE 1880
 2 PLAC Ironton, Lincoln, North Carolina, USA
@@ -7030,7 +7435,30 @@
 1 OBJE @O_MCTY_79@
 1 OBJE @O_MCTY_74@
 1 OBJE @O_MCTY_81@
-1 NOTE Added 2026-12-31. His parents Middleton and Lavina Lineberger are named on his 1907 marriage license, but his parentage remains a lead, and he is not linked to [Private] and [Private].
+1 NOTE Added 2026-12-31. His parents Middleton and Lavina Lineberger are named on his 1907 marriage license. His 1940 death certificate names his father "Midleton Lineberger" and his mother Lavina Fish, both born in Catawba Co., NC.
+1 FAMC @F_MCTY_5@
+2 PEDI birth
+2 SOUR @S_MCTY_15@
+3 PAGE North Carolina Deaths, 1931-1994, FamilySearch; death certificate of Adolphus Coleman Lineberger, Lincoln Co., Ironton Twp., Certificate No. 19: died 23 Jun 1940, aged 89y 5m 17d; born 6 Jan 1851, 
+4 CONC Catawba Co.; father Midleton Lineberger, born Catawba Co.; mother's maiden name Lavina Fish, born Catawba Co.; spouse Etta Reel Lineberger; informant Mrs. A.C. Lineberger, Iron Station; buried Asbury 
+4 CONC Cemetery, 24 Jun 1940. Record https://www.familysearch.org/ark:/61903/1:1:FG3T-MVQ ; image https://www.familysearch.org/ark:/61903/3:1:3QS7-89G8-G9RR-2 (image read).
+2 SOUR @S_MCTY_7@
+3 PAGE Lincoln County, NC, marriage license and certificate, A. Coleman Lineberger, 56, and L. Etta Reel, 21 Nov 1907: father Middleton Lineberger, mother Lavina Lineberger; archive 
+4 CONC Lineberger_Adolphus-Coleman_1851_212261356663/record-60548-2382625.jpg (image read)
+1 DEAT
+2 DATE 23 JUN 1940
+2 PLAC Ironton Township, Lincoln County, North Carolina, USA
+2 SOUR @S_MCTY_15@
+3 PAGE North Carolina Deaths, 1931-1994, FamilySearch; death certificate of Adolphus Coleman Lineberger, Lincoln Co., Ironton Twp., Certificate No. 19: died 23 Jun 1940, aged 89y 5m 17d; born 6 Jan 1851, 
+4 CONC Catawba Co.; father Midleton Lineberger, born Catawba Co.; mother's maiden name Lavina Fish, born Catawba Co.; spouse Etta Reel Lineberger; informant Mrs. A.C. Lineberger, Iron Station; buried Asbury 
+4 CONC Cemetery, 24 Jun 1940. Record https://www.familysearch.org/ark:/61903/1:1:FG3T-MVQ ; image https://www.familysearch.org/ark:/61903/3:1:3QS7-89G8-G9RR-2 (image read).
+1 BURI
+2 DATE 24 JUN 1940
+2 PLAC Asbury Cemetery
+2 SOUR @S_MCTY_15@
+3 PAGE North Carolina Deaths, 1931-1994, FamilySearch; death certificate of Adolphus Coleman Lineberger, Lincoln Co., Ironton Twp., Certificate No. 19: died 23 Jun 1940, aged 89y 5m 17d; born 6 Jan 1851, 
+4 CONC Catawba Co.; father Midleton Lineberger, born Catawba Co.; mother's maiden name Lavina Fish, born Catawba Co.; spouse Etta Reel Lineberger; informant Mrs. A.C. Lineberger, Iron Station; buried Asbury 
+4 CONC Cemetery, 24 Jun 1940. Record https://www.familysearch.org/ark:/61903/1:1:FG3T-MVQ ; image https://www.familysearch.org/ark:/61903/3:1:3QS7-89G8-G9RR-2 (image read).
 0 @I_MCTY_8@ INDI
 1 NAME Margaret /Lineberger/
 2 GIVN Margaret
@@ -7076,14 +7504,69 @@
 1 NOTE Unverified: Find a Grave and Geneanet give Mary Ida's death as 10 Jul 1946, Charlotte, Mecklenburg County, North Carolina; the updated merge decision lists her as 1869-1946.
 2 SOUR @S598763290@
 3 PAGE Find a Grave index, memorial 108797620: Mary Ida Abernethy, maiden name Lineberger, died 10 Jul 1946, Charlotte, Mecklenburg County, North Carolina; archive Lineberger_Mary-Ida_1869_212261358500/record-60525-108797620.txt
-0 @I_PRIV_012@ INDI
-1 NAME Living /Private/
+0 @I_MCTY_10@ INDI
+1 NAME Frederick Middleton /Linebarger/
+2 GIVN Frederick Middleton
+2 SURN Linebarger
+2 SOUR @S_MCTY_9@
+3 PAGE NC Marriage Index, Frederick M. Linebarger and Lavina Fish, 27 Aug 1849; archive Linebarger_Frederick-Middleton_1824_212453420757/record-8909-2165271.txt
+2 SOUR @S_MCTY_8@
+3 PAGE NC death certificate of Marry Ann L. Blalock, died 11 Jan 1928, father F. M. Linbarges; archive Linebarger-Blalock_Marry-Ann_1855_212641569278/record-60090-556963.jpg
 1 SEX M
 1 FAMS @F_MCTY_5@
-0 @I_PRIV_013@ INDI
-1 NAME Living /Private/
+1 MARR
+2 DATE 27 AUG 1849
+2 PLAC Catawba County, North Carolina, USA
+2 NOTE Bride Lavina Fish.
+2 SOUR @S_MCTY_9@
+3 PAGE NC Marriage Index, Frederick M. Linebarger, spouse Lavina Fish, 27 Aug 1849, Catawba County court records; archive Linebarger_Frederick-Middleton_1824_212453420757/record-8909-2165271.txt
+2 SOUR @S_MCTY_10@
+3 PAGE NC Index to Marriage Bonds, Frederick M Linebarger and Lavina Fish; archive Linebarger_Frederick-Middleton_1824_212453420757/record-4802-49170.txt
+1 OBJE @O_MCTY_92@
+1 OBJE @O_MCTY_93@
+1 NOTE Added 2026-12-31 as husband of Lavina Fish. Birth and death dates in the Ancestry tree are not supported by a record image in the archive, so they are left out. Adolphus Coleman Lineberger's 1940 
+2 CONC death certificate gives his father's name as "Midleton Lineberger", born Catawba Co., and his mother as Lavina Fish. The original Ancestry tree calls him Frederick Middleton Linebarger; the given 
+2 CONC name Frederick in that form, and the identification of Midleton with Frederick Middleton Linebarger, are unverified.
+1 NAME Midleton /Lineberger/
+2 GIVN Midleton
+2 SURN Lineberger
+2 TYPE aka
+2 SOUR @S_MCTY_15@
+3 PAGE North Carolina Deaths, 1931-1994, FamilySearch; death certificate of Adolphus Coleman Lineberger, Lincoln Co., Ironton Twp., Certificate No. 19: died 23 Jun 1940, aged 89y 5m 17d; born 6 Jan 1851, 
+4 CONC Catawba Co.; father Midleton Lineberger, born Catawba Co.; mother's maiden name Lavina Fish, born Catawba Co.; spouse Etta Reel Lineberger; informant Mrs. A.C. Lineberger, Iron Station; buried Asbury 
+4 CONC Cemetery, 24 Jun 1940. Record https://www.familysearch.org/ark:/61903/1:1:FG3T-MVQ ; image https://www.familysearch.org/ark:/61903/3:1:3QS7-89G8-G9RR-2 (image read).
+1 BIRT
+2 PLAC Catawba County, North Carolina, USA
+2 SOUR @S_MCTY_15@
+3 PAGE North Carolina Deaths, 1931-1994, FamilySearch; death certificate of Adolphus Coleman Lineberger, Lincoln Co., Ironton Twp., Certificate No. 19: died 23 Jun 1940, aged 89y 5m 17d; born 6 Jan 1851, 
+4 CONC Catawba Co.; father Midleton Lineberger, born Catawba Co.; mother's maiden name Lavina Fish, born Catawba Co.; spouse Etta Reel Lineberger; informant Mrs. A.C. Lineberger, Iron Station; buried Asbury 
+4 CONC Cemetery, 24 Jun 1940. Record https://www.familysearch.org/ark:/61903/1:1:FG3T-MVQ ; image https://www.familysearch.org/ark:/61903/3:1:3QS7-89G8-G9RR-2 (image read).
+1 SOUR @S_MCTY_15@
+2 PAGE North Carolina Deaths, 1931-1994, FamilySearch; death certificate of Adolphus Coleman Lineberger, Lincoln Co., Ironton Twp., Certificate No. 19: died 23 Jun 1940, aged 89y 5m 17d; born 6 Jan 1851, 
+3 CONC Catawba Co.; father Midleton Lineberger, born Catawba Co.; mother's maiden name Lavina Fish, born Catawba Co.; spouse Etta Reel Lineberger; informant Mrs. A.C. Lineberger, Iron Station; buried Asbury 
+3 CONC Cemetery, 24 Jun 1940. Record https://www.familysearch.org/ark:/61903/1:1:FG3T-MVQ ; image https://www.familysearch.org/ark:/61903/3:1:3QS7-89G8-G9RR-2 (image read).
+0 @I_MCTY_11@ INDI
+1 NAME Lavina /Fish/
+2 GIVN Lavina
+2 SURN Fish
+2 SOUR @S_MCTY_9@
+3 PAGE NC Marriage Index, Lavina Fish, spouse Frederick M. Linebarger, 27 Aug 1849; archive Fish_Lavina_1825_212641569277/record-4802-1049170.txt
+2 SOUR @S_MCTY_8@
+3 PAGE NC death certificate of Marry Ann L. Blalock, 1928, mother's maiden name Vina Fish; archive Fish_Lavina_1825_212641569277/record-60090-556962.jpg
 1 SEX F
 1 FAMS @F_MCTY_5@
+1 OBJE @O_MCTY_93@
+1 NOTE Added 2026-12-31 as wife of Frederick Middleton Linebarger. Adolphus Coleman Lineberger's 1940 death certificate gives his mother's maiden name as Lavina Fish, born Catawba Co.
+1 BIRT
+2 PLAC Catawba County, North Carolina, USA
+2 SOUR @S_MCTY_15@
+3 PAGE North Carolina Deaths, 1931-1994, FamilySearch; death certificate of Adolphus Coleman Lineberger, Lincoln Co., Ironton Twp., Certificate No. 19: died 23 Jun 1940, aged 89y 5m 17d; born 6 Jan 1851, 
+4 CONC Catawba Co.; father Midleton Lineberger, born Catawba Co.; mother's maiden name Lavina Fish, born Catawba Co.; spouse Etta Reel Lineberger; informant Mrs. A.C. Lineberger, Iron Station; buried Asbury 
+4 CONC Cemetery, 24 Jun 1940. Record https://www.familysearch.org/ark:/61903/1:1:FG3T-MVQ ; image https://www.familysearch.org/ark:/61903/3:1:3QS7-89G8-G9RR-2 (image read).
+1 SOUR @S_MCTY_15@
+2 PAGE North Carolina Deaths, 1931-1994, FamilySearch; death certificate of Adolphus Coleman Lineberger, Lincoln Co., Ironton Twp., Certificate No. 19: died 23 Jun 1940, aged 89y 5m 17d; born 6 Jan 1851, 
+3 CONC Catawba Co.; father Midleton Lineberger, born Catawba Co.; mother's maiden name Lavina Fish, born Catawba Co.; spouse Etta Reel Lineberger; informant Mrs. A.C. Lineberger, Iron Station; buried Asbury 
+3 CONC Cemetery, 24 Jun 1940. Record https://www.familysearch.org/ark:/61903/1:1:FG3T-MVQ ; image https://www.familysearch.org/ark:/61903/3:1:3QS7-89G8-G9RR-2 (image read).
 0 @I_MCTY_12@ INDI
 1 NAME Tom /McTyer/
 2 GIVN Tom
@@ -7393,6 +7876,7 @@
 2 SOUR @S_MCTY_8@
 3 PAGE North Carolina death certificate, Marry Ann L. Blalock, born 1855 Catawba Co., NC, died 11 Jan 1928, Caldwell, Catawba Co., NC, father F. M. Linbarges, mother Vina Fish; archive 
 4 CONC Linebarger-Blalock_Marry-Ann_1855_212641569278/record-60090-556963.jpg (image read)
+1 OBJE @O_MCTY_93@
 1 NAME Marry Ann L. /Blalock/
 2 GIVN Marry Ann L.
 2 SURN Blalock
@@ -7479,9 +7963,23 @@
 3 PAGE Lincoln County, NC, marriage license, Ida Lineberger, father A. C. Lineberger, mother Margret Lineberger, Jan 1888; archive Lineberger_Mary-Ida_1869_212261358500/record-60548-15183268.jpg (image read)
 1 NOTE Additional children in the same 1880 household: Minnie, 8, Daughter; Samuel, 7, Son; Alfred, 5, Son; Addie, 4, Daughter; Laura, 2, Daughter; Bessie, 10/12, Daughter.
 0 @F_MCTY_5@ FAM
-1 HUSB @I_PRIV_012@
-1 WIFE @I_PRIV_013@
+1 HUSB @I_MCTY_10@
+1 WIFE @I_MCTY_11@
 1 CHIL @I_MCTY_24@
+1 CHIL @I_MCTY_7@
+1 MARR
+2 DATE 27 AUG 1849
+2 PLAC Catawba County, North Carolina, USA
+2 SOUR @S_MCTY_9@
+3 PAGE NC Marriage Index, Frederick M. Linebarger and Lavina Fish, 27 Aug 1849; archive Linebarger_Frederick-Middleton_1824_212453420757/record-8909-2165271.txt
+1 NOTE Couple also shown by the 1928 NC death certificate of their daughter Marry Ann L. Blalock, father F. M. Linbarges, mother Vina Fish. Marry Ann L. Blalock is linked as their daughter on that 
+2 CONC certificate. Adolphus Coleman Lineberger's 1940 death certificate names his parents Midleton Lineberger and Lavina Fish.
+1 SOUR @S_MCTY_8@
+2 PAGE NC death certificate, Marry Ann L. Blalock, died 11 Jan 1928, Caldwell Co., NC, father F. M. Linbarges, mother Vina Fish; archive Linebarger-Blalock_Marry-Ann_1855_212641569278/record-60090-556963.jpg (image read)
+1 SOUR @S_MCTY_15@
+2 PAGE North Carolina Deaths, 1931-1994, FamilySearch; death certificate of Adolphus Coleman Lineberger, Lincoln Co., Ironton Twp., Certificate No. 19: died 23 Jun 1940, aged 89y 5m 17d; born 6 Jan 1851, 
+3 CONC Catawba Co.; father Midleton Lineberger, born Catawba Co.; mother's maiden name Lavina Fish, born Catawba Co.; spouse Etta Reel Lineberger; informant Mrs. A.C. Lineberger, Iron Station; buried Asbury 
+3 CONC Cemetery, 24 Jun 1940. Record https://www.familysearch.org/ark:/61903/1:1:FG3T-MVQ ; image https://www.familysearch.org/ark:/61903/3:1:3QS7-89G8-G9RR-2 (image read).
 0 @S_MCTY_3@ SOUR
 1 TITL Georgia, U.S., Marriage Records From Select Counties, 1828-1978 (Ancestry coll. 4766; scanned record image)
 0 @S_MCTY_6@ SOUR
@@ -7490,6 +7988,10 @@
 1 TITL North Carolina, U.S., Marriage Records, 1741-2011 (Ancestry coll. 60548; scanned license image)
 0 @S_MCTY_8@ SOUR
 1 TITL North Carolina, U.S., Deaths, 1906-1930, death certificates (Ancestry coll. 60090; scanned certificate image)
+0 @S_MCTY_9@ SOUR
+1 TITL North Carolina, Marriage Index, 1741-2004 (Ancestry coll. 8909; official index)
+0 @S_MCTY_10@ SOUR
+1 TITL North Carolina, Index to Marriage Bonds, 1741-1868 (Ancestry coll. 4802; official index)
 0 @S_MCTY_14@ SOUR
 1 TITL 1870 United States Federal Census (Ancestry coll. 7163; supporting evidence only)
 0 @O_MCTY_3@ OBJE
@@ -7732,6 +8234,14 @@
 1 FILE /home/box/genealogy/ancestry-archive/buff/people/Lineberger_Mary-Ida_1869_212261358500/record-7602-57085137.jpg
 2 FORM jpg
 2 TITL record image record-7602-57085137.jpg
+0 @O_MCTY_92@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/buff/people/Linebarger_Frederick-Middleton_1824_212453420757/media-83a28b57-accb-4711-8c88-e1aa0e248cd0.htm
+2 FORM htm
+2 TITL Youngest children (story)
+0 @O_MCTY_93@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/buff/people/Linebarger_Frederick-Middleton_1824_212453420757/record-60090-556964.jpg
+2 FORM jpg
+2 TITL NC death certificate of daughter Marry Ann L. Blalock, 1928 (same image filed under Frederick and Lavina)
 0 @O_MCTY_95@ OBJE
 1 FILE /home/box/genealogy/ancestry-archive/buff/people/Mctyer_Merrell_1892_212219755671/record-7602-8636181.jpg
 2 FORM jpg
@@ -8046,9 +8556,13 @@
 2 NOTE The day 7 Feb 1859 and birthplace Centre, Cherokee County, in the Ancestry tree come from a Geneanet tree and are not used.
 1 DEAT
 2 DATE 11 FEB 1941
-2 PLAC Floyd, Georgia, USA
+2 PLAC Rome, Floyd County, Georgia, USA
 2 SOUR @S_ESTE_3@
 3 PAGE Georgia, U.S., Death Index, 1919-1998; Samuel B Estes, d. 11 Feb 1941, Floyd County, certificate 3716; archive Estes_Samuel-Bumpus_1859_212201939160/record-5426-745188.txt
+2 SOUR @S_ESTE_14@
+3 PAGE Georgia Deaths, 1928-1943, FamilySearch; death certificate of Samuel B. Estes, State File No. 3716, Registrar's No. 78: died 11 Feb 1941 in Rome, Floyd Co., GA, aged 82 years 7 days, born in Cherokee 
+4 CONC Co., Ala.; father James A. Estes, born NC; mother's maiden name Harriet Holmes, born NC; spouse Ella Williams Estes; informant Mrs. Harry Wright, Rome; buried in Dallas, Ga., 12 Feb 1941. Record 
+4 CONC https://www.familysearch.org/ark:/61903/1:1:QLH4-98FR ; image https://www.familysearch.org/ark:/61903/3:1:9392-JN3H-B (image read).
 1 RESI
 2 DATE 1900
 2 PLAC Piedmont, Calhoun, Alabama, USA
@@ -8075,8 +8589,34 @@
 1 OBJE @O_ESTE_44@
 1 OBJE @O_ESTE_46@
 1 OBJE @O_ESTE_47@
-1 NOTE Added 2026-12-31 from the Ancestry Buff archive. Father of Samuel Jacob Estes Jr, Tommie, and Jessie. His own parents, James Arthur Estes and Harriet Martha Holmes, are not proposed: the
+1 NOTE Added 2026-12-31 from the Ancestry Buff archive. Father of Samuel Jacob Estes Jr, Tommie, and Jessie. His parents James A. Estes and Harriet Holmes were added on 2026-12-31 from the 1880 census image 
+2 CONC and his 1941 Georgia death certificate. The birth-date field on that death certificate is mistyped as Feb 7 1941 and is not used; his existing birth date rests on the 1900 and 1940 censuses.
 1 CONC 1880 census index lists Samuel B. Estes, 21, son, father J. Author Estes, mother Martha H. Estes, but the saved 1880 image is sheet 440 and does not show that household.
+1 FAMC @F_ESTE_6@
+2 PEDI birth
+2 SOUR @S_ESTE_13@
+3 PAGE United States Census, 1880, FamilySearch; T. 12 R. 9, Cherokee Co., Alabama, ED 30, page 14 (indexed sheet 442B), NARA T9 roll 6, enumerated 22 Jun 1880, dwelling 74, family 148: Estes, J. Author, M, 
+4 CONC 57, farmer, born NC; Martha H., wife, 55, NC; Emily C., daughter, 29, Ala.; Irey W., son, 23, Ala.; Samuel B., son, 21, at school, Ala. Record https://www.familysearch.org/ark:/61903/1:1:M4JW-6KM ; 
+4 CONC image https://www.familysearch.org/ark:/61903/3:1:33S7-9YYT-BSZ (image read).
+2 SOUR @S_ESTE_14@
+3 PAGE Georgia Deaths, 1928-1943, FamilySearch; death certificate of Samuel B. Estes, State File No. 3716, Registrar's No. 78: died 11 Feb 1941 in Rome, Floyd Co., GA, aged 82 years 7 days, born in Cherokee 
+4 CONC Co., Ala.; father James A. Estes, born NC; mother's maiden name Harriet Holmes, born NC; spouse Ella Williams Estes; informant Mrs. Harry Wright, Rome; buried in Dallas, Ga., 12 Feb 1941. Record 
+4 CONC https://www.familysearch.org/ark:/61903/1:1:QLH4-98FR ; image https://www.familysearch.org/ark:/61903/3:1:9392-JN3H-B (image read).
+1 RESI
+2 DATE 22 JUN 1880
+2 PLAC T. 12 R. 9, Cherokee County, Alabama, USA
+2 NOTE Son, age 21, at school, in the household of J. Author Estes.
+2 SOUR @S_ESTE_13@
+3 PAGE United States Census, 1880, FamilySearch; T. 12 R. 9, Cherokee Co., Alabama, ED 30, page 14 (indexed sheet 442B), NARA T9 roll 6, enumerated 22 Jun 1880, dwelling 74, family 148: Estes, J. Author, M, 
+4 CONC 57, farmer, born NC; Martha H., wife, 55, NC; Emily C., daughter, 29, Ala.; Irey W., son, 23, Ala.; Samuel B., son, 21, at school, Ala. Record https://www.familysearch.org/ark:/61903/1:1:M4JW-6KM ; 
+4 CONC image https://www.familysearch.org/ark:/61903/3:1:33S7-9YYT-BSZ (image read).
+1 BURI
+2 DATE 12 FEB 1941
+2 PLAC Dallas, Georgia, USA
+2 SOUR @S_ESTE_14@
+3 PAGE Georgia Deaths, 1928-1943, FamilySearch; death certificate of Samuel B. Estes, State File No. 3716, Registrar's No. 78: died 11 Feb 1941 in Rome, Floyd Co., GA, aged 82 years 7 days, born in Cherokee 
+4 CONC Co., Ala.; father James A. Estes, born NC; mother's maiden name Harriet Holmes, born NC; spouse Ella Williams Estes; informant Mrs. Harry Wright, Rome; buried in Dallas, Ga., 12 Feb 1941. Record 
+4 CONC https://www.familysearch.org/ark:/61903/1:1:QLH4-98FR ; image https://www.familysearch.org/ark:/61903/3:1:9392-JN3H-B (image read).
 0 @I_ESTE_6@ INDI
 1 NAME Ella Margaret /Williams/
 2 GIVN Ella Margaret
@@ -8470,18 +9010,77 @@
 1 OBJE @O_ESTE_76@
 1 NOTE Added 2026-12-31 from the Ancestry Buff archive. Son of John Duke Harrell and Annie Owens: his 1899 Massachusetts marriage record names his parents John D and Annie (Owens), and the 1905
 1 CONC obituary names Frank O. Harrell of Waltham, Mass., as a child. Death 1935 is from the Find a Grave index only and is not proposed.
-0 @I_PRIV_009@ INDI
-1 NAME Living /Private/
+0 @I_ESTE_16@ INDI
+1 NAME James /Adair/
+2 GIVN James
+2 SURN Adair
+2 SOUR @S_ESTE_9@
+3 PAGE Will of James Adair of Bladen County, North Carolina, dated 21 Sep 1778 (Bladen Co. Record of Wills No. 1, p. 476, reprinted in Kinfolks pp. 1245-1247), transcription: appoints my loving
+3 CONC daughter Saraanna McTyre executor; names my daughter Elizabeth Hobson Cade and my daughter Agnes Gibson; archive
+3 CONC Adair_Dr.-James-Robert_1709_212220316984/media-ce5b856a-08eb-4fa9-a2b7-2e56f238d3f9.htm
 1 SEX M
 1 FAMS @F_ESTE_5@
-0 @I_PRIV_010@ INDI
-1 NAME Living /Private/
+1 OBJE @O_ESTE_126@
+1 OBJE @O_ESTE_127@
+1 OBJE @O_ESTE_128@
+1 OBJE @O_ESTE_129@
+1 OBJE @O_ESTE_130@
+1 OBJE @O_ESTE_131@
+1 OBJE @O_ESTE_132@
+1 OBJE @O_ESTE_133@
+1 OBJE @O_ESTE_134@
+1 OBJE @O_ESTE_135@
+1 OBJE @O_ESTE_136@
+1 NOTE Added 2026-12-31 from the Ancestry Buff archive. Father of Sarah Anna (McTyre) and Elizabeth Hobson (Cade), named as his daughters in his will of 21 Sep 1778. Birth 1709 and death 1778 or
+1 CONC 1783 are not proposed: the Find a Grave indexes conflict and the marker gives no dates. The middle name Robert is not in the will.
+1 DEAT Y
+2 NOTE Deceased, date unknown (2026-12-31): his will of 21 Sep 1778 (Bladen County, North Carolina) names his daughters. An 18th-century testator is necessarily deceased. The death years 1778 and 1783 in the Ancestry tree are unsourced and not entered.
+2 SOUR @S_ESTE_9@
+3 PAGE Will of James Adair of Bladen County, North Carolina, dated 21 Sep 1778 (Bladen Co. Record of Wills No. 1, p. 476, reprinted in Kinfolks pp. 1245-1247)
+0 @I_ESTE_17@ INDI
+1 NAME Sarah Anna /Adair/
+2 GIVN Sarah Anna
+2 SURN Adair
+2 SOUR @S_ESTE_11@
+3 PAGE Kinfolks, vol. 2, p. 1261, abstract of Dobbs County deed, 22 Nov 1764: William McTyer and Sarah Ann McTyer his wife conveyed land granted 5 Dec 1763 to Sarah Ann McTyre by James Adair (image
+3 CONC read); archive Adair_Sarah-Anna_1743_212220297486/record-11593-1294.jpg
+1 NAME Saraanna /Adair/
+2 GIVN Saraanna
+2 SURN Adair
+2 TYPE aka
+2 SOUR @S_ESTE_9@
+3 PAGE Will of James Adair of Bladen County, North Carolina, dated 21 Sep 1778 (Bladen Co. Record of Wills No. 1, p. 476, reprinted in Kinfolks pp. 1245-1247), transcription: appoints my loving
+3 CONC daughter Saraanna McTyre executor; names my daughter Elizabeth Hobson Cade and my daughter Agnes Gibson; archive
+3 CONC Adair_Dr.-James-Robert_1709_212220316984/media-ce5b856a-08eb-4fa9-a2b7-2e56f238d3f9.htm
 1 SEX F
 1 FAMC @F_ESTE_5@
-0 @I_PRIV_011@ INDI
-1 NAME Living /Private/
+1 OBJE @O_ESTE_137@
+1 OBJE @O_ESTE_138@
+1 OBJE @O_ESTE_139@
+1 NOTE Added 2026-12-31 from the Ancestry Buff archive. Daughter of James Adair, named in his will as my daughter Saraanna McTyre. The 1764 Dobbs County deed names Sarah Ann McTyer as wife of
+1 CONC William McTyer. Her birth and death dates in the Ancestry tree are unsourced in the archive and are not proposed. Her husband William Andrew McTyre is left to the McTyer line.
+1 DEAT Y
+2 NOTE Deceased, date unknown (2026-12-31): daughter of James Adair, named in his will of 21 Sep 1778, and named as wife of William McTyer in a Dobbs County deed of 22 Nov 1764. A person recorded as an adult in the 1760s is necessarily deceased. Her dates in the Ancestry tree are unsourced and not entered.
+2 SOUR @S_ESTE_9@
+3 PAGE Will of James Adair of Bladen County, North Carolina, dated 21 Sep 1778, names my daughter Saraanna McTyre
+2 SOUR @S_ESTE_11@
+3 PAGE Kinfolks, vol. 2, p. 1261, abstract of Dobbs County deed, 22 Nov 1764: William McTyer and Sarah Ann McTyer his wife
+0 @I_ESTE_18@ INDI
+1 NAME Elizabeth Hobson /Adair/
+2 GIVN Elizabeth Hobson
+2 SURN Adair
+2 SOUR @S_ESTE_9@
+3 PAGE Will of James Adair of Bladen County, North Carolina, dated 21 Sep 1778 (Bladen Co. Record of Wills No. 1, p. 476, reprinted in Kinfolks pp. 1245-1247), transcription: appoints my loving
+3 CONC daughter Saraanna McTyre executor; names my daughter Elizabeth Hobson Cade and my daughter Agnes Gibson; archive
+3 CONC Adair_Dr.-James-Robert_1709_212220316984/media-ce5b856a-08eb-4fa9-a2b7-2e56f238d3f9.htm
 1 SEX F
 1 FAMC @F_ESTE_5@
+1 NOTE Added 2026-12-31 from the Ancestry Buff archive. Daughter of James Adair, named in his will as my daughter Elizabeth Hobson Cade. Her dates in the Ancestry tree are unsourced in the archive
+1 CONC and are not proposed.
+1 DEAT Y
+2 NOTE Deceased, date unknown (2026-12-31): daughter of James Adair, named in his will of 21 Sep 1778 as my daughter Elizabeth Hobson Cade. A daughter named in an 18th-century will is necessarily deceased. Her dates in the Ancestry tree are unsourced and not entered.
+2 SOUR @S_ESTE_9@
+3 PAGE Will of James Adair of Bladen County, North Carolina, dated 21 Sep 1778, names my daughter Elizabeth Hobson Cade
 0 @F_ESTE_1@ FAM
 1 HUSB @I_ESTE_2@
 1 WIFE @I_ESTE_3@
@@ -8537,9 +9136,11 @@
 3 CONC Harrell-CSA_Col.-William-Washington_1822_212220322408/media-ca423ea0-0124-474b-8a19-1b4363493505.jpg
 1 NOTE Child: the 1895 sketch calls John D. Harrell the eldest child of W. W. Harrel, and the 1905 obituary says a son of William W. Harrell.
 0 @F_ESTE_5@ FAM
-1 HUSB @I_PRIV_009@
-1 CHIL @I_PRIV_010@
-1 CHIL @I_PRIV_011@
+1 HUSB @I_ESTE_16@
+1 CHIL @I_ESTE_17@
+1 CHIL @I_ESTE_18@
+1 NOTE Children: the will of James Adair, 21 Sep 1778, names my daughter Saraanna McTyre, my daughter Elizabeth Hobson Cade, and my daughter Agnes Gibson. Agnes is not added. James's wife is not
+1 CONC named in the will and is not proposed.
 0 @S_ESTE_2@ SOUR
 1 TITL Alabama, U.S., County Marriage Records, 1805-1967 (Ancestry coll. 61365; scanned record image)
 0 @S_ESTE_3@ SOUR
@@ -8550,6 +9151,8 @@
 1 TITL Massachusetts, U.S., Marriage Records, 1840-1915 (Ancestry coll. 2511; scanned record image)
 0 @S_ESTE_9@ SOUR
 1 TITL Newspaper clippings and transcribed documents saved in the Ancestry Buff archive gallery
+0 @S_ESTE_11@ SOUR
+1 TITL Kinfolks: a genealogical and biographical record (Wm. Harllee), Ancestry coll. 11593, scanned book image
 0 @S_ESTE_12@ SOUR
 1 TITL Harrell family bible transcription and Memoirs of Georgia notes saved in the Ancestry Buff archive gallery (compiled or transcribed, supporting only)
 0 @O_ESTE_5@ OBJE
@@ -8804,6 +9407,62 @@
 1 FILE /home/box/genealogy/ancestry-archive/buff/people/Harrell-CSA_Col.-William-Washington_1822_212220322408/record-1264-2921943.jpg
 2 FORM jpg
 2 TITL IRS tax assessment, 1866
+0 @O_ESTE_126@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/buff/people/Adair_Dr.-James-Robert_1709_212220316984/media-ce5b856a-08eb-4fa9-a2b7-2e56f238d3f9.htm
+2 FORM htm
+2 TITL Last will and testament of James Adair, 1778, transcription
+0 @O_ESTE_127@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/buff/people/Adair_Dr.-James-Robert_1709_212220316984/media-a292bec4-6eff-4cf8-9c0b-9a0c71886cfc.jpg
+2 FORM jpg
+2 TITL James Robert Adair marker, Colonial Dames
+0 @O_ESTE_128@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/buff/people/Adair_Dr.-James-Robert_1709_212220316984/media-2a863a3f-db8e-4d2b-8677-fd1c1c7f8f8f.jpg
+2 FORM jpg
+2 TITL James Robert Adair marker
+0 @O_ESTE_129@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/buff/people/Adair_Dr.-James-Robert_1709_212220316984/media-ebf03944-ea4d-46aa-8256-f1f2cfd28d3c.jpg
+2 FORM jpg
+2 TITL James R. Adair tombstone
+0 @O_ESTE_130@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/buff/people/Adair_Dr.-James-Robert_1709_212220316984/media-1f390762-cf85-445a-8035-ea87dfde947e.jpg
+2 FORM jpg
+2 TITL James Robert Adair MD, Ashpole Presbyterian Church Cemetery
+0 @O_ESTE_131@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/buff/people/Adair_Dr.-James-Robert_1709_212220316984/media-786b9d9d-f2b4-4785-9d10-f9fa7103b481.jpg
+2 FORM jpg
+2 TITL Adair, James Robert
+0 @O_ESTE_132@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/buff/people/Adair_Dr.-James-Robert_1709_212220316984/media-e66f0b29-0e4d-4a07-ac81-f8ab251901cd.jpg
+2 FORM jpg
+2 TITL James Robert Adair
+0 @O_ESTE_133@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/buff/people/Adair_Dr.-James-Robert_1709_212220316984/media-28811279-b3ef-47ab-aef6-6a71ba9f8553.jpg
+2 FORM jpg
+2 TITL James Robert Adair
+0 @O_ESTE_134@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/buff/people/Adair_Dr.-James-Robert_1709_212220316984/media-0e9f2753-cc90-4a6f-85fb-4c34a43b4adb.jpg
+2 FORM jpg
+2 TITL The History of the American Indians, 1775
+0 @O_ESTE_135@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/buff/people/Adair_Dr.-James-Robert_1709_212220316984/media-185190ef-7aaa-43ca-9775-03fc81314a3f.jpg
+2 FORM jpg
+2 TITL The History of the American Indians
+0 @O_ESTE_136@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/buff/people/Adair_Dr.-James-Robert_1709_212220316984/media-fd45f131-5261-47f4-ae34-0639cfcd80b7.jpg
+2 FORM jpg
+2 TITL Star in the West
+0 @O_ESTE_137@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/buff/people/Adair_Sarah-Anna_1743_212220297486/record-11593-1294.jpg
+2 FORM jpg
+2 TITL Kinfolks vol. 2 p. 1261, Dobbs County deed abstract, 1764
+0 @O_ESTE_138@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/buff/people/Adair_Sarah-Anna_1743_212220297486/media-ba52a230-bc21-49b7-8173-fdf27d726ef3.pdf
+2 FORM pdf
+2 TITL Shalom, and Hey Y'all, includes copy of James Adair's will
+0 @O_ESTE_139@ OBJE
+1 FILE /home/box/genealogy/ancestry-archive/buff/people/Adair_Sarah-Anna_1743_212220297486/media-4440c539-a3a9-4b12-bc68-c4438a30feb7.jpg
+2 FORM jpg
+2 TITL Adair family marker (Joseph Adair and others; not Sarah Anna's own stone)
 0 @S_ABER_1@ SOUR
 1 TITL Gastonia Gazette, newspaper clippings in the Ancestry Buff archive gallery
 1 PUBL Gastonia Gazette, Gastonia, North Carolina
@@ -8868,4 +9527,102 @@
 3 PAGE Family account of [Private], recorded 31 Dec 2026: Jennie's biological father died in a railway accident, and her widowed mother gave her to an aunt and uncle.
 1 SOUR @S598763223@
 2 PAGE 1910 US census, Dallas, Gaston County, North Carolina, ED 55, sheet 18B: Ida Abernethy, widowed head; Jennie Abernethy, 9, daughter, born North Carolina. Archive: Abernathy_Virginia-Lillian-Jennie-Lineberger_1900_212201939079/record-7884-178779474.jpg
+0 @S_ESTE_13@ SOUR
+1 TITL United States Census, 1880
+1 PUBL FamilySearch, https://www.familysearch.org/
+0 @S_ESTE_14@ SOUR
+1 TITL Georgia Deaths, 1928-1943
+1 PUBL FamilySearch, https://www.familysearch.org/
+0 @S_MCTY_15@ SOUR
+1 TITL North Carolina Deaths, 1931-1994
+1 PUBL FamilySearch, https://www.familysearch.org/
+0 @I_ESTE_19@ INDI
+1 NAME James A. /Estes/
+2 GIVN James A.
+2 SURN Estes
+2 SOUR @S_ESTE_14@
+3 PAGE Georgia Deaths, 1928-1943, FamilySearch; death certificate of Samuel B. Estes, State File No. 3716, Registrar's No. 78: died 11 Feb 1941 in Rome, Floyd Co., GA, aged 82 years 7 days, born in Cherokee 
+4 CONC Co., Ala.; father James A. Estes, born NC; mother's maiden name Harriet Holmes, born NC; spouse Ella Williams Estes; informant Mrs. Harry Wright, Rome; buried in Dallas, Ga., 12 Feb 1941. Record 
+4 CONC https://www.familysearch.org/ark:/61903/1:1:QLH4-98FR ; image https://www.familysearch.org/ark:/61903/3:1:9392-JN3H-B (image read).
+1 NAME J. Author /Estes/
+2 GIVN J. Author
+2 SURN Estes
+2 TYPE aka
+2 SOUR @S_ESTE_13@
+3 PAGE United States Census, 1880, FamilySearch; T. 12 R. 9, Cherokee Co., Alabama, ED 30, page 14 (indexed sheet 442B), NARA T9 roll 6, enumerated 22 Jun 1880, dwelling 74, family 148: Estes, J. Author, M, 
+4 CONC 57, farmer, born NC; Martha H., wife, 55, NC; Emily C., daughter, 29, Ala.; Irey W., son, 23, Ala.; Samuel B., son, 21, at school, Ala. Record https://www.familysearch.org/ark:/61903/1:1:M4JW-6KM ; 
+4 CONC image https://www.familysearch.org/ark:/61903/3:1:33S7-9YYT-BSZ (image read).
+1 SEX M
+1 FAMS @F_ESTE_6@
+1 BIRT
+2 DATE ABT 1823
+2 PLAC North Carolina, USA
+2 NOTE Approximate year calculated from his age, 57, in the 1880 census.
+2 SOUR @S_ESTE_13@
+3 PAGE United States Census, 1880, FamilySearch; T. 12 R. 9, Cherokee Co., Alabama, ED 30, page 14 (indexed sheet 442B), NARA T9 roll 6, enumerated 22 Jun 1880, dwelling 74, family 148: Estes, J. Author, M, 
+4 CONC 57, farmer, born NC; Martha H., wife, 55, NC; Emily C., daughter, 29, Ala.; Irey W., son, 23, Ala.; Samuel B., son, 21, at school, Ala. Record https://www.familysearch.org/ark:/61903/1:1:M4JW-6KM ; 
+4 CONC image https://www.familysearch.org/ark:/61903/3:1:33S7-9YYT-BSZ (image read).
+1 RESI
+2 DATE 22 JUN 1880
+2 PLAC T. 12 R. 9, Cherokee County, Alabama, USA
+2 NOTE Farmer.
+2 SOUR @S_ESTE_13@
+3 PAGE United States Census, 1880, FamilySearch; T. 12 R. 9, Cherokee Co., Alabama, ED 30, page 14 (indexed sheet 442B), NARA T9 roll 6, enumerated 22 Jun 1880, dwelling 74, family 148: Estes, J. Author, M, 
+4 CONC 57, farmer, born NC; Martha H., wife, 55, NC; Emily C., daughter, 29, Ala.; Irey W., son, 23, Ala.; Samuel B., son, 21, at school, Ala. Record https://www.familysearch.org/ark:/61903/1:1:M4JW-6KM ; 
+4 CONC image https://www.familysearch.org/ark:/61903/3:1:33S7-9YYT-BSZ (image read).
+0 @I_ESTE_20@ INDI
+1 NAME Harriet /Holmes/
+2 GIVN Harriet
+2 SURN Holmes
+2 SOUR @S_ESTE_14@
+3 PAGE Georgia Deaths, 1928-1943, FamilySearch; death certificate of Samuel B. Estes, State File No. 3716, Registrar's No. 78: died 11 Feb 1941 in Rome, Floyd Co., GA, aged 82 years 7 days, born in Cherokee 
+4 CONC Co., Ala.; father James A. Estes, born NC; mother's maiden name Harriet Holmes, born NC; spouse Ella Williams Estes; informant Mrs. Harry Wright, Rome; buried in Dallas, Ga., 12 Feb 1941. Record 
+4 CONC https://www.familysearch.org/ark:/61903/1:1:QLH4-98FR ; image https://www.familysearch.org/ark:/61903/3:1:9392-JN3H-B (image read).
+1 SEX F
+1 FAMS @F_ESTE_6@
+1 BIRT
+2 DATE ABT 1825
+2 PLAC North Carolina, USA
+2 NOTE Approximate year calculated from her age, 55, in the 1880 census.
+2 SOUR @S_ESTE_13@
+3 PAGE United States Census, 1880, FamilySearch; T. 12 R. 9, Cherokee Co., Alabama, ED 30, page 14 (indexed sheet 442B), NARA T9 roll 6, enumerated 22 Jun 1880, dwelling 74, family 148: Estes, J. Author, M, 
+4 CONC 57, farmer, born NC; Martha H., wife, 55, NC; Emily C., daughter, 29, Ala.; Irey W., son, 23, Ala.; Samuel B., son, 21, at school, Ala. Record https://www.familysearch.org/ark:/61903/1:1:M4JW-6KM ; 
+4 CONC image https://www.familysearch.org/ark:/61903/3:1:33S7-9YYT-BSZ (image read).
+1 RESI
+2 DATE 22 JUN 1880
+2 PLAC T. 12 R. 9, Cherokee County, Alabama, USA
+2 SOUR @S_ESTE_13@
+3 PAGE United States Census, 1880, FamilySearch; T. 12 R. 9, Cherokee Co., Alabama, ED 30, page 14 (indexed sheet 442B), NARA T9 roll 6, enumerated 22 Jun 1880, dwelling 74, family 148: Estes, J. Author, M, 
+4 CONC 57, farmer, born NC; Martha H., wife, 55, NC; Emily C., daughter, 29, Ala.; Irey W., son, 23, Ala.; Samuel B., son, 21, at school, Ala. Record https://www.familysearch.org/ark:/61903/1:1:M4JW-6KM ; 
+4 CONC image https://www.familysearch.org/ark:/61903/3:1:33S7-9YYT-BSZ (image read).
+1 NOTE The 1880 census calls her Martha H., wife of J. Author Estes. Samuel B. Estes's 1941 death certificate gives his mother's maiden name as Harriet Holmes.
+2 SOUR @S_ESTE_13@
+3 PAGE United States Census, 1880, FamilySearch; T. 12 R. 9, Cherokee Co., Alabama, ED 30, page 14 (indexed sheet 442B), NARA T9 roll 6, enumerated 22 Jun 1880, dwelling 74, family 148: Estes, J. Author, M, 
+4 CONC 57, farmer, born NC; Martha H., wife, 55, NC; Emily C., daughter, 29, Ala.; Irey W., son, 23, Ala.; Samuel B., son, 21, at school, Ala. Record https://www.familysearch.org/ark:/61903/1:1:M4JW-6KM ; 
+4 CONC image https://www.familysearch.org/ark:/61903/3:1:33S7-9YYT-BSZ (image read).
+2 SOUR @S_ESTE_14@
+3 PAGE Georgia Deaths, 1928-1943, FamilySearch; death certificate of Samuel B. Estes, State File No. 3716, Registrar's No. 78: died 11 Feb 1941 in Rome, Floyd Co., GA, aged 82 years 7 days, born in Cherokee 
+4 CONC Co., Ala.; father James A. Estes, born NC; mother's maiden name Harriet Holmes, born NC; spouse Ella Williams Estes; informant Mrs. Harry Wright, Rome; buried in Dallas, Ga., 12 Feb 1941. Record 
+4 CONC https://www.familysearch.org/ark:/61903/1:1:QLH4-98FR ; image https://www.familysearch.org/ark:/61903/3:1:9392-JN3H-B (image read).
+0 @F_ESTE_6@ FAM
+1 HUSB @I_ESTE_19@
+1 WIFE @I_ESTE_20@
+1 CHIL @I_ESTE_5@
+1 NOTE Samuel B. is listed as son in the household of J. Author and Martha H. Estes in 1880. His 1941 death certificate names his parents James A. Estes and Harriet Holmes.
+1 SOUR @S_ESTE_13@
+2 PAGE United States Census, 1880, FamilySearch; T. 12 R. 9, Cherokee Co., Alabama, ED 30, page 14 (indexed sheet 442B), NARA T9 roll 6, enumerated 22 Jun 1880, dwelling 74, family 148: Estes, J. Author, M, 
+3 CONC 57, farmer, born NC; Martha H., wife, 55, NC; Emily C., daughter, 29, Ala.; Irey W., son, 23, Ala.; Samuel B., son, 21, at school, Ala. Record https://www.familysearch.org/ark:/61903/1:1:M4JW-6KM ; 
+3 CONC image https://www.familysearch.org/ark:/61903/3:1:33S7-9YYT-BSZ (image read).
+1 SOUR @S_ESTE_14@
+2 PAGE Georgia Deaths, 1928-1943, FamilySearch; death certificate of Samuel B. Estes, State File No. 3716, Registrar's No. 78: died 11 Feb 1941 in Rome, Floyd Co., GA, aged 82 years 7 days, born in Cherokee 
+3 CONC Co., Ala.; father James A. Estes, born NC; mother's maiden name Harriet Holmes, born NC; spouse Ella Williams Estes; informant Mrs. Harry Wright, Rome; buried in Dallas, Ga., 12 Feb 1941. Record 
+3 CONC https://www.familysearch.org/ark:/61903/1:1:QLH4-98FR ; image https://www.familysearch.org/ark:/61903/3:1:9392-JN3H-B (image read).
+0 @S_HYMAN_1906@ SOUR
+1 TITL New York, Monroe County, Declarations of Intention, 1904-1906
+1 AUTH Monroe County Court (Monroe County, New York)
+1 PUBL FamilySearch, https://www.familysearch.org/
+0 @O_HYMAN_1906@ OBJE
+1 FILE /home/box/genealogy/records/hyman-buff-1906-declaration.png
+2 FORM png
+2 TITL Hyman Buff, declaration of intention, Monroe County Court, 14 Jul 1906
 0 TRLR

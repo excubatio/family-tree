@@ -1,0 +1,209 @@
+Name: Eva Copeland
+Person ID: 212548111855
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212548111855/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Eva Copeland
+
+BIRTH 1885 • Utica, Oneida, New York
+
+DEATH 1974 • Lockport, Niagara, New York
+
+1st cousin 3x removedAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1885
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1885 • Utica, Oneida, New York
+
+Description
+1 source
+
+1886
+Age
+1
+
+Birth of brother Arthur Boff (1886–1959)
+
+1886 • Utica, Oneida County, New York, United States of America
+
+1889
+Age
+4
+
+Birth of sister Anna Boff (1889–1925)
+
+Jul 1889 • Utica, Oneida, New York
+
+1891
+Age
+6
+
+Birth of brother Meyer Boff (1891–1980)
+
+4 April 1891 • Utica, Oneida County, New York, United States of America
+
+1897
+Age
+12
+
+Birth of sister Esther Boff (1897–1981)
+
+06 Oct 1897 • Utica New York
+
+1901
+Age
+16
+
+Birth of sister Harriet Boff (1901–1971)
+
+1901 • Utica, Oneida, New York
+
+1905
+Age
+20
+
+Birth of brother Joseph Buff (1905–1982)
+
+1905 • Utica, Oneida, New York
+
+Possible marriage records
+Search
+Close
+
+1923
+Age
+38
+
+Death of mother Ruth Lena Boff (1855–1923)
+
+26 June 1923 • Utica, Oneida County, New York, United States of America
+
+1925
+Age
+40
+
+Death of sister Sadie Ellis (1882–1925)
+
+12 May 1925 • Utica, Oneida County, New York, United States of America
+
+1925
+Age
+40
+
+Death of sister Anna Boff (1889–1925)
+
+1925 • Saranac Lake, New York
+
+1938
+Age
+53
+
+Death of father William "Movsha Vulf" Boff (1862–1938)
+
+13 October 1938 • Utica, Oneida County, New York, United States of America
+
+1959
+Age
+74
+
+Death of brother Arthur Boff (1886–1959)
+
+14 November 1959 • Syracuse, Onondaga County, New York, United States of America
+
+1971
+Age
+86
+
+Death of sister Harriet Boff (1901–1971)
+
+1971 • Burlington, Chittenden, Vermont
+
+1974
+Age
+89
+
+Select fact
+Death
+
+1974 • Lockport, Niagara, New York
+
+1 source
+Select fact
+Burial
+
+Whitesboro, Oneida County, New York, United States of America
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+William "Movsha Vulf" Boff
+
+1862–1938
+
+Ruth Lena Boff
+
+1855–1923
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Eva /Copeland/
+    GIVN: Eva
+    SURN: Copeland
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::184455131
+  SEX: F
+  FAMC: @F14@
+  BIRT: 
+    DATE: 1885
+    PLAC: Utica, Oneida, New York
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::184455131
+  DEAT: 
+    DATE: 1974
+    PLAC: Lockport, Niagara, New York
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::184455131
+  BURI: 
+    PLAC: Whitesboro, Oneida County, New York, United States of America
+    SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+      _APID: 1,60525::184455131
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 242628951361:1030:201837478
+    _APID: 382429211646:1030:35263978
+  SOUR: U.S., Find A Grave Index, 1600s-Current @S598763290@
+    _APID: 1,60525::184455131

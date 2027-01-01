@@ -1,0 +1,241 @@
+Name: John J Duggan
+Person ID: 162220699598
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162220699598/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+John J Duggan
+
+BIRTH 9 FEB 1899 • New Jersey
+
+DEATH 24 AUG 1924 • New York City, New York, USA
+
+granduncleAdd tags
+Hints7Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1899
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+9 Feb 1899 • New Jersey
+
+Description
+2 sources
+
+1901
+Age
+2
+
+Birth of sister Louisa C Duggan (1901–1976)
+
+22 Feb 1901 • New Jersey
+
+1905
+Age
+5
+
+Birth of brother William Francis Duggan (1905–)
+
+25 Jan 1905 • South Amboy, New Jersey
+
+1908
+Age
+9
+
+Birth of sister Anna Josephine Duggan (1908–1981)
+
+24 Aug 1908 • New Jersey
+
+1910
+Age
+11
+
+Select fact
+Residence
+
+1910 • South Amboy Ward 1, Middlesex, New Jersey, USA
+
+Marital Status: Single; Relation to Head of House: Son
+
+1 source
+
+1910
+Age
+11
+
+Birth of sister Regina Duggan (1910–)
+
+abt 1910 • New Jersey
+
+1913
+Age
+14
+
+Birth of sister Grace Marie Duggan (1913–1991)
+
+16 May 1913 • New Jersey
+
+1917
+Age
+18
+
+Birth of brother 1st Lt. Gerald Charles Duggan (1917–1970)
+
+29 June 1917 • South Amboy, Middlesex, New Jersey, USA
+
+Possible marriage records
+Search
+Close
+
+1924
+Age
+25
+
+Select fact
+Death
+
+24 Aug 1924 • New York City, New York, USA
+
+1 source
+
+1924
+Age
+25
+
+Select fact
+Burial
+
+24 Aug 1924 • South Amboy, Middlesex, New Jersey, USA (St Mary's Cemetary)
+
+1 source
+
+1924
+
+Select fact
+Obituary for John Dugan
+
+25 Aug 1924 • Perth Amboy, New Jersey
+
+1 source1 media
+Select fact
+Residence
+
+New Jersey
+
+Marital Status: Single; Other Relation to Head: Father
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+New York, New York, Index to Death Certificates, 1862-1948
+
+Search on Ancestry
+Other sources
+Select source
+
+Newspapers.com - Perth Amboy Evening News - 25 Aug 1924 - 4
+
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Michael William Duggan
+
+1876–1938
+
+Marion Barry
+
+1874–1951
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME John J /Duggan/
+  2 GIVN John J
+  2 SURN Duggan
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T624_898; Page: 20A; Enumeration District: 0045; FHL microfilm: 1374911
+  3 _APID 1,7884::172078405
+  2 SOUR @S349940170@
+  3 PAGE New York City Department of Records & Information Services; New York City, New York; New York City Death Certificates; Borough: Richmond; Year: 1924
+  3 _APID 1,61778::463196
+  1 SEX M
+  1 FAMC @F16@
+  1 BIRT
+  2 DATE 9 Feb 1899
+  2 PLAC New Jersey
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T624_898; Page: 20A; Enumeration District: 0045; FHL microfilm: 1374911
+  3 _APID 1,7884::172078405
+  2 SOUR @S349940170@
+  3 PAGE New York City Department of Records & Information Services; New York City, New York; New York City Death Certificates; Borough: Richmond; Year: 1924
+  3 _APID 1,61778::463196
+  1 RESI
+  2 DATE 1910
+  2 PLAC South Amboy Ward 1, Middlesex, New Jersey, USA
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T624_898; Page: 20A; Enumeration District: 0045; FHL microfilm: 1374911
+  3 _APID 1,7884::172078405
+  2 NOTE Marital Status: Single; Relation to Head of House: Son
+  1 EVEN
+  2 TYPE Obituary for John Dugan
+  2 DATE 25 Aug 1924
+  2 PLAC Perth Amboy, New Jersey
+  2 SOUR @S423201863@
+  3 PAGE Obituary for John Dugan 25 Aug 1924
+  3 DATA
+  4 WWW https://www.newspapers.com/article/perth-amboy-evening-news-obituary-for-jo/176511092/?xid=637
+  3 OBJE @O260@
+  2 OBJE @O260@
+  1 RESI
+  2 PLAC New Jersey
+  2 SOUR @S349940170@
+  3 PAGE New York City Department of Records & Information Services; New York City, New York; New York City Death Certificates; Borough: Richmond; Year: 1924
+  3 _APID 1,61778::463196
+  2 NOTE Marital Status: Single; Other Relation to Head: Father
+  1 DEAT
+  2 DATE 24 Aug 1924
+  2 PLAC New York City, New York, USA
+  2 SOUR @S349940170@
+  3 PAGE New York City Department of Records & Information Services; New York City, New York; New York City Death Certificates; Borough: Richmond; Year: 1924
+  3 _APID 1,61778::463196
+  1 BURI
+  2 DATE 24 Aug 1924
+  2 PLAC South Amboy, Middlesex, New Jersey, USA (St Mary's Cemetary)
+  2 SOUR @S349940170@
+  3 PAGE New York City Department of Records & Information Services; New York City, New York; New York City Death Certificates; Borough: Richmond; Year: 1924
+  3 _APID 1,61778::463196
+  1 SOUR @S_2081925528@
+  2 PAGE Year: 1910; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T624_898; Page: 20A; Enumeration District: 0045; FHL microfilm: 1374911
+  2 _APID 1,7884::172078405
+  1 SOUR @S349940170@
+  2 PAGE New York City Department of Records & Information Services; New York City, New York; New York City Death Certificates; Borough: Richmond; Year: 1924
+  2 _APID 1,61778::463196
+  1 SOUR @S423201863@
+  2 PAGE Obituary for John Dugan 25 Aug 1924
+  2 DATA
+  3 WWW https://www.newspapers.com/article/perth-amboy-evening-news-obituary-for-jo/176511092/?xid=637
+  2 OBJE @O260@
+  1 OBJE @O260@

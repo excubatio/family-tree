@@ -1,0 +1,98 @@
+Name: Tsirlya Berezovski
+Person ID: 212636190061
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212636190061/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Tsirlya Berezovski
+
+BIRTH 1872 • Ostryna, Grodno, Belarus
+
+DEATH 1880 • Ostryna, Grodno, Belarus
+
+2nd great-grandauntAdd tags
+Hints1Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1872
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1872 • Ostryna, Grodno, Belarus
+
+1874
+Age
+2
+
+Birth of brother Shaya Berezovski (1874–1876)
+
+1874 • Ostryna, Grodno, Belarus
+
+1876
+Age
+4
+
+Death of brother Shaya Berezovski (1874–1876)
+
+1876 • Ostryna, Grodno, Belarus
+
+1880
+Age
+8
+
+Select fact
+Death
+
+1880 • Ostryna, Grodno, Belarus
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Abraham Benjamin (Abram Binyamin) Berezovski
+
+1835–1912
+
+Anna (Chana) Cohen
+
+1835–1895
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Tsirlya /Berezovski/
+    GIVN: Tsirlya
+    SURN: Berezovski
+  SEX: F
+  FAMC: @F34@
+  BIRT: 
+    DATE: 1872
+    PLAC: Ostryna, Grodno, Belarus
+  DEAT: 
+    DATE: 1880
+    PLAC: Ostryna, Grodno, Belarus
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 242629674934:1030:201837478

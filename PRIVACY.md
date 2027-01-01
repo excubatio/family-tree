@@ -5,12 +5,19 @@ No personal information about living or potentially living people may be committ
 
 ## Deceased-only rule
 
-An individual is treated as deceased only if the canonical source data contains:
+An individual is treated as deceased when the canonical GEDCOM has no `RESN privacy` flag and at least one of these is true (Y is the current calendar year):
 
-- A death date, death year, death place, or burial event (and no GEDCOM `RESN privacy` flag), **or**
-- A birth year more than 110 years before the current calendar year (for 2026: born in 1916 or earlier) with no evidence of being alive.
+1. A death or burial record exists, including a death date, death place, or `1 DEAT Y`.
+2. A birth or baptism year is more than 110 years before Y (for 2026: 1916 or earlier).
+3. A marriage year, on the person or on one of their families, is more than 90 years before Y (for 2026: 1936 or earlier).
+4. A child of the person was born more than 90 years before Y (for 2026: 1936 or earlier).
+5. The person's own birth year is unknown and a parent was born more than 130 years before Y (for 2026: 1896 or earlier).
 
-Everyone else — including individuals with no recorded birth or death dates, and any GEDCOM individual marked `RESN privacy` — is conservatively treated as living.
+As a safeguard, a person with a known birth or baptism after 1930 and no death or burial record stays living, even if one of rules 3 to 5 would otherwise apply.
+
+Everyone else is treated as living. That includes people with no dates and no qualifying relatives, and anyone marked `RESN privacy`. Nobody is treated as deceased just because data is missing. A person known from other evidence to be dead can be marked in the canonical GEDCOM with `1 DEAT Y` and a note giving that evidence.
+
+The decision is made by the sync filter before the GEDCOM is published. `scripts/gedcom-to-json.py` does not decide it again; it marks as placeholders the people the filtered GEDCOM names `Living /Private/`.
 
 ## How living people are handled
 

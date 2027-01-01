@@ -1,0 +1,111 @@
+Name: Margaret Elizabeth "Maggie" Fry
+Person ID: 212641569276
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212641569276/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Margaret Elizabeth "Maggie" Fry
+
+BIRTH 20 FEB 1842 • North Carolina, USA
+
+DEATH 14 FEB 1919 • Catawba, Catawba, North Carolina
+
+wife of 4th great-grandfatherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1842
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+20 Feb 1842 • North Carolina, USA
+
+1882
+Age
+40
+
+Select fact
+Marriage
+
+29 Dec 1882 • Newton, North Carolina, USA
+
+Frederick Middleton Linebarger
+
+1824–1905
+
+1 source
+
+1905
+Age
+63
+
+Death of husband Frederick Middleton Linebarger (1824–1905)
+
+24 Jul 1905 • Catawba, North Carolina, United States
+
+1919
+Age
+76
+
+Select fact
+Death
+
+14 Feb 1919 • Catawba, Catawba, North Carolina
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+U.S., Newspapers.com™ Marriage Index, 1800s-current
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Add father
+Add mother
+Spouse
+Frederick Middleton Linebarger
+
+1824–1905
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Margaret Elizabeth "Maggie" /Fry/
+    GIVN: Margaret Elizabeth "Maggie"
+    SURN: Fry
+    SOUR: 
+      _APID: 1,62116::64064870
+  SEX: F
+  FAMS: @F70@
+  BIRT: 
+    DATE: 20 Feb 1842
+    PLAC: North Carolina, USA
+  DEAT: 
+    DATE: 14 Feb 1919
+    PLAC: Catawba, Catawba, North Carolina
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 122117960135:1030:111483044
+    _APID: 242001771486:1030:120556942
+    _APID: 270073127478:1030:85357255
+  SOUR: 
+    _APID: 1,62116::64064870

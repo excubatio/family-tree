@@ -1,0 +1,438 @@
+Name: Susan Evans
+Person ID: 27574783125
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574783125/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Susan Evans
+
+BIRTH 25 NOV 1832 • Madison, Georgia, United States
+
+DEATH 29 JULY 1910 • Madison County, Georgia, USA
+
+4th great-grandmotherAdd tags
+Hints7Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1832
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+25 Nov 1832 • Madison, Georgia, United States
+
+Description
+7 sources
+
+0
+
+Select fact
+Marriage
+
+00
+
+Pvt. Samuel Warren Patten, CSA
+
+1822–1864
+
+1 source
+
+1850
+Age
+17
+
+Select fact
+Marriage
+
+25 Feb 1850 • MADISON CO. GA
+
+Pvt. Samuel Warren Patten, CSA
+
+1822–1864
+
+2 sources
+
+1851
+Age
+18
+
+Birth of son David Newton Patten (1851–1940)
+
+1 Mar 1851 • , Madison, Georgia, USA
+
+1854
+Age
+21
+
+Birth of daughter Mary R Patten (1854–1916)
+
+1 July 1854 • Madison Co., GA, Georgia, USA
+
+1858
+Age
+25
+
+Birth of daughter Susan N Patten (1858–1938)
+
+12 August 1858 • Madison Co., GA, Georgia, USA
+
+1861
+Age
+28
+
+Birth of son James Pink Patten (1861–1923)
+
+24 October 1861 • Madison Co., GA, Georgia, USA
+
+1862
+Age
+29
+
+Birth of son Henry Thomas Patten (1862–1949)
+
+18 July 1862 • Madison Co., GA, Georgia, USA
+
+1864
+Age
+31
+
+Death of husband Pvt. Samuel Warren Patten, CSA (1822–1864)
+
+20 September 1864 • CAMP CHASE PRISON COLUMBUS OHIO
+
+1866
+Age
+33
+
+Death of father DAVID EVANS (1789–1866)
+
+Mar 1866 • MADISON CO. GA
+
+1870
+Age
+38
+
+Select fact
+Residence
+
+1870 • Madison, Georgia, USA
+
+Residence Post Office: Danielsville
+
+1 source
+
+1880
+Age
+48
+
+Death of mother MARY HAWKINS ALLEN (1795–1880)
+
+Bef. 1880 • MADISON CO. GA
+
+1880
+Age
+48
+
+Select fact
+Residence
+
+1880 • Danielsville, Madison, Georgia, USA
+
+Marital Status: Widowed; Relation to Head of House: Self
+
+1 source
+
+1900
+Age
+68
+
+Select fact
+Residence
+
+1900 • Brookline, Madison, Georgia, USA
+
+Marital Status: Widowed; Relation to Head of House: Mother
+
+1 source
+
+1910
+Age
+77
+
+Select fact
+Death
+
+29 July 1910 • Madison County, Georgia, USA
+
+3 sources
+
+1910
+
+Select fact
+Residence
+
+1910 • Danielsville, Madison, Georgia, USA
+
+Marital Status: Widowed; Relation to Head of House: Mother
+
+1 source
+Select fact
+Burial
+
+Paoli, Madison County, Georgia, USA
+
+2 sources
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1870 United States Federal Census
+
+Select source
+
+1880 United States Federal Census
+
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Geneanet Community Trees Index
+
+Select source
+
+Georgia, Deaths Index, 1914-1927
+
+Select source
+
+Georgia, Marriage Records From Select Counties, 1828-1978
+
+Select source
+
+U.S., Find A Grave Index, 1600s-Current
+
+Select source
+
+Web: Georgia, Find A Grave Index, 1728-2012
+
+Search on Ancestry
+Add source
+Web links
+Select source
+
+Grave Bio
+
+http://www.findagrave.com/cgi-bin/fg.cgi?page=gr&GRid=50906895
+
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+DAVID EVANS
+
+1789–1866
+
+MARY HAWKINS ALLEN
+
+1795–1880
+
+Spouse and children
+Pvt. Samuel Warren Patten, CSA
+
+1822–1864
+
+David Newton Patten
+
+1851–1940
+
+Mary R Patten
+
+1854–1916
+
+Susan N Patten
+
+1858–1938
+
+James Pink Patten
+
+1861–1923
+
+Henry Thomas Patten
+
+1862–1949
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Susan /Evans/
+  2 GIVN Susan
+  2 SURN Evans
+  2 SOUR @S_964048359@
+  3 PAGE Georgia Department of Health and Vital Statistics; Atlanta, Georgia
+  3 _APID 1,2562::76018405
+  2 SOUR @S_964089717@
+  3 _APID 1,4766::20893891
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Danielsville, Madison, Georgia; Roll: 157; Family History Film: 1254157; Page: 73C; Enumeration District: 074; Image: 0148
+  3 _APID 1,6742::12853170
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Brookline, Madison, Georgia; Roll: 210; Page: 8A; Enumeration District: 0065; FHL microfilm: 1240210
+  3 _APID 1,7602::54656556
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Danielsville, Madison, Georgia; Roll: T624_203; Page: 21B; Enumeration District: 0091; FHL microfilm: 1374216
+  3 _APID 1,7884::151955016
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::20722363
+  2 SOUR @S401604776@
+  3 DATA
+  4 WWW https://gw.geneanet.org/samueltaylorgeer?n=evans&oc=1&p=susan
+  3 _APID 1,62476::5595012811
+  2 SOUR @S_964089679@
+  3 _APID 1,70505::2947973
+  1 NAME Susan E /Patton/
+  2 GIVN Susan E
+  2 SURN Patton
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Madison, Georgia; Roll: M593_164; Page: 62A; Family History Library Film: 545663
+  3 _APID 1,7163::6116551
+  1 SEX F
+  2 SOUR @S401604776@
+  3 DATA
+  4 WWW https://gw.geneanet.org/samueltaylorgeer?n=evans&oc=1&p=susan
+  3 _APID 1,62476::5595012811
+  1 FAMC @F97@
+  1 FAMS @F106@
+  1 BIRT
+  2 DATE 25 Nov 1832
+  2 PLAC Madison, Georgia, United States
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Danielsville, Madison, Georgia; Roll: 157; Family History Film: 1254157; Page: 73C; Enumeration District: 074; Image: 0148
+  3 _APID 1,6742::12853170
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Madison, Georgia; Roll: M593_164; Page: 62A; Family History Library Film: 545663
+  3 _APID 1,7163::6116551
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Brookline, Madison, Georgia; Roll: 210; Page: 8A; Enumeration District: 0065; FHL microfilm: 1240210
+  3 _APID 1,7602::54656556
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Danielsville, Madison, Georgia; Roll: T624_203; Page: 21B; Enumeration District: 0091; FHL microfilm: 1374216
+  3 _APID 1,7884::151955016
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::20722363
+  2 SOUR @S401604776@
+  3 DATA
+  4 WWW https://gw.geneanet.org/samueltaylorgeer?n=evans&oc=1&p=susan
+  3 _APID 1,62476::5595012811
+  2 SOUR @S_964089679@
+  3 _APID 1,70505::2947973
+  1 RESI
+  2 DATE 1870
+  2 PLAC Madison, Georgia, USA
+  2 SOUR @S_964072434@
+  3 PAGE Year: 1870; Census Place: Madison, Georgia; Roll: M593_164; Page: 62A; Family History Library Film: 545663
+  3 _APID 1,7163::6116551
+  2 NOTE Residence Post Office: Danielsville
+  1 RESI
+  2 DATE 1880
+  2 PLAC Danielsville, Madison, Georgia, USA
+  2 SOUR @S_2081925444@
+  3 PAGE Year: 1880; Census Place: Danielsville, Madison, Georgia; Roll: 157; Family History Film: 1254157; Page: 73C; Enumeration District: 074; Image: 0148
+  3 _APID 1,6742::12853170
+  2 NOTE Marital Status: Widowed; Relation to Head of House: Self
+  1 RESI
+  2 DATE 1900
+  2 PLAC Brookline, Madison, Georgia, USA
+  2 SOUR @S_2081936676@
+  3 PAGE Year: 1900; Census Place: Brookline, Madison, Georgia; Roll: 210; Page: 8A; Enumeration District: 0065; FHL microfilm: 1240210
+  3 _APID 1,7602::54656556
+  2 NOTE Marital Status: Widowed; Relation to Head of House: Mother
+  1 RESI
+  2 DATE 1910
+  2 PLAC Danielsville, Madison, Georgia, USA
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: Danielsville, Madison, Georgia; Roll: T624_203; Page: 21B; Enumeration District: 0091; FHL microfilm: 1374216
+  3 _APID 1,7884::151955016
+  2 NOTE Marital Status: Widowed; Relation to Head of House: Mother
+  1 _WLNK
+  2 TITL Grave Bio
+  2 NOTE http://www.findagrave.com/cgi-bin/fg.cgi?page=gr&GRid=50906895
+  1 DEAT
+  2 DATE 29 July 1910
+  2 PLAC Madison County, Georgia, USA
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::20722363
+  2 SOUR @S401604776@
+  3 DATA
+  4 WWW https://gw.geneanet.org/samueltaylorgeer?n=evans&oc=1&p=susan
+  3 _APID 1,62476::5595012811
+  2 SOUR @S_964089679@
+  3 _APID 1,70505::2947973
+  1 BURI
+  2 PLAC Paoli, Madison County, Georgia, USA
+  2 SOUR @S_964092360@
+  3 _APID 1,60525::20722363
+  2 SOUR @S_964089679@
+  3 _APID 1,70505::2947973
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID 18566606726:1030:33996872
+  2 _APID 24015914857:1030:10877271
+  2 _APID 24443888371:1030:65625
+  2 _APID 75008918131:1030:83320171
+  2 _APID 182237083600:1030:171660772
+  1 SOUR @S_964048359@
+  2 PAGE Georgia Department of Health and Vital Statistics; Atlanta, Georgia
+  2 _APID 1,2562::76018405
+  1 SOUR @S_964089717@
+  2 _APID 1,4766::20893891
+  1 SOUR @S_2081925444@
+  2 PAGE Year: 1880; Census Place: Danielsville, Madison, Georgia; Roll: 157; Family History Film: 1254157; Page: 73C; Enumeration District: 074; Image: 0148
+  2 _APID 1,6742::12853170
+  1 SOUR @S_964072434@
+  2 PAGE Year: 1870; Census Place: Madison, Georgia; Roll: M593_164; Page: 62A; Family History Library Film: 545663
+  2 _APID 1,7163::6116551
+  1 SOUR @S_2081936676@
+  2 PAGE Year: 1900; Census Place: Brookline, Madison, Georgia; Roll: 210; Page: 8A; Enumeration District: 0065; FHL microfilm: 1240210
+  2 _APID 1,7602::54656556
+  1 SOUR @S_2081925528@
+  2 PAGE Year: 1910; Census Place: Danielsville, Madison, Georgia; Roll: T624_203; Page: 21B; Enumeration District: 0091; FHL microfilm: 1374216
+  2 _APID 1,7884::151955016
+  1 SOUR @S_964092360@
+  2 _APID 1,60525::20722363
+  1 SOUR @S401604776@
+  2 DATA
+  3 WWW https://gw.geneanet.org/samueltaylorgeer?n=evans&oc=1&p=susan
+  2 _APID 1,62476::5595012811
+  1 SOUR @S_964089679@
+  2 _APID 1,70505::2947973
+  1 OBJE @O180@
+  2 _PRIM Y
+  2 _CROP
+  3 _LEFT 68
+  3 _TOP 550
+  3 _WDTH 512
+  3 _HGHT 512
+  3 _TYPE primary
+  1 OBJE @O292@
+  1 OBJE @O48@
+  1 OBJE @O193@
+  1 OBJE @O173@

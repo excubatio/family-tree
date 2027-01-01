@@ -1,0 +1,365 @@
+Name: Anna Josephine Duggan
+Person ID: 162220699601
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/162220699601/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+Anna Josephine Duggan
+
+BIRTH 24 AUG 1908 • New Jersey
+
+DEATH 24 MAR 1981 • South Amboy, Middlesex, New Jersey, USA
+
+grandauntAdd tags
+Hints5Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1908
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+24 Aug 1908 • New Jersey
+
+Description
+6 sources
+
+1910
+Age
+2
+
+Select fact
+Residence
+
+1910 • South Amboy Ward 1, Middlesex, New Jersey, USA
+
+Marital Status: Single; Relation to Head of House: Daughter
+
+1 source
+
+1910
+Age
+2
+
+Birth of sister Regina Duggan (1910–)
+
+abt 1910 • New Jersey
+
+1913
+Age
+4
+
+Birth of sister Grace Marie Duggan (1913–1991)
+
+16 May 1913 • New Jersey
+
+1917
+Age
+8
+
+Birth of brother 1st Lt. Gerald Charles Duggan (1917–1970)
+
+29 June 1917 • South Amboy, Middlesex, New Jersey, USA
+
+1920
+Age
+12
+
+Select fact
+Residence
+
+1920 • South Amboy Ward 1, Middlesex, New Jersey, USA
+
+Marital Status: Single; Relation to Head: Daughter
+
+1 source
+
+1924
+Age
+16
+
+Death of brother John J Duggan (1899–1924)
+
+24 Aug 1924 • New York City, New York, USA
+
+1930
+Age
+22
+
+Select fact
+Residence
+
+1930 • South Amboy, Middlesex, New Jersey, USA
+
+Marital Status: Married; Relation to Head: Daughter
+
+1 source
+Possible marriage records
+Hints
+Close
+
+1935
+Age
+27
+
+Select fact
+Residence
+
+1935 • South Amboy, Middlesex, New Jersey
+
+Description
+1 source
+
+1938
+
+Death of father Michael William Duggan (1876–1938)
+
+18/10/1938
+
+1940
+Age
+32
+
+Select fact
+Residence
+
+1940 • South Amboy, Middlesex, New Jersey, USA
+
+Marital Status: Married; Relation to Head: Wife
+
+1 source
+
+1951
+Age
+43
+
+Select fact
+Residence
+
+Before 1951 • New Jersey
+
+Description
+1 source
+
+1970
+Age
+62
+
+Death of brother 1st Lt. Gerald Charles Duggan (1917–1970)
+
+27 September 1970 • Suffolk County, Massachusetts, USA
+
+1976
+Age
+68
+
+Death of sister Louisa C Duggan (1901–1976)
+
+26 Nov 1976 • South Amboy, Middlesex, New Jersey, USA
+
+1981
+Age
+72
+
+Select fact
+Death
+
+24 Mar 1981 • South Amboy, Middlesex, New Jersey, USA
+
+2 sources
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+1920 United States Federal Census
+
+Select source
+
+1930 United States Federal Census
+
+Select source
+
+1940 United States Federal Census
+
+Select source
+
+New Jersey, Death Index, 1901-2017
+
+Select source
+
+Social Security Death Index
+
+Select source
+
+U.S. WWII Draft Cards Young Men, 1940-1947
+
+Select source
+
+U.S., Newspapers.com Marriage Index, 1800s-1999
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Michael William Duggan
+
+1876–1938
+
+Marion Barry
+
+1874–1951
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME Anna Josephine /Duggan/
+  2 GIVN Anna Josephine
+  2 SURN Duggan
+  2 SOUR @S305272065@
+  3 PAGE The National Archives in St. Louis, Missouri; St. Louis, Missouri; WWII Draft Registration Cards for New Jersey, 10/16/1940-03/31/1947; Record Group: Records of the Selective Service System, 147; Box: 594
+  3 _APID 1,2238::330984277
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: South Amboy, Middlesex, New Jersey; Roll: m-t0627-02363; Page: 14A; Enumeration District: 12-158
+  3 _APID 1,2442::132697565
+  2 SOUR @S_2081920567@
+  3 PAGE Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+  3 _APID 1,3693::55870099
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T625_1057; Page: 9A; Enumeration District: 66
+  3 _APID 1,6061::30508819
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: South Amboy, Middlesex, New Jersey; Page: 13B; Enumeration District: 0111; FHL microfilm: 2341104
+  3 _APID 1,6224::18815392
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T624_898; Page: 20A; Enumeration District: 0045; FHL microfilm: 1374911
+  3 _APID 1,7884::172078408
+  2 SOUR @S348474676@
+  3 PAGE Year Range: 1981; Surname Range: R-T; Title: New Jersey, Death Indexes, 1904-2000
+  3 _APID 1,61260::3244651
+  2 SOUR @S356814276@
+  3 PAGE Publication Date: 20/ Feb/ 1955; Publication Place: New Brunswick, New Jersey, USA; URL: https://www.newspapers.com/image/315375052/?article=7aa34277-0385-44a2-9b54-9c4129e0e9c5&focus=0.24723949,0.089249484,0.4799743,0.3264609&xid=3398
+  3 DATA
+  4 WWW https://www.newspapers.com/image/315375052/?article=7aa34277-0385-44a2-9b54-9c4129e0e9c5&focus=0.24723949,0.089249484,0.4799743,0.3264609&xid=3398
+  3 _APID 1,62116::255670732
+  1 SEX F
+  2 SOUR @S356814276@
+  3 PAGE Publication Date: 20/ Feb/ 1955; Publication Place: New Brunswick, New Jersey, USA; URL: https://www.newspapers.com/image/315375052/?article=7aa34277-0385-44a2-9b54-9c4129e0e9c5&focus=0.24723949,0.089249484,0.4799743,0.3264609&xid=3398
+  3 DATA
+  4 WWW https://www.newspapers.com/image/315375052/?article=7aa34277-0385-44a2-9b54-9c4129e0e9c5&focus=0.24723949,0.089249484,0.4799743,0.3264609&xid=3398
+  3 _APID 1,62116::255670732
+  1 FAMC @F16@
+  1 BIRT
+  2 DATE 24 Aug 1908
+  2 PLAC New Jersey
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: South Amboy, Middlesex, New Jersey; Roll: m-t0627-02363; Page: 14A; Enumeration District: 12-158
+  3 _APID 1,2442::132697565
+  2 SOUR @S_2081920567@
+  3 PAGE Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+  3 _APID 1,3693::55870099
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T625_1057; Page: 9A; Enumeration District: 66
+  3 _APID 1,6061::30508819
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: South Amboy, Middlesex, New Jersey; Page: 13B; Enumeration District: 0111; FHL microfilm: 2341104
+  3 _APID 1,6224::18815392
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T624_898; Page: 20A; Enumeration District: 0045; FHL microfilm: 1374911
+  3 _APID 1,7884::172078408
+  2 SOUR @S348474676@
+  3 PAGE Year Range: 1981; Surname Range: R-T; Title: New Jersey, Death Indexes, 1904-2000
+  3 _APID 1,61260::3244651
+  1 RESI
+  2 DATE 1910
+  2 PLAC South Amboy Ward 1, Middlesex, New Jersey, USA
+  2 SOUR @S_2081925528@
+  3 PAGE Year: 1910; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T624_898; Page: 20A; Enumeration District: 0045; FHL microfilm: 1374911
+  3 _APID 1,7884::172078408
+  2 NOTE Marital Status: Single; Relation to Head of House: Daughter
+  1 RESI
+  2 DATE 1920
+  2 PLAC South Amboy Ward 1, Middlesex, New Jersey, USA
+  2 SOUR @S_2082833031@
+  3 PAGE Year: 1920; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T625_1057; Page: 9A; Enumeration District: 66
+  3 _APID 1,6061::30508819
+  2 NOTE Marital Status: Single; Relation to Head: Daughter
+  1 RESI
+  2 DATE 1930
+  2 PLAC South Amboy, Middlesex, New Jersey, USA
+  2 SOUR @S_2081921299@
+  3 PAGE Year: 1930; Census Place: South Amboy, Middlesex, New Jersey; Page: 13B; Enumeration District: 0111; FHL microfilm: 2341104
+  3 _APID 1,6224::18815392
+  2 NOTE Marital Status: Married; Relation to Head: Daughter
+  1 RESI
+  2 DATE 1935
+  2 PLAC South Amboy, Middlesex, New Jersey
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: South Amboy, Middlesex, New Jersey; Roll: m-t0627-02363; Page: 14A; Enumeration District: 12-158
+  3 _APID 1,2442::132697565
+  1 RESI
+  2 DATE 1940
+  2 PLAC South Amboy, Middlesex, New Jersey, USA
+  2 SOUR @S_964090994@
+  3 PAGE Year: 1940; Census Place: South Amboy, Middlesex, New Jersey; Roll: m-t0627-02363; Page: 14A; Enumeration District: 12-158
+  3 _APID 1,2442::132697565
+  2 NOTE Marital Status: Married; Relation to Head: Wife
+  1 RESI
+  2 DATE Before 1951
+  2 PLAC New Jersey
+  2 SOUR @S_2081920567@
+  3 PAGE Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+  3 _APID 1,3693::55870099
+  1 DEAT
+  2 DATE 24 Mar 1981
+  2 PLAC South Amboy, Middlesex, New Jersey, USA
+  2 SOUR @S_2081920567@
+  3 PAGE Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+  3 _APID 1,3693::55870099
+  2 SOUR @S348474676@
+  3 PAGE Year Range: 1981; Surname Range: R-T; Title: New Jersey, Death Indexes, 1904-2000
+  3 _APID 1,61260::3244651
+  1 SOUR @S305272065@
+  2 PAGE The National Archives in St. Louis, Missouri; St. Louis, Missouri; WWII Draft Registration Cards for New Jersey, 10/16/1940-03/31/1947; Record Group: Records of the Selective Service System, 147; Box: 594
+  2 _APID 1,2238::330984277
+  1 SOUR @S_964090994@
+  2 PAGE Year: 1940; Census Place: South Amboy, Middlesex, New Jersey; Roll: m-t0627-02363; Page: 14A; Enumeration District: 12-158
+  2 _APID 1,2442::132697565
+  1 SOUR @S_2081920567@
+  2 PAGE Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+  2 _APID 1,3693::55870099
+  1 SOUR @S_2082833031@
+  2 PAGE Year: 1920; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T625_1057; Page: 9A; Enumeration District: 66
+  2 _APID 1,6061::30508819
+  1 SOUR @S_2081921299@
+  2 PAGE Year: 1930; Census Place: South Amboy, Middlesex, New Jersey; Page: 13B; Enumeration District: 0111; FHL microfilm: 2341104
+  2 _APID 1,6224::18815392
+  1 SOUR @S_2081925528@
+  2 PAGE Year: 1910; Census Place: South Amboy Ward 1, Middlesex, New Jersey; Roll: T624_898; Page: 20A; Enumeration District: 0045; FHL microfilm: 1374911
+  2 _APID 1,7884::172078408
+  1 SOUR @S348474676@
+  2 PAGE Year Range: 1981; Surname Range: R-T; Title: New Jersey, Death Indexes, 1904-2000
+  2 _APID 1,61260::3244651
+  1 SOUR @S356814276@
+  2 PAGE Publication Date: 20/ Feb/ 1955; Publication Place: New Brunswick, New Jersey, USA; URL: https://www.newspapers.com/image/315375052/?article=7aa34277-0385-44a2-9b54-9c4129e0e9c5&focus=0.24723949,0.089249484,0.4799743,0.3264609&xid=3398
+  2 DATA
+  3 WWW https://www.newspapers.com/image/315375052/?article=7aa34277-0385-44a2-9b54-9c4129e0e9c5&focus=0.24723949,0.089249484,0.4799743,0.3264609&xid=3398
+  2 _APID 1,62116::255670732

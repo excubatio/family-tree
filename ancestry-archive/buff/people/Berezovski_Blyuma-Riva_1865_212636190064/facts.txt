@@ -1,0 +1,170 @@
+Name: Blyuma Riva Berezovski
+Person ID: 212636190064
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212636190064/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Blyuma Riva Berezovski
+
+BIRTH 1865 • Ostryna, Grodno, Belarus
+
+DEATH Unknown
+
+2nd great-grandauntAdd tags
+Hints2Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1865
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1865 • Ostryna, Grodno, Belarus
+
+1868
+Age
+3
+
+Birth of brother Isaac Israel "Srol Itzko" Buff (1868–1926)
+
+1868 • Ostryna, Grodno, Belarus
+
+1872
+Age
+7
+
+Birth of sister Tsirlya Berezovski (1872–1880)
+
+1872 • Ostryna, Grodno, Belarus
+
+1874
+Age
+9
+
+Birth of brother Shaya Berezovski (1874–1876)
+
+1874 • Ostryna, Grodno, Belarus
+
+1876
+Age
+11
+
+Death of brother Shaya Berezovski (1874–1876)
+
+1876 • Ostryna, Grodno, Belarus
+
+1880
+Age
+15
+
+Death of sister Tsirlya Berezovski (1872–1880)
+
+1880 • Ostryna, Grodno, Belarus
+
+Possible marriage records
+Search
+Close
+
+1891
+Age
+26
+
+Death of sister Ruth (Rachel) Buff (1852–1891)
+
+1891 • Vilnius, Vilniaus, Lithuania
+
+1895
+Age
+30
+
+Death of mother Anna (Chana) Cohen (1835–1895)
+
+21 Jun 1895 • Utica, Oneida, New York
+
+1912
+Age
+47
+
+Death of father Abraham Benjamin (Abram Binyamin) Berezovski (1835–1912)
+
+After 1912 • Šiauliai, Siauliu, Lithuania
+
+1926
+Age
+61
+
+Death of brother Isaac Israel "Srol Itzko" Buff (1868–1926)
+
+8 Apr 1926 • Rochester, New York, USA
+
+1928
+Age
+63
+
+Death of brother Louis "Eliezer Chaim" Buff (1862–1928)
+
+1928 • Schenectady, Schenectady County, New York
+
+1938
+Age
+73
+
+Death of brother William "Movsha Vulf" Boff (1862–1938)
+
+13 October 1938 • Utica, Oneida County, New York, United States of America
+
+1940
+Age
+75
+
+Death of brother Jacob "Yacov" Buff (1854–1940)
+
+22 Feb 1940 • Rochester, New York, USA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Abraham Benjamin (Abram Binyamin) Berezovski
+
+1835–1912
+
+Anna (Chana) Cohen
+
+1835–1895
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Blyuma Riva /Berezovski/
+    GIVN: Blyuma Riva
+    SURN: Berezovski
+  SEX: F
+  FAMC: @F34@
+  BIRT: 
+    DATE: 1865
+    PLAC: Ostryna, Grodno, Belarus
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 242629674936:1030:201837478

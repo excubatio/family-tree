@@ -1,0 +1,200 @@
+Name: MARY HAWKINS ALLEN
+Person ID: 27574784374
+URL: https://www.ancestry.com/family-tree/person/tree/26400632/person/27574784374/facts
+
+Facts page:
+Find in tree
+Tree rating8.4IdeasToolsEdit
+MARY HAWKINS ALLEN
+
+BIRTH 1795 • Oglethorpe, Macon, Georgia, USA
+
+DEATH BEF. 1880 • MADISON CO. GA
+
+5th great-grandmotherAdd tags
+HintsSearch
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1795
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1795 • Oglethorpe, Macon, Georgia, USA
+
+Description
+1 source
+
+1806
+Age
+11
+
+Death of father George Allen (1760–1806)
+
+Sep 1806 • , Oglethorpe, Georgia, USA
+
+1812
+Age
+17
+
+Select fact
+Marriage
+
+19 Nov 1812 • Madison, Morgan, Georgia, USA
+
+DAVID EVANS
+
+1789–1866
+
+2 sources
+
+1820
+Age
+25
+
+Death of mother Frances Bullock (1770–1820)
+
+19 May 1820 • Danielsville, Madison, Georgia, United States
+
+1832
+Age
+37
+
+Birth of daughter Susan Evans (1832–1910)
+
+25 Nov 1832 • Madison, Georgia, United States
+
+1850
+Age
+55
+
+Select fact
+Residence
+
+1850 • Subdivision 56, Madison, Georgia, USA
+
+Description
+1 source
+
+1866
+Age
+71
+
+Death of husband DAVID EVANS (1789–1866)
+
+Mar 1866 • MADISON CO. GA
+
+1880
+Age
+85
+
+Select fact
+Death
+
+Bef. 1880 • MADISON CO. GA
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1850 United States Federal Census
+
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+Georgia Marriages to 1850
+
+Select source
+
+Georgia, Marriage Records From Select Counties, 1828-1978
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+George Allen
+
+1760–1806
+
+Frances Bullock
+
+1770–1820
+
+Spouse and children
+DAVID EVANS
+
+1789–1866
+
+Susan Evans
+
+1832–1910
+
+Add family
+
+GEDCOM details and source citations from the existing Ancestry export (2026-10-01):
+  1 NAME MARY HAWKINS /ALLEN/
+  2 GIVN MARY HAWKINS
+  2 SURN ALLEN
+  2 SOUR @S_964092069@
+  3 _APID 1,2085::47372
+  2 SOUR @S_964089717@
+  3 _APID 1,4766::20893324
+  2 SOUR @S_964085763@
+  3 PAGE Year: 1850; Census Place: Subdivision 56, Madison, Georgia; Roll: M432_76; Page: 200A; Image: 410
+  3 _APID 1,8054::18799341
+  1 SEX F
+  1 FAMC @F75@
+  1 FAMS @F97@
+  1 BIRT
+  2 DATE 1795
+  2 PLAC Oglethorpe, Macon, Georgia, USA
+  2 SOUR @S_964085763@
+  3 PAGE Year: 1850; Census Place: Subdivision 56, Madison, Georgia; Roll: M432_76; Page: 200A; Image: 410
+  3 _APID 1,8054::18799341
+  1 RESI
+  2 DATE 1850
+  2 PLAC Subdivision 56, Madison, Georgia, USA
+  2 SOUR @S_964085763@
+  3 PAGE Year: 1850; Census Place: Subdivision 56, Madison, Georgia; Roll: M432_76; Page: 200A; Image: 410
+  3 _APID 1,8054::18799341
+  1 DEAT
+  2 DATE Bef. 1880
+  2 PLAC MADISON CO. GA
+  1 SOUR @S_2081920136@
+  2 PAGE Ancestry Family Tree
+  2 _APID -1145195589:1030:6483852
+  2 _APID -675333021:1030:9576075
+  2 _APID -595089909:1030:8122920
+  2 _APID 6159358584:1030:7383701
+  2 _APID 12561859099:1030:24209983
+  2 _APID 13909464929:1030:28874262
+  2 _APID 18566606709:1030:33996872
+  2 _APID 19086461116:1030:37343632
+  2 _APID 19783978305:1030:21920228
+  2 _APID 19783978308:1030:21920228
+  2 _APID 24015913542:1030:10877271
+  2 _APID 24072916226:1030:6503914
+  2 _APID 24443887965:1030:65625
+  2 _APID 29784446566:1030:38722788
+  2 _APID 44096176396:1030:56440797
+  1 SOUR @S_964092069@
+  2 _APID 1,2085::47372
+  1 SOUR @S_964089717@
+  2 _APID 1,4766::20893324
+  1 SOUR @S_964085763@
+  2 PAGE Year: 1850; Census Place: Subdivision 56, Madison, Georgia; Roll: M432_76; Page: 200A; Image: 410
+  2 _APID 1,8054::18799341

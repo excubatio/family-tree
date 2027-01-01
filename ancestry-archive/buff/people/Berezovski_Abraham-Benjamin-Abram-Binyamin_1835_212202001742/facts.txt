@@ -1,0 +1,286 @@
+Name: Abraham Benjamin (Abram Binyamin) Berezovski
+Person ID: 212202001742
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212202001742/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Abraham Benjamin (Abram Binyamin) Berezovski
+
+BIRTH 1835 • Ostryna, Grodno, Belarus
+
+DEATH AFTER 1912 • Šiauliai, Siauliu, Lithuania
+
+3rd great-grandfatherAdd tags
+Hints3Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1835
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1835 • Ostryna, Grodno, Belarus
+
+1837
+Age
+2
+
+Birth of brother Moses/Milton "Elya Meylach" Berezovski (1837–)
+
+1837 • Ostryna, Grodno, Belarus
+
+1841
+Age
+6
+
+Birth of brother Zalman Berezovski (1841–1854)
+
+1841 • Ostryna, Grodno, Belarus
+
+1846
+Age
+11
+
+Birth of sister Toyba Berezovski (1846–)
+
+1846 • Ostryna, Grodno, Belarus
+
+1847
+Age
+12
+
+Birth of brother Morris Benjamin "Max" Buff (1847–1927)
+
+1847 • Ostryna, Lida, Grodno, Belarus
+
+1851
+Age
+16
+
+Birth of sister Dvora Rivka Berezovski (1851–)
+
+1851 • Ostryna, Grodno, Belarus
+
+1852
+Age
+17
+
+Birth of daughter Ruth (Rachel) Buff (1852–1891)
+
+1852 • Vilnius, Lithuania
+
+1854
+Age
+19
+
+Birth of son Jacob "Yacov" Buff (1854–1940)
+
+1854 • Ostryna, Grodno, Belarus
+
+1854
+Age
+19
+
+Death of brother Zalman Berezovski (1841–1854)
+
+1854
+
+Possible marriage records
+Search
+Close
+
+1862
+Age
+27
+
+Birth of son William "Movsha Vulf" Boff (1862–1938)
+
+Apr 1862 • Ostryna, Grodno, Belarus
+
+1862
+Age
+27
+
+Birth of son Louis "Eliezer Chaim" Buff (1862–1928)
+
+1862 • Ostryna, Grodno, Belarus
+
+1865
+Age
+30
+
+Birth of daughter Blyuma Riva Berezovski (1865–)
+
+1865 • Ostryna, Grodno, Belarus
+
+1868
+Age
+33
+
+Birth of son Isaac Israel "Srol Itzko" Buff (1868–1926)
+
+1868 • Ostryna, Grodno, Belarus
+
+1872
+Age
+37
+
+Birth of daughter Tsirlya Berezovski (1872–1880)
+
+1872 • Ostryna, Grodno, Belarus
+
+1874
+Age
+39
+
+Birth of son Shaya Berezovski (1874–1876)
+
+1874 • Ostryna, Grodno, Belarus
+
+1876
+Age
+41
+
+Death of son Shaya Berezovski (1874–1876)
+
+1876 • Ostryna, Grodno, Belarus
+
+1880
+Age
+45
+
+Death of daughter Tsirlya Berezovski (1872–1880)
+
+1880 • Ostryna, Grodno, Belarus
+
+1891
+Age
+56
+
+Death of daughter Ruth (Rachel) Buff (1852–1891)
+
+1891 • Vilnius, Vilniaus, Lithuania
+
+1895
+Age
+60
+
+Death of wife Anna (Chana) Cohen (1835–1895)
+
+21 Jun 1895 • Utica, Oneida, New York
+
+1912
+Age
+77
+
+Select fact
+Death
+
+After 1912 • Šiauliai, Siauliu, Lithuania
+
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+Ancestry Family Trees
+
+Select source
+
+New York, County Marriage Records, 1847-1849, 1907-1936
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Yuda Leib Berezovski
+
+1808–
+
+Sora
+
+1809–
+
+Siblings
+Spouse and children
+Anna (Chana) Cohen
+
+1835–1895
+
+Ruth (Rachel) Buff
+
+1852–1891
+
+Jacob "Yacov" Buff
+
+1854–1940
+
+William "Movsha Vulf" Boff
+
+1862–1938
+
+Louis "Eliezer Chaim" Buff
+
+1862–1928
+
+Blyuma Riva Berezovski
+
+1865–
+
+Isaac Israel "Srol Itzko" Buff
+
+1868–1926
+
+Tsirlya Berezovski
+
+1872–1880
+
+Shaya Berezovski
+
+1874–1876
+
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Abraham Benjamin (Abram Binyamin) /Berezovski/
+    GIVN: Abraham Benjamin (Abram Binyamin)
+    SURN: Berezovski
+  NAME: Abraham /Boff/
+    GIVN: Abraham
+    SURN: Boff
+    SOUR: New York, County Marriage Records, 1847-1849, 1907-1936 @S598763308@
+      _APID: 1,61377::1050798212
+  SEX: M
+  FAMC: @F39@
+  FAMS: @F34@
+  BIRT: 
+    DATE: 1835
+    PLAC: Ostryna, Grodno, Belarus
+  DEAT: 
+    DATE: After 1912
+    PLAC: Šiauliai, Siauliu, Lithuania
+  SOUR: Ancestry Family Trees @S598763379@
+    PAGE: Ancestry Family Tree
+    _APID: 130162416582:1030:115875029
+    _APID: 142476288814:1030:187582696
+    _APID: 152184248876:1030:163403631
+    _APID: 202073309571:1030:158150262
+    _APID: 220010093397:1030:87279474
+    _APID: 242628951319:1030:201837478
+    _APID: 302161388492:1030:88408520
+    _APID: 330045456015:1030:85716845
+    _APID: 382098849805:1030:101777192
+    _APID: 432202037477:1030:82097079
+  SOUR: New York, County Marriage Records, 1847-1849, 1907-1936 @S598763308@
+    _APID: 1,61377::1050798212

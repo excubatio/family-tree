@@ -6,9 +6,9 @@ See [PRIVACY.md](./PRIVACY.md) for the deceased-only privacy rules and GEDCOM ob
 
 ## Privacy policy summary
 
-- Only deceased people are published. Living and possibly living people stay in the GEDCOM and JSON as `Living /Private/` placeholders that keep family links but no facts.
+- Living people are placeholders unless they are explicitly opted in. By default, living and possibly living people stay in the GEDCOM and JSON as `Living /Private/` placeholders that keep family links but no facts. A living person listed in the private opt-in allowlist is published in full, including photos, and is marked `living_published`.
 - Records, images, and notes that belong to or name living people are left out, and so are modern sensitive records from 1940 onward that often name living relatives.
-- The JSON keeps those placeholders as placeholders and never adds paths to files that were excluded.
+- The JSON keeps placeholders as placeholders and never adds paths to files that were excluded.
 
 ## Repository layout
 
@@ -38,16 +38,16 @@ See [PRIVACY.md](./PRIVACY.md) for the deceased-only privacy rules and GEDCOM ob
 └── README.md
 ```
 
-| Path                | Contents                                                                                                                                   |
-| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| `gedcom/`           | Filtered verified GEDCOM files (`Buff-verified.ged`, `Patten-verified.ged`) with living individuals obfuscated as `Living /Private/` stubs |
-| `data/`             | `family.json`, generated from the two GEDCOM files, and `schema.json`                                                                      |
-| `scripts/`          | `gedcom-to-json.py`, the Python 3 converter                                                                                                |
-| `records/`          | Sourced record evaluations and historical document images (pre-1940 / deceased-only)                                                       |
-| `media/`            | Gravestone and cemetery plot photographs                                                                                                   |
-| `ancestry-archive/` | Filtered Ancestry record transcriptions, images, and gallery media for deceased ancestors (`buff/`, `patten/`)                             |
-| `docs/`             | Data guide, JSON regeneration notes, viewer brief, and an inactive deploy example                                                          |
-| `PRIVACY.md`        | Deceased-only filtering, obfuscation, and audit policy                                                                                     |
+| Path                | Contents                                                                                                                                             |
+| ------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `gedcom/`           | Filtered verified GEDCOM files (`Buff-verified.ged`, `Patten-verified.ged`) with living individuals kept as `Living /Private/` stubs unless opted in |
+| `data/`             | `family.json`, generated from the two GEDCOM files, and `schema.json`                                                                                |
+| `scripts/`          | `gedcom-to-json.py`, the Python 3 converter                                                                                                          |
+| `records/`          | Sourced record evaluations and historical document images (pre-1940 / deceased-only)                                                                 |
+| `media/`            | Gravestone and cemetery plot photographs                                                                                                             |
+| `ancestry-archive/` | Filtered Ancestry record transcriptions, images, and gallery media for deceased ancestors (`buff/`, `patten/`)                                       |
+| `docs/`             | Data guide, JSON regeneration notes, viewer brief, and an inactive deploy example                                                                    |
+| `PRIVACY.md`        | Deceased-only filtering, obfuscation, and audit policy                                                                                               |
 
 ## How data flows
 

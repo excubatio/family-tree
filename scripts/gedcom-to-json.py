@@ -554,6 +554,10 @@ class TreeConverter:
     def person(self, r: Node) -> dict:
         names = r.kids("NAME")
         living = any(n.value.strip() == "Living /Private/" for n in names)
+        living_published = (not living) and any(
+            c.tag == "_LIVING" and c.value.strip().upper() in ("Y", "YES", "1")
+            for c in r.children
+        )
 
         def name_obj(n: Node) -> dict:
             full = n.value.strip()
@@ -625,6 +629,7 @@ class TreeConverter:
             "tree": self.tree,
             "xref": r.xref,
             "living_placeholder": living,
+            "living_published": living_published,
             "name": primary,
             "alternate_names": alternates,
             "sex": r.text("SEX"),
@@ -839,6 +844,7 @@ def build(root: Path) -> dict:
             "counts": {
                 "people": len(people),
                 "living_placeholders": sum(1 for p in people if p["living_placeholder"]),
+                "living_published": sum(1 for p in people if p["living_published"]),
                 "families": len(families),
                 "events": events_count,
                 "sources": len(sources),

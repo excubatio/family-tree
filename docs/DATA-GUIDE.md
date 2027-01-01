@@ -82,15 +82,19 @@ Citation `media_ids` come from `OBJE` links under the citation, which are rare, 
 - **Notes.** Notes have a `kind`: `general`, `conflict`, `unverified`, `flagged`, or `verification`. The kind is inferred from the note's wording, such as "Conflict", "Birth year conflict", "Unverified", "unresolved", "FLAGGED", or "Archive verification". Treat the label as a hint and still show the note text.
 - **Approximate dates.** `date` is the original GEDCOM string. `date_parsed.qualifier` is `exact`, `ABT`, `BEF`, `AFT`, `BET`, `FROM`, `CAL`, or `EST`. `precision` is `day`, `month`, `year`, `range`, or `unknown`. `sort` is `YYYY`, `YYYY-MM`, or `YYYY-MM-DD`. `end` is the end of a range. `sort_key` pads `sort` to `YYYY-MM-DD` for sorting, and is null when the date is missing or unparsed. Undated events sort after dated ones.
 
-## Living placeholders
+## Living people
 
-Living and possibly living people are `1 NAME Living /Private/` stubs with sex and family links only. In JSON they have `living_placeholder: true`, name `Living /Private/`, and empty timeline, notes, citations, and media. Families with a living spouse have `has_living_spouse: true` and no marriage events, notes, citations, or media. The text `[Private]` in notes and citations marks a living person whose name was removed.
+Living people are placeholders unless explicitly opted in.
+
+By default, living and possibly living people are `1 NAME Living /Private/` stubs with sex and family links only. In JSON they have `living_placeholder: true`, `living_published: false`, name `Living /Private/`, and empty timeline, notes, citations, and media. Families with a living placeholder spouse have `has_living_spouse: true` and no marriage events, notes, citations, or media. The text `[Private]` in notes and citations marks a living person whose name was removed.
+
+A living person listed in the private opt-in allowlist (`living-allowlist.csv`, outside this repository) is published in full, with names, facts, citations, and media. The published GEDCOM marks that person with `1 _LIVING Y`. In JSON they have `living_placeholder: false` and `living_published: true`. They have no death event. The allowlist starts empty, so every living person in the current data is a placeholder.
 
 ## Two trees
 
 The Buff tree and the Patten tree are separate GEDCOM files and stay separate in the JSON, distinguished by `tree` and by the id prefix.
 
-They connect through Maureen's line. In the published data that connection exists only as living placeholders: Maureen and her husband are `Living /Private/` stubs in both trees, with different ids in each file. The JSON does not merge them and does not name them. A viewer may offer a jump between the two trees, but must not label the connecting placeholders with real names or add facts to them.
+They connect through Maureen's line. Unless someone on that line is explicitly opted in, the connection exists only as living placeholders: those people are `Living /Private/` stubs in both trees, with different ids in each file. The JSON does not merge them. A viewer may offer a jump between the two trees, but must not label connecting placeholders with real names or add facts to them.
 
 ## JSON schema
 

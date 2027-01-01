@@ -8654,6 +8654,7 @@
       "events": 996,
       "families": 73,
       "living_placeholders": 80,
+      "living_published": 0,
       "media": 362,
       "media_available": 264,
       "people": 261,
@@ -8689,6 +8690,7 @@
       "id": "buff:I212201936858",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -8725,6 +8727,7 @@
       "id": "buff:I212201936859",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -8761,6 +8764,7 @@
       "id": "buff:I212201936964",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -9073,6 +9077,7 @@
       "id": "buff:I212201937026",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O209",
         "buff:O57",
@@ -10167,6 +10172,7 @@
       "id": "buff:I212201937110",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O204",
         "buff:O228"
@@ -11020,6 +11026,7 @@
       "id": "buff:I212201937481",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O16"
       ],
@@ -11660,6 +11667,7 @@
         }
       ],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O119"
       ],
@@ -12456,6 +12464,7 @@
       "id": "buff:I212202000719",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O37",
         "buff:O185"
@@ -13198,6 +13207,7 @@
       "id": "buff:I212202000721",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -13471,6 +13481,7 @@
       "id": "buff:I212202001742",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -13683,6 +13694,7 @@
       "id": "buff:I212202001743",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -13861,6 +13873,7 @@
       "id": "buff:I212219655992",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -14189,6 +14202,7 @@
       "id": "buff:I212219738457",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -15615,6 +15629,7 @@
       "id": "buff:I212219738458",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -16393,6 +16408,7 @@
       "id": "buff:I212219738460",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O241"
       ],
@@ -17129,6 +17145,7 @@
       "id": "buff:I212219738461",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O104"
       ],
@@ -17640,6 +17657,7 @@
       "id": "buff:I212219738464",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -18420,6 +18438,7 @@
       "id": "buff:I212219738991",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O195"
       ],
@@ -18891,6 +18910,7 @@
       "id": "buff:I212219739841",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -19425,6 +19445,7 @@
       "id": "buff:I212219739923",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -19758,6 +19779,7 @@
       "id": "buff:I212219739925",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -20013,6 +20035,7 @@
       "id": "buff:I212219740544",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O224"
       ],
@@ -20914,6 +20937,7 @@
       "id": "buff:I212219740552",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O98"
       ],
@@ -21279,6 +21303,7 @@
       "id": "buff:I212219740690",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O220"
       ],
@@ -21927,6 +21952,7 @@
       "id": "buff:I212219740691",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -22333,6 +22359,7 @@
       "id": "buff:I212219740692",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -22863,6 +22890,7 @@
       "id": "buff:I212219740695",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -23269,6 +23297,7 @@
       "id": "buff:I212219740696",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -23646,6 +23675,7 @@
       "id": "buff:I212219740830",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -23680,6 +23710,7 @@
       "id": "buff:I212219749677",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -23714,6 +23745,7 @@
       "id": "buff:I212219749806",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -23748,6 +23780,7 @@
       "id": "buff:I212219749874",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -23810,6 +23843,7 @@
       "id": "buff:I212548104766",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -24042,6 +24076,7 @@
       "id": "buff:I212548111271",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O70",
         "buff:O68",
@@ -24696,6 +24731,7 @@
       "id": "buff:I212548111272",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O244"
       ],
@@ -25364,6 +25400,7 @@
       "id": "buff:I212548111854",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -25517,6 +25554,7 @@
       "id": "buff:I212548111855",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -25629,6 +25667,7 @@
       "id": "buff:I212548111857",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -25851,6 +25890,7 @@
       "id": "buff:I212548111858",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -26041,6 +26081,7 @@
       "id": "buff:I212548114705",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -26306,6 +26347,7 @@
       "id": "buff:I212548114706",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -26578,6 +26620,7 @@
       "id": "buff:I212548114707",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -26897,6 +26940,7 @@
       "id": "buff:I212548114708",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -27200,6 +27244,7 @@
       "id": "buff:I212548114826",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -27344,6 +27389,7 @@
       "id": "buff:I212636189803",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -27445,6 +27491,7 @@
       "id": "buff:I212636189804",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -27527,6 +27574,7 @@
       "id": "buff:I212636191000",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -27622,6 +27670,7 @@
       "id": "buff:I_ABER_1",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_ABER_1"
       ],
@@ -27839,6 +27888,7 @@
       "id": "buff:I_BUFF_MR",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -27984,6 +28034,7 @@
       "id": "buff:I_BUFF_MSM",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_BUFJ_6"
       ],
@@ -28254,6 +28305,7 @@
       "id": "buff:I_BUFJ_1",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_BUFJ_2",
         "buff:O_BUFJ_3",
@@ -28450,6 +28502,7 @@
       "id": "buff:I_BUFJ_2",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_BUFJ_2",
         "buff:O_BUFJ_3",
@@ -28594,6 +28647,7 @@
       "id": "buff:I_BUFJ_3",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_BUFJ_2",
         "buff:O_BUFJ_3"
@@ -28737,6 +28791,7 @@
       "id": "buff:I_BUFJ_4",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_BUFJ_2"
       ],
@@ -28871,6 +28926,7 @@
       "id": "buff:I_BUFJ_5",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_BUFJ_2",
         "buff:O_BUFJ_3",
@@ -29036,6 +29092,7 @@
       "id": "buff:I_BUFJ_6",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_BUFJ_4"
       ],
@@ -29140,6 +29197,7 @@
       "id": "buff:I_BUFJ_7",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_BUFJ_2",
         "buff:O_BUFJ_3"
@@ -29283,6 +29341,7 @@
       "id": "buff:I_BUFJ_8",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_BUFJ_13",
         "buff:O_BUFJ_2",
@@ -29459,6 +29518,7 @@
       "id": "buff:I_BUFJ_9",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_BUFJ_7",
         "buff:O_BUFJ_8",
@@ -29650,6 +29710,7 @@
       "id": "buff:I_ESTE_10",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_ESTE_82",
         "buff:O_ESTE_83",
@@ -29867,6 +29928,7 @@
       "id": "buff:I_ESTE_11",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_ESTE_98",
         "buff:O_ESTE_87",
@@ -30066,6 +30128,7 @@
       "id": "buff:I_ESTE_12",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_ESTE_104",
         "buff:O_ESTE_105",
@@ -30277,6 +30340,7 @@
       "id": "buff:I_ESTE_13",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_ESTE_91",
         "buff:O_ESTE_92"
@@ -30406,6 +30470,7 @@
       "id": "buff:I_ESTE_14",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_MCTY_6",
         "buff:O_ESTE_76"
@@ -30541,6 +30606,7 @@
       "id": "buff:I_ESTE_15",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_ESTE_103",
         "buff:O_ESTE_76"
@@ -30731,6 +30797,7 @@
       "id": "buff:I_ESTE_2",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_ESTE_11",
         "buff:O_ESTE_12",
@@ -31154,6 +31221,7 @@
       "id": "buff:I_ESTE_3",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_MCTY_113",
         "buff:O_MCTY_111",
@@ -31481,6 +31549,7 @@
       "id": "buff:I_ESTE_4",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_MCTY_113",
         "buff:O_MCTY_111",
@@ -31708,6 +31777,7 @@
       "id": "buff:I_ESTE_5",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_ESTE_13",
         "buff:O_ESTE_39",
@@ -31935,6 +32005,7 @@
       "id": "buff:I_ESTE_6",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_ESTE_40",
         "buff:O_ESTE_39",
@@ -32159,6 +32230,7 @@
       "id": "buff:I_ESTE_7",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_ESTE_55",
         "buff:O_ESTE_56",
@@ -32451,6 +32523,7 @@
       "id": "buff:I_ESTE_8",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_ESTE_62",
         "buff:O_ESTE_63",
@@ -32727,6 +32800,7 @@
       "id": "buff:I_ESTE_9",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_ESTE_72",
         "buff:O_MCTY_15",
@@ -32910,6 +32984,7 @@
       "id": "buff:I_MCTY_12",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_MCTY_19"
       ],
@@ -33037,6 +33112,7 @@
       "id": "buff:I_MCTY_13",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_MCTY_19"
       ],
@@ -33215,6 +33291,7 @@
       "id": "buff:I_MCTY_14",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_MCTY_19",
         "buff:O_MCTY_56",
@@ -33411,6 +33488,7 @@
       "id": "buff:I_MCTY_15",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_MCTY_19",
         "buff:O_MCTY_24"
@@ -33561,6 +33639,7 @@
       "id": "buff:I_MCTY_16",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_MCTY_55"
       ],
@@ -33685,6 +33764,7 @@
       "id": "buff:I_MCTY_17",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_MCTY_95"
       ],
@@ -33817,6 +33897,7 @@
       "id": "buff:I_MCTY_18",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_MCTY_96",
         "buff:O_MCTY_74"
@@ -33945,6 +34026,7 @@
       "id": "buff:I_MCTY_19",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_MCTY_97",
         "buff:O_MCTY_98",
@@ -34092,6 +34174,7 @@
       "id": "buff:I_MCTY_2",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_MCTY_14",
         "buff:O_MCTY_15",
@@ -34327,6 +34410,7 @@
       "id": "buff:I_MCTY_20",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_MCTY_102",
         "buff:O_MCTY_103",
@@ -34456,6 +34540,7 @@
       "id": "buff:I_MCTY_21",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_MCTY_74",
         "buff:O_MCTY_104",
@@ -34585,6 +34670,7 @@
       "id": "buff:I_MCTY_22",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_MCTY_106",
         "buff:O_MCTY_107",
@@ -34709,6 +34795,7 @@
       "id": "buff:I_MCTY_23",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_MCTY_108",
         "buff:O_MCTY_109",
@@ -34893,6 +34980,7 @@
       "id": "buff:I_MCTY_24",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -35082,6 +35170,7 @@
       "id": "buff:I_MCTY_3",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_MCTY_29",
         "buff:O_MCTY_30",
@@ -35309,6 +35398,7 @@
       "id": "buff:I_MCTY_4",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_MCTY_64",
         "buff:O_MCTY_65",
@@ -35457,6 +35547,7 @@
       "id": "buff:I_MCTY_5",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_MCTY_74"
       ],
@@ -35672,6 +35763,7 @@
       "id": "buff:I_MCTY_6",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -35793,6 +35885,7 @@
       "id": "buff:I_MCTY_7",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_MCTY_79",
         "buff:O_MCTY_74",
@@ -35968,6 +36061,7 @@
       "id": "buff:I_MCTY_8",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_MCTY_82",
         "buff:O_MCTY_74"
@@ -36069,6 +36163,7 @@
       "id": "buff:I_MCTY_9",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_MCTY_84",
         "buff:O_MCTY_85",
@@ -36166,6 +36261,7 @@
       "id": "buff:I_PRIV_001",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -36196,6 +36292,7 @@
       "id": "buff:I_PRIV_002",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -36230,6 +36327,7 @@
       "id": "buff:I_PRIV_003",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -36260,6 +36358,7 @@
       "id": "buff:I_PRIV_004",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -36290,6 +36389,7 @@
       "id": "buff:I_PRIV_005",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -36320,6 +36420,7 @@
       "id": "buff:I_PRIV_006",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -36354,6 +36455,7 @@
       "id": "buff:I_PRIV_007",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -36388,6 +36490,7 @@
       "id": "buff:I_PRIV_008",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -36422,6 +36525,7 @@
       "id": "buff:I_PRIV_009",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -36452,6 +36556,7 @@
       "id": "buff:I_PRIV_010",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -36486,6 +36591,7 @@
       "id": "buff:I_PRIV_011",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -36520,6 +36626,7 @@
       "id": "buff:I_PRIV_012",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -36550,6 +36657,7 @@
       "id": "buff:I_PRIV_013",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -36580,6 +36688,7 @@
       "id": "buff:I_PRIV_014",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -36610,6 +36719,7 @@
       "id": "buff:I_PRIV_015",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -36743,6 +36853,7 @@
       "id": "buff:I_WOOD_1",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_WOOD_1",
         "buff:O_WOOD_2",
@@ -37059,6 +37170,7 @@
       "id": "buff:I_WOOD_10",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -37148,6 +37260,7 @@
       "id": "buff:I_WOOD_12",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -37365,6 +37478,7 @@
       "id": "buff:I_WOOD_13",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -37600,6 +37714,7 @@
       "id": "buff:I_WOOD_14",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -37767,6 +37882,7 @@
       "id": "buff:I_WOOD_15",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_WOOD_40",
         "buff:O_WOOD_41",
@@ -37987,6 +38103,7 @@
       "id": "buff:I_WOOD_16",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -38245,6 +38362,7 @@
       "id": "buff:I_WOOD_2",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_WOOD_6",
         "buff:O_WOOD_7",
@@ -38643,6 +38761,7 @@
       "id": "buff:I_WOOD_3",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_WOOD_9",
         "buff:O_WOOD_10",
@@ -38979,6 +39098,7 @@
       "id": "buff:I_WOOD_4",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_WOOD_12",
         "buff:O_WOOD_13",
@@ -39406,6 +39526,7 @@
       "id": "buff:I_WOOD_5",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_WOOD_14",
         "buff:O_WOOD_27",
@@ -39664,6 +39785,7 @@
       "id": "buff:I_WOOD_6",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -39865,6 +39987,7 @@
       "id": "buff:I_WOOD_7",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_WOOD_15",
         "buff:O_WOOD_32",
@@ -40028,6 +40151,7 @@
       "id": "buff:I_WOOD_9",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "buff:O_WOOD_16",
         "buff:O_WOOD_35",
@@ -40278,6 +40402,7 @@
       "id": "patten:I162220551163",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_IRSH_12"
       ],
@@ -40727,6 +40852,7 @@
         }
       ],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O161"
       ],
@@ -41059,6 +41185,7 @@
       "id": "patten:I162220699598",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O260"
       ],
@@ -41410,6 +41537,7 @@
       "id": "patten:I162220699599",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -41827,6 +41955,7 @@
       "id": "patten:I162220699600",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O119"
       ],
@@ -42351,6 +42480,7 @@
       "id": "patten:I162220699601",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -42835,6 +42965,7 @@
       "id": "patten:I162220699602",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -43056,6 +43187,7 @@
       "id": "patten:I162220699926",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -43301,6 +43433,7 @@
       "id": "patten:I162221323986",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -44055,6 +44188,7 @@
       "id": "patten:I162221323987",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O24"
       ],
@@ -44629,6 +44763,7 @@
       "id": "patten:I162221323988",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -44992,6 +45127,7 @@
       "id": "patten:I162221323989",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -45292,6 +45428,7 @@
       "id": "patten:I162221326692",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O321",
         "patten:O130",
@@ -46137,6 +46274,7 @@
       "id": "patten:I162221326948",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -46401,6 +46539,7 @@
       "id": "patten:I162221348752",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -46513,6 +46652,7 @@
       "id": "patten:I162221348760",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O414"
       ],
@@ -46780,6 +46920,7 @@
       "id": "patten:I162221348789",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -46817,6 +46958,7 @@
       "id": "patten:I162221348799",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -46853,6 +46995,7 @@
       "id": "patten:I162221348811",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -47003,6 +47146,7 @@
       "id": "patten:I162221349633",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -47266,6 +47410,7 @@
       "id": "patten:I162221351397",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -47300,6 +47445,7 @@
       "id": "patten:I162221351417",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -47446,6 +47592,7 @@
       "id": "patten:I162221351531",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -47738,6 +47885,7 @@
       "id": "patten:I162221351653",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -47772,6 +47920,7 @@
       "id": "patten:I162514645901",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -47802,6 +47951,7 @@
       "id": "patten:I162565051386",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -47832,6 +47982,7 @@
       "id": "patten:I162565051432",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -47862,6 +48013,7 @@
       "id": "patten:I162565051510",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -47892,6 +48044,7 @@
       "id": "patten:I162565051554",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -47922,6 +48075,7 @@
       "id": "patten:I162565051631",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -47952,6 +48106,7 @@
       "id": "patten:I162565051667",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -47982,6 +48137,7 @@
       "id": "patten:I162565051734",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -48016,6 +48172,7 @@
       "id": "patten:I162565051749",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -48050,6 +48207,7 @@
       "id": "patten:I162565051860",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -48084,6 +48242,7 @@
       "id": "patten:I162565051900",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -48118,6 +48277,7 @@
       "id": "patten:I162565051932",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -48152,6 +48312,7 @@
       "id": "patten:I162565052008",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -48186,6 +48347,7 @@
       "id": "patten:I162565052051",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -48220,6 +48382,7 @@
       "id": "patten:I162565052078",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -48254,6 +48417,7 @@
       "id": "patten:I162565052126",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -48288,6 +48452,7 @@
       "id": "patten:I162565052175",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -48322,6 +48487,7 @@
       "id": "patten:I162565052241",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -48356,6 +48522,7 @@
       "id": "patten:I162565052279",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -48390,6 +48557,7 @@
       "id": "patten:I162565052329",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -48424,6 +48592,7 @@
       "id": "patten:I162565052386",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -48458,6 +48627,7 @@
       "id": "patten:I162565052474",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -48492,6 +48662,7 @@
       "id": "patten:I162565052674",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -48522,6 +48693,7 @@
       "id": "patten:I162575292106",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -48552,6 +48724,7 @@
       "id": "patten:I162625884524",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -48586,6 +48759,7 @@
       "id": "patten:I162714362417",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -48620,6 +48794,7 @@
       "id": "patten:I162788515458",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -48949,6 +49124,7 @@
       "id": "patten:I1836557577",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O100",
         "patten:O395"
@@ -49865,6 +50041,7 @@
       "id": "patten:I1836585962",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O254"
       ],
@@ -50723,6 +50900,7 @@
       "id": "patten:I1836613434",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O267",
         "patten:O451",
@@ -51493,6 +51671,7 @@
       "id": "patten:I1836655956",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O353"
       ],
@@ -51978,6 +52157,7 @@
       "id": "patten:I1836664142",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -52215,6 +52395,7 @@
       "id": "patten:I1836664313",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -52453,6 +52634,7 @@
       "id": "patten:I1836722160",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -52854,6 +53036,7 @@
       "id": "patten:I1836722169",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -53304,6 +53487,7 @@
       "id": "patten:I1836730555",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O431",
         "patten:O406",
@@ -53970,6 +54154,7 @@
       "id": "patten:I1843652694",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -54004,6 +54189,7 @@
       "id": "patten:I1843662038",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -54123,6 +54309,7 @@
       "id": "patten:I1843672941",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O54"
       ],
@@ -54304,6 +54491,7 @@
       "id": "patten:I1850509752",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -54340,6 +54528,7 @@
       "id": "patten:I1850515757",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -54374,6 +54563,7 @@
       "id": "patten:I1850518817",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -54410,6 +54600,7 @@
       "id": "patten:I1850521326",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -54522,6 +54713,7 @@
       "id": "patten:I27574783124",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -54775,6 +54967,7 @@
       "id": "patten:I27574783125",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -55124,6 +55317,7 @@
       "id": "patten:I27574789246",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O278",
         "patten:O425"
@@ -56278,6 +56472,7 @@
       "id": "patten:I27574789305",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O360",
         "patten:O367"
@@ -57335,6 +57530,7 @@
       "id": "patten:I27574789428",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O125",
         "patten:O138"
@@ -58428,6 +58624,7 @@
       "id": "patten:I27574789451",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O182",
         "patten:O_BRAY_38"
@@ -59236,6 +59433,7 @@
       "id": "patten:I27574792124",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O208",
         "patten:O225",
@@ -60016,6 +60214,7 @@
       "id": "patten:I27574792139",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O21"
       ],
@@ -60567,6 +60766,7 @@
       "id": "patten:I27574927285",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -60603,6 +60803,7 @@
       "id": "patten:I27574927291",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -60718,6 +60919,7 @@
       "id": "patten:I_BRAY_1",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_BRAY_1",
         "patten:O_BRAY_2",
@@ -61147,6 +61349,7 @@
       "id": "patten:I_BRAY_2",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_BRAY_18",
         "patten:O_BRAY_19",
@@ -61479,6 +61682,7 @@
       "id": "patten:I_GERM_1",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_GERM_1",
         "patten:O_GERM_2",
@@ -61810,6 +62014,7 @@
       "id": "patten:I_GERM_2",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_GERM_10",
         "patten:O_GERM_11",
@@ -62154,6 +62359,7 @@
       "id": "patten:I_GERM_5",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_GERM_27"
       ],
@@ -62344,6 +62550,7 @@
       "id": "patten:I_GERM_6",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_GERM_28"
       ],
@@ -62538,6 +62745,7 @@
       "id": "patten:I_IRSH_1",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_IRSH_12"
       ],
@@ -62786,6 +62994,7 @@
       "id": "patten:I_IRSH_10",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -62914,6 +63123,7 @@
       "id": "patten:I_IRSH_11",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_IRSH_7",
         "patten:O_IRSH_8",
@@ -63083,6 +63293,7 @@
       "id": "patten:I_IRSH_12",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_IRSH_7",
         "patten:O_IRSH_9",
@@ -63206,6 +63417,7 @@
       "id": "patten:I_IRSH_13",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_IRSH_17",
         "patten:O_IRSH_20"
@@ -63351,6 +63563,7 @@
       "id": "patten:I_IRSH_14",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_IRSH_11"
       ],
@@ -63509,6 +63722,7 @@
       "id": "patten:I_IRSH_15",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_IRSH_9",
         "patten:O_IRSH_19"
@@ -63654,6 +63868,7 @@
       "id": "patten:I_IRSH_16",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_IRSH_19"
       ],
@@ -63840,6 +64055,7 @@
       "id": "patten:I_IRSH_2",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_IRSH_12"
       ],
@@ -64084,6 +64300,7 @@
       "id": "patten:I_IRSH_3",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_IRSH_12"
       ],
@@ -64259,6 +64476,7 @@
       "id": "patten:I_IRSH_4",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_IRSH_1",
         "patten:O_IRSH_2",
@@ -64519,6 +64737,7 @@
       "id": "patten:I_IRSH_5",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_IRSH_5",
         "patten:O_IRSH_13",
@@ -64698,6 +64917,7 @@
       "id": "patten:I_IRSH_6",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_IRSH_6",
         "patten:O_IRSH_16",
@@ -64871,6 +65091,7 @@
       "id": "patten:I_IRSH_7",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_IRSH_5",
         "patten:O_IRSH_13",
@@ -65074,6 +65295,7 @@
       "id": "patten:I_IRSH_8",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_IRSH_4",
         "patten:O_IRSH_13",
@@ -65254,6 +65476,7 @@
       "id": "patten:I_IRSH_9",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_IRSH_1",
         "patten:O_IRSH_13"
@@ -65425,6 +65648,7 @@
       "id": "patten:I_PATN_1",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_PATN_18"
       ],
@@ -65586,6 +65810,7 @@
       "id": "patten:I_PATN_14",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_PATN_29"
       ],
@@ -65720,6 +65945,7 @@
       "id": "patten:I_PATN_15",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_PATN_29"
       ],
@@ -65854,6 +66080,7 @@
       "id": "patten:I_PATN_16",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_PATN_30"
       ],
@@ -65988,6 +66215,7 @@
       "id": "patten:I_PATN_17",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_PATN_30",
         "patten:O_PATN_31"
@@ -66150,6 +66378,7 @@
       "id": "patten:I_PATN_18",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_PATN_32"
       ],
@@ -66296,6 +66525,7 @@
       "id": "patten:I_PATN_19",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_PATN_12"
       ],
@@ -66420,6 +66650,7 @@
       "id": "patten:I_PATN_20",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_PATN_32",
         "patten:O_PATN_33"
@@ -66606,6 +66837,7 @@
       "id": "patten:I_PATN_21",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_PATN_13",
         "patten:O_PATN_14",
@@ -66800,6 +67032,7 @@
       "id": "patten:I_PATN_22",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_PATN_15",
         "patten:O_PATN_32"
@@ -66939,6 +67172,7 @@
       "id": "patten:I_PATN_23",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_PATN_16",
         "patten:O_PATN_32"
@@ -67074,6 +67308,7 @@
       "id": "patten:I_PATN_24",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_PATN_33"
       ],
@@ -67208,6 +67443,7 @@
       "id": "patten:I_PATN_25",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_PATN_17",
         "patten:O_PATN_32",
@@ -67375,6 +67611,7 @@
       "id": "patten:I_PATN_26",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_PATN_32",
         "patten:O_PATN_33"
@@ -67570,6 +67807,7 @@
       "id": "patten:I_PATN_3",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_PATN_1",
         "patten:O_PATN_2",
@@ -67751,6 +67989,7 @@
       "id": "patten:I_PATN_4",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_PATN_22"
       ],
@@ -67885,6 +68124,7 @@
       "id": "patten:I_PATN_6",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_PATN_22",
         "patten:O_PATN_23"
@@ -68058,6 +68298,7 @@
       "id": "patten:I_PATN_7",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_PATN_8",
         "patten:O_PATN_24",
@@ -68242,6 +68483,7 @@
       "id": "patten:I_PATN_8",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_PATN_9",
         "patten:O_PATN_24",
@@ -68442,6 +68684,7 @@
       "id": "patten:I_PATN_9",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_PATN_24",
         "patten:O_PATN_25"
@@ -68623,6 +68866,7 @@
       "id": "patten:I_PAT_AW",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_GERM_37"
       ],
@@ -68792,6 +69036,7 @@
       "id": "patten:I_PAT_EH",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -68958,6 +69203,7 @@
       "id": "patten:I_PAT_FW",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_GERM_29",
         "patten:O_GERM_30",
@@ -69188,6 +69434,7 @@
       "id": "patten:I_PAT_HPB",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -69391,6 +69638,7 @@
       "id": "patten:I_PAT_NARC",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -69520,6 +69768,7 @@
       "id": "patten:I_PAT_NVB",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -69758,6 +70007,7 @@
       "id": "patten:I_PAT_OB",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_BRAY_34",
         "patten:O_BRAY_37",
@@ -69922,6 +70172,7 @@
       "id": "patten:I_PAT_TDON",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_IRSH_13",
         "patten:O_IRSH_14",
@@ -70113,6 +70364,7 @@
       "id": "patten:I_PAT_WFL",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -70281,6 +70533,7 @@
       "id": "patten:I_PAT_WHB",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [
         "patten:O_BRAY_35",
         "patten:O_BRAY_36",
@@ -70516,6 +70769,7 @@
       "id": "patten:I_PAT_WMC",
       "links": [],
       "living_placeholder": false,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [
@@ -70620,6 +70874,7 @@
       "id": "patten:I_PRIV_001",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -70650,6 +70905,7 @@
       "id": "patten:I_PRIV_002",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -70680,6 +70936,7 @@
       "id": "patten:I_PRIV_003",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -70710,6 +70967,7 @@
       "id": "patten:I_PRIV_004",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -70740,6 +70998,7 @@
       "id": "patten:I_PRIV_005",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -70770,6 +71029,7 @@
       "id": "patten:I_PRIV_006",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -70800,6 +71060,7 @@
       "id": "patten:I_PRIV_007",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],
@@ -70830,6 +71091,7 @@
       "id": "patten:I_PRIV_008",
       "links": [],
       "living_placeholder": true,
+      "living_published": false,
       "media_ids": [],
       "name": {
         "citations": [],

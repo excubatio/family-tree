@@ -14,6 +14,8 @@ Everyone else — including individuals with no recorded birth or death dates, a
 
 ## How living people are handled
 
+Living people are placeholders unless explicitly opted in. The opt-in list is a private CSV outside this repository (`living-allowlist.csv` beside the sync files). It starts empty. A listed living person is published in full and marked `1 _LIVING Y` in the filtered GEDCOM.
+
 - **Filtered GEDCOMs (`gedcom/`)**: Living and potentially living individuals are kept as obfuscated stubs (`1 NAME Living /Private/`) so family tree structure remains intact. Sex and `FAMS`/`FAMC` family links are preserved; all other facts, dates, places, events, notes, sources, media links, and privacy flags are stripped. Non-numeric XREF IDs are remapped to opaque IDs (`@I_PRIV_###@`). Family records keep their links to stubs, while family events (marriage, divorce, dates, places, notes, and sources) are stripped whenever either spouse is living. Any media object or note/citation line referencing a living person is dropped or redacted.
 - **Records, media, and Ancestry archives (`records/`, `media/`, `ancestry-archive/`)**: No folders, record images, transcriptions, photos, stories, or notes belonging to or referencing living people are included. Items attached to multiple people are included only if every attached person is deceased.
 - **Modern sensitive records**: Any record dated 1940 or later from a census, city directory, phone/address directory, public records index, voter/election list, obituary, funeral home collection, or yearbook is excluded even for deceased individuals, because these records frequently name living relatives.

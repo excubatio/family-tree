@@ -402,6 +402,7 @@
         "tree",
         "xref",
         "living_placeholder",
+        "living_published",
         "name",
         "alternate_names",
         "sex",
@@ -492,6 +493,10 @@
           "items": {
             "$ref": "#/$defs/link"
           }
+        },
+        "living_published": {
+          "type": "boolean",
+          "description": "True when a living person was explicitly opted in and published in full. Marked in GEDCOM as 1 _LIVING Y. No death event should be shown."
         }
       }
     },
@@ -776,6 +781,7 @@
           "required": [
             "people",
             "living_placeholders",
+            "living_published",
             "families",
             "events",
             "sources",
@@ -810,6 +816,9 @@
               "type": "integer"
             },
             "repositories": {
+              "type": "integer"
+            },
+            "living_published": {
               "type": "integer"
             }
           }

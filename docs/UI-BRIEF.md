@@ -11,14 +11,14 @@ Family members, often on a phone, who want to move through the tree, open a pers
 - Start with a short introduction and a search box.
 - Search matches names, including alternate names, and can filter by tree.
 - Show both trees, Buff and Patten, as starting points.
-- Do not list living placeholders as search results with any detail beyond "Living". Prefer leaving them out of search.
+- Do not list living placeholders as search results with any detail beyond "Living". Prefer leaving them out of search. A living person who was explicitly opted in (`living_published: true`) can appear in search like other people.
 
 ## Tree navigation
 
 - **Pedigree view:** a person with parents and grandparents, following `parent_families`.
 - **Descendants view:** a person with spouses and children, following `spouse_families` and family `children`.
 - Each person card links to the person page and lets the user recenter the view.
-- Provide a jump between the Buff and Patten trees. The connection between the trees is through living placeholders only, so the jump is a navigation choice, not a labeled relationship.
+- Provide a jump between the Buff and Patten trees. The connection between the trees is through living people, who are placeholders unless explicitly opted in, so the jump is a navigation choice, not a labeled relationship.
 - Mark adopted parent or child links as adopted.
 
 ## Person page
@@ -47,6 +47,7 @@ Family members, often on a phone, who want to move through the tree, open a pers
 - **Approximate dates:** show the original date text, such as `ABT 1882` or `BEF 1900`, or a clear "about", "before", "after", or "between" wording. Do not present an approximate date as exact.
 - **Adopted links:** label them "adopted" in text, not by color alone.
 - **Living placeholders:** show "Living" only. No dates, places, notes, media, or guessed names.
+- **Published living people:** a person with `living_published: true` is shown with their name, facts, timeline, sources, and media, like a deceased person, but with no death event and no death date in the lifespan. Show birth and later life events only.
 
 ## Constraints
 

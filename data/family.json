@@ -6174,6 +6174,19 @@
       "date": null,
       "description": null,
       "external_refs": [],
+      "format": "png",
+      "id": "buff:O_HYMAN_1906",
+      "lfs": false,
+      "path": null,
+      "title": "Hyman Buff, declaration of intention, Monroe County Court, 14 Jul 1906",
+      "tree": "buff",
+      "xref": "@O_HYMAN_1906@"
+    },
+    {
+      "available": false,
+      "date": null,
+      "description": null,
+      "external_refs": [],
       "format": "jpg",
       "id": "buff:O_MCTY_10",
       "lfs": false,
@@ -9786,16 +9799,16 @@
   ],
   "meta": {
     "counts": {
-      "citations": 2968,
-      "events": 1057,
+      "citations": 2971,
+      "events": 1060,
       "families": 76,
       "living_placeholders": 52,
       "living_published": 0,
-      "media": 393,
+      "media": 394,
       "media_available": 290,
       "people": 266,
       "repositories": 3,
-      "sources": 228
+      "sources": 229
     },
     "generated": "2026-12-30",
     "generated_note": "Date from the GEDCOM headers, not the clock, so output is reproducible.",
@@ -9805,7 +9818,7 @@
       {
         "file": "gedcom/Buff-verified.ged",
         "header_date": "2026-12-30",
-        "sha256": "7dc13daade3a5a43b56597f0df2d4a88d902726ba5b74384c68ca8e93d16c950",
+        "sha256": "42071db92ee7561fc3bbf334927f44e8449b701ae0e56d84d7bab124655545ba",
         "tree": "buff"
       },
       {
@@ -21822,7 +21835,8 @@
       "living_placeholder": false,
       "living_published": false,
       "media_ids": [
-        "buff:O224"
+        "buff:O224",
+        "buff:O_HYMAN_1906"
       ],
       "name": {
         "citations": [
@@ -22032,6 +22046,110 @@
           "place": "Russian Empire",
           "sort_key": "1882-05-14",
           "type": "BIRT",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMV-F98D-D"
+              ],
+              "media_ids": [],
+              "page": "Image 357 of 424, page 42 (bottom-left entry); Hyman Buff, Monroe County Court, Monroe County, New York; sworn 14 Jul 1906 before M. C. Roberts, Special Deputy Clerk; renounced allegiance to the Czar of Russia; formerly a resident of Russia; arrived 1 May 1905; signed in Hebrew script, apparently Chaim Buff. (image read)",
+              "source_id": "buff:S_HYMAN_1906",
+              "text": null
+            }
+          ],
+          "date": "1 MAY 1905",
+          "date_parsed": {
+            "end": null,
+            "precision": "day",
+            "qualifier": "exact",
+            "sort": "1905-05-01"
+          },
+          "event_type": null,
+          "label": "Immigration",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Date as he stated in his declaration of intention sworn 14 Jul 1906."
+            }
+          ],
+          "place": "United States",
+          "sort_key": "1905-05-01",
+          "type": "IMMI",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMV-F98D-D"
+              ],
+              "media_ids": [],
+              "page": "Image 357 of 424, page 42 (bottom-left entry); Hyman Buff, Monroe County Court, Monroe County, New York; sworn 14 Jul 1906 before M. C. Roberts, Special Deputy Clerk; renounced allegiance to the Czar of Russia; formerly a resident of Russia; arrived 1 May 1905; signed in Hebrew script, apparently Chaim Buff. (image read)",
+              "source_id": "buff:S_HYMAN_1906",
+              "text": null
+            }
+          ],
+          "date": "14 JUL 1906",
+          "date_parsed": {
+            "end": null,
+            "precision": "day",
+            "qualifier": "exact",
+            "sort": "1906-07-14"
+          },
+          "event_type": null,
+          "label": "Naturalization",
+          "media_ids": [
+            "buff:O_HYMAN_1906"
+          ],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Declaration of intention (first papers)"
+            }
+          ],
+          "place": "Monroe County Court, Rochester, Monroe, New York, USA",
+          "sort_key": "1906-07-14",
+          "type": "NATU",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMV-F98D-D"
+              ],
+              "media_ids": [],
+              "page": "Image 357 of 424, page 42 (bottom-left entry); Hyman Buff, Monroe County Court, Monroe County, New York; sworn 14 Jul 1906 before M. C. Roberts, Special Deputy Clerk; renounced allegiance to the Czar of Russia; formerly a resident of Russia; arrived 1 May 1905; signed in Hebrew script, apparently Chaim Buff. (image read)",
+              "source_id": "buff:S_HYMAN_1906",
+              "text": null
+            }
+          ],
+          "date": "14 JUL 1906",
+          "date_parsed": {
+            "end": null,
+            "precision": "day",
+            "qualifier": "exact",
+            "sort": "1906-07-14"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "House number 127 or 129; the last digit is uncertain."
+            }
+          ],
+          "place": "Kelly Street, Rochester, Monroe, New York, USA",
+          "sort_key": "1906-07-14",
+          "type": "RESI",
           "value": null
         },
         {
@@ -77748,6 +77866,23 @@
       "title": "Newspaper clippings and transcribed documents saved in the Ancestry Buff archive gallery",
       "tree": "buff",
       "xref": "@S_ESTE_9@"
+    },
+    {
+      "author": "Monroe County Court (Monroe County, New York)",
+      "external_refs": [
+        "https://www.familysearch.org/"
+      ],
+      "id": "buff:S_HYMAN_1906",
+      "notes": [],
+      "publication": "FamilySearch",
+      "repository_ids": [],
+      "supports": [
+        "buff:I212219740544"
+      ],
+      "text": null,
+      "title": "New York, Monroe County, Declarations of Intention, 1904-1906",
+      "tree": "buff",
+      "xref": "@S_HYMAN_1906@"
     },
     {
       "author": null,

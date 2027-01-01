@@ -2956,6 +2956,25 @@
 3 PAGE 1930 United States Federal Census; Year: 1930; Census Place: Herkimer, Herkimer, New York; Page: 4B; Enumeration District: 0020; FHL microfilm: 2341176; Hyman Buff, line 79; Ancest
 4 CONC ry image 4661111_00899.jpg; https://www.ancestry.com/search/collections/6224/records/38130444
 1 NATU
+2 DATE 14 JUL 1906
+2 PLAC Monroe County Court, Rochester, Monroe, New York, USA
+2 NOTE Declaration of intention (first papers)
+2 SOUR @S_HYMAN_1906@
+3 PAGE Image 357 of 424, page 42 (bottom-left entry); Hyman Buff, Monroe County Court, Monroe County, New York; sworn 14 Jul 1906 before M. C. Roberts, Special Deputy Clerk; renounced allegiance to the Czar of Russia; formerly a resident of Russia; arrived 1 May 1905; signed in Hebrew script, apparently Chaim Buff. https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMV-F98D-D (image read)
+2 OBJE @O_HYMAN_1906@
+1 IMMI
+2 DATE 1 MAY 1905
+2 PLAC United States
+2 NOTE Date as he stated in his declaration of intention sworn 14 Jul 1906.
+2 SOUR @S_HYMAN_1906@
+3 PAGE Image 357 of 424, page 42 (bottom-left entry); Hyman Buff, Monroe County Court, Monroe County, New York; sworn 14 Jul 1906 before M. C. Roberts, Special Deputy Clerk; renounced allegiance to the Czar of Russia; formerly a resident of Russia; arrived 1 May 1905; signed in Hebrew script, apparently Chaim Buff. https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMV-F98D-D (image read)
+1 RESI
+2 DATE 14 JUL 1906
+2 PLAC Kelly Street, Rochester, Monroe, New York, USA
+2 NOTE House number 127 or 129; the last digit is uncertain.
+2 SOUR @S_HYMAN_1906@
+3 PAGE Image 357 of 424, page 42 (bottom-left entry); Hyman Buff, Monroe County Court, Monroe County, New York; sworn 14 Jul 1906 before M. C. Roberts, Special Deputy Clerk; renounced allegiance to the Czar of Russia; formerly a resident of Russia; arrived 1 May 1905; signed in Hebrew script, apparently Chaim Buff. https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMV-F98D-D (image read)
+1 NATU
 2 DATE 1911
 2 SOUR @S598762338@
 3 PAGE 1920 United States Federal Census; Year: 1920; Census Place: Herkimer, Herkimer, New York; Roll: T625_1115; Page: 9A; Enumeration District: 20; Hyman Buff, line 5; handwritten shee
@@ -3035,6 +3054,7 @@
 3 PAGE JewishData headstone photo (81136bf69355)
 2 SOUR @S_ARCH_B16@
 3 PAGE 1920 US Census, Herkimer Village, Herkimer Co., NY, ED 20, Sheet 18A
+1 OBJE @O_HYMAN_1906@
 0 @I212219740552@ INDI
 1 NAME Joseph David /Buff/
 2 GIVN Joseph David
@@ -9597,4 +9617,12 @@
 2 PAGE Georgia Deaths, 1928-1943, FamilySearch; death certificate of Samuel B. Estes, State File No. 3716, Registrar's No. 78: died 11 Feb 1941 in Rome, Floyd Co., GA, aged 82 years 7 days, born in Cherokee 
 3 CONC Co., Ala.; father James A. Estes, born NC; mother's maiden name Harriet Holmes, born NC; spouse Ella Williams Estes; informant Mrs. Harry Wright, Rome; buried in Dallas, Ga., 12 Feb 1941. Record 
 3 CONC https://www.familysearch.org/ark:/61903/1:1:QLH4-98FR ; image https://www.familysearch.org/ark:/61903/3:1:9392-JN3H-B (image read).
+0 @S_HYMAN_1906@ SOUR
+1 TITL New York, Monroe County, Declarations of Intention, 1904-1906
+1 AUTH Monroe County Court (Monroe County, New York)
+1 PUBL FamilySearch, https://www.familysearch.org/
+0 @O_HYMAN_1906@ OBJE
+1 FILE /home/box/genealogy/records/hyman-buff-1906-declaration.png
+2 FORM png
+2 TITL Hyman Buff, declaration of intention, Monroe County Court, 14 Jul 1906
 0 TRLR

@@ -6170,14 +6170,14 @@
       "xref": "@O_ESTE_98@"
     },
     {
-      "available": false,
+      "available": true,
       "date": null,
       "description": null,
       "external_refs": [],
       "format": "png",
       "id": "buff:O_HYMAN_1906",
-      "lfs": false,
-      "path": null,
+      "lfs": true,
+      "path": "records/hyman-buff-1906-declaration.png",
       "title": "Hyman Buff, declaration of intention, Monroe County Court, 14 Jul 1906",
       "tree": "buff",
       "xref": "@O_HYMAN_1906@"
@@ -9805,7 +9805,7 @@
       "living_placeholders": 52,
       "living_published": 0,
       "media": 394,
-      "media_available": 290,
+      "media_available": 291,
       "people": 266,
       "repositories": 3,
       "sources": 229

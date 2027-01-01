@@ -4054,6 +4054,13 @@
 1 NOTE Death verification & SSDI conflict (2026-12-31): NJ Death Index 1981 (p. 1298, Cert 014193, image verified) confirms Anna Scully died 24 Mar 1981 in South Amboy, NJ, age 73. Conflict: Ancestry archive also attaches SSDI 3693-55870099 (Anne Scully, b. 24 Aug 1908, d. Aug 1983, Bronx, NY), which conflicts with the 1981 South Amboy death index and likely belongs to a different person.
 2 SOUR @S_ARCH_PAT_07@
 3 PAGE NJ Death Index 1981, p. 1298, Cert 014193 (image verified)
+1 RESI
+2 DATE 1950
+2 PLAC South Amboy, Middlesex, New Jersey, USA
+2 SOUR @S_NARA_1950@
+3 PAGE 1950 United States Census, South Amboy, Middlesex County, NJ, enumeration district 12-255, sheet 16, line 5; Anna J. Scully, wife, 42, married, born New Jersey; husband Edwin P. Scully, head, 42, born New Jersey, on line 4; house number 2
+4 CONC 33. https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_Jersey%2F43290879-New_Jersey-185438%2F43290879-New_Jersey-185438-0017.jpg/full/full/0/default.jpg (image read).
+2 NOTE Relation to Head of House: Wife; Marital Status: Married
 0 @I162220699602@ INDI
 1 NAME Regina /Duggan/
 2 GIVN Regina

@@ -9799,8 +9799,8 @@
   ],
   "meta": {
     "counts": {
-      "citations": 2996,
-      "events": 1071,
+      "citations": 3001,
+      "events": 1076,
       "families": 76,
       "living_placeholders": 52,
       "living_published": 0,
@@ -9818,13 +9818,13 @@
       {
         "file": "gedcom/Buff-verified.ged",
         "header_date": "2026-12-30",
-        "sha256": "ad7a56d7f870265f1ea235cc3e7ee277ef49290eacc715ed9c6a46b46f3539ae",
+        "sha256": "e09aa5720fc6e7991902e16ee523555a85f5d29db831ff73c6fa8bcf01f78614",
         "tree": "buff"
       },
       {
         "file": "gedcom/Patten-verified.ged",
         "header_date": "2026-10-01",
-        "sha256": "d7cd15fc6741017d76fb0d5a3b8d888668c5637410b3bed2fb341921d57a1a52",
+        "sha256": "66e4327b746a8fd2e5e331a4166c9e524637f701e464bc7e8d9a3448fd02dda2",
         "tree": "patten"
       }
     ]
@@ -34410,6 +34410,40 @@
           "address": null,
           "citations": [
             {
+              "external_refs": [
+                "https://1950census.archives.gov/iiif/2/1950census%2F43290879-Florida%2F43290879-Florida-209446%2F43290879-Florida-209446-0031.jpg/full/full/0/default.jpg"
+              ],
+              "media_ids": [],
+              "page": "1950 United States Census, Jacksonville, Duval County, FL, enumeration district 68-225, sheet 75, line 19; Sam J. Estes, head, 46, married, born Alabama; sheet header shows 75 above a crossed-out 74. (image read).",
+              "source_id": "buff:S_NARA_1950",
+              "text": null
+            }
+          ],
+          "date": "1950",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1950"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Relation to Head of House: Head; Marital Status: Married"
+            }
+          ],
+          "place": "748 Acosta, Jacksonville, Duval, Florida, USA",
+          "sort_key": "1950-00-00",
+          "type": "RESI",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
               "external_refs": [],
               "media_ids": [],
               "page": "Texas, U.S., Death Index, 1903-2000; Sam Jacob Estes, d. 18 Jan 1986, Bexar; archive Estes_Samuel-Jacob-B_1902_212201938996/record-4876-2267116.txt",
@@ -40865,6 +40899,40 @@
           "sort_key": "1913-00-00",
           "type": "BIRT",
           "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://1950census.archives.gov/iiif/2/1950census%2F43290879-Florida%2F43290879-Florida-059336%2F43290879-Florida-059336-0022.jpg/full/full/0/default.jpg"
+              ],
+              "media_ids": [],
+              "page": "1950 United States Census, Orlando, Orange County, FL, enumeration district 70-9, sheet 20, line 26; Frances K. Woodbury, wife, 37, married, born Kentucky; husband Robert M. Woodbury Sr. on line 25. (image read).",
+              "source_id": "buff:S_NARA_1950",
+              "text": null
+            }
+          ],
+          "date": "1950",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1950"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Relation to Head of House: Wife; Marital Status: Married"
+            }
+          ],
+          "place": "629 Robinson, Orlando, Orange, Florida, USA",
+          "sort_key": "1950-00-00",
+          "type": "RESI",
+          "value": null
         }
       ],
       "tree": "buff",
@@ -43709,6 +43777,40 @@
           "address": null,
           "citations": [
             {
+              "external_refs": [
+                "https://1950census.archives.gov/iiif/2/1950census%2F43290879-Florida%2F43290879-Florida-059336%2F43290879-Florida-059336-0022.jpg/full/full/0/default.jpg"
+              ],
+              "media_ids": [],
+              "page": "1950 United States Census, Orlando, Orange County, FL, enumeration district 70-9, sheet 20, line 25; Robert M. Woodbury Sr., head, 41, married, born Florida; wife Frances K. Woodbury, 37, born Kentucky, on line 26; his parents Richard C. and Evelyn Woodbury were next door at 627 Robinson. (image read).",
+              "source_id": "buff:S_NARA_1950",
+              "text": null
+            }
+          ],
+          "date": "1950",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1950"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Relation to Head of House: Head; Marital Status: Married"
+            }
+          ],
+          "place": "629 Robinson, Orlando, Orange, Florida, USA",
+          "sort_key": "1950-00-00",
+          "type": "RESI",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
               "external_refs": [],
               "media_ids": [],
               "page": "Florida, U.S., Death Index, 1877-1998; Robert Mctyer Woodbery, d. 18 Jan 1982, Orange County; archive Woodbery_Robert-McTyer_1908_212219754119/record-7338-3441230",
@@ -43912,6 +44014,40 @@
           "place": "Orlando, Orange, Florida, USA",
           "sort_key": "1916-12-14",
           "type": "BIRT",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://1950census.archives.gov/iiif/2/1950census%2F43290879-Florida%2F43290879-Florida-059341%2F43290879-Florida-059341-0022.jpg/full/full/0/default.jpg"
+              ],
+              "media_ids": [],
+              "page": "1950 United States Census, Orlando, Orange County, FL, enumeration district 70-14, sheet 21, line 6; Richard Woodbury Jr., head, 34, married, born Florida; with his wife on line 7. (image read).",
+              "source_id": "buff:S_NARA_1950",
+              "text": null
+            }
+          ],
+          "date": "1950",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1950"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Relation to Head of House: Head; Marital Status: Married"
+            }
+          ],
+          "place": "2302 Washington, Orlando, Orange, Florida, USA",
+          "sort_key": "1950-00-00",
+          "type": "RESI",
           "value": null
         },
         {
@@ -46663,6 +46799,40 @@
           ],
           "place": "South Amboy, Middlesex, New Jersey, USA",
           "sort_key": "1940-00-00",
+          "type": "RESI",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_Jersey%2F43290879-New_Jersey-185438%2F43290879-New_Jersey-185438-0017.jpg/full/full/0/default.jpg"
+              ],
+              "media_ids": [],
+              "page": "1950 United States Census, South Amboy, Middlesex County, NJ, enumeration district 12-255, sheet 16, line 5; Anna J. Scully, wife, 42, married, born New Jersey; husband Edwin P. Scully, head, 42, born New Jersey, on line 4; house number 233. (image read).",
+              "source_id": "patten:S_NARA_1950",
+              "text": null
+            }
+          ],
+          "date": "1950",
+          "date_parsed": {
+            "end": null,
+            "precision": "year",
+            "qualifier": "exact",
+            "sort": "1950"
+          },
+          "event_type": null,
+          "label": "Residence",
+          "media_ids": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "Relation to Head of House: Wife; Marital Status: Married"
+            }
+          ],
+          "place": "South Amboy, Middlesex, New Jersey, USA",
+          "sort_key": "1950-00-00",
           "type": "RESI",
           "value": null
         },
@@ -78705,7 +78875,11 @@
         "buff:I212219740696",
         "buff:I212548111854",
         "buff:I212548111857",
-        "buff:I212636189803"
+        "buff:I212636189803",
+        "buff:I_ESTE_2",
+        "buff:I_WOOD_10",
+        "buff:I_WOOD_7",
+        "buff:I_WOOD_9"
       ],
       "text": null,
       "title": "1950 United States Federal Census, National Archives",
@@ -81548,6 +81722,7 @@
       "publication": "National Archives and Records Administration",
       "repository_ids": [],
       "supports": [
+        "patten:I162220699601",
         "patten:I162221323987",
         "patten:I162221326692",
         "patten:I1836730555",

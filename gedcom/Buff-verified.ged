@@ -6805,6 +6805,13 @@
 2 CONC of kin, father.
 1 OBJE @O_WOOD_32@
 1 OBJE @O_WOOD_33@
+1 RESI
+2 DATE 1950
+2 PLAC 629 Robinson, Orlando, Orange, Florida, USA
+2 SOUR @S_NARA_1950@
+3 PAGE 1950 United States Census, Orlando, Orange County, FL, enumeration district 70-9, sheet 20, line 25; Robert M. Woodbury Sr., head, 41, married, born Florida; wife Frances K. Woodbury, 37, born Kentucky, on line 26; his parents Richard C
+4 CONC . and Evelyn Woodbury were next door at 627 Robinson. https://1950census.archives.gov/iiif/2/1950census%2F43290879-Florida%2F43290879-Florida-059336%2F43290879-Florida-059336-0022.jpg/full/full/0/default.jpg (image read).
+2 NOTE Relation to Head of House: Head; Marital Status: Married
 0 @I_WOOD_8@ INDI
 1 NAME Mary /Woodbery/
 2 GIVN Mary
@@ -6842,6 +6849,13 @@
 1 OBJE @O_WOOD_36@
 1 OBJE @O_WOOD_37@
 1 OBJE @O_WOOD_38@
+1 RESI
+2 DATE 1950
+2 PLAC 2302 Washington, Orlando, Orange, Florida, USA
+2 SOUR @S_NARA_1950@
+3 PAGE 1950 United States Census, Orlando, Orange County, FL, enumeration district 70-14, sheet 21, line 6; Richard Woodbury Jr., head, 34, married, born Florida; with his wife on line 7. https://1950census.archives.gov/iiif/2/1950census%2F43290
+4 CONC 879-Florida%2F43290879-Florida-059341%2F43290879-Florida-059341-0022.jpg/full/full/0/default.jpg (image read).
+2 NOTE Relation to Head of House: Head; Marital Status: Married
 0 @I_WOOD_10@ INDI
 1 NAME Frances Louise /King/
 2 GIVN Frances Louise
@@ -6856,6 +6870,13 @@
 2 SOUR @S647630244@
 3 PAGE 1950 US Census, Orlando, Orange, Florida, Frances K Woodbury, 37, b. Kentucky, wife; archive King_Frances-Louise_1912_212685164599/record-62308-80470207
 1 NOTE Added 2026-12-31 from the Ancestry Buff archive. Wife of Robert McTyer Woodbery. Death (1 Aug 2000, Richmond, VA, in the tree) has no record in the archive and is left out.
+1 RESI
+2 DATE 1950
+2 PLAC 629 Robinson, Orlando, Orange, Florida, USA
+2 SOUR @S_NARA_1950@
+3 PAGE 1950 United States Census, Orlando, Orange County, FL, enumeration district 70-9, sheet 20, line 26; Frances K. Woodbury, wife, 37, married, born Kentucky; husband Robert M. Woodbury Sr. on line 25. https://1950census.archives.gov/iiif/2/
+4 CONC 1950census%2F43290879-Florida%2F43290879-Florida-059336%2F43290879-Florida-059336-0022.jpg/full/full/0/default.jpg (image read).
+2 NOTE Relation to Head of House: Wife; Marital Status: Married
 0 @I_PRIV_001@ INDI
 1 NAME Living /Private/
 1 SEX F
@@ -8471,6 +8492,13 @@
 1 OBJE @O_ESTE_19@
 1 OBJE @O_ESTE_21@
 1 NOTE Added 2026-12-31 from the Ancestry Buff archive. Son of Samuel Bumpus Estes and Ella: the 1910 census lists Sam B Estes Jr, son, in their household. Details of later marriages are omitted for privacy.
+1 RESI
+2 DATE 1950
+2 PLAC 748 Acosta, Jacksonville, Duval, Florida, USA
+2 SOUR @S_NARA_1950@
+3 PAGE 1950 United States Census, Jacksonville, Duval County, FL, enumeration district 68-225, sheet 75, line 19; Sam J. Estes, head, 46, married, born Alabama; sheet header shows 75 above a crossed-out 74. https://1950census.archives.gov/iiif/2
+4 CONC /1950census%2F43290879-Florida%2F43290879-Florida-209446%2F43290879-Florida-209446-0031.jpg/full/full/0/default.jpg (image read).
+2 NOTE Relation to Head of House: Head; Marital Status: Married
 0 @I_ESTE_3@ INDI
 1 NAME Jennie /Estes/
 2 GIVN Jennie

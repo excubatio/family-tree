@@ -9863,8 +9863,8 @@
   ],
   "meta": {
     "counts": {
-      "citations": 3033,
-      "events": 1095,
+      "citations": 3039,
+      "events": 1096,
       "families": 77,
       "living_placeholders": 52,
       "living_published": 0,
@@ -9872,7 +9872,7 @@
       "media_available": 291,
       "people": 267,
       "repositories": 3,
-      "sources": 238
+      "sources": 240
     },
     "generated": "2026-12-30",
     "generated_note": "Date from the GEDCOM headers, not the clock, so output is reproducible.",
@@ -9888,7 +9888,7 @@
       {
         "file": "gedcom/Patten-verified.ged",
         "header_date": "2026-10-01",
-        "sha256": "2a0ca42eba22d46b1770c802e2d2a39d141e1f8a3a28e00d2b866c7f40111736",
+        "sha256": "4c92fc0c1aa120e2475ebd30fae921a56263b9711b37abf8cd0ed84ac68bc7a9",
         "tree": "patten"
       }
     ]
@@ -64953,18 +64953,56 @@
             "page": "New York City Department of Records & Information Services; New York City, New York; New York City Death Certificates",
             "source_id": "patten:S349940170",
             "text": null
+          },
+          {
+            "external_refs": [
+              "https://www.interment.net/data/us/nj/middlesex/stmary/mary_ak.htm"
+            ],
+            "media_ids": [],
+            "page": "Saint Mary Cemetery, South Amboy, Middlesex County, New Jersey, surnames A-K, transcribed by Darlene Gliese, 2006-2007: Duggan, Marion Barry, b. 1874, d. 1951. (accessed 2027-01-01)",
+            "source_id": "patten:S_INTERMENT_STMARY",
+            "text": null
           }
         ],
-        "date": "08/12/1874",
+        "date": "8 Dec 1874",
         "date_parsed": {
           "end": null,
           "precision": "day",
           "qualifier": "exact",
-          "sort": "1874-08-12"
+          "sort": "1874-12-08"
         },
         "place": "Cobh, Cork, Ireland"
       },
-      "burial": null,
+      "burial": {
+        "citations": [
+          {
+            "external_refs": [
+              "https://www.newspapers.com/article/the-courier-news-obituary-for-marion-b/211594161/"
+            ],
+            "media_ids": [],
+            "page": "The Courier-News (Bridgewater, NJ), 14 Mar 1951, \"Obituary for Marion B. Duggan\"; partial transcription retrieved 2027-01-01.",
+            "source_id": "patten:S_COURIER_NEWS",
+            "text": null
+          },
+          {
+            "external_refs": [
+              "https://www.interment.net/data/us/nj/middlesex/stmary/mary_ak.htm"
+            ],
+            "media_ids": [],
+            "page": "Saint Mary Cemetery, South Amboy, Middlesex County, New Jersey, surnames A-K, transcribed by Darlene Gliese, 2006-2007: Duggan, Marion Barry, b. 1874, d. 1951. (accessed 2027-01-01)",
+            "source_id": "patten:S_INTERMENT_STMARY",
+            "text": null
+          }
+        ],
+        "date": null,
+        "date_parsed": {
+          "end": null,
+          "precision": "unknown",
+          "qualifier": "exact",
+          "sort": null
+        },
+        "place": "St. Mary's Cemetery, South Amboy, Middlesex, New Jersey, USA"
+      },
       "citations": [
         {
           "external_refs": [],
@@ -65072,14 +65110,32 @@
             "page": "The Courier-News; Publication Date: 14/ Mar/ 1951; Publication Place: Bridgewater, New Jersey, USA; URL",
             "source_id": "patten:S340086946",
             "text": null
+          },
+          {
+            "external_refs": [
+              "https://www.newspapers.com/article/the-courier-news-obituary-for-marion-b/211594161/"
+            ],
+            "media_ids": [],
+            "page": "The Courier-News (Bridgewater, NJ), 14 Mar 1951, \"Obituary for Marion B. Duggan\"; partial transcription retrieved 2027-01-01.",
+            "source_id": "patten:S_COURIER_NEWS",
+            "text": null
+          },
+          {
+            "external_refs": [
+              "https://www.interment.net/data/us/nj/middlesex/stmary/mary_ak.htm"
+            ],
+            "media_ids": [],
+            "page": "Saint Mary Cemetery, South Amboy, Middlesex County, New Jersey, surnames A-K, transcribed by Darlene Gliese, 2006-2007: Duggan, Marion Barry, b. 1874, d. 1951. (accessed 2027-01-01)",
+            "source_id": "patten:S_INTERMENT_STMARY",
+            "text": null
           }
         ],
-        "date": "11/3/1951",
+        "date": "11 Mar 1951",
         "date_parsed": {
           "end": null,
           "precision": "day",
           "qualifier": "exact",
-          "sort": "1951-11-03"
+          "sort": "1951-03-11"
         },
         "place": null
       },
@@ -65248,21 +65304,30 @@
               "page": "New York City Department of Records & Information Services; New York City, New York; New York City Death Certificates",
               "source_id": "patten:S349940170",
               "text": null
+            },
+            {
+              "external_refs": [
+                "https://www.interment.net/data/us/nj/middlesex/stmary/mary_ak.htm"
+              ],
+              "media_ids": [],
+              "page": "Saint Mary Cemetery, South Amboy, Middlesex County, New Jersey, surnames A-K, transcribed by Darlene Gliese, 2006-2007: Duggan, Marion Barry, b. 1874, d. 1951. (accessed 2027-01-01)",
+              "source_id": "patten:S_INTERMENT_STMARY",
+              "text": null
             }
           ],
-          "date": "08/12/1874",
+          "date": "8 Dec 1874",
           "date_parsed": {
             "end": null,
             "precision": "day",
             "qualifier": "exact",
-            "sort": "1874-08-12"
+            "sort": "1874-12-08"
           },
           "event_type": null,
           "label": "Birth",
           "media_ids": [],
           "notes": [],
           "place": "Cobh, Cork, Ireland",
-          "sort_key": "1874-08-12",
+          "sort_key": "1874-12-08",
           "type": "BIRT",
           "value": null
         },
@@ -65365,6 +65430,15 @@
               "page": null,
               "source_id": "patten:S421767858",
               "text": null
+            },
+            {
+              "external_refs": [
+                "https://www.ancestry.com/search/collections/1054/records/1085474?tid=26400632&pid=27574792139"
+              ],
+              "media_ids": [],
+              "page": "1895 New Jersey State Census, Middlesex County, South Amboy, page 35 of the right-hand image, family 243, indexed line 5: Mary Dugan in Michael and Johanna Dugan's household; image shows anative-born female. Ancestry record 1054-1085474.",
+              "source_id": "patten:S421767858",
+              "text": null
             }
           ],
           "date": "1895",
@@ -65377,7 +65451,12 @@
           "event_type": null,
           "label": "Residence",
           "media_ids": [],
-          "notes": [],
+          "notes": [
+            {
+              "kind": "flagged",
+              "text": "Flagged 2027-01-01 for verification: the 1895 census image shows this Mary Dugan as a native-born female in the household of Irish-born Michael and Johanna Dugan. This conflicts with Marion Barryhaving been born in Ireland and apparently is a different person. Entry retained pending review; do not treat it as evidence that Marion was in South Amboy in 1895."
+            }
+          ],
           "place": "South Amboy, Middlesex, New Jersey, USA",
           "sort_key": "1895-00-00",
           "type": "RESI",
@@ -65578,21 +65657,44 @@
               "page": "The Courier-News; Publication Date: 14/ Mar/ 1951; Publication Place: Bridgewater, New Jersey, USA; URL",
               "source_id": "patten:S340086946",
               "text": null
+            },
+            {
+              "external_refs": [
+                "https://www.newspapers.com/article/the-courier-news-obituary-for-marion-b/211594161/"
+              ],
+              "media_ids": [],
+              "page": "The Courier-News (Bridgewater, NJ), 14 Mar 1951, \"Obituary for Marion B. Duggan\"; partial transcription retrieved 2027-01-01.",
+              "source_id": "patten:S_COURIER_NEWS",
+              "text": null
+            },
+            {
+              "external_refs": [
+                "https://www.interment.net/data/us/nj/middlesex/stmary/mary_ak.htm"
+              ],
+              "media_ids": [],
+              "page": "Saint Mary Cemetery, South Amboy, Middlesex County, New Jersey, surnames A-K, transcribed by Darlene Gliese, 2006-2007: Duggan, Marion Barry, b. 1874, d. 1951. (accessed 2027-01-01)",
+              "source_id": "patten:S_INTERMENT_STMARY",
+              "text": null
             }
           ],
-          "date": "11/3/1951",
+          "date": "11 Mar 1951",
           "date_parsed": {
             "end": null,
             "precision": "day",
             "qualifier": "exact",
-            "sort": "1951-11-03"
+            "sort": "1951-03-11"
           },
           "event_type": null,
           "label": "Death",
           "media_ids": [],
-          "notes": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "The 14 Mar 1951 Courier-News says she died Sunday (11 Mar 1951); the retrieved portion of the article ends \"in Roosevelt Hosp\"."
+            }
+          ],
           "place": null,
-          "sort_key": "1951-11-03",
+          "sort_key": "1951-03-11",
           "type": "DEAT",
           "value": null
         },
@@ -65623,6 +65725,44 @@
           "place": "Metuchen",
           "sort_key": null,
           "type": "RESI",
+          "value": null
+        },
+        {
+          "address": null,
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.newspapers.com/article/the-courier-news-obituary-for-marion-b/211594161/"
+              ],
+              "media_ids": [],
+              "page": "The Courier-News (Bridgewater, NJ), 14 Mar 1951, \"Obituary for Marion B. Duggan\"; partial transcription retrieved 2027-01-01.",
+              "source_id": "patten:S_COURIER_NEWS",
+              "text": null
+            },
+            {
+              "external_refs": [
+                "https://www.interment.net/data/us/nj/middlesex/stmary/mary_ak.htm"
+              ],
+              "media_ids": [],
+              "page": "Saint Mary Cemetery, South Amboy, Middlesex County, New Jersey, surnames A-K, transcribed by Darlene Gliese, 2006-2007: Duggan, Marion Barry, b. 1874, d. 1951. (accessed 2027-01-01)",
+              "source_id": "patten:S_INTERMENT_STMARY",
+              "text": null
+            }
+          ],
+          "date": null,
+          "date_parsed": {
+            "end": null,
+            "precision": "unknown",
+            "qualifier": "exact",
+            "sort": null
+          },
+          "event_type": null,
+          "label": "Burial",
+          "media_ids": [],
+          "notes": [],
+          "place": "St. Mary's Cemetery, South Amboy, Middlesex, New Jersey, USA",
+          "sort_key": null,
+          "type": "BURI",
           "value": null
         }
       ],
@@ -82193,6 +82333,21 @@
     },
     {
       "author": null,
+      "external_refs": [],
+      "id": "patten:S_COURIER_NEWS",
+      "notes": [],
+      "publication": null,
+      "repository_ids": [],
+      "supports": [
+        "patten:I27574792139"
+      ],
+      "text": null,
+      "title": "The Courier-News (Bridgewater, New Jersey)",
+      "tree": "patten",
+      "xref": "@S_COURIER_NEWS@"
+    },
+    {
+      "author": null,
       "external_refs": [
         "https://www.irishgenealogy.ie/"
       ],
@@ -82574,6 +82729,21 @@
       "title": "Nebraska death certificates (certified copies issued by Nebraska Health and Human Services, images in Ancestry archive gallery)",
       "tree": "patten",
       "xref": "@S_GERM_2@"
+    },
+    {
+      "author": "Darlene Gliese",
+      "external_refs": [],
+      "id": "patten:S_INTERMENT_STMARY",
+      "notes": [],
+      "publication": "Interment.net",
+      "repository_ids": [],
+      "supports": [
+        "patten:I27574792139"
+      ],
+      "text": null,
+      "title": "Saint Mary Cemetery, South Amboy, Middlesex County, New Jersey",
+      "tree": "patten",
+      "xref": "@S_INTERMENT_STMARY@"
     },
     {
       "author": null,

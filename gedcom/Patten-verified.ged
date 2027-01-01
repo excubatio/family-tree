@@ -3068,7 +3068,7 @@
 1 FAMS @F16@
 1 FAMC @F_PAT_BARRY@
 1 BIRT
-2 DATE 08/12/1874
+2 DATE 8 Dec 1874
 2 PLAC Cobh, Cork, Ireland
 2 SOUR @S_964090994@
 3 PAGE Year: 1940; Census Place: South Amboy, Middlesex, New Jersey; Roll: T627_2363; Page: 7A; Enumeration District: 12-157
@@ -3088,6 +3088,9 @@
 2 SOUR @S349940170@
 3 PAGE New York City Department of Records & Information Services; New York City, New York; New York City Death Certificates
 3 _APID 1,61778::75463196
+2 SOUR @S_INTERMENT_STMARY@
+3 PAGE Saint Mary Cemetery, South Amboy, Middlesex County, New Jersey, surnames A-K, transcribed by Darlene Gliese, 2006-2007: Duggan, Marion Barry, b. 1874, d. 1951.
+4 CONC https://www.interment.net/data/us/nj/middlesex/stmary/mary_ak.htm (accessed 2027-01-01)
 1 BAPM
 2 DATE 13 Dec 1874
 2 PLAC Cobh, Cork, Ireland
@@ -3114,6 +3117,11 @@
 2 PLAC South Amboy, Middlesex, New Jersey, USA
 2 SOUR @S421767858@
 3 _APID 1,1054::1085474
+2 SOUR @S421767858@
+3 PAGE 1895 New Jersey State Census, Middlesex County, South Amboy, page 35 of the right-hand image, family 243, indexed line 5: Mary Dugan in Michael and Johanna Dugan's household; image shows a
+4 CONC native-born female. Ancestry record 1054-1085474. https://www.ancestry.com/search/collections/1054/records/1085474?tid=26400632&pid=27574792139
+2 NOTE Flagged 2027-01-01 for verification: the 1895 census image shows this Mary Dugan as a native-born female in the household of Irish-born Michael and Johanna Dugan. This conflicts with Marion Barry
+3 CONC having been born in Ireland and apparently is a different person. Entry retained pending review; do not treat it as evidence that Marion was in South Amboy in 1895.
 1 RESI
 2 DATE 1910
 2 PLAC South Amboy Ward 1, Middlesex, New Jersey, USA
@@ -3164,11 +3172,18 @@
 4 CONC 78
 3 _APID 1,61843::5322195
 1 DEAT
-2 DATE 11/3/1951
+2 DATE 11 Mar 1951
 2 SOUR @S340086946@
 3 PAGE The Courier-News; Publication Date: 14/ Mar/ 1951; Publication Place: Bridgewater, New Jersey, USA; URL: https://www.newspapers.com/image/220012302/?article=06e19a6a-143d-4256-b0fe-912857df33a9&focus=0.37365383,0.8564887,0.49205476,0.9708182&xid=23
 4 CONC 78
 3 _APID 1,61843::5322195
+2 SOUR @S_COURIER_NEWS@
+3 PAGE The Courier-News (Bridgewater, NJ), 14 Mar 1951, "Obituary for Marion B. Duggan"; partial transcription retrieved 2027-01-01.
+4 CONC https://www.newspapers.com/article/the-courier-news-obituary-for-marion-b/211594161/
+2 SOUR @S_INTERMENT_STMARY@
+3 PAGE Saint Mary Cemetery, South Amboy, Middlesex County, New Jersey, surnames A-K, transcribed by Darlene Gliese, 2006-2007: Duggan, Marion Barry, b. 1874, d. 1951.
+4 CONC https://www.interment.net/data/us/nj/middlesex/stmary/mary_ak.htm (accessed 2027-01-01)
+2 NOTE The 14 Mar 1951 Courier-News says she died Sunday (11 Mar 1951); the retrieved portion of the article ends "in Roosevelt Hosp".
 1 SOUR @S_2081920136@
 2 PAGE Ancestry Family Tree
 2 _APID 12578443670:1030:25285263
@@ -3207,6 +3222,14 @@
 2 DATA
 3 WWW https://www.newspapers.com/image/144181699/?article=cc9b2cb2-3fe2-47cc-a1c4-ae3b5a346c78&focus=0.26958913,0.041055296,0.3909828,0.2765081&xid=3398
 2 _APID 1,62116::84432811
+1 BURI
+2 PLAC St. Mary's Cemetery, South Amboy, Middlesex, New Jersey, USA
+2 SOUR @S_COURIER_NEWS@
+3 PAGE The Courier-News (Bridgewater, NJ), 14 Mar 1951, "Obituary for Marion B. Duggan"; partial transcription retrieved 2027-01-01.
+4 CONC https://www.newspapers.com/article/the-courier-news-obituary-for-marion-b/211594161/
+2 SOUR @S_INTERMENT_STMARY@
+3 PAGE Saint Mary Cemetery, South Amboy, Middlesex County, New Jersey, surnames A-K, transcribed by Darlene Gliese, 2006-2007: Duggan, Marion Barry, b. 1874, d. 1951.
+4 CONC https://www.interment.net/data/us/nj/middlesex/stmary/mary_ak.htm (accessed 2027-01-01)
 1 OBJE @O21@
 2 _PRIM Y
 2 _CROP
@@ -10260,4 +10283,10 @@
 0 @S_FS_1920_SCULLY@ SOUR
 1 TITL 1920 United States Federal Census, FamilySearch index
 1 PUBL FamilySearch, https://www.familysearch.org/
+0 @S_INTERMENT_STMARY@ SOUR
+1 TITL Saint Mary Cemetery, South Amboy, Middlesex County, New Jersey
+1 AUTH Darlene Gliese
+1 PUBL Interment.net
+0 @S_COURIER_NEWS@ SOUR
+1 TITL The Courier-News (Bridgewater, New Jersey)
 0 TRLR

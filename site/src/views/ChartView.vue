@@ -32,7 +32,7 @@
         tabindex="0"
         role="application"
         :aria-label="`Family tree chart centered on ${focusName}. Drag to pan, scroll or pinch to zoom, arrow keys to move.`"
-        class="h-full w-full touch-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-4px] focus-visible:outline-moss-600"
+        class="chart-wash h-full w-full touch-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-4px] focus-visible:outline-moss-600"
       >
         <div
           class="absolute top-0 left-0 origin-top-left will-change-transform"
@@ -44,9 +44,20 @@
             :height="layout.bounds.height"
             aria-hidden="true"
           >
+            <rect
+              v-for="(band, index) in layout.bands"
+              :key="`band-${index}`"
+              :x="band.x"
+              :y="band.y"
+              :width="band.width"
+              :height="band.height"
+              rx="28"
+              :class="bandClass(band.depth)"
+              opacity="0.45"
+            />
             <path
               v-for="(edge, index) in layout.edges"
-              :key="index"
+              :key="`edge-${index}`"
               :d="edge.d"
               :class="['stroke-2 fill-none', edgeClass(edge.kind)]"
             />
@@ -91,6 +102,7 @@ import { computed, nextTick, onBeforeUnmount, onMounted, reactive, ref, watch } 
 import { useRoute, useRouter } from 'vue-router';
 import { select } from 'd3-selection';
 import { zoom as d3zoom, zoomIdentity } from 'd3-zoom';
+import { easeBackOut } from 'd3-ease';
 import 'd3-transition';
 import ChartNode from '@/components/ChartNode.vue';
 import PersonDrawer from '@/components/PersonDrawer.vue';
@@ -114,6 +126,7 @@ let zoomEl = null;
 let suppressClick = false;
 let resizeObserver = null;
 let centeredFor = null;
+let nextK = null;
 
 const layout = computed(() =>
   chartState.status === 'loaded'
@@ -140,6 +153,20 @@ function edgeClass(kind) {
   return 'chart-edge';
 }
 
+/** Soft generation wash behind each row: sage/gold upward, moss at focus, rust below. */
+function bandClass(depth) {
+  if (depth === 0) {
+    return 'fill-moss-100';
+  }
+  if (depth === -1 || depth === -3) {
+    return 'fill-sage-100';
+  }
+  if (depth === -2 || depth === -4) {
+    return 'fill-gold-100';
+  }
+  return 'fill-rust-100';
+}
+
 function reducedMotion() {
   return window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false;
 }
@@ -162,7 +189,8 @@ function targetTransform(k) {
 }
 
 function initialScale() {
-  return Math.min(1, Math.max(0.5, (viewport.w || 800) / 1100));
+  // Fit the focus structure (four ancestor generations wide) into view.
+  return Math.min(0.85, Math.max(0.42, (viewport.w || 800) / 1900));
 }
 
 function applyTransform(target) {
@@ -182,15 +210,16 @@ function centerInstant() {
   centeredFor = chartState.focusId;
 }
 
-function recenter() {
-  const target = targetTransform(transform.k);
+function recenter(kTarget = transform.k) {
+  const target = targetTransform(kTarget);
   if (!selection) {
     applyTransform(target);
     return;
   }
   selection
     .transition()
-    .duration(reducedMotion() ? 0 : 600)
+    .duration(reducedMotion() ? 0 : 720)
+    .ease(easeBackOut)
     .call(zoomBehavior.transform, zoomIdentity.translate(target.x, target.y).scale(target.k));
   centeredFor = chartState.focusId;
 }
@@ -235,6 +264,9 @@ function onNodeSelect(payload) {
     return;
   }
   if (id !== chartState.focusId) {
+    // Gentle auto-zoom-in: recentring on a tapped person lifts a zoomed-out
+    // view closer to the person (issue #22 lively motion).
+    nextK = Math.max(transform.k, 0.9);
     setFocus(id);
   }
   openDrawer(id);
@@ -332,7 +364,11 @@ watch(
     if (centeredFor === null) {
       centerInstant();
     } else {
-      nextTick(recenter);
+      nextTick(() => {
+        const k = nextK ?? transform.k;
+        nextK = null;
+        recenter(k);
+      });
     }
     announceFocus();
     syncRoute();
@@ -361,9 +397,12 @@ onBeforeUnmount(() => {
 </script>
 
 <style>
-.drawer-enter-active,
+.drawer-enter-active {
+  transition: transform 340ms cubic-bezier(0.32, 0.72, 0.25, 1.15);
+}
+
 .drawer-leave-active {
-  transition: transform 250ms ease;
+  transition: transform 200ms ease-in;
 }
 
 .drawer-enter-from,
@@ -375,6 +414,13 @@ onBeforeUnmount(() => {
   .drawer-enter-from,
   .drawer-leave-to {
     transform: translateX(100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .drawer-enter-active,
+  .drawer-leave-active {
+    transition: none;
   }
 }
 </style>

@@ -1,21 +1,25 @@
 /**
  * Layout engine for the family chart: a custom, small, agent-legible layout
  * (issue #15). Fixed generation rows — ancestors above the focus person,
- * spouses beside, children below — with couples kept side by side and
- * orthogonal SVG connectors drawn beneath the HTML nodes.
+ * spouses beside, children and grandchildren below — with couples kept side
+ * by side and smooth bezier connectors drawn beneath the portrait-circle
+ * nodes (issue #22, warm album rework).
  *
  * Pure module over the slim tree payload; fully unit-tested.
  */
 
-export const NODE_W = 184;
-export const NODE_H = 74;
+export const NODE_W = 176;
+export const NODE_H = 110;
+export const CIRCLE = 64;
 export const STUB_W = 96;
-export const STUB_H = 40;
-export const ROW_GAP = 112;
-export const COUPLE_GAP = 26;
-export const CHILD_SPACING = NODE_W + 34;
-export const ANCESTOR_SPACING = 300;
-const PADDING = 140;
+export const STUB_H = 64;
+export const ROW_GAP = 118;
+export const COUPLE_GAP = 24;
+export const CHILD_SPACING = NODE_W + 24;
+export const GRANDCHILD_SPACING = NODE_W + 10;
+export const ANCESTOR_SPACING = 260;
+const PADDING = 150;
+const BAND_PAD = 26;
 
 function stub(person) {
   return Boolean(person?.l);
@@ -58,13 +62,15 @@ function familiesOfPerson(personId, families) {
   return out;
 }
 
-function elbow(x1, y1, x2, y2) {
+/** Smooth, hand-drawn-feel connector between a child top and a parent bottom. */
+function curve(x1, y1, x2, y2) {
   const midY = (y1 + y2) / 2;
-  return `M ${x1} ${y1} V ${midY} H ${x2} V ${y2}`;
+  return `M ${x1} ${y1} C ${x1} ${midY}, ${x2} ${midY}, ${x2} ${y2}`;
 }
 
 function coupleLine(left, right) {
-  return `M ${left.cx + left.w / 2} ${left.cy} H ${right.cx - right.w / 2}`;
+  const y = left.y + CIRCLE / 2;
+  return `M ${left.cx + CIRCLE / 2 + 4} ${y} H ${right.cx - CIRCLE / 2 - 4}`;
 }
 
 /**
@@ -72,11 +78,11 @@ function coupleLine(left, right) {
  *
  * @param {string} focusId focus person id
  * @param {object} tree slim tree: { people: Map, families: Map }
- * @param {object} [options] { generationsUp = 3 }
- * @returns {object|null} { nodes, edges, bounds, focusId } or null when the
- *   focus person is unknown.
+ * @param {object} [options] { generationsUp = 4 }
+ * @returns {object|null} { nodes, edges, bands, bounds, focusId } or null
+ *   when the focus person is unknown.
  */
-export function buildChartLayout(focusId, tree, { generationsUp = 3 } = {}) {
+export function buildChartLayout(focusId, tree, { generationsUp = 4 } = {}) {
   const focus = tree.people.get(focusId);
   if (!focus) {
     return null;
@@ -86,14 +92,23 @@ export function buildChartLayout(focusId, tree, { generationsUp = 3 } = {}) {
   const nodes = new Map();
   const edges = [];
 
-  function addNode(person, cx, cy, kind, extra = {}) {
+  function addNode(person, cx, cy, kind, depth, extra = {}) {
     const { w, h } = nodeSize(person);
-    const node = { id: person.i, person, cx, cy, w, h, kind, stub: stub(person), ...extra };
+    const node = { id: person.i, person, cx, cy, w, h, kind, depth, stub: stub(person), ...extra };
     nodes.set(person.i, node);
     return node;
   }
 
-  const focusNode = addNode(focus, 0, 0, 'focus');
+  function parentEdge(childNode, parentNode, kind) {
+    edges.push({
+      from: { x: childNode.cx, y: childNode.cy - childNode.h / 2 },
+      to: { x: parentNode.cx, y: parentNode.cy + parentNode.h / 2 },
+      type: 'curve',
+      kind,
+    });
+  }
+
+  const focusNode = addNode(focus, 0, 0, 'focus', 0);
 
   // --- Ancestors: binary slots, couples side by side (fixed rows above) ---
   const queue = [{ id: focusId, slot: 0, gen: 0 }];
@@ -121,23 +136,15 @@ export function buildChartLayout(focusId, tree, { generationsUp = 3 } = {}) {
             continue;
           }
           const parent = tree.people.get(parentId);
-          if (!parent) {
+          if (!parent || nodes.has(parentId)) {
             continue;
           }
           const cx = (parentSlot + 0.5 - 2 ** gen) * ANCESTOR_SPACING;
-          if (!nodes.has(parentId)) {
-            const node = addNode(parent, cx, rowY, 'ancestor', {
-              pedigree: link.pedigree,
-            });
-            queue.push({ id: parentId, slot: parentSlot, gen: gen + 1 });
-            const childNode = nodes.get(id);
-            edges.push({
-              from: { x: childNode.cx, y: childNode.cy - childNode.h / 2 },
-              to: { x: node.cx, y: node.cy + node.h / 2 },
-              type: 'elbow',
-              kind: link.pedigree === 'adopted' ? 'adopted' : 'parent',
-            });
-          }
+          const node = addNode(parent, cx, rowY, 'ancestor', -(gen + 1), {
+            pedigree: link.pedigree,
+          });
+          queue.push({ id: parentId, slot: parentSlot, gen: gen + 1 });
+          parentEdge(nodes.get(id), node, link.pedigree === 'adopted' ? 'adopted' : 'parent');
         }
       } else {
         // Additional parent families (adoption): park members to the right
@@ -153,16 +160,10 @@ export function buildChartLayout(focusId, tree, { generationsUp = 3 } = {}) {
           }
           const cx = (extraSlot + 0.5 - 2 ** gen) * ANCESTOR_SPACING;
           extraSlot += 1;
-          const node = addNode(parent, cx, rowY, 'ancestor', {
+          const node = addNode(parent, cx, rowY, 'ancestor', -(gen + 1), {
             pedigree: link.pedigree,
           });
-          const childNode = nodes.get(id);
-          edges.push({
-            from: { x: childNode.cx, y: childNode.cy - childNode.h / 2 },
-            to: { x: node.cx, y: node.cy + node.h / 2 },
-            type: 'elbow',
-            kind: 'adopted',
-          });
+          parentEdge(nodes.get(id), node, 'adopted');
         }
         extrasPerGen.set(gen + 1, extraSlot);
       }
@@ -179,7 +180,7 @@ export function buildChartLayout(focusId, tree, { generationsUp = 3 } = {}) {
       const side = index % 2 === 0 ? 1 : -1;
       const rank = Math.floor(index / 2) + 1;
       const cx = side * rank * (NODE_W + COUPLE_GAP);
-      const spouseNode = addNode(spouse, cx, 0, 'spouse');
+      const spouseNode = addNode(spouse, cx, 0, 'spouse', 0);
       if (side > 0) {
         edges.push({ from: focusNode, to: spouseNode, type: 'couple', kind: 'couple' });
         familyAnchors.push({ family, anchor: (focusNode.cx + spouseNode.cx) / 2 });
@@ -188,7 +189,6 @@ export function buildChartLayout(focusId, tree, { generationsUp = 3 } = {}) {
         familyAnchors.push({ family, anchor: (spouseNode.cx + focusNode.cx) / 2 });
       }
     } else if (spouseId && nodes.has(spouseId)) {
-      // Spouse already on the canvas (rare): anchor at the midpoint.
       const existing = nodes.get(spouseId);
       familyAnchors.push({ family, anchor: (focusNode.cx + existing.cx) / 2 });
     } else {
@@ -209,20 +209,22 @@ export function buildChartLayout(focusId, tree, { generationsUp = 3 } = {}) {
     return (ya ?? '9999') < (yb ?? '9999') ? -1 : 1;
   });
   const childRowY = NODE_H + ROW_GAP;
+  const childNodes = [];
   allChildren.forEach((childLink, index) => {
     const child = tree.people.get(childLink.i);
     if (!child || nodes.has(childLink.i)) {
       return;
     }
     const cx = (index - (allChildren.length - 1) / 2) * CHILD_SPACING;
-    const childNode = addNode(child, cx, childRowY, 'child', { pedigree: childLink.p });
+    const childNode = addNode(child, cx, childRowY, 'child', 1, { pedigree: childLink.p });
+    childNodes.push(childNode);
     const anchor =
       familyAnchors.find(({ family }) => family.c.some((c) => c.i === childLink.i))?.anchor ??
       focusNode.cx;
     edges.push({
-      from: { x: anchor, y: NODE_H / 2 },
+      from: { x: anchor, y: focusNode.cy + focusNode.h / 2 },
       to: { x: childNode.cx, y: childNode.cy - childNode.h / 2 },
-      type: 'elbow',
+      type: 'curve',
       kind: childLink.p === 'adopted' ? 'adopted' : 'parent',
     });
     // The child's own first spouse, beside them.
@@ -231,16 +233,93 @@ export function buildChartLayout(focusId, tree, { generationsUp = 3 } = {}) {
       childSpouseFamilies.length > 0 ? spouseOf(childSpouseFamilies[0], childLink.i) : null;
     const childSpouse = firstSpouseId ? tree.people.get(firstSpouseId) : null;
     if (childSpouse && !nodes.has(firstSpouseId)) {
-      const spouseNode = addNode(childSpouse, cx + NODE_W + COUPLE_GAP, childRowY, 'child-spouse');
+      const spouseNode = addNode(
+        childSpouse,
+        cx + NODE_W + COUPLE_GAP,
+        childRowY,
+        'child-spouse',
+        1,
+      );
       edges.push({ from: childNode, to: spouseNode, type: 'couple', kind: 'couple' });
     }
   });
 
+  // --- Grandchildren: a second row below, centered on the focus ---
+  const grandchildren = [];
+  for (const childNode of childNodes) {
+    for (const family of familiesOfPerson(childNode.id, tree.families)) {
+      for (const child of family.c) {
+        if (!nodes.has(child.i)) {
+          grandchildren.push(child);
+        }
+      }
+    }
+  }
+  grandchildren.sort((a, b) => {
+    const ya = tree.people.get(a.i)?.y;
+    const yb = tree.people.get(b.i)?.y;
+    return (ya ?? '9999') < (yb ?? '9999') ? -1 : 1;
+  });
+  const grandchildRowY = 2 * (NODE_H + ROW_GAP);
+  const grandchildParents = new Map();
+  for (const childNode of childNodes) {
+    for (const family of familiesOfPerson(childNode.id, tree.families)) {
+      for (const child of family.c) {
+        grandchildParents.set(child.i, childNode);
+      }
+    }
+  }
+  grandchildren.forEach((childLink, index) => {
+    const grandchild = tree.people.get(childLink.i);
+    if (!grandchild) {
+      return;
+    }
+    const cx = (index - (grandchildren.length - 1) / 2) * GRANDCHILD_SPACING;
+    const node = addNode(grandchild, cx, grandchildRowY, 'grandchild', 2);
+    const parentNode = grandchildParents.get(childLink.i);
+    if (parentNode) {
+      parentEdge(parentNode, node, childLink.p === 'adopted' ? 'adopted' : 'parent');
+    }
+  });
+
+  // --- Generation bands: soft color washes behind each row ---
+  const rowsByDepth = new Map();
+  for (const node of nodes.values()) {
+    const rows = rowsByDepth.get(node.depth) ?? [];
+    rows.push(node);
+    rowsByDepth.set(node.depth, rows);
+  }
+  const bands = [...rowsByDepth.entries()].map(([depth, rowNodes]) => {
+    const minX = Math.min(...rowNodes.map((n) => n.cx - n.w / 2));
+    const maxX = Math.max(...rowNodes.map((n) => n.cx + n.w / 2));
+    const minY = Math.min(...rowNodes.map((n) => n.cy - n.h / 2));
+    const maxY = Math.max(...rowNodes.map((n) => n.cy + n.h / 2));
+    return {
+      depth,
+      x: minX - BAND_PAD,
+      y: minY - BAND_PAD * 0.6,
+      width: maxX - minX + 2 * BAND_PAD,
+      height: maxY - minY + 1.2 * BAND_PAD,
+    };
+  });
+
   // --- Normalize into non-negative coordinates and emit path strings ---
-  const minX = Math.min(...[...nodes.values()].map((n) => n.cx - n.w / 2)) - PADDING;
-  const minY = Math.min(...[...nodes.values()].map((n) => n.cy - n.h / 2)) - PADDING;
-  const maxX = Math.max(...[...nodes.values()].map((n) => n.cx + n.w / 2)) + PADDING;
-  const maxY = Math.max(...[...nodes.values()].map((n) => n.cy + n.h / 2)) + PADDING;
+  const allRects = [
+    ...[...nodes.values()].map((n) => ({ x1: n.cx - n.w / 2, y1: n.cy - n.h / 2 })),
+    ...bands.map((band) => ({ x1: band.x, y1: band.y })),
+  ];
+  const minX = Math.min(...allRects.map((r) => r.x1)) - PADDING;
+  const minY = Math.min(...allRects.map((r) => r.y1)) - PADDING;
+  const maxX =
+    Math.max(
+      ...[...nodes.values()].map((n) => n.cx + n.w / 2),
+      ...bands.map((b) => b.x + b.width),
+    ) + PADDING;
+  const maxY =
+    Math.max(
+      ...[...nodes.values()].map((n) => n.cy + n.h / 2),
+      ...bands.map((b) => b.y + b.height),
+    ) + PADDING;
   const shiftX = -minX;
   const shiftY = -minY;
 
@@ -260,7 +339,7 @@ export function buildChartLayout(focusId, tree, { generationsUp = 3 } = {}) {
         return { d: coupleLine(left, right), kind: edge.kind };
       }
       return {
-        d: elbow(
+        d: curve(
           edge.from.x + shiftX,
           edge.from.y + shiftY,
           edge.to.x + shiftX,
@@ -270,11 +349,13 @@ export function buildChartLayout(focusId, tree, { generationsUp = 3 } = {}) {
       };
     })
     .filter((edge) => Boolean(edge.d));
+  const outBands = bands.map((band) => ({ ...band, x: band.x + shiftX, y: band.y + shiftY }));
 
   return {
     focusId,
     nodes: outNodes,
     edges: outEdges,
+    bands: outBands,
     bounds: { width: maxX - minX + 2 * PADDING, height: maxY - minY + 2 * PADDING },
   };
 }

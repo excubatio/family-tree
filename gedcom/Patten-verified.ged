@@ -6826,7 +6826,7 @@
 2 PAGE 1900 US census, Danielsville District, Madison Co., GA, ED 64, sheet 14, dwelling 271: David N head; Emma F wife; Otho S Son; Jessie B Son; daughter born Mar 1886; Henry G Son; archive Patten_David-Newton_1851_1836722160/record-7602-54655337.jpg
 1 CHIL @I_LOU_1@
 1 SOUR @S_LOU_2@
-2 PAGE 1900 US census, Georgia, Madison County, Danielsville District, ED 64, sheet 14B, dwelling 271, family 272, line 77: "Lue E" / "Lou E" Patten, daughter, born Mch 1886, age 14, born Georgia; child of
+2 PAGE 1900 US census, Georgia, Madison County, Danielsville District, ED 64, sheet 14B, dwelling 271, family 272, line 77: "Lue E" / "Lou E" Patten, daughter, born Mch 1886, age 14, born Georgia; child of 
 3 CONC David N. Patten (head, born Mch 1851) and Emma F. Patten (wife, born Feb 1853). FamilySearch https://www.familysearch.org/ark:/61903/1:1:M3JJ-TDR; image https://www.familysearch.org/ark:/61903/3:1:S3HT-DYMS-VQL (image read)
 2 NOTE Index misread: FamilySearch indexed this person as "June E Patton"; the census image reads Lue E / Lou E.
 0 @F203@ FAM
@@ -7353,17 +7353,17 @@
 0 @S_ARCH_PAT_25@ SOUR
 1 TITL Newspaper obituary clipping in [Private] Ancestry archive gallery (Image verified)
 1 PUBL South Amboy/Perth Amboy newspaper clipping (Aug 25, 1924) in Ancestry archive
-0 @I_PRIV_009@ INDI
+0 @I_PRIV_008@ INDI
 1 NAME Living /Private/
 1 SEX M
 1 FAMS @F_PAT_BARRY@
-0 @I_PRIV_008@ INDI
+0 @I_PRIV_007@ INDI
 1 NAME Living /Private/
 1 SEX F
 1 FAMS @F_PAT_BARRY@
 0 @F_PAT_BARRY@ FAM
-1 HUSB @I_PRIV_009@
-1 WIFE @I_PRIV_008@
+1 HUSB @I_PRIV_008@
+1 WIFE @I_PRIV_007@
 1 CHIL @I27574792139@
 0 @S_GEN_NLI@ SOUR
 1 TITL National Library of Ireland, Catholic Parish Registers
@@ -8966,19 +8966,19 @@
 2 SOUR @S_GEN_USCENS@
 3 PAGE 1920 US census, Danielsville District, Madison Co., GA, ED 81, dwelling 43: Patten J D, head, 41; Evie, wife, 33; Tulin, Son, 9; Carice, Son, 7; Allen, Son, 3; Lee Roy, Son, 2; archive
 4 CONC Patten_James-David-Sr_1878_1836664142/record-6061-71062966.jpg (image read)
-0 @I_PRIV_004@ INDI
+0 @I_PRIV_003@ INDI
 1 NAME Living /Private/
 1 SEX M
 1 FAMS @F_PATN_1@
-0 @I_PRIV_005@ INDI
+0 @I_PRIV_004@ INDI
 1 NAME Living /Private/
 1 SEX F
 1 FAMS @F_PATN_1@
-0 @I_PRIV_006@ INDI
+0 @I_PRIV_005@ INDI
 1 NAME Living /Private/
 1 SEX M
 1 FAMS @F_PATN_2@
-0 @I_PRIV_007@ INDI
+0 @I_PRIV_006@ INDI
 1 NAME Living /Private/
 1 SEX F
 1 FAMS @F_PATN_2@
@@ -9364,12 +9364,12 @@
 3 PAGE 1880 US census, 215th District Brookline, Madison Co., GA, ED 71, page 26, dwelling 193: Loftis William F, 53, head; Elizabeth, wife, 45; Catherine, Mother, 80; Laura L, Daughter, 15; George W, Son, 13; Mary E, Daughter, 11; James W,
 4 CONC Son, 8; Thomas E, Son, 5; John A, Son, 2; archive Loftis_William-F._1828_162132926465/record-6742-8800288.jpg (image read)
 0 @F_PATN_1@ FAM
-1 HUSB @I_PRIV_004@
-1 WIFE @I_PRIV_005@
+1 HUSB @I_PRIV_003@
+1 WIFE @I_PRIV_004@
 1 CHIL @I_PAT_WMC@
 0 @F_PATN_2@ FAM
-1 HUSB @I_PRIV_006@
-1 WIFE @I_PRIV_007@
+1 HUSB @I_PRIV_005@
+1 WIFE @I_PRIV_006@
 1 CHIL @I_PAT_NARC@
 0 @F_PATN_3@ FAM
 1 WIFE @I_PATN_18@
@@ -9593,33 +9593,33 @@
 2 GIVN Lou Emma
 2 SURN Patten
 2 SOUR @S_LOU_1@
-3 PAGE Find a Grave Index, FamilySearch; memorial 50906976: "Lou Emma Patten Carithers", born 2 Mar 1886, died 29 Jun 1911, buried New Hope Presbyterian Church Cemetery, Paoli, Madison County, Georgia.
+3 PAGE Find a Grave Index, FamilySearch; memorial 50906976: "Lou Emma Patten Carithers", born 2 Mar 1886, died 29 Jun 1911, buried New Hope Presbyterian Church Cemetery, Paoli, Madison County, Georgia. 
 4 CONC https://www.familysearch.org/ark:/61903/1:1:QVKK-3Z6J
 2 SOUR @S_LOU_2@
-3 PAGE 1900 US census, Georgia, Madison County, Danielsville District, ED 64, sheet 14B, dwelling 271, family 272, line 77: "Lue E" / "Lou E" Patten, daughter, born Mch 1886, age 14, born Georgia; child of
+3 PAGE 1900 US census, Georgia, Madison County, Danielsville District, ED 64, sheet 14B, dwelling 271, family 272, line 77: "Lue E" / "Lou E" Patten, daughter, born Mch 1886, age 14, born Georgia; child of 
 4 CONC David N. Patten (head, born Mch 1851) and Emma F. Patten (wife, born Feb 1853). FamilySearch https://www.familysearch.org/ark:/61903/1:1:M3JJ-TDR; image https://www.familysearch.org/ark:/61903/3:1:S3HT-DYMS-VQL (image read)
 3 NOTE Index misread: FamilySearch indexed this person as "June E Patton"; the census image reads Lue E / Lou E.
 2 SOUR @S_LOU_4@
-3 PAGE United States, Social Security Numerical Identification Files (NUMIDENT), 1936-2007, FamilySearch; Estelle Carithers Smith, born 5 Jun 1910, Danielsville, Georgia; father [Private]; motherEmma L Patto
-4 CONC n. https://www.familysearch.org/ark:/61903/1:1:6KSV-8LSN. Supports the marriage of [Private] and Lou Emma Patten and identifies Lou Emma.
+3 PAGE United States, Social Security Numerical Identification Files (NUMIDENT), 1936-2007, FamilySearch; Estelle Carithers Smith, born 5 Jun 1910, Danielsville, Georgia; father Dallas Carithers; mother 
+4 CONC Emma L Patton. https://www.familysearch.org/ark:/61903/1:1:6KSV-8LSN. Supports the marriage of Dallas R. Carithers and Lou Emma Patten and identifies Lou Emma.
 1 NAME Lou Emma /Carithers/
 2 TYPE married
 2 GIVN Lou Emma
 2 SURN Carithers
 2 SOUR @S_LOU_1@
-3 PAGE Find a Grave Index, FamilySearch; memorial 50906976: "Lou Emma Patten Carithers", born 2 Mar 1886, died 29 Jun 1911, buried New Hope Presbyterian Church Cemetery, Paoli, Madison County, Georgia.
+3 PAGE Find a Grave Index, FamilySearch; memorial 50906976: "Lou Emma Patten Carithers", born 2 Mar 1886, died 29 Jun 1911, buried New Hope Presbyterian Church Cemetery, Paoli, Madison County, Georgia. 
 4 CONC https://www.familysearch.org/ark:/61903/1:1:QVKK-3Z6J
 2 SOUR @S_LOU_3@
-3 PAGE 1910 US census, Madison County, Georgia, 204 Danielsville district, lines 58-59: Dallas R Carithers, head, 20, first marriage; Emma, wife, 24, married 1 year, 0 children, born Georgia. FamilySearch
+3 PAGE 1910 US census, Madison County, Georgia, 204 Danielsville district, lines 58-59: Dallas R Carithers, head, 20, first marriage; Emma, wife, 24, married 1 year, 0 children, born Georgia. FamilySearch 
 4 CONC https://www.familysearch.org/ark:/61903/1:1:ML2P-R4T; image https://www.familysearch.org/ark:/61903/3:1:33SQ-GRJR-FD7 (image read)
 2 SOUR @S_LOU_4@
-3 PAGE United States, Social Security Numerical Identification Files (NUMIDENT), 1936-2007, FamilySearch; Estelle Carithers Smith, born 5 Jun 1910, Danielsville, Georgia; father [Private]; motherEmma L Patto
-4 CONC n. https://www.familysearch.org/ark:/61903/1:1:6KSV-8LSN. Supports the marriage of [Private] and Lou Emma Patten and identifies Lou Emma.
+3 PAGE United States, Social Security Numerical Identification Files (NUMIDENT), 1936-2007, FamilySearch; Estelle Carithers Smith, born 5 Jun 1910, Danielsville, Georgia; father Dallas Carithers; mother 
+4 CONC Emma L Patton. https://www.familysearch.org/ark:/61903/1:1:6KSV-8LSN. Supports the marriage of Dallas R. Carithers and Lou Emma Patten and identifies Lou Emma.
 1 SEX F
 1 FAMC @F202@
 2 PEDI birth
 2 SOUR @S_LOU_2@
-3 PAGE 1900 US census, Georgia, Madison County, Danielsville District, ED 64, sheet 14B, dwelling 271, family 272, line 77: "Lue E" / "Lou E" Patten, daughter, born Mch 1886, age 14, born Georgia; child of
+3 PAGE 1900 US census, Georgia, Madison County, Danielsville District, ED 64, sheet 14B, dwelling 271, family 272, line 77: "Lue E" / "Lou E" Patten, daughter, born Mch 1886, age 14, born Georgia; child of 
 4 CONC David N. Patten (head, born Mch 1851) and Emma F. Patten (wife, born Feb 1853). FamilySearch https://www.familysearch.org/ark:/61903/1:1:M3JJ-TDR; image https://www.familysearch.org/ark:/61903/3:1:S3HT-DYMS-VQL (image read)
 3 NOTE Index misread: FamilySearch indexed this person as "June E Patton"; the census image reads Lue E / Lou E.
 1 FAMS @F_LOU_1@
@@ -9627,10 +9627,10 @@
 2 DATE 2 MAR 1886
 2 PLAC Georgia, USA
 2 SOUR @S_LOU_1@
-3 PAGE Find a Grave Index, FamilySearch; memorial 50906976: "Lou Emma Patten Carithers", born 2 Mar 1886, died 29 Jun 1911, buried New Hope Presbyterian Church Cemetery, Paoli, Madison County, Georgia.
+3 PAGE Find a Grave Index, FamilySearch; memorial 50906976: "Lou Emma Patten Carithers", born 2 Mar 1886, died 29 Jun 1911, buried New Hope Presbyterian Church Cemetery, Paoli, Madison County, Georgia. 
 4 CONC https://www.familysearch.org/ark:/61903/1:1:QVKK-3Z6J
 2 SOUR @S_LOU_2@
-3 PAGE 1900 US census, Georgia, Madison County, Danielsville District, ED 64, sheet 14B, dwelling 271, family 272, line 77: "Lue E" / "Lou E" Patten, daughter, born Mch 1886, age 14, born Georgia; child of
+3 PAGE 1900 US census, Georgia, Madison County, Danielsville District, ED 64, sheet 14B, dwelling 271, family 272, line 77: "Lue E" / "Lou E" Patten, daughter, born Mch 1886, age 14, born Georgia; child of 
 4 CONC David N. Patten (head, born Mch 1851) and Emma F. Patten (wife, born Feb 1853). FamilySearch https://www.familysearch.org/ark:/61903/1:1:M3JJ-TDR; image https://www.familysearch.org/ark:/61903/3:1:S3HT-DYMS-VQL (image read)
 3 NOTE Index misread: FamilySearch indexed this person as "June E Patton"; the census image reads Lue E / Lou E.
 2 NOTE The 1900 census gives her birthplace as Georgia, where her family lived in Madison County in 1900. Neither cited record states the county of her birth.
@@ -9638,33 +9638,78 @@
 2 DATE 1900
 2 PLAC Danielsville District, Madison County, Georgia, USA
 2 SOUR @S_LOU_2@
-3 PAGE 1900 US census, Georgia, Madison County, Danielsville District, ED 64, sheet 14B, dwelling 271, family 272, line 77: "Lue E" / "Lou E" Patten, daughter, born Mch 1886, age 14, born Georgia; child of
+3 PAGE 1900 US census, Georgia, Madison County, Danielsville District, ED 64, sheet 14B, dwelling 271, family 272, line 77: "Lue E" / "Lou E" Patten, daughter, born Mch 1886, age 14, born Georgia; child of 
 4 CONC David N. Patten (head, born Mch 1851) and Emma F. Patten (wife, born Feb 1853). FamilySearch https://www.familysearch.org/ark:/61903/1:1:M3JJ-TDR; image https://www.familysearch.org/ark:/61903/3:1:S3HT-DYMS-VQL (image read)
 3 NOTE Index misread: FamilySearch indexed this person as "June E Patton"; the census image reads Lue E / Lou E.
 1 RESI
 2 DATE 1910
 2 PLAC 204 Danielsville district, Madison County, Georgia, USA
 2 SOUR @S_LOU_3@
-3 PAGE 1910 US census, Madison County, Georgia, 204 Danielsville district, lines 58-59: Dallas R Carithers, head, 20, first marriage; Emma, wife, 24, married 1 year, 0 children, born Georgia. FamilySearch
+3 PAGE 1910 US census, Madison County, Georgia, 204 Danielsville district, lines 58-59: Dallas R Carithers, head, 20, first marriage; Emma, wife, 24, married 1 year, 0 children, born Georgia. FamilySearch 
 4 CONC https://www.familysearch.org/ark:/61903/1:1:ML2P-R4T; image https://www.familysearch.org/ark:/61903/3:1:33SQ-GRJR-FD7 (image read)
 1 DEAT
 2 DATE 29 JUN 1911
 2 SOUR @S_LOU_1@
-3 PAGE Find a Grave Index, FamilySearch; memorial 50906976: "Lou Emma Patten Carithers", born 2 Mar 1886, died 29 Jun 1911, buried New Hope Presbyterian Church Cemetery, Paoli, Madison County, Georgia.
+3 PAGE Find a Grave Index, FamilySearch; memorial 50906976: "Lou Emma Patten Carithers", born 2 Mar 1886, died 29 Jun 1911, buried New Hope Presbyterian Church Cemetery, Paoli, Madison County, Georgia. 
 4 CONC https://www.familysearch.org/ark:/61903/1:1:QVKK-3Z6J
 1 BURI
 2 PLAC New Hope Presbyterian Church Cemetery, Paoli, Madison County, Georgia
 2 SOUR @S_LOU_1@
-3 PAGE Find a Grave Index, FamilySearch; memorial 50906976: "Lou Emma Patten Carithers", born 2 Mar 1886, died 29 Jun 1911, buried New Hope Presbyterian Church Cemetery, Paoli, Madison County, Georgia.
+3 PAGE Find a Grave Index, FamilySearch; memorial 50906976: "Lou Emma Patten Carithers", born 2 Mar 1886, died 29 Jun 1911, buried New Hope Presbyterian Church Cemetery, Paoli, Madison County, Georgia. 
 4 CONC https://www.familysearch.org/ark:/61903/1:1:QVKK-3Z6J
 1 SOUR @S_LOU_4@
-2 PAGE United States, Social Security Numerical Identification Files (NUMIDENT), 1936-2007, FamilySearch; Estelle Carithers Smith, born 5 Jun 1910, Danielsville, Georgia; father [Private]; motherEmma L Patto
-3 CONC n. https://www.familysearch.org/ark:/61903/1:1:6KSV-8LSN. Supports the marriage of [Private] and Lou Emma Patten and identifies Lou Emma.
-0 @I_PRIV_003@ INDI
-1 NAME Living /Private/
+2 PAGE United States, Social Security Numerical Identification Files (NUMIDENT), 1936-2007, FamilySearch; Estelle Carithers Smith, born 5 Jun 1910, Danielsville, Georgia; father Dallas Carithers; mother 
+3 CONC Emma L Patton. https://www.familysearch.org/ark:/61903/1:1:6KSV-8LSN. Supports the marriage of Dallas R. Carithers and Lou Emma Patten and identifies Lou Emma.
+0 @I_LOU_2@ INDI
+1 NAME Dallas R. /Carithers/
+2 GIVN Dallas R.
+2 SURN Carithers
+2 SOUR @S_LOU_3@
+3 PAGE 1910 US census, Madison County, Georgia, 204 Danielsville district, lines 58-59: Dallas R Carithers, head, 20, first marriage; Emma, wife, 24, married 1 year, 0 children, born Georgia. FamilySearch 
+4 CONC https://www.familysearch.org/ark:/61903/1:1:ML2P-R4T; image https://www.familysearch.org/ark:/61903/3:1:33SQ-GRJR-FD7 (image read)
+2 SOUR @S_LOU_4@
+3 PAGE United States, Social Security Numerical Identification Files (NUMIDENT), 1936-2007, FamilySearch; Estelle Carithers Smith, born 5 Jun 1910, Danielsville, Georgia; father Dallas Carithers; mother 
+4 CONC Emma L Patton. https://www.familysearch.org/ark:/61903/1:1:6KSV-8LSN. Supports the marriage of Dallas R. Carithers and Lou Emma Patten and identifies Lou Emma.
 1 SEX M
 1 FAMS @F_LOU_1@
+1 BIRT
+2 DATE ABT 1890
+2 NOTE Estimated from his age, 20, in the 1910 census.
+2 SOUR @S_LOU_3@
+3 PAGE 1910 US census, Madison County, Georgia, 204 Danielsville district, lines 58-59: Dallas R Carithers, head, 20, first marriage; Emma, wife, 24, married 1 year, 0 children, born Georgia. FamilySearch 
+4 CONC https://www.familysearch.org/ark:/61903/1:1:ML2P-R4T; image https://www.familysearch.org/ark:/61903/3:1:33SQ-GRJR-FD7 (image read)
+1 RESI
+2 DATE 1910
+2 PLAC 204 Danielsville district, Madison County, Georgia, USA
+2 SOUR @S_LOU_3@
+3 PAGE 1910 US census, Madison County, Georgia, 204 Danielsville district, lines 58-59: Dallas R Carithers, head, 20, first marriage; Emma, wife, 24, married 1 year, 0 children, born Georgia. FamilySearch 
+4 CONC https://www.familysearch.org/ark:/61903/1:1:ML2P-R4T; image https://www.familysearch.org/ark:/61903/3:1:33SQ-GRJR-FD7 (image read)
+1 SOUR @S_LOU_3@
+2 PAGE 1910 US census, Madison County, Georgia, 204 Danielsville district, lines 58-59: Dallas R Carithers, head, 20, first marriage; Emma, wife, 24, married 1 year, 0 children, born Georgia. FamilySearch 
+3 CONC https://www.familysearch.org/ark:/61903/1:1:ML2P-R4T; image https://www.familysearch.org/ark:/61903/3:1:33SQ-GRJR-FD7 (image read)
+1 SOUR @S_LOU_4@
+2 PAGE United States, Social Security Numerical Identification Files (NUMIDENT), 1936-2007, FamilySearch; Estelle Carithers Smith, born 5 Jun 1910, Danielsville, Georgia; father Dallas Carithers; mother 
+3 CONC Emma L Patton. https://www.familysearch.org/ark:/61903/1:1:6KSV-8LSN. Supports the marriage of Dallas R. Carithers and Lou Emma Patten and identifies Lou Emma.
+1 NOTE FLAGGED possible duplicate (2026-12-31): Dallas R. Carithers, age 20 in the 1910 census of the 204 Danielsville district, may be the same man as Dallis Carithers (I_PATN_16), born Feb 1890 to Walton 
+2 CONC M and Narcissus Carothers in Danielsville District according to the 1900 census. No cited record proves they are the same person; the records are kept separate pending verification.
+2 SOUR @S_LOU_3@
+3 PAGE 1910 US census, Madison County, Georgia, 204 Danielsville district, lines 58-59: Dallas R Carithers, head, 20, first marriage; Emma, wife, 24, married 1 year, 0 children, born Georgia. FamilySearch 
+4 CONC https://www.familysearch.org/ark:/61903/1:1:ML2P-R4T; image https://www.familysearch.org/ark:/61903/3:1:33SQ-GRJR-FD7 (image read)
 0 @F_LOU_1@ FAM
-1 HUSB @I_PRIV_003@
+1 HUSB @I_LOU_2@
 1 WIFE @I_LOU_1@
+1 MARR
+2 NOTE Married about 1909, according to the 1910 census, which records Emma as married for 1 year and Dallas as in his first marriage. No Madison County marriage record has been found yet.
+2 SOUR @S_LOU_3@
+3 PAGE 1910 US census, Madison County, Georgia, 204 Danielsville district, lines 58-59: Dallas R Carithers, head, 20, first marriage; Emma, wife, 24, married 1 year, 0 children, born Georgia. FamilySearch 
+4 CONC https://www.familysearch.org/ark:/61903/1:1:ML2P-R4T; image https://www.familysearch.org/ark:/61903/3:1:33SQ-GRJR-FD7 (image read)
+2 SOUR @S_LOU_4@
+3 PAGE United States, Social Security Numerical Identification Files (NUMIDENT), 1936-2007, FamilySearch; Estelle Carithers Smith, born 5 Jun 1910, Danielsville, Georgia; father Dallas Carithers; mother 
+4 CONC Emma L Patton. https://www.familysearch.org/ark:/61903/1:1:6KSV-8LSN. Supports the marriage of Dallas R. Carithers and Lou Emma Patten and identifies Lou Emma.
+1 SOUR @S_LOU_3@
+2 PAGE 1910 US census, Madison County, Georgia, 204 Danielsville district, lines 58-59: Dallas R Carithers, head, 20, first marriage; Emma, wife, 24, married 1 year, 0 children, born Georgia. FamilySearch 
+3 CONC https://www.familysearch.org/ark:/61903/1:1:ML2P-R4T; image https://www.familysearch.org/ark:/61903/3:1:33SQ-GRJR-FD7 (image read)
+1 SOUR @S_LOU_4@
+2 PAGE United States, Social Security Numerical Identification Files (NUMIDENT), 1936-2007, FamilySearch; Estelle Carithers Smith, born 5 Jun 1910, Danielsville, Georgia; father Dallas Carithers; mother 
+3 CONC Emma L Patton. https://www.familysearch.org/ark:/61903/1:1:6KSV-8LSN. Supports the marriage of Dallas R. Carithers and Lou Emma Patten and identifies Lou Emma.
 0 TRLR

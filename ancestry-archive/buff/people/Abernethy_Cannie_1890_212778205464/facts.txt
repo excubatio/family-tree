@@ -1,0 +1,340 @@
+Name: Cannie Abernethy
+Person ID: 212778205464
+URL: https://www.ancestry.com/family-tree/person/tree/169989641/person/212778205464/facts
+
+Facts page:
+Find in tree
+Tree rating8.9IdeasToolsEdit
+Cannie Abernethy
+
+BIRTH 1890 • North Carolina
+
+DEATH 7 JULY 1973 • Charlotte, Mecklenburg County, NC., North Carolina, USA
+
+great-grandauntAdd tags
+Hints11Search
+FactsGalleryLifeStory
+Skip to sources
+FilterAdd
+Timeline
+
+1890
+Age 0
+(AGE)
+
+Select fact
+Birth
+
+1890 • North Carolina
+
+Description
+3 sources
+
+1892
+Age
+2
+
+Birth of brother Walter Abernethy (1892–1970)
+
+1892 • North Carolina
+
+1893
+Age
+3
+
+Birth of sibling Annie Bernice Litaker (1893–1942)
+
+30 September 1893 • Gaston County, North Carolina, United States of America
+
+1895
+Age
+5
+
+Birth of sister Mary Eva Long (1895–1969)
+
+21 November 1895
+
+1896
+Age
+6
+
+Birth of brother Lawrence Coleman Abernathy (1896–1919)
+
+29 May 1896 • Gaston Co
+
+1897
+Age
+7
+
+Birth of sister Annie Bernice Abernathy (1897–1942)
+
+29 September 1897
+
+1898
+Age
+8
+
+Birth of half-sister Burnice Abernethy (1898–)
+
+1898 • North Carolina
+
+1899
+Age
+9
+
+Birth of brother Ernest Abernethy (1899–1906)
+
+Mar 1899 • North Carolina, USA
+
+1900
+Age
+10
+
+Birth of sister Virginia Lillian Jennie (Lineberger) Abernathy (1900–1947)
+
+21 December 1900 • Greenville, Greenville, South Carolina, USA
+
+1900
+Age
+10
+
+Select fact
+Residence
+
+1900 • Stanley, Gaston, North Carolina, USA
+
+Marital Status: Single; Relation to Head of House: Daughter
+
+1 source
+
+1902
+Age
+12
+
+Death of father Elijah Hill Abernethy (1865–1902)
+
+11 May 1902
+
+1903
+Age
+13
+
+Birth of sister Ruby Hill Abernathy (1903–1955)
+
+6 Jan 1903 • Lincoln, North Carolina, United States
+
+1906
+Age
+16
+
+Death of brother Ernest Abernethy (1899–1906)
+
+16 August 1906
+
+1910
+Age
+20
+
+Select fact
+Residence
+
+1910 • Dallas, Gaston, North Carolina, USA
+
+Occupation: Spooler; Marital Status: Single; Relation to Head of House: Daughter
+
+1 source
+Possible marriage records
+Hints
+Close
+
+1919
+Age
+29
+
+Death of brother Lawrence Coleman Abernathy (1896–1919)
+
+13 Oct 1919 • Dallas, Gaston, North Carolina
+
+1942
+Age
+52
+
+Death of sibling Annie Bernice Litaker (1893–1942)
+
+1 January 1942 • Asheville, Buncombe County, North Carolina, United States of America
+
+1942
+Age
+52
+
+Death of sister Annie Bernice Abernathy (1897–1942)
+
+1 January 1942 • Charlotte, Mecklen, North Carolina, USA
+
+1946
+Age
+56
+
+Death of mother Mary Ida Lineberger (1869–1946)
+
+10 July 1946 • Charlotte, Mecklenburg County, North Carolina, United States of America
+
+1947
+Age
+57
+
+Death of sister Virginia Lillian Jennie (Lineberger) Abernathy (1900–1947)
+
+1947 • Jacksonville, Duval, Florida, USA
+
+1955
+Age
+65
+
+Death of sister Ruby Hill Abernathy (1903–1955)
+
+26 Apr 1955 • Charlotte, Mecklenburg, North Carolina, USA
+
+1969
+Age
+79
+
+Death of sister Mary Eva Long (1895–1969)
+
+5 January 1969
+
+1970
+Age
+80
+
+Death of brother Walter Abernethy (1892–1970)
+
+15 March 1970 • Lincolnton, Lincoln County, North Carolina, United States of America
+
+1973
+Age
+83
+
+Death of sister Margaret Connie Abernathy (1889–1973)
+
+7 July 1973 • Charlotte, Mecklenburg County, North Carolina, United States of America
+
+1973
+Age
+83
+
+Select fact
+Death
+
+7 July 1973 • Charlotte, Mecklenburg County, NC., North Carolina, USA
+
+1 source
+Add fact
+Skip to family
+Add
+Sources
+Ancestry Sources
+Select source
+
+1900 United States Federal Census
+
+Select source
+
+1910 United States Federal Census
+
+Select source
+
+Geneanet Community Trees Index
+
+Select source
+
+U.S., Family History Books
+
+Search on Ancestry
+Add source
+Add web link
+Skip to facts
+Add
+Relationships
+Parents
+Elijah Hill Abernethy
+
+1865–1902
+
+Mary Ida Lineberger
+
+1869–1946
+
+Siblings
+Spouse
+Add spouse
+Add family
+
+Events and source citations from the Ancestry GEDCOM export (2026-12-31):
+  NAME: Cannie /Abernethy/
+    GIVN: Cannie
+    SURN: Abernethy
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Stanley, Gaston, North Carolina; Roll: 1196; Page: 7; Enumeration District: 0081
+      _APID: 1,7602::57085143
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Dallas, Gaston, North Carolina; Roll: T624_1112; Page: 18b; Enumeration District: 0055; FHL microfilm: 1375125
+      _APID: 1,7884::178779469
+    SOUR: Geneanet Community Trees Index @S680867783@
+      DATA: 
+        WWW: https://gw.geneanet.org/pattycate2022?n=abernathy&oc=2&p=margaret+connie
+      _APID: 1,62476::7258322917
+  NAME: Connie //
+    GIVN: Connie
+    SOUR: U.S., Family History Books @S680876984@
+      PAGE: Abernethy or Abernathy Family Records; Author: Urbahns, Mary Frances Klipsch
+      _APID: 1,62282::4491451023
+  SEX: F
+  FAMC: @F40@
+  BIRT: 
+    DATE: 1890
+    PLAC: North Carolina
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Stanley, Gaston, North Carolina; Roll: 1196; Page: 7; Enumeration District: 0081
+      _APID: 1,7602::57085143
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Dallas, Gaston, North Carolina; Roll: T624_1112; Page: 18b; Enumeration District: 0055; FHL microfilm: 1375125
+      _APID: 1,7884::178779469
+    SOUR: Geneanet Community Trees Index @S680867783@
+      DATA: 
+        WWW: https://gw.geneanet.org/pattycate2022?n=abernathy&oc=2&p=margaret+connie
+      _APID: 1,62476::7258322917
+  RESI: 
+    DATE: 1900
+    PLAC: Stanley, Gaston, North Carolina, USA
+    SOUR: 1900 United States Federal Census @S598775819@
+      PAGE: Year: 1900; Census Place: Stanley, Gaston, North Carolina; Roll: 1196; Page: 7; Enumeration District: 0081
+      _APID: 1,7602::57085143
+    NOTE: Marital Status: Single; Relation to Head of House: Daughter
+  RESI: 
+    DATE: 1910
+    PLAC: Dallas, Gaston, North Carolina, USA
+    SOUR: 1910 United States Federal Census @S598763223@
+      PAGE: Year: 1910; Census Place: Dallas, Gaston, North Carolina; Roll: T624_1112; Page: 18b; Enumeration District: 0055; FHL microfilm: 1375125
+      _APID: 1,7884::178779469
+    NOTE: Occupation: Spooler; Marital Status: Single; Relation to Head of House: Daughter
+  DEAT: 
+    DATE: 7 July 1973
+    PLAC: Charlotte, Mecklenburg County, NC., North Carolina, USA
+    SOUR: Geneanet Community Trees Index @S680867783@
+      DATA: 
+        WWW: https://gw.geneanet.org/pattycate2022?n=abernathy&oc=2&p=margaret+connie
+      _APID: 1,62476::7258322917
+  SOUR: 1900 United States Federal Census @S598775819@
+    PAGE: Year: 1900; Census Place: Stanley, Gaston, North Carolina; Roll: 1196; Page: 7; Enumeration District: 0081
+    _APID: 1,7602::57085143
+  SOUR: 1910 United States Federal Census @S598763223@
+    PAGE: Year: 1910; Census Place: Dallas, Gaston, North Carolina; Roll: T624_1112; Page: 18b; Enumeration District: 0055; FHL microfilm: 1375125
+    _APID: 1,7884::178779469
+  SOUR: U.S., Family History Books @S680876984@
+    PAGE: Abernethy or Abernathy Family Records; Author: Urbahns, Mary Frances Klipsch
+    _APID: 1,62282::4491451023
+  SOUR: Geneanet Community Trees Index @S680867783@
+    DATA: 
+      WWW: https://gw.geneanet.org/pattycate2022?n=abernathy&oc=2&p=margaret+connie
+    _APID: 1,62476::7258322917

@@ -3828,12 +3828,17 @@
 1 BIRT
 2 DATE 1923
 2 PLAC Rochester, Monroe, New York, USA
+2 NOTE The gravestone gives her birth year as 1927, differing from the tree's 1923. The birth year is unresolved pending a second source.
+3 SOUR @S-Mildred-FindAGrave@
+4 PAGE Mildred S. Buff gravestone, Find a Grave memorial 118497260: English inscription "MILDRED S. BUFF 1927 - 1982". https://www.findagrave.com/memorial/118497260 (read 2027-01-01)
 1 DEAT
-2 DATE 1981
-2 NOTE Death year conflict: the tree records Mildred Lehrer's death as 1981. The Rochester Public Library index lists a death notice for Mildred Buff published 15 Apr 1982, and the FamilySearch Find a Grave index lists Mildred S Buff, 1927-1982
-3 CONC , Britton Road. The 1982 notice and the Find a Grave index support 1982, but neither gives an exact death date; the tree's 1981 was left unchanged pending verification.
+2 DATE 13 APR 1982
+2 NOTE Death date 13 Apr 1982 comes from the Hebrew date on her gravestone, 20 Nisan 5742. It agrees with the Rochester Public Library death notice published 15 Apr 1982 and replaces the earlier 1981.
 3 SOUR @S_RPL_DEATHS@
 4 PAGE Rochester Public Library Death Records index, BUFF, MILDRED, death unknown, notice published 15 Apr 1982, Democrat and Chronicle and Times-Union https://roccitylibrary.org/death-records/ (searched 2027-01-01)
+2 SOUR @S-Mildred-FindAGrave@
+3 PAGE Find a Grave memorial 118497260, Mildred S. Buff, Britton Road Cemetery, Rochester, Beth Hakneses West section, Row 25, Grave 54; the gravestone photo's Hebrew inscription reads Machlah bat Yit
+4 CONC zhak, died 20 Nisan 5742 (= 13 Apr 1982), English "MILDRED S. BUFF 1927 - 1982". https://www.findagrave.com/memorial/118497260 (read 2027-01-01)
 1 SOUR @S598763379@
 2 PAGE Ancestry Family Tree
 2 _APID 77012420319:1030:90366893
@@ -9776,4 +9781,9 @@
 1 PUBL Florida Memory, State Archives of Florida, https://www.floridamemory.com/items/show/172553
 1 _URL https://www.floridamemory.com/items/show/172553
 1 NOTE Gadsden County, Florida; widow's applications of 1907 and 1909; 11 images. Page numbers in citations refer to the order of the images.
+0 @S-Mildred-FindAGrave@ SOUR
+1 TITL Find a Grave memorial 118497260, Mildred S. Buff, Britton Road Cemetery, Rochester, NY
+1 _URL https://www.findagrave.com/memorial/118497260
+1 NOTE Find a Grave memorial 118497260, Mildred S. Buff, Britton Road Cemetery, Rochester, Beth Hakneses West section, Row 25, Grave 54; the gravestone photo's Hebrew inscription reads Machlah bat Yit
+2 CONC zhak, died 20 Nisan 5742 (= 13 Apr 1982), English "MILDRED S. BUFF 1927 - 1982". https://www.findagrave.com/memorial/118497260 (read 2027-01-01)
 0 TRLR

@@ -9794,7 +9794,7 @@
   ],
   "meta": {
     "counts": {
-      "citations": 3086,
+      "citations": 3088,
       "events": 1113,
       "families": 77,
       "living_placeholders": 52,
@@ -9803,7 +9803,7 @@
       "media_available": 277,
       "people": 266,
       "repositories": 3,
-      "sources": 244
+      "sources": 246
     },
     "generated": "2026-12-30",
     "generated_note": "Date from the GEDCOM headers, not the clock, so output is reproducible.",
@@ -9813,13 +9813,13 @@
       {
         "file": "gedcom/Buff-verified.ged",
         "header_date": "2026-12-30",
-        "sha256": "57bbecb786fc2c5f62ed9ff425af63f7fe96bf3ad59a4a49652e2f94c7f3d6bd",
+        "sha256": "6d775468189b1252133a514c12d209a2a492685db4604199ea694f7d9f170c9a",
         "tree": "buff"
       },
       {
         "file": "gedcom/Patten-verified.ged",
         "header_date": "2026-10-01",
-        "sha256": "8f7e91354841928a6ad64a467578b54bc7c4e9191db8d4b629964667a3fa82e8",
+        "sha256": "87a481a916220e0cb6f514b805501daa9bebfac80004a417d285cf3f0b0a01a9",
         "tree": "patten"
       }
     ]
@@ -26255,13 +26255,23 @@
         }
       ],
       "death": {
-        "citations": [],
-        "date": "1981",
+        "citations": [
+          {
+            "external_refs": [
+              "https://www.findagrave.com/memorial/118497260"
+            ],
+            "media_ids": [],
+            "page": "Find a Grave memorial 118497260, Mildred S. Buff, Britton Road Cemetery, Rochester, Beth Hakneses West section, Row 25, Grave 54; the gravestone photo's Hebrew inscription reads Machlah bat Yitzhak, died 20 Nisan 5742 (= 13 Apr 1982), English \"MILDRED S. BUFF 1927 - 1982\". (read 2027-01-01)",
+            "source_id": "buff:S-Mildred-FindAGrave",
+            "text": null
+          }
+        ],
+        "date": "13 APR 1982",
         "date_parsed": {
           "end": null,
-          "precision": "year",
+          "precision": "day",
           "qualifier": "exact",
-          "sort": "1981"
+          "sort": "1982-04-13"
         },
         "place": null
       },
@@ -26300,7 +26310,12 @@
           "event_type": null,
           "label": "Birth",
           "media_ids": [],
-          "notes": [],
+          "notes": [
+            {
+              "kind": "general",
+              "text": "The gravestone gives her birth year as 1927, differing from the tree's 1923. The birth year is unresolved pending a second source."
+            }
+          ],
           "place": "Rochester, Monroe, New York, USA",
           "sort_key": "1923-00-00",
           "type": "BIRT",
@@ -26308,25 +26323,35 @@
         },
         {
           "address": null,
-          "citations": [],
-          "date": "1981",
+          "citations": [
+            {
+              "external_refs": [
+                "https://www.findagrave.com/memorial/118497260"
+              ],
+              "media_ids": [],
+              "page": "Find a Grave memorial 118497260, Mildred S. Buff, Britton Road Cemetery, Rochester, Beth Hakneses West section, Row 25, Grave 54; the gravestone photo's Hebrew inscription reads Machlah bat Yitzhak, died 20 Nisan 5742 (= 13 Apr 1982), English \"MILDRED S. BUFF 1927 - 1982\". (read 2027-01-01)",
+              "source_id": "buff:S-Mildred-FindAGrave",
+              "text": null
+            }
+          ],
+          "date": "13 APR 1982",
           "date_parsed": {
             "end": null,
-            "precision": "year",
+            "precision": "day",
             "qualifier": "exact",
-            "sort": "1981"
+            "sort": "1982-04-13"
           },
           "event_type": null,
           "label": "Death",
           "media_ids": [],
           "notes": [
             {
-              "kind": "conflict",
-              "text": "Death year conflict: the tree records Mildred Lehrer's death as 1981. The Rochester Public Library index lists a death notice for Mildred Buff published 15 Apr 1982, and the FamilySearch Find a Grave index lists Mildred S Buff, 1927-1982, Britton Road. The 1982 notice and the Find a Grave index support 1982, but neither gives an exact death date; the tree's 1981 was left unchanged pending verification."
+              "kind": "general",
+              "text": "Death date 13 Apr 1982 comes from the Hebrew date on her gravestone, 20 Nisan 5742. It agrees with the Rochester Public Library death notice published 15 Apr 1982 and replaces the earlier 1981."
             }
           ],
           "place": null,
-          "sort_key": "1981-00-00",
+          "sort_key": "1982-04-13",
           "type": "DEAT",
           "value": null
         }
@@ -78415,6 +78440,15 @@
             "page": "SortedByName, George Scully: George Scully, Social Security number 155-26-8624 (New Jersey), born 31 July 1877, marked deceased; NUMIDENT life claim dated 20 March 1958 at Perth Amboy, New Jersey district office. (accessed 2027-01-01).",
             "source_id": "patten:S_SS_NUMIDENT_SBN",
             "text": null
+          },
+          {
+            "external_refs": [
+              "https://www.freebmd.org.uk/cgi/search.pl?start=1877&end=1877&sq=3&eq=3&type=Births&vol=9b&pgno=247"
+            ],
+            "media_ids": [],
+            "page": "FreeBMD, England and Wales civil registration index, birth index, September quarter 1877: Sculley, George Edward, Bradford district, volume 9b, page 247. (accessed 2027-01-01). Index only.",
+            "source_id": "patten:S_FREEBMD",
+            "text": null
           }
         ],
         "date": "31 JUL 1877",
@@ -78539,6 +78573,15 @@
               "media_ids": [],
               "page": "SortedByName, George Scully: George Scully, Social Security number 155-26-8624 (New Jersey), born 31 July 1877, marked deceased; NUMIDENT life claim dated 20 March 1958 at Perth Amboy, New Jersey district office. (accessed 2027-01-01).",
               "source_id": "patten:S_SS_NUMIDENT_SBN",
+              "text": null
+            },
+            {
+              "external_refs": [
+                "https://www.freebmd.org.uk/cgi/search.pl?start=1877&end=1877&sq=3&eq=3&type=Births&vol=9b&pgno=247"
+              ],
+              "media_ids": [],
+              "page": "FreeBMD, England and Wales civil registration index, birth index, September quarter 1877: Sculley, George Edward, Bradford district, volume 9b, page 247. (accessed 2027-01-01). Index only.",
+              "source_id": "patten:S_FREEBMD",
               "text": null
             }
           ],
@@ -78866,6 +78909,29 @@
       "title": "Gravestone of Mary Buff, Waad Hakolel Cemetery, Rochester, NY",
       "tree": "buff",
       "xref": "@S-Mary-stone@"
+    },
+    {
+      "author": null,
+      "external_refs": [],
+      "id": "buff:S-Mildred-FindAGrave",
+      "notes": [
+        {
+          "external_refs": [
+            "https://www.findagrave.com/memorial/118497260"
+          ],
+          "kind": "general",
+          "text": "Find a Grave memorial 118497260, Mildred S. Buff, Britton Road Cemetery, Rochester, Beth Hakneses West section, Row 25, Grave 54; the gravestone photo's Hebrew inscription reads Machlah bat Yitzhak, died 20 Nisan 5742 (= 13 Apr 1982), English \"MILDRED S. BUFF 1927 - 1982\". (read 2027-01-01)"
+        }
+      ],
+      "publication": null,
+      "repository_ids": [],
+      "supports": [
+        "buff:I212548104766"
+      ],
+      "text": null,
+      "title": "Find a Grave memorial 118497260, Mildred S. Buff, Britton Road Cemetery, Rochester, NY",
+      "tree": "buff",
+      "xref": "@S-Mildred-FindAGrave@"
     },
     {
       "author": null,
@@ -83064,6 +83130,23 @@
       "title": "Griffith's Valuation",
       "tree": "patten",
       "xref": "@S_DUGG_3@"
+    },
+    {
+      "author": "FreeBMD",
+      "external_refs": [
+        "https://www.freebmd.org.uk/"
+      ],
+      "id": "patten:S_FREEBMD",
+      "notes": [],
+      "publication": "FreeBMD",
+      "repository_ids": [],
+      "supports": [
+        "patten:I_SCULLY_GE"
+      ],
+      "text": null,
+      "title": "FreeBMD, England and Wales civil registration index",
+      "tree": "patten",
+      "xref": "@S_FREEBMD@"
     },
     {
       "author": null,

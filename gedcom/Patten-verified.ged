@@ -10364,6 +10364,9 @@
 2 SOUR @S_SS_NUMIDENT_SBN@
 3 PAGE SortedByName, George Scully: George Scully, Social Security number 155-26-8624 (New Jersey), born 31 July 1877, marked deceased; NUMIDENT life claim dated 20 March 1958 at Perth Amboy, New Jersey district office. https://sortedbyname.com/
 4 CONC letter_s/scully/george_scully.html (accessed 2027-01-01).
+2 SOUR @S_FREEBMD@
+3 PAGE FreeBMD, England and Wales civil registration index, birth index, September quarter 1877: Sculley, George Edward, Bradford district, volume 9b, page 247. https://www.freebmd.org.uk/cgi/search.p
+4 CONC l?start=1877&end=1877&sq=3&eq=3&type=Births&vol=9b&pgno=247 (accessed 2027-01-01). Index only.
 1 DEAT
 2 DATE 11 APR 1961
 2 PLAC South Amboy, Middlesex, New Jersey, USA
@@ -10503,4 +10506,9 @@
 0 @S_KC_DIR@ SOUR
 1 TITL Kansas City, Missouri, City Directories, 1911 and 1912 (Images verified, Ancestry archive)
 1 PUBL U.S., City Directories, 1822-2026, Ancestry.com collection 2469
+0 @S_FREEBMD@ SOUR
+1 TITL FreeBMD, England and Wales civil registration index
+1 AUTH FreeBMD
+1 PUBL FreeBMD, https://www.freebmd.org.uk/
+1 _URL https://www.freebmd.org.uk/
 0 TRLR
